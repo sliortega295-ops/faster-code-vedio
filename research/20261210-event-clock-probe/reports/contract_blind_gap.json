@@ -1,0 +1,340 @@
+{
+  "status": "PASS_CONDITIONAL_SOURCE_CERTIFICATE",
+  "native_budget": 124,
+  "rate_floor": "4/5",
+  "world_trace_policy": "identical hypothetical program, same source endpoint partition; only required sample quotas differ",
+  "rows": {
+    "A_critical": {
+      "source_edges": [
+        0,
+        24,
+        28,
+        84,
+        88,
+        124
+      ],
+      "local_rate_lower_bounds": [
+        20,
+        4,
+        45,
+        4,
+        29
+      ],
+      "constraints": [
+        [
+          0,
+          1,
+          20,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:A"
+        ],
+        [
+          1,
+          2,
+          4,
+          "rate_floor"
+        ],
+        [
+          2,
+          3,
+          45,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          1,
+          "event:B"
+        ],
+        [
+          3,
+          4,
+          4,
+          "rate_floor"
+        ],
+        [
+          4,
+          5,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "min_budget": 114,
+      "critical_path": [
+        [
+          0,
+          1,
+          20,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:A"
+        ],
+        [
+          2,
+          3,
+          45,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          4,
+          "rate_floor"
+        ],
+        [
+          4,
+          5,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "feasible": true,
+      "render_edges": [
+        0,
+        22,
+        38,
+        88,
+        92,
+        124
+      ],
+      "event_audit": [
+        {
+          "event": "A",
+          "original_frames": 4,
+          "render_frames": 16,
+          "roundtrip_membership_exact": true
+        },
+        {
+          "event": "B",
+          "original_frames": 4,
+          "render_frames": 4,
+          "roundtrip_membership_exact": true
+        }
+      ]
+    },
+    "B_critical": {
+      "source_edges": [
+        0,
+        24,
+        28,
+        84,
+        88,
+        124
+      ],
+      "local_rate_lower_bounds": [
+        20,
+        4,
+        45,
+        4,
+        29
+      ],
+      "constraints": [
+        [
+          0,
+          1,
+          20,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          1,
+          "event:A"
+        ],
+        [
+          1,
+          2,
+          4,
+          "rate_floor"
+        ],
+        [
+          2,
+          3,
+          45,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          16,
+          "event:B"
+        ],
+        [
+          3,
+          4,
+          4,
+          "rate_floor"
+        ],
+        [
+          4,
+          5,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "min_budget": 114,
+      "critical_path": [
+        [
+          0,
+          1,
+          20,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          4,
+          "rate_floor"
+        ],
+        [
+          2,
+          3,
+          45,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          16,
+          "event:B"
+        ],
+        [
+          4,
+          5,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "feasible": true,
+      "render_edges": [
+        0,
+        22,
+        26,
+        76,
+        92,
+        124
+      ],
+      "event_audit": [
+        {
+          "event": "A",
+          "original_frames": 4,
+          "render_frames": 4,
+          "roundtrip_membership_exact": true
+        },
+        {
+          "event": "B",
+          "original_frames": 4,
+          "render_frames": 16,
+          "roundtrip_membership_exact": true
+        }
+      ]
+    },
+    "both_critical": {
+      "source_edges": [
+        0,
+        24,
+        28,
+        84,
+        88,
+        124
+      ],
+      "local_rate_lower_bounds": [
+        20,
+        4,
+        45,
+        4,
+        29
+      ],
+      "constraints": [
+        [
+          0,
+          1,
+          20,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:A"
+        ],
+        [
+          1,
+          2,
+          4,
+          "rate_floor"
+        ],
+        [
+          2,
+          3,
+          45,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          16,
+          "event:B"
+        ],
+        [
+          3,
+          4,
+          4,
+          "rate_floor"
+        ],
+        [
+          4,
+          5,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "min_budget": 126,
+      "critical_path": [
+        [
+          0,
+          1,
+          20,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:A"
+        ],
+        [
+          2,
+          3,
+          45,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          16,
+          "event:B"
+        ],
+        [
+          4,
+          5,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "feasible": false,
+      "rejected": "infeasible_event_budget"
+    }
+  },
+  "claim": "Every clock satisfying both task-specific event-quota contracts would have to satisfy their union, whose exact minimum is 126 > 124. Therefore no single content-only clock can satisfy both; each separately admits a 124-bin schedule.",
+  "limits": "No new GPU runs. Quotas and rate floor illustrative, not a calibrated renderer theorem. A prompt-conditioned pixel/VLM sampler can distinguish the tasks and must be tested. Same scene-action trace is a stipulated construction, not a new natural video measurement."
+}

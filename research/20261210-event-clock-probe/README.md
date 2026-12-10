@@ -119,3 +119,14 @@ equal-native-budget renderer arms (24 planned new renders), plus a
 CPU-only sham control. It is a proposal, **not executed or frozen for
 generation yet**; thresholds and detector/human-review details must be
 finalized before any new outputs are viewed.
+
+The [content-only scheduling limit](reports/contract_blind_gap.json)
+(`python -B scripts/audit_contract_blind_gap.py`) gives a conditional
+information/resource counterexample: same underlying source trace, two
+declared critical-event alternatives, same local rate floors and endpoint
+partition. Each contract alone fits in 124 bins (minimum 114); their union
+requires at least 126. No single content-only clock on identical pixels
+can satisfy both specified quotas. These are illustrative assumed source
+constraints, **not calibrated neural-video thresholds**. In particular,
+a prompt-conditioned visual scheduler can distinguish task intent and
+must be a strong competing baseline in any fresh experiment.
