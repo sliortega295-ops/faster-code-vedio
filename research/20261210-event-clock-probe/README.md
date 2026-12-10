@@ -175,3 +175,20 @@ task/newest exchange. Nine historical accepted prompts were above that
 strict reserve; this is a conservative new policy, not a proof every such
 old prompt rejected. No live new coding calls have been made. This is
 baseline-fairness infrastructure, not a new method result.
+
+## Research decision after independent critique
+The temporal-clock hypothesis is parked for the existing short-video
+workload, not proposed for the main paper. The next defensible study is
+backbone- and context-admission-controlled cost versus actual quality,
+plus the distinction between reusable program state and semantic
+transmission across renderer interfaces.
+
+[Cross-renderer evaluator disagreement](reports/renderer_evaluator_disagreement.json)
+replays P19: for BAM on the same 12 requested scenes, objective strict
+passes are 9/10/9 on H3/Wan/Eden, whereas independent blind strict passes
+are 7/5/2. The overlap of objective-pass and blind-fail is 3/9, 5/10,
+and 7/9 respectively. These are **disagreement rates, not independently
+adjudicated errors**. Keep common-delivery comparisons, interface differences
+and near-copy appearance explicit. The strongest next experiment is a
+new, resource-matched baseline run with validated context admission,
+complete cost receipts and independently verified output quality.
