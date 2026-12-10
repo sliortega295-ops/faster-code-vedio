@@ -130,3 +130,26 @@ can satisfy both specified quotas. These are illustrative assumed source
 constraints, **not calibrated neural-video thresholds**. In particular,
 a prompt-conditioned visual scheduler can distinguish task intent and
 must be a strong competing baseline in any fresh experiment.
+
+## Negative applicability test on all 32 frozen real programs
+
+[Real event prevalence audit](reports/real_event_prevalence.md):
+32 v4.2 programs, 76 declared windows (64 non-hold), exact source trace
+and visibility replay, measured RGB temporal-change including event
+boundaries. Only 5/32 scenes contain any non-hold event shorter than 16
+frames; none of the 12 prior holdout scenes do. Five of the eight short
+events have zero contiguous visible evidence in the existing projection
+checks. Only two short visible-evidence windows have below-median RGB
+change, and their actual semantic action is not independently verified.
+This **negative applicability finding constrains the proposed mechanism**
+to event-rich authored programs, rather than supporting a universal
+video-generation improvement. No global inverse correlation of semantic
+importance and motion has been shown.
+
+![Real source-event audit](artifacts/figures/real_event_prevalence.png)
+
+`CUDA_VISIBLE_DEVICES='' python -B scripts/audit_real_event_prevalence.py`
+replays all frozen source geometry in CPU SwiftShader and analyzes the
+hash-verified existing proxy videos. An independent replay from this
+public checkout matched every numerical scene row and summary exactly.
+`python -B scripts/plot_real_event_prevalence.py` draws the diagnostic.
