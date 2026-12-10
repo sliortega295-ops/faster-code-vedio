@@ -2,7 +2,7 @@
 
 **Bandwidth-Aligned Minimal Procedural Control for Fast Code-to-Video Generation**
 
-Private research snapshot · frozen `BAM-4D v4.2` · experiments P1–P19
+Public research snapshot · frozen `BAM-4D v4.2` · experiments P1–P19
 
 [中文说明](docs/README_zh.md) · [Method](docs/METHOD.md) · [Results & tables](docs/RESULTS.md) · [Experiments](docs/EXPERIMENTS.md) · [Gallery](docs/GALLERY.md) · [Reproduction](docs/REPRODUCIBILITY.md)
 
@@ -149,5 +149,5 @@ The supplied receipts explicitly distinguish omitted media from delivered
 outputs. Full GPU reproduction requires the original model and dataset access,
 compatible environments, and authorized GPUs; see [Reproduction](docs/REPRODUCIBILITY.md).
 
-**Status:** research collaboration snapshot, not a finalized paper, public
-release, or universal renderer/physics guarantee.
+**Status:** publicly readable research snapshot, not a finalized paper, an
+unrestricted open-source license, or a universal renderer/physics guarantee.

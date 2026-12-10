@@ -47,7 +47,7 @@ parity on another machine.
   SHA256, release SHA256, size and exact-byte flag. The 18 frozen P15
   source files and Three.js r160 pass the original digest checks.
 - Some archived path strings and non-scientific process metadata are
-  sanitized in this private release. Where bytes differ, the manifest says
+  sanitized in this repository copy. Where bytes differ, the manifest says
   so; any checksums nested in archived receipts refer to the original sealed
   artifacts. Do not compare a redacted report byte-for-byte with the original
   report SHA and call that a scientific drift. `verify_snapshot.py` checks
@@ -63,7 +63,7 @@ parity on another machine.
 - P9's corrected wall-clock accounting in
   [the supervision audit](../experiments/20261204-p9-supervision-audit/reports/p9_report_audited.md)
   takes precedence over the older latency table with overlapping intervals.
-- This is a curated private collaboration copy. It omits full dataset
+- This is a curated public research snapshot. It omits full dataset
   mirrors, model weights, credentials, other researchers' process details,
   raw LLM transcripts, historical caches, and most raw videos. A sample of
   matched rendered output clips is included and indexed in Examples.

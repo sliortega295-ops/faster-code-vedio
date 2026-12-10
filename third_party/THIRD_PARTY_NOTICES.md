@@ -10,5 +10,5 @@ models, datasets and language-model weights are external dependencies. No model
 weights, complete dataset mirrors, private services or third-party source
 repositories are redistributed here. Their respective licenses apply.
 
-The original research code/results are a private collaboration snapshot; this
+The original research code/results are a public research snapshot; this
 repository does not grant a new public or third-party license.
