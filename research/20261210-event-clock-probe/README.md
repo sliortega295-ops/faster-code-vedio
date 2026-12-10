@@ -99,3 +99,23 @@ The additional [P10 level audit](reports/p10_level_predictability.json)
 (`python -B scripts/audit_e1_level_predictability.py`) records all 8 block
 curves, including nonmonotonicities. The largest spatial level is a tied or
 unique best in only 5/8 blocks, largest temporal level in 6/8.
+
+## Native length boundary and proposed falsification gate
+
+A read-only inspection of the installed H3 pipeline establishes that the
+existing 124-frame evaluation protocol is already the minimum supported
+native length (5–15 seconds after frame alignment). The VAE uses 17*n+5
+pixel frames and 5*n+2 temporal latent positions; at the frozen 960x544
+canvas, a 124-frame target has 18,870 video token rows. There is no supported
+native-frame reduction on those five-second tasks. See
+[native-length audit](reports/native_length_boundary.md) and
+[source hashes and shape arithmetic](reports/native_length_audit.json).
+A true acceleration claim would require a *separate* longer-program
+experiment with measured matched playback quality and runtime.
+
+[Proposed screening protocol](configs/proposed_event_clock_pilot.json)
+specifies four independent event families, two paired seeds and three
+equal-native-budget renderer arms (24 planned new renders), plus a
+CPU-only sham control. It is a proposal, **not executed or frozen for
+generation yet**; thresholds and detector/human-review details must be
+finalized before any new outputs are viewed.

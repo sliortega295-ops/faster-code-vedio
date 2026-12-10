@@ -1,0 +1,160 @@
+{
+  "status": "SOURCE_AUDIT_ONLY",
+  "source": "installed H3 diffusers modular pipeline and frozen P10 receipts",
+  "checked_utc": "2026-12-10T15:47Z",
+  "native_fps": 24,
+  "native_frame_form": "17*n+5",
+  "allowed_aligned_frames": [
+    124,
+    141,
+    158,
+    175,
+    192,
+    209,
+    226,
+    243,
+    260,
+    277,
+    294,
+    311,
+    328,
+    345
+  ],
+  "min_duration_seconds": 5,
+  "max_duration_seconds": 15,
+  "video_spatial_compression": 16,
+  "dit_patch": [
+    1,
+    2,
+    2
+  ],
+  "canvas": [
+    960,
+    544
+  ],
+  "target_video_rows_at_124": 18870,
+  "pixel_frames_to_latents": "5*n+2",
+  "valid_length_table": [
+    {
+      "frames": 124,
+      "seconds": 5.166666666666667,
+      "video_latents": 37,
+      "video_rows": 18870,
+      "audio_rows": 414,
+      "video_audio_rows": 19284
+    },
+    {
+      "frames": 141,
+      "seconds": 5.875,
+      "video_latents": 42,
+      "video_rows": 21420,
+      "audio_rows": 470,
+      "video_audio_rows": 21890
+    },
+    {
+      "frames": 158,
+      "seconds": 6.583333333333333,
+      "video_latents": 47,
+      "video_rows": 23970,
+      "audio_rows": 526,
+      "video_audio_rows": 24496
+    },
+    {
+      "frames": 175,
+      "seconds": 7.291666666666667,
+      "video_latents": 52,
+      "video_rows": 26520,
+      "audio_rows": 584,
+      "video_audio_rows": 27104
+    },
+    {
+      "frames": 192,
+      "seconds": 8.0,
+      "video_latents": 57,
+      "video_rows": 29070,
+      "audio_rows": 640,
+      "video_audio_rows": 29710
+    },
+    {
+      "frames": 209,
+      "seconds": 8.708333333333334,
+      "video_latents": 62,
+      "video_rows": 31620,
+      "audio_rows": 696,
+      "video_audio_rows": 32316
+    },
+    {
+      "frames": 226,
+      "seconds": 9.416666666666666,
+      "video_latents": 67,
+      "video_rows": 34170,
+      "audio_rows": 754,
+      "video_audio_rows": 34924
+    },
+    {
+      "frames": 243,
+      "seconds": 10.125,
+      "video_latents": 72,
+      "video_rows": 36720,
+      "audio_rows": 810,
+      "video_audio_rows": 37530
+    },
+    {
+      "frames": 260,
+      "seconds": 10.833333333333334,
+      "video_latents": 77,
+      "video_rows": 39270,
+      "audio_rows": 866,
+      "video_audio_rows": 40136
+    },
+    {
+      "frames": 277,
+      "seconds": 11.541666666666666,
+      "video_latents": 82,
+      "video_rows": 41820,
+      "audio_rows": 924,
+      "video_audio_rows": 42744
+    },
+    {
+      "frames": 294,
+      "seconds": 12.25,
+      "video_latents": 87,
+      "video_rows": 44370,
+      "audio_rows": 980,
+      "video_audio_rows": 45350
+    },
+    {
+      "frames": 311,
+      "seconds": 12.958333333333334,
+      "video_latents": 92,
+      "video_rows": 46920,
+      "audio_rows": 1036,
+      "video_audio_rows": 47956
+    },
+    {
+      "frames": 328,
+      "seconds": 13.666666666666666,
+      "video_latents": 97,
+      "video_rows": 49470,
+      "audio_rows": 1094,
+      "video_audio_rows": 50564
+    },
+    {
+      "frames": 345,
+      "seconds": 14.375,
+      "video_latents": 102,
+      "video_rows": 52020,
+      "audio_rows": 1150,
+      "video_audio_rows": 53170
+    }
+  ],
+  "current_benchmark_can_reduce_native_frames_under_public_contract": false,
+  "caveat": "Numbers are source-derived packed row counts at fixed canvas; not GPU throughput. No new inference. Existing CVM.proxy also requires fixed FRAMES and would need new isolated variable-length adapter. Audio time restoration is not solved.",
+  "inspected_source_sha256": {
+    "diffusers/minimax_h3/modular_pipeline.py": "18edb65ee894e7ef645c34f369a17b27c6dbaf08fb906e2d29fcc25a34fef13f",
+    "diffusers/minimax_h3/before_denoise.py": "530b007c1d689c3ee1fc1690527f5253522d2da6b44dd326bec99faaf9f72fff",
+    "MiniMax-H3-ref2va/vae/config.json": "78f67deec3d63aae807f2bfe7154bc1e26f6372cb20b63265fcbae1b62bb5745",
+    "MiniMax-H3-ref2va/transformer_ref/config.json": "74c11bff524336576096993cbfcdcdc2ef4fa2fa4409df693bdcbc6c666282ae",
+    "CodeVideoModel/cvm/video.py": "7c3e840601b0bb03381e1cbae370fd2cd2688769635e53e29e935d86fb2215df"
+  }
+}

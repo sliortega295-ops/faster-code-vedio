@@ -1,0 +1,37 @@
+{
+  "status": "PROPOSED_NOT_FROZEN_FOR_GENERATION",
+  "scope": "Fresh silent short-event program families; no new diffusion data yet",
+  "hypothesis": "At fixed native renderer budget, annotated semantic event quotas improve original-clock event preservation more than visual motion-density scheduling, without sacrificing surrounding scene fidelity.",
+  "screening": {
+    "independent_program_families": [
+      {"family": "brief_state_change", "required_predicate": "named stationary object changes state then returns", "conflict": "irrelevant continuous background motion"},
+      {"family": "brief_contact", "required_predicate": "two named objects contact for a specified interval then separate", "conflict": "competing nearby motion with no contact"},
+      {"family": "brief_reappearance", "required_predicate": "named occluded object is briefly revealed then occluded", "conflict": "moving non-target visible object"},
+      {"family": "overlapping_events", "required_predicate": "two typed events overlap according to a declared timeline", "conflict": "finite sample budget and partially overlapping quota windows"}
+    ],
+    "fixed_seeds": [42, 2027],
+    "gpu_arms": [
+      {"name": "uniform", "condition": "same immutable program, identity clock"},
+      {"name": "motion_density", "condition": "same immutable program, motion-derived clock from uniformly sampled RGB and deterministic bounded rate allocation; no event labels"},
+      {"name": "event_quota", "condition": "same immutable program, event-minimum + local motion-floor clock selected before rendering"}
+    ],
+    "cpu_only_control": "sham: apply corresponding sample-map roundtrip to the uniform generated result; no new informative reference or model call",
+    "h3_videos_planned": 24,
+    "same_native_frames": 124,
+    "min_native_duration_note": "124 is already minimum supported H3 aligned length; no compute speedup claim",
+    "design_invariants": ["frozen renderer weights and solver", "same native resolution", "same seed/target noise and reference noise stream", "same program poses and continuous camera trajectory in original clock", "same source rendering stack and codec", "same conditioning policy", "no seed/candidate cherry-picking", "no output-dependent time alignment"],
+    "prompt_policy": "If temporal words or absolute times are given, rewrite both clock arms deterministically under their map and evaluate only original prompt/time; initial screen can use semantic ordering and visually verifiable timed contracts without spoken audio.",
+    "source_qa": ["event frame count and onset in original clock", "event-bin quota in computational clock", "explicit overlapping-window budget receipt", "source roundtrip pixel/motion/identity distortion", "check rate bounds and source aliasing for all clock arms"],
+    "primary": "event-mask temporal IoU in original playback time (identity/registration failures counted as misses; not dropped)",
+    "secondary": ["event precision/recall", "onset/offset error", "event identity and causal-order correctness", "non-event trajectory and background motion error", "blind pairwise artifact and motion naturalness labels", "actual total resident wall-clock seconds"],
+    "screen_go_proposed": {"event_iou_delta_over_uniform": 0.15, "event_iou_delta_over_motion": 0.08, "majority_of_independent_scene_families_positive": true, "non_event_quality_margin": -0.05, "note": "Provisional practical-effect thresholds, not inferential p-values. Finalize metrics and margins before constructing/seeing fresh generation; n=4 is a kill test, not sufficient for publication."}
+  },
+  "expansion_only_if_screen_go": {
+    "independent_test_families": 8,
+    "seeds": 3,
+    "gpu_arms": 3,
+    "h3_videos_planned": 72,
+    "statistical_unit": "scene family; average seeds within family, paired scene-clustered intervals; report failures as misses and conditional results separately",
+    "separate_speed_hypothesis": "Longer silent authored programs with at least 243 native pixel frames and sparse semantic events, comparing shorter native renderer calls plus original-clock reconstruction to full native video at matched playback fidelity. Native rows and actual wall time both measured; all shorter-length baselines get equal budgets. Respect official 5–15 s duration constraints."
+  }
+}
