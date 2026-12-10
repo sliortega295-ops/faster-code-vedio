@@ -1,0 +1,287 @@
+{
+  "status": "PASS_CPU_SOURCE_CLOCK_RENDER",
+  "historical_source_sha256": "d3a14366e9b7e0a9ab8e9d1cfc26aa88c167b384e6ba0dab038fc7c4068594f6",
+  "continuous_adapter_sha256": "2ec176742ecf9cdc4fb8289efb9876ed925d26404bb10025e4e2ee0b66ce1951",
+  "three_sha256": "39e62f76ce2c8fcb943b6e271679bd64e04edda17baa7c7cc3d217c799f45513",
+  "scenes": 4,
+  "native_uniform_exact_frames": 496,
+  "fresh_cpu_proxy_source_videos": 12,
+  "diffusion_runs": 0,
+  "gpu_tasks": 0,
+  "wall_seconds": 30.399375599983614,
+  "limitations": [
+    "Already-seen P10 synthetic sources, no independent generalization test.",
+    "Roundtrip verifies executed source event flags and sampled screen centers, not generated-video behavior.",
+    "Nearest frame-center demapping is lossy for compressed segments; no motion/audiovisual quality claim."
+  ],
+  "rows": [
+    {
+      "block": "E1b01",
+      "event_type": "lift",
+      "source_edges": [
+        0,
+        60,
+        62,
+        124
+      ],
+      "render_edges": [
+        0,
+        53,
+        69,
+        124
+      ],
+      "native_uniform_byte_identical_frames": 124,
+      "original_event_indices": [
+        60,
+        61
+      ],
+      "stretched_event_indices": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "restored_event_indices": [
+        60,
+        61
+      ],
+      "restored_screen_center_rmse_px": 1.3440430100644951,
+      "restored_screen_center_max_error_px": 3.0,
+      "videos": {
+        "uniform": {
+          "file": "uniform.mp4",
+          "sha256": "4b163712ba451e43932a931a28c5f69c1892917f643b55b9a2c9b52bf3f18a4f",
+          "frames": 124,
+          "fps": 24
+        },
+        "warped": {
+          "file": "warped.mp4",
+          "sha256": "5e6d8a4a0d118f73c230a780fc8d5daf41e53293d309033467f493615d6abd4f",
+          "frames": 124,
+          "fps": 24
+        },
+        "restored": {
+          "file": "restored.mp4",
+          "sha256": "1ccfe01ddcb831bcadd26c22c6e40958c4a0ad5d907c50bea29bba4155db890f",
+          "frames": 124,
+          "fps": 24
+        }
+      },
+      "backend": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "status": "PASS"
+    },
+    {
+      "block": "E1b02",
+      "event_type": "occlude",
+      "source_edges": [
+        0,
+        61,
+        63,
+        124
+      ],
+      "render_edges": [
+        0,
+        54,
+        70,
+        124
+      ],
+      "native_uniform_byte_identical_frames": 124,
+      "original_event_indices": [
+        61,
+        62
+      ],
+      "stretched_event_indices": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "restored_event_indices": [
+        61,
+        62
+      ],
+      "restored_screen_center_rmse_px": 1.3795745019576198,
+      "restored_screen_center_max_error_px": 3.0,
+      "videos": {
+        "uniform": {
+          "file": "uniform.mp4",
+          "sha256": "bf1e09b0a5bba5f9ca7c72cea72eb563892e62884bba350196cc504b1fe0bd65",
+          "frames": 124,
+          "fps": 24
+        },
+        "warped": {
+          "file": "warped.mp4",
+          "sha256": "29fd03164c0784db6385711eb6c0f1ce9402350706c0c9cfef32cae369cf6bc8",
+          "frames": 124,
+          "fps": 24
+        },
+        "restored": {
+          "file": "restored.mp4",
+          "sha256": "e61c08566df208ddcead338e62cdef647ba6bbc2de5bfa24f2f3806893c92ce4",
+          "frames": 124,
+          "fps": 24
+        }
+      },
+      "backend": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "status": "PASS"
+    },
+    {
+      "block": "E1b05",
+      "event_type": "color",
+      "source_edges": [
+        0,
+        62,
+        64,
+        124
+      ],
+      "render_edges": [
+        0,
+        55,
+        71,
+        124
+      ],
+      "native_uniform_byte_identical_frames": 124,
+      "original_event_indices": [
+        62,
+        63
+      ],
+      "stretched_event_indices": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "restored_event_indices": [
+        62,
+        63
+      ],
+      "restored_screen_center_rmse_px": 1.3440430100644938,
+      "restored_screen_center_max_error_px": 3.0,
+      "videos": {
+        "uniform": {
+          "file": "uniform.mp4",
+          "sha256": "66a92a6d42d897999fc2b2a8f9b4e59019ebc12e929c03c0c6805ac5251aca17",
+          "frames": 124,
+          "fps": 24
+        },
+        "warped": {
+          "file": "warped.mp4",
+          "sha256": "e9cd4105d16b3e7d352439d1415edc0933b95a945410458ec8a8e597614a5d18",
+          "frames": 124,
+          "fps": 24
+        },
+        "restored": {
+          "file": "restored.mp4",
+          "sha256": "a37363e987eb7e42f94665fd8b18a86b3581ff66600ab15786702f96cafe07b1",
+          "frames": 124,
+          "fps": 24
+        }
+      },
+      "backend": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "status": "PASS"
+    },
+    {
+      "block": "E1b10",
+      "event_type": "shift",
+      "source_edges": [
+        0,
+        61,
+        63,
+        124
+      ],
+      "render_edges": [
+        0,
+        54,
+        70,
+        124
+      ],
+      "native_uniform_byte_identical_frames": 124,
+      "original_event_indices": [
+        61,
+        62
+      ],
+      "stretched_event_indices": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "restored_event_indices": [
+        61,
+        62
+      ],
+      "restored_screen_center_rmse_px": 1.3795745019576198,
+      "restored_screen_center_max_error_px": 3.0,
+      "videos": {
+        "uniform": {
+          "file": "uniform.mp4",
+          "sha256": "7953487fcdbb6b0a50a3260aef44499f521735f26e6df40f060c4df6b97f46e0",
+          "frames": 124,
+          "fps": 24
+        },
+        "warped": {
+          "file": "warped.mp4",
+          "sha256": "1681e4cecce486e3b815aef31deb4dc6a6f55b9c13f53ecfd5376cb6caaf2a7a",
+          "frames": 124,
+          "fps": 24
+        },
+        "restored": {
+          "file": "restored.mp4",
+          "sha256": "6928171e5c34f6f66d42e4da02c5011e6b560097344acdb5c776374f1a24f99d",
+          "frames": 124,
+          "fps": 24
+        }
+      },
+      "backend": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "status": "PASS"
+    }
+  ]
+}

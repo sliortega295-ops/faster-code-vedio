@@ -1,0 +1,1117 @@
+{
+  "status": "PASS_DESCRIPTIVE_CPU_AUDIT",
+  "inputs": {
+    "20261207-p15-v42-beat-cvm/reports/p15_summary.json": "33faf5348b550c44c210be57c25366ddd4eebca8dcad1d51478dbe3842236430",
+    "20261207-p16-unseen-holdout-beat-cvm/reports/p16_summary.json": "6d9354770532a8c6ebeeaad1c7cd04c73376a7fe7d5d98a4c129e125266f1c43",
+    "20261208-p18-hard8-cvm-and-3seed-holdout/reports/p18_summary.json": "02eb1874ffd798fba40460e18bb86211b9fe46efeb4b512ed81716ce59161a40"
+  },
+  "disclaimers": [
+    "No new model calls or renders. Historical outcomes only.",
+    "Source blind proxy and final objective/visual review are distinct rubrics. Disagreement/correlation is descriptive, not causal attribution or equivalence.",
+    "P18 varies BOTH downstream noise seed and corresponding seed-matched Pure20 mosaic. This is joint seed/style variation, not isolated sampler variance.",
+    "Hard strict pass is benchmark-specific; do not pool with Medium objective or interpret as binary physical correctness."
+  ],
+  "groups": {
+    "Medium24": {
+      "n": 24,
+      "source_dual": 22,
+      "source_gate": 13,
+      "source_blind_strict": 8,
+      "source_blind_vs_final_strict": {
+        "source0_final0": 4,
+        "source0_final1": 12,
+        "source1_final0": 0,
+        "source1_final1": 8
+      },
+      "source_dual_vs_final_strict": {
+        "source0_final0": 0,
+        "source0_final1": 2,
+        "source1_final0": 4,
+        "source1_final1": 18
+      },
+      "source_gate_vs_final_strict": {
+        "source0_final0": 4,
+        "source0_final1": 7,
+        "source1_final0": 0,
+        "source1_final1": 13
+      },
+      "source_blind_score_vs_final_objective": {
+        "n": 24,
+        "rho": 0.3303034623978103
+      },
+      "source_blind_score_vs_final_blind": {
+        "n": 24,
+        "rho": 0.44972224095592084
+      }
+    },
+    "Hard8": {
+      "n": 8,
+      "source_dual": 4,
+      "source_gate": 2,
+      "source_blind_strict": 1,
+      "source_blind_vs_final_strict": {
+        "source0_final0": 7,
+        "source0_final1": 0,
+        "source1_final0": 1,
+        "source1_final1": 0
+      },
+      "source_dual_vs_final_strict": {
+        "source0_final0": 4,
+        "source0_final1": 0,
+        "source1_final0": 4,
+        "source1_final1": 0
+      },
+      "source_gate_vs_final_strict": {
+        "source0_final0": 6,
+        "source0_final1": 0,
+        "source1_final0": 2,
+        "source1_final1": 0
+      },
+      "source_blind_score_vs_final_objective": {
+        "n": 8,
+        "rho": -0.5180722891566265
+      },
+      "source_blind_score_vs_final_blind": {
+        "n": 8,
+        "rho": -0.5180722891566265
+      }
+    }
+  },
+  "seed_variability": {
+    "pure": {
+      "n": 12,
+      "mean_range": 0.2547515141572769,
+      "mean_within_task_sample_sd": 0.1425294427340718,
+      "strict_flip_tasks": 3,
+      "cases": [
+        {
+          "task": "tc_spatial_0175",
+          "group": "Spatial",
+          "scores": [
+            0.9955616701263805,
+            0.962494539018026,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.03750546098197405,
+          "score_sd": 0.020493061977469966,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0186",
+          "group": "Spatial",
+          "scores": [
+            0.9021496223014518,
+            0.9292357579872736,
+            0.9938575263111235
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.09170790400967166,
+          "score_sd": 0.04711682527777669,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0011",
+          "group": "Spatial",
+          "scores": [
+            0.9213890852324489,
+            0.9806771438644695,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.07861091476755111,
+          "score_sd": 0.04096364767729941,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0088",
+          "group": "Spatial",
+          "scores": [
+            0.4,
+            0.9948862998617404,
+            0.9991897052507368
+          ],
+          "strict": [
+            false,
+            true,
+            true
+          ],
+          "score_range": 0.5991897052507368,
+          "score_sd": 0.3447067671561824,
+          "verdict_flips": true
+        },
+        {
+          "task": "tc_motion_0067",
+          "group": "Motion",
+          "scores": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0115",
+          "group": "Motion",
+          "scores": [
+            0.0,
+            0.0,
+            0.009570184155045269
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.009570184155045269,
+          "score_sd": 0.0055253483981096765,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0085",
+          "group": "Motion",
+          "scores": [
+            0.0,
+            0.0,
+            0.9007187424419082
+          ],
+          "strict": [
+            false,
+            false,
+            true
+          ],
+          "score_range": 0.9007187424419082,
+          "score_sd": 0.5200302084129769,
+          "verdict_flips": true
+        },
+        {
+          "task": "tc_motion_0173",
+          "group": "Motion",
+          "scores": [
+            0.5323853651682536,
+            0.0,
+            0.6834652582804362
+          ],
+          "strict": [
+            true,
+            false,
+            true
+          ],
+          "score_range": 0.6834652582804362,
+          "score_sd": 0.35902276400075867,
+          "verdict_flips": true
+        },
+        {
+          "task": "tc_count_0033",
+          "group": "Count",
+          "scores": [
+            1.0,
+            0.75,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.25,
+          "score_sd": 0.14433756729740646,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_count_0162",
+          "group": "Count",
+          "scores": [
+            0.5625,
+            0.59375,
+            0.5
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.09375,
+          "score_sd": 0.04773516348912333,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_count_0070",
+          "group": "Count",
+          "scores": [
+            1.0,
+            0.875,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.125,
+          "score_sd": 0.07216878364870323,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_count_0066",
+          "group": "Count",
+          "scores": [
+            0.0,
+            0.0,
+            0.1875
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.1875,
+          "score_sd": 0.10825317547305482,
+          "verdict_flips": false
+        }
+      ]
+    },
+    "cvm": {
+      "n": 9,
+      "mean_range": 0.14398927355811494,
+      "mean_within_task_sample_sd": 0.07491086953493907,
+      "strict_flip_tasks": 1,
+      "cases": [
+        {
+          "task": "tc_spatial_0175",
+          "group": "Spatial",
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0186",
+          "group": "Spatial",
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0011",
+          "group": "Spatial",
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0088",
+          "group": "Spatial",
+          "scores": [
+            0.9920407905199544,
+            1.0,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.007959209480045581,
+          "score_sd": 0.0045952517358409375,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0067",
+          "group": "Motion",
+          "scores": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0115",
+          "group": "Motion",
+          "scores": [
+            0.3218988703790112,
+            0.9476598222679067,
+            0.7641642561582761
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.6257609518888955,
+          "score_sd": 0.32167428224558464,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0085",
+          "group": "Motion",
+          "scores": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0173",
+          "group": "Motion",
+          "scores": [
+            0.31761048634847006,
+            0.17479602495829263,
+            0.5244793256123861
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.3496833006540935,
+          "score_sd": 0.17581671223033543,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_count_0162",
+          "group": "Count",
+          "scores": [
+            0.59375,
+            0.625,
+            0.90625
+          ],
+          "strict": [
+            false,
+            false,
+            true
+          ],
+          "score_range": 0.3125,
+          "score_sd": 0.1721115796026907,
+          "verdict_flips": true
+        }
+      ]
+    },
+    "bam": {
+      "n": 12,
+      "mean_range": 0.23336754535069215,
+      "mean_within_task_sample_sd": 0.12470635190254521,
+      "strict_flip_tasks": 3,
+      "cases": [
+        {
+          "task": "tc_spatial_0175",
+          "group": "Spatial",
+          "scores": [
+            0.9976428909957133,
+            0.7597068949559257,
+            0.96957875638512
+          ],
+          "strict": [
+            true,
+            false,
+            true
+          ],
+          "score_range": 0.23793599603978766,
+          "score_sd": 0.13003033753874665,
+          "verdict_flips": true
+        },
+        {
+          "task": "tc_spatial_0186",
+          "group": "Spatial",
+          "scores": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.0,
+          "score_sd": 0.0,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0011",
+          "group": "Spatial",
+          "scores": [
+            0.9965748325492738,
+            0.9922040846282265,
+            0.9920147057169626
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.004560126832311218,
+          "score_sd": 0.0025798597664774842,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_spatial_0088",
+          "group": "Spatial",
+          "scores": [
+            1.0,
+            0.9727873470992148,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.027212652900785228,
+          "score_sd": 0.0157112324776322,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0067",
+          "group": "Motion",
+          "scores": [
+            0.6768236605920525,
+            0.6647052497507255,
+            0.5491880412413696
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.1276356193506829,
+          "score_sd": 0.07045321458261698,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0115",
+          "group": "Motion",
+          "scores": [
+            0.052697850164966045,
+            0.7523724921395846,
+            0.12385248915057316
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.6996746419746185,
+          "score_sd": 0.38506384350061346,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0085",
+          "group": "Motion",
+          "scores": [
+            0.6462492898245839,
+            0.5770583175053107,
+            0.5397947079667421
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.10645458185784173,
+          "score_sd": 0.054019356476571204,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_motion_0173",
+          "group": "Motion",
+          "scores": [
+            0.31103308995564777,
+            0.0,
+            0.44068692525227865
+          ],
+          "strict": [
+            true,
+            false,
+            true
+          ],
+          "score_range": 0.44068692525227865,
+          "score_sd": 0.22647908885913778,
+          "verdict_flips": true
+        },
+        {
+          "task": "tc_count_0033",
+          "group": "Count",
+          "scores": [
+            0.8125,
+            1.0,
+            1.0
+          ],
+          "strict": [
+            true,
+            true,
+            true
+          ],
+          "score_range": 0.1875,
+          "score_sd": 0.10825317547305482,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_count_0162",
+          "group": "Count",
+          "scores": [
+            0.65625,
+            0.65625,
+            0.875
+          ],
+          "strict": [
+            false,
+            false,
+            true
+          ],
+          "score_range": 0.21875,
+          "score_sd": 0.12629537138523064,
+          "verdict_flips": true
+        },
+        {
+          "task": "tc_count_0070",
+          "group": "Count",
+          "scores": [
+            0.5625,
+            0.6875,
+            0.4375
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.25,
+          "score_sd": 0.125,
+          "verdict_flips": false
+        },
+        {
+          "task": "tc_count_0066",
+          "group": "Count",
+          "scores": [
+            0.3125,
+            0.625,
+            0.125
+          ],
+          "strict": [
+            false,
+            false,
+            false
+          ],
+          "score_range": 0.5,
+          "score_sd": 0.2525907427704613,
+          "verdict_flips": false
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "task": "tc_spatial_0006",
+      "cohort": "p15",
+      "group": "Spatial",
+      "proxy_review_score": 0.5833333333333334,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.9185444797199465,
+      "strict_pass": true,
+      "final_blind_score": 0.9375,
+      "final_blind_pass": true,
+      "appearance": 0.4375
+    },
+    {
+      "task": "tc_spatial_0018",
+      "cohort": "p15",
+      "group": "Spatial",
+      "proxy_review_score": 0.5833333333333334,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.9968031764961482,
+      "strict_pass": true,
+      "final_blind_score": 0.625,
+      "final_blind_pass": false,
+      "appearance": 0.5625
+    },
+    {
+      "task": "tc_spatial_0032",
+      "cohort": "p15",
+      "group": "Spatial",
+      "proxy_review_score": 1.0,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": false,
+      "original_score": 1.0,
+      "strict_pass": true,
+      "final_blind_score": 0.9375,
+      "final_blind_pass": true,
+      "appearance": 0.375
+    },
+    {
+      "task": "tc_spatial_0103",
+      "cohort": "p15",
+      "group": "Spatial",
+      "proxy_review_score": 1.0,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.9625,
+      "strict_pass": true,
+      "final_blind_score": 0.4375,
+      "final_blind_pass": false,
+      "appearance": 0.3125
+    },
+    {
+      "task": "tc_motion_0113",
+      "cohort": "p15",
+      "group": "Motion",
+      "proxy_review_score": 0.75,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.03289267281505549,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.8125
+    },
+    {
+      "task": "tc_motion_0163",
+      "cohort": "p15",
+      "group": "Motion",
+      "proxy_review_score": 0.8333333333333334,
+      "proxy_review_strict": false,
+      "dual": false,
+      "gate": false,
+      "original_score": 1.0,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.8125
+    },
+    {
+      "task": "tc_motion_0007",
+      "cohort": "p15",
+      "group": "Motion",
+      "proxy_review_score": 1.0,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.32287258968175014,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.875
+    },
+    {
+      "task": "tc_motion_0194",
+      "cohort": "p15",
+      "group": "Motion",
+      "proxy_review_score": 0.25,
+      "proxy_review_strict": false,
+      "dual": false,
+      "gate": false,
+      "original_score": 0.20941481590270997,
+      "strict_pass": true,
+      "final_blind_score": 0.25,
+      "final_blind_pass": false,
+      "appearance": 0.3125
+    },
+    {
+      "task": "tc_count_0074",
+      "cohort": "p15",
+      "group": "Count",
+      "proxy_review_score": 1.0,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": false,
+      "original_score": 1.0,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.5625
+    },
+    {
+      "task": "tc_count_0109",
+      "cohort": "p15",
+      "group": "Count",
+      "proxy_review_score": 0.5,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.75,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 1.0
+    },
+    {
+      "task": "tc_count_0190",
+      "cohort": "p15",
+      "group": "Count",
+      "proxy_review_score": 0.8333333333333334,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": true,
+      "original_score": 1.0,
+      "strict_pass": true,
+      "final_blind_score": 0.6875,
+      "final_blind_pass": false,
+      "appearance": 0.5625
+    },
+    {
+      "task": "tc_count_0170",
+      "cohort": "p15",
+      "group": "Count",
+      "proxy_review_score": 0.16666666666666666,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.375,
+      "strict_pass": false,
+      "final_blind_score": 0.375,
+      "final_blind_pass": false,
+      "appearance": 0.125
+    },
+    {
+      "task": "vg_sample_0141",
+      "cohort": "p15",
+      "group": "VGIF",
+      "proxy_review_score": 0.4166666666666667,
+      "proxy_review_strict": false,
+      "dual": false,
+      "gate": false,
+      "original_score": 0.7333333333333334,
+      "strict_pass": false,
+      "final_blind_score": 0.7333333333333334,
+      "final_blind_pass": false,
+      "appearance": 0.8125
+    },
+    {
+      "task": "vg_sample_0167",
+      "cohort": "p15",
+      "group": "VGIF",
+      "proxy_review_score": 0.4166666666666667,
+      "proxy_review_strict": false,
+      "dual": false,
+      "gate": false,
+      "original_score": 0.7573529411764706,
+      "strict_pass": false,
+      "final_blind_score": 0.7573529411764706,
+      "final_blind_pass": false,
+      "appearance": 1.0
+    },
+    {
+      "task": "vg_sample_0161",
+      "cohort": "p15",
+      "group": "VGIF",
+      "proxy_review_score": 0.25,
+      "proxy_review_strict": false,
+      "dual": false,
+      "gate": false,
+      "original_score": 0.6714285714285715,
+      "strict_pass": false,
+      "final_blind_score": 0.6714285714285715,
+      "final_blind_pass": false,
+      "appearance": 1.0
+    },
+    {
+      "task": "vg_sample_0085",
+      "cohort": "p15",
+      "group": "VGIF",
+      "proxy_review_score": 0.5,
+      "proxy_review_strict": false,
+      "dual": false,
+      "gate": false,
+      "original_score": 0.5416666666666666,
+      "strict_pass": false,
+      "final_blind_score": 0.5416666666666666,
+      "final_blind_pass": false,
+      "appearance": 0.8125
+    },
+    {
+      "task": "phy_004",
+      "cohort": "p15",
+      "group": "PhyGen",
+      "proxy_review_score": 0.3333333333333333,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.3333333333333333,
+      "strict_pass": false,
+      "final_blind_score": 0.3333333333333333,
+      "final_blind_pass": false,
+      "appearance": 0.3125
+    },
+    {
+      "task": "phy_026",
+      "cohort": "p15",
+      "group": "PhyGen",
+      "proxy_review_score": 0.8333333333333334,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.0,
+      "strict_pass": false,
+      "final_blind_score": 0.0,
+      "final_blind_pass": false,
+      "appearance": 0.1875
+    },
+    {
+      "task": "phy_133",
+      "cohort": "p15",
+      "group": "PhyGen",
+      "proxy_review_score": 0.5833333333333334,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.0,
+      "strict_pass": false,
+      "final_blind_score": 0.0,
+      "final_blind_pass": false,
+      "appearance": 0.8125
+    },
+    {
+      "task": "phy_008",
+      "cohort": "p15",
+      "group": "PhyGen",
+      "proxy_review_score": 0.6666666666666666,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.6666666666666666,
+      "strict_pass": false,
+      "final_blind_score": 0.6666666666666666,
+      "final_blind_pass": false,
+      "appearance": 0.625
+    },
+    {
+      "task": "tc_spatial_0175",
+      "cohort": "p16",
+      "group": "Spatial",
+      "proxy_review_score": 0.5833333333333334,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.9976428909957133,
+      "strict_pass": true,
+      "final_blind_score": 0.875,
+      "final_blind_pass": true,
+      "appearance": 0.1875
+    },
+    {
+      "task": "tc_spatial_0186",
+      "cohort": "p16",
+      "group": "Spatial",
+      "proxy_review_score": 0.6666666666666666,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 1.0,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.3125
+    },
+    {
+      "task": "tc_spatial_0011",
+      "cohort": "p16",
+      "group": "Spatial",
+      "proxy_review_score": 0.75,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.9965748325492738,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.6875
+    },
+    {
+      "task": "tc_spatial_0088",
+      "cohort": "p16",
+      "group": "Spatial",
+      "proxy_review_score": 0.75,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": true,
+      "original_score": 1.0,
+      "strict_pass": true,
+      "final_blind_score": 0.5,
+      "final_blind_pass": false,
+      "appearance": 0.5625
+    },
+    {
+      "task": "tc_motion_0067",
+      "cohort": "p16",
+      "group": "Motion",
+      "proxy_review_score": 1.0,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.6768236605920525,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.875
+    },
+    {
+      "task": "tc_motion_0115",
+      "cohort": "p16",
+      "group": "Motion",
+      "proxy_review_score": 0.6666666666666666,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.052697850164966045,
+      "strict_pass": true,
+      "final_blind_score": 0.5,
+      "final_blind_pass": false,
+      "appearance": 0.75
+    },
+    {
+      "task": "tc_motion_0085",
+      "cohort": "p16",
+      "group": "Motion",
+      "proxy_review_score": 1.0,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": true,
+      "original_score": 0.6462492898245839,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 1.0
+    },
+    {
+      "task": "tc_motion_0173",
+      "cohort": "p16",
+      "group": "Motion",
+      "proxy_review_score": 0.75,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.31103308995564777,
+      "strict_pass": true,
+      "final_blind_score": 0.625,
+      "final_blind_pass": false,
+      "appearance": 0.25
+    },
+    {
+      "task": "tc_count_0033",
+      "cohort": "p16",
+      "group": "Count",
+      "proxy_review_score": 0.75,
+      "proxy_review_strict": true,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.8125,
+      "strict_pass": true,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 1.0
+    },
+    {
+      "task": "tc_count_0162",
+      "cohort": "p16",
+      "group": "Count",
+      "proxy_review_score": 0.6666666666666666,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.65625,
+      "strict_pass": false,
+      "final_blind_score": 1.0,
+      "final_blind_pass": true,
+      "appearance": 0.8125
+    },
+    {
+      "task": "tc_count_0070",
+      "cohort": "p16",
+      "group": "Count",
+      "proxy_review_score": 0.16666666666666666,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.5625,
+      "strict_pass": false,
+      "final_blind_score": 0.5625,
+      "final_blind_pass": false,
+      "appearance": 0.8125
+    },
+    {
+      "task": "tc_count_0066",
+      "cohort": "p16",
+      "group": "Count",
+      "proxy_review_score": 0.5,
+      "proxy_review_strict": false,
+      "dual": true,
+      "gate": false,
+      "original_score": 0.3125,
+      "strict_pass": false,
+      "final_blind_score": 0.5625,
+      "final_blind_pass": false,
+      "appearance": 1.0
+    }
+  ]
+}

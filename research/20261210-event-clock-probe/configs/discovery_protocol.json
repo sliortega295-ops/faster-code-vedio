@@ -1,0 +1,19 @@
+{
+  "status": "frozen-before-running-reanalysis",
+  "stage": "exploratory CPU-only matched-scene response audit",
+  "inputs": [
+    "20261208-p17-insight1-e4-medium-scale/reports/p17_summary.json",
+    "20261208-p19-cross-renderer-generality/reports/p19_summary.json"
+  ],
+  "primary_arms": ["A0_base","A1_pbr","A2_shadow2048","A3_tex_fg"],
+  "sensitivity_extra_arm": "A5_low_contrast",
+  "scope": "Each task's reported final videos derive from byte-identical proxy videos across the H3 and EdenLive stacks; geometry, poses and ID masks across arms are verified by P17. Visual changes need not preserve all implicit appearance semantics. H3 uses matched style mosaic; EdenLive uses its proxy first frame. Thus compare rendering-stack-conditioned responses, NOT architecture-only renderer causality. Single seed and different modalities. A5 is exploratory because removing contrast can erase appearance cues.",
+  "unit": "scene",
+  "metrics": ["original_score","calibrated_score","independent_box_score","strict_pass","vlm_score","appearance","naturalness"],
+  "primary_metric": "original_score",
+  "statistics": ["arm mean", "paired delta from A0 with scene bootstrap", "same-scene pairwise sign flips", "oracle upper bound only", "leave-one-scene-out global fixed policy", "leave-one-scene-out group policy", "cross-stack fixed transfer", "cross-stack group transfer"],
+  "policy_selection": "Choose first arm in fixed listed order among maximum mean original_score on training scenes only; group policy trains on the three other scenes in same group. Never optimize weights or thresholds on these 12 scenes. Evaluate other metrics on the selected arm, not metric-oracle arms.",
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 20261210,
+  "desc_only": "Discovery data already examined historically; no new independent holdout or claim of generalization. The oracle chooses on outcomes and is not deployable. Arm costs differ; no claim of equal-latency wins. No GPU or model calls. No history mutation."
+}

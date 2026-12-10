@@ -1,0 +1,77 @@
+# Exploratory research checkpoint: semantic scene-clock compilation
+
+**CPU source contract and historical discovery only. No new H3 / Wan / Eden
+generation, no claimed downstream improvement, no measured speedup.** The
+published BAM-4D v4.2 main results and all earlier experiments are unchanged.
+This branch is for collaborative falsification.
+
+## Why this candidate
+
+Reference-token sparsification as the central contribution is not pursued:
+[PCRG](https://arxiv.org/abs/2611.22717) and
+[CodecOPSD](https://arxiv.org/abs/2611.31184) already prune reference tokens in
+MiniMax-H3-like stacks. [WorldDraft](https://arxiv.org/abs/2611.16217),
+[ProxyGenBench](https://arxiv.org/abs/2611.34457),
+[SceneAlign](https://arxiv.org/abs/2612.13012), and
+[CodeV](https://arxiv.org/abs/2612.07890) make claims about generic proxy
+granularity, structured specification search and executable scene planning
+insufficient on their own.
+
+Our candidate is to separate the scene's **required playback clock** from the
+renderer’s **computational sampling clock**, using known typed event intervals
+in the executable program. Allocate more samples to short required events,
+fewer to admissible slack, render once at uniform computational time, and
+map the generated video back to the original clock. Do not change the user's
+specified timing. The potential novelty over
+[ReTime/SPF](https://arxiv.org/abs/2604.22554) and
+[DLFR-Gen](https://arxiv.org/abs/2504.12259) is hard event coverage constraints
+known before generation, original-clock preservation, and a frozen black-box
+renderer (no RoPE or DiT changes). This is **an open hypothesis**, not an
+established novelty or performance claim.
+
+## Reproducible evidence
+
+- [Matched historical P17/P19 response audit](reports/discovery_notes.md):
+  120 existing outputs, 60 exact matching proxy hashes. Mere visual-material
+  selection has limited headroom and weak predictability.
+- [Camera and clock feasibility](reports/clock_and_camera_feasibility.md):
+  48 CPU source variants across 12 frozen programs; tight camera changes
+  largely fail border constraints. Six exact clock unit tests.
+- [Historical event-trace reindexing](reports/event_clock_headroom.json):
+  fixed 16-frame variant mapped back to 2, 4, 8 original frames, no new
+  model generation or detector evaluation. Discovery only.
+- [Actual CPU Three.js source test](artifacts/source_clock_demo/source_clock_receipt.json):
+  four prior P10 program scenes, 496/496 uniform-render frames identical
+  after the continuous-time seek adapter. For each, a 2-frame event is
+  sampled in 16 computational frames and restored to the original two
+  frames. This tests source event membership, not video diffusion behavior.
+  The source sample roundtrip is lossy outside events (see the measured
+  screen-center deviations).
+
+![CPU clock and retrospective diagnostic](artifacts/figures/event_clock_headroom.png)
+
+Run from this directory with Python 3.10+; the analysis needs NumPy and
+matplotlib. The actual CPU Three.js checks also need Playwright, Pillow,
+Chrome and FFmpeg (see the repository CPU-demo setup). Use SwiftShader, not
+hardware GPU. The scripts read the tracked historical package, including its
+path-redacted release receipts, and output only within this research folder
+unless an explicit output path is supplied. Full original history remains
+frozen.
+
+```sh
+python -B scripts/test_event_clock.py
+python -B scripts/analyze_matched_response.py
+python -B scripts/audit_stage_separation.py
+python -B scripts/audit_event_clock_headroom.py
+python -B scripts/plot_event_clock.py
+CUDA_VISIBLE_DEVICES='' python -B scripts/audit_camera_slack.py
+CUDA_VISIBLE_DEVICES='' python -B scripts/render_source_clock_demo.py
+```
+
+A decision requires an independent matched-seed GPU experiment comparing
+uniform timing, motion/semantic-progress-based retiming, event-contract
+retiming, and sham output-only retiming, all measured in the **original**
+time coordinate. Important motion distractors, short low-motion events and
+simultaneous events must be included; the current allocator explicitly
+rejects overlap. See the failure criteria in the feasibility note. The
+reduced-internal-frame-count speedup arm is a separate untested hypothesis.
