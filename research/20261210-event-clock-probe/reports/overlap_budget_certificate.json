@@ -1,0 +1,285 @@
+{
+  "status": "PASS_CPU_EXACT_INTERVAL_CERTIFICATE",
+  "scope": "sample coverage lower bound given selected quotas and rate floors; not video model guarantees",
+  "examples": [
+    {
+      "name": "overlap_pair",
+      "source_frames": 124,
+      "rate_floor": "4/5",
+      "events": [
+        {
+          "start": 60,
+          "end": 64,
+          "min_samples": 16,
+          "id": "contact"
+        },
+        {
+          "start": 62,
+          "end": 66,
+          "min_samples": 16,
+          "id": "state"
+        }
+      ],
+      "minimum_sample_budget": 113,
+      "critical_path": [
+        [
+          0,
+          1,
+          48,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          2,
+          "rate_floor"
+        ],
+        [
+          2,
+          4,
+          16,
+          "event:state"
+        ],
+        [
+          4,
+          5,
+          47,
+          "rate_floor"
+        ]
+      ],
+      "original_budget_feasible": true,
+      "fixed_budget_clock": {
+        "source_edges": [
+          0,
+          60,
+          62,
+          64,
+          66,
+          124
+        ],
+        "render_edges": [
+          0,
+          54,
+          56,
+          70,
+          72,
+          124
+        ],
+        "event_render_windows": [
+          [
+            "contact",
+            54,
+            70
+          ],
+          [
+            "state",
+            56,
+            72
+          ]
+        ]
+      },
+      "verified_events": [
+        {
+          "event": "contact",
+          "original_frames": 4,
+          "render_frames": 16,
+          "roundtrip_membership_exact": true
+        },
+        {
+          "event": "state",
+          "original_frames": 4,
+          "render_frames": 16,
+          "roundtrip_membership_exact": true
+        }
+      ]
+    },
+    {
+      "name": "separated_pair",
+      "source_frames": 124,
+      "rate_floor": "4/5",
+      "events": [
+        {
+          "start": 45,
+          "end": 49,
+          "min_samples": 16,
+          "id": "contact"
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "min_samples": 16,
+          "id": "state"
+        }
+      ],
+      "minimum_sample_budget": 125,
+      "critical_path": [
+        [
+          0,
+          1,
+          36,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:contact"
+        ],
+        [
+          2,
+          3,
+          25,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          16,
+          "event:state"
+        ],
+        [
+          4,
+          5,
+          32,
+          "rate_floor"
+        ]
+      ],
+      "original_budget_feasible": false
+    },
+    {
+      "name": "three_brief_events_strict_rate",
+      "source_frames": 124,
+      "rate_floor": "9/10",
+      "events": [
+        {
+          "start": 30,
+          "end": 32,
+          "min_samples": 16,
+          "id": "one"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "min_samples": 16,
+          "id": "two"
+        },
+        {
+          "start": 90,
+          "end": 92,
+          "min_samples": 16,
+          "id": "three"
+        }
+      ],
+      "minimum_sample_budget": 156,
+      "critical_path": [
+        [
+          0,
+          1,
+          27,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:one"
+        ],
+        [
+          2,
+          3,
+          26,
+          "rate_floor"
+        ],
+        [
+          3,
+          4,
+          16,
+          "event:two"
+        ],
+        [
+          4,
+          5,
+          26,
+          "rate_floor"
+        ],
+        [
+          5,
+          6,
+          16,
+          "event:three"
+        ],
+        [
+          6,
+          7,
+          29,
+          "rate_floor"
+        ]
+      ],
+      "original_budget_feasible": false
+    },
+    {
+      "name": "sparse_low_motion",
+      "source_frames": 124,
+      "rate_floor": "1/2",
+      "events": [
+        {
+          "start": 60,
+          "end": 62,
+          "min_samples": 16,
+          "id": "contact"
+        }
+      ],
+      "minimum_sample_budget": 77,
+      "critical_path": [
+        [
+          0,
+          1,
+          30,
+          "rate_floor"
+        ],
+        [
+          1,
+          2,
+          16,
+          "event:contact"
+        ],
+        [
+          2,
+          3,
+          31,
+          "rate_floor"
+        ]
+      ],
+      "original_budget_feasible": true,
+      "fixed_budget_clock": {
+        "source_edges": [
+          0,
+          60,
+          62,
+          124
+        ],
+        "render_edges": [
+          0,
+          53,
+          69,
+          124
+        ],
+        "event_render_windows": [
+          [
+            "contact",
+            53,
+            69
+          ]
+        ]
+      },
+      "verified_events": [
+        {
+          "event": "contact",
+          "original_frames": 2,
+          "render_frames": 16,
+          "roundtrip_membership_exact": true
+        }
+      ]
+    }
+  ]
+}

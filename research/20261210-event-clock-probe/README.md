@@ -72,6 +72,30 @@ A decision requires an independent matched-seed GPU experiment comparing
 uniform timing, motion/semantic-progress-based retiming, event-contract
 retiming, and sham output-only retiming, all measured in the **original**
 time coordinate. Important motion distractors, short low-motion events and
-simultaneous events must be included; the current allocator explicitly
-rejects overlap. See the failure criteria in the feasibility note. The
+simultaneous events must be included. The initial disjoint-window allocator
+rejects overlap; the separate endpoint-DAG certificate below handles it. See the failure criteria in the feasibility note. The
 reduced-internal-frame-count speedup arm is a separate untested hypothesis.
+
+## Exact minimum-budget extension (CPU-only)
+
+`scripts/overlap_clock.py` writes every event quota and local sampling floor
+as a forward difference constraint on integer temporal endpoints. The longest
+path in that DAG proves the minimum number of internal frame bins necessary
+for those specified source constraints, and its labels attain that minimum.
+Overlapping windows can share samples. A deterministic feasible fixed-budget
+schedule then reduces rate distortion via legal exchanges; global optimality
+of that second smoothing stage is not claimed.
+
+`python -B scripts/test_overlap_clock.py` compares the exact minimum against
+40 small brute-force instances and verifies overlapping interval roundtrips
+and infeasibility. `python -B scripts/demo_overlap_budget.py` produces the
+certificate examples in [overlap_budget_certificate.json](reports/overlap_budget_certificate.json)
+(113 bins for two overlapping events versus 125 for two disjoint events in
+the specified toy conditions). These are conditional mathematical source
+coverage results, not empirical minimum bandwidth or guarantees of diffusion
+adherence. The threshold and motion-rate floor still require calibration.
+
+The additional [P10 level audit](reports/p10_level_predictability.json)
+(`python -B scripts/audit_e1_level_predictability.py`) records all 8 block
+curves, including nonmonotonicities. The largest spatial level is a tied or
+unique best in only 5/8 blocks, largest temporal level in 6/8.
