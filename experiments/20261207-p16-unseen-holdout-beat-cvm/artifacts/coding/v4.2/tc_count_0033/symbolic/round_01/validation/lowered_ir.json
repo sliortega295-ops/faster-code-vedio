@@ -1,0 +1,284 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "m1",
+      "label": "first motorcycle",
+      "pos": [
+        -1.1,
+        0.38749999999999996,
+        -3.0
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            0.5,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wf"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            -0.5,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wb"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.8,
+            0.3,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.25,
+            0
+          ],
+          "id": "body"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.1,
+            0.4,
+            0.5
+          ],
+          "pos": [
+            0.5,
+            0.5,
+            0
+          ],
+          "id": "bar"
+        }
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "visible": true,
+      "windows": [
+        [
+          0,
+          5.16
+        ]
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -1.1,
+            0.35,
+            -3
+          ],
+          "rot": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            -1.1,
+            0.35,
+            1.0
+          ],
+          "rot": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "label": "second motorcycle",
+      "pos": [
+        1.1,
+        0.38749999999999996,
+        -3.0
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            0.5,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wf"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            -0.5,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wb"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.8,
+            0.3,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.25,
+            0
+          ],
+          "id": "body"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.1,
+            0.4,
+            0.5
+          ],
+          "pos": [
+            0.5,
+            0.5,
+            0
+          ],
+          "id": "bar"
+        }
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "visible": true,
+      "windows": [
+        [
+          0,
+          5.16
+        ]
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            1.1,
+            0.35,
+            -3
+          ],
+          "rot": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            1.1,
+            0.35,
+            1.0
+          ],
+          "rot": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.823700753939866,
+      1.6717182438287164,
+      7.676891432837211
+    ],
+    "target": [
+      0,
+      0.38750000298023224,
+      -1.0135658914728682
+    ],
+    "span": 3.175616314811422
+  },
+  "events": [
+    {
+      "id": "glide",
+      "type": "motion",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "m1",
+        "m2"
+      ]
+    }
+  ]
+}

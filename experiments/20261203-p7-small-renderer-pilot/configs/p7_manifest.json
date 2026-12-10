@@ -1,0 +1,1694 @@
+{
+  "stage": "P7",
+  "frozen_at": "2026-12-04T04:22:06.348361+00:00",
+  "rows": [
+    {
+      "id": "tc_spatial_0103",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt": "A hot air balloon floating under a sheep",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/tc_spatial_0103.txt",
+      "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_spatial_0103.json",
+        "sha256": "134b581019658448675faed6fc19f3ac4376f93b3d48a5895fd370f72c4b8895"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/validation_0/lowered_ir.json",
+        "sha256": "004c8972e8baff0851f2726f3672eedde65a12fd06ed8f492132e7830b0847a6"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 47959,
+        "sha256": "b371a45d3000c25bd02f2b974eb2d0d5183ab14576965d28cc574432dbdb6eee"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/render_0/cover.png",
+        "sha256": "c8b3600ac1de1514139bcd60c41708a1fe6b7af4042140106b7fb465670700af"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_spatial_0103/render_prompt.txt",
+        "sha256": "1da3b2301c68471ddc465a0060b955d38634a69b91e3d70768fc9568937d9be0"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_spatial_0103/style_only.png",
+        "sha256": "44ad344df99d9e9c05427e513c63a3ce9e42f1791dd51a212cfa76b6999e285a"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "difficulty": "Medium",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.2,
+          "strict_pass": false,
+          "vlm_score": 0.4375,
+          "calibrated_score": 0.2,
+          "calibrated_pass": false,
+          "h3_seconds": 116.19796493276954,
+          "h3_service_seconds": 107.93892500425379,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0103.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 547449,
+            "sha256": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef"
+          },
+          "coding_tokens": 0,
+          "style_score": 0.9375,
+          "source": "sealed P5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits high visual fidelity with realistic material textures on the wicker basket and fabric envelope. The lighting is consistent with a sunset scene, featuring natural gradients and appropriate backlighting. The motion and interaction between the passengers and the balloon controls appear natural and fluid, with no visible artifacts or signs of synthetic generation.",
+            "score": 0.9375
+          },
+          "naturalness": 4
+        },
+        {
+          "id": "p6__v3__qwen__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "difficulty": "Medium",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 1.0,
+          "strict_pass": true,
+          "vlm_score": 0.875,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "style_score": 0.0,
+          "h3_seconds": 156.37214186228812,
+          "h3_service_seconds": 155.84564653038979,
+          "h3_amortized_load_seconds": 0.5264953318983316,
+          "coding_seconds": 382.0612558722496,
+          "coding_tokens": 25448,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_spatial_0103/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 99016,
+            "sha256": "9759a41666c57a38b0ac15a7c6c1f5020508765815ed8412d2bf5b5d8f73c130"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 0,
+            "lighting_coherence": 0,
+            "naturalness": 0,
+            "freedom_from_flat_proxy_artifacts": 0,
+            "reason": "The video consists of static, 2D flat-color silhouettes (a red sheep and a black hot air balloon) against a solid tan background. There is no material detail, texture, or realistic lighting. The appearance is entirely that of a flat proxy or vector graphic, lacking any naturalistic qualities.",
+            "score": 0.0
+          },
+          "naturalness": 0
+        },
+        {
+          "id": "p6__v3_style__qwen__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "difficulty": "Medium",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 1.0,
+          "strict_pass": true,
+          "vlm_score": 0.9375,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "style_score": 0.3125,
+          "h3_seconds": 285.4416581131518,
+          "h3_service_seconds": 284.8670634077862,
+          "h3_amortized_load_seconds": 0.5745947053655982,
+          "coding_seconds": 382.0612558722496,
+          "coding_tokens": 25448,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_spatial_0103/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 253214,
+            "sha256": "f77209518d3581fc6c8fadea1714778898397459f5270b34a0cb27cd8ffa6a74"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 1,
+            "naturalness": 1,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video features a hot air balloon and a sheep that appear to be 2D cutouts or flat proxies composited onto a solid, featureless background. The sheep, in particular, has a distinct 'sticker' look with hard edges and no interaction with the environment, such as casting a shadow on the balloon or being affected by the same atmospheric haze. The lighting on the subjects does not convincingly match the implied ambient light of the scene, and the overall composition lacks depth and realism, resembling a simple graphic animation rather than a realistic video.",
+            "score": 0.3125
+          },
+          "naturalness": 1
+        }
+      ]
+    },
+    {
+      "id": "tc_motion_0007",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "prompt": "A ball rolls left while a puppy dashes right",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/tc_motion_0007.txt",
+      "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_motion_0007.json",
+        "sha256": "43f037ac883843da54d6b566266651eb9a1ef3fc79572fc5a5da7a44b0f532cb"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/validation_0/lowered_ir.json",
+        "sha256": "018f7d5c5013e1eb83b6c695241db1e322745f8364734be4d90dab87e8880b2d"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 42330,
+        "sha256": "1d7d20334ab12771261deea4a45b592de76596d7563472acec3100a2b8548e05"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/render_0/cover.png",
+        "sha256": "41ce173a644e0e126e71d3531b1d735b0289a0a69a698da9cf1930346ef64476"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_motion_0007/render_prompt.txt",
+        "sha256": "ca65553a48142fb948b7515778b7314b5be51b2a0f2ba5e480ac7ce487d43866"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_motion_0007/style_only.png",
+        "sha256": "412be4615c0ee2ef5f6b21b222a0ea4efe462a3ee8a6950a436f390dba9141e4"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "difficulty": "Medium",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "vlm_score": 1.0,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "h3_seconds": 118.03990548104048,
+          "h3_service_seconds": 109.78086555252473,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_motion_0007.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1104932,
+            "sha256": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47"
+          },
+          "coding_tokens": 0,
+          "style_score": 1.0,
+          "source": "sealed P5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of photorealism. The puppy's fur is rendered with individual strands and natural movement, while the blue ball displays realistic surface texture and specular highlights. The wooden floor reflects light coherently, and the depth of field shifts naturally as the camera tracks the action, creating a convincing sense of space without visible AI artifacts or flat textures.",
+            "score": 1.0
+          },
+          "naturalness": 4
+        },
+        {
+          "id": "p6__v3__qwen__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "difficulty": "Medium",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.1389885906861207,
+          "strict_pass": false,
+          "vlm_score": 1.0,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.5625,
+          "h3_seconds": 161.37553089112043,
+          "h3_service_seconds": 160.80093618575484,
+          "h3_amortized_load_seconds": 0.5745947053655982,
+          "coding_seconds": 206.7480636574328,
+          "coding_tokens": 16393,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_motion_0007/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 140332,
+            "sha256": "fcfddfb84d14197391900e1c284b8101e5518a8b7557184df51a800c4c24fa7b"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a 3D-rendered scene with a black sphere and a red puppy on a plain beige background. The materials are simple and lack fine texture, appearing somewhat matte and uniform. Lighting is consistent with soft shadows, but the overall aesthetic is stylized and artificial rather than realistic. The puppy's movement is animated but not lifelike, and the flat, featureless background contributes to a proxy-like, non-natural appearance.",
+            "score": 0.5625
+          },
+          "naturalness": 2
+        },
+        {
+          "id": "p6__v3_style__qwen__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "difficulty": "Medium",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.13585734144549502,
+          "strict_pass": false,
+          "vlm_score": 1.0,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.5625,
+          "h3_seconds": 282.7259063795209,
+          "h3_service_seconds": 282.1720256879926,
+          "h3_amortized_load_seconds": 0.5538806915283203,
+          "coding_seconds": 206.7480636574328,
+          "coding_tokens": 16393,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_motion_0007/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 161087,
+            "sha256": "4e3e80182c2a4f34001531e05c5ec2545b1ee3eb77d7fa289938003d1b0d72fd"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a 3D-rendered scene with a black ball and a red puppy on a plain beige background. The materials are simple and lack fine texture, appearing somewhat flat and plastic-like, particularly the red puppy which looks like a solid-colored model. Lighting is consistent and coherent, casting soft shadows that ground the objects, but the overall aesthetic is minimal and artificial rather than realistic. The scene is free from complex environmental details, giving it a clean but sterile look.",
+            "score": 0.5625
+          },
+          "naturalness": 2
+        }
+      ]
+    },
+    {
+      "id": "tc_count_0190",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt": "Two kites soar high in the sky, and one balloon drifts in the breeze.",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/tc_count_0190.txt",
+      "prompt_sha256": "5123fe34bceaa4e66d77efd495baee4e11487990609f6e064b2567f93cce8a10",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0190.json",
+        "sha256": "38dc6db0607c1d78c01204f5b37cedd817d512fcb2ee6d4e0a619c0b196ad755"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_01/validation_0/lowered_ir.json",
+        "sha256": "2513d59d8989bd47c5bf9d2ecaa9fe9131f68c3d1f20f06bf3f08de463a53696"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_01/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 84588,
+        "sha256": "a154962dc61778ba15be5634a23caa3104f291a43069921f5ec664008eae726a"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_01/render_0/cover.png",
+        "sha256": "f7c8168c8ab4ff0f5150a78da06491c2d16aa31472bf471a1f0080f2457f423f"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_count_0190/render_prompt.txt",
+        "sha256": "2b80c3f35c9ad4981f6033759f4cbb94f736057bab32e3f1e0694c946a774e75"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0190/style_only.png",
+        "sha256": "c3dab3be5fb4316c376eab694c8b8b6c5984d967fbce340799cd118ff7472bcd"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__tc_count_0190",
+          "pilot": "tc_count_0190",
+          "difficulty": "Medium",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.53125,
+          "strict_pass": false,
+          "vlm_score": 1.0,
+          "calibrated_score": 0.53125,
+          "calibrated_pass": false,
+          "h3_seconds": 118.35241008239488,
+          "h3_service_seconds": 107.09869010994832,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0190.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 398628,
+            "sha256": "74367cc063fd33baea3642aa3cc9cc2a1f2070f6b8f89b25e1274104ff0ce90e"
+          },
+          "coding_tokens": 0,
+          "style_score": 0.9375,
+          "source": "sealed P5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of realism with consistent, natural daylighting and a coherent sky gradient. The kites and balloon display appropriate material properties, such as the slight translucency of the kite fabric and the volume of the balloon, without appearing flat or artificially rendered. The motion and interaction with the implied breeze look natural, and there are no visible artifacts suggesting a low-quality proxy or synthetic generation.",
+            "score": 0.9375
+          },
+          "naturalness": 4
+        },
+        {
+          "id": "p6__v3__qwen__tc_count_0190",
+          "pilot": "tc_count_0190",
+          "difficulty": "Medium",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.375,
+          "strict_pass": false,
+          "vlm_score": 1.0,
+          "calibrated_score": 0.375,
+          "calibrated_pass": false,
+          "style_score": 0.5,
+          "h3_seconds": 160.0455372845754,
+          "h3_service_seconds": 159.3642418179661,
+          "h3_amortized_load_seconds": 0.6812954666092992,
+          "coding_seconds": 325.0025157928467,
+          "coding_tokens": 21226,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_count_0190/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 204870,
+            "sha256": "bbd132a834d63e293ef7ded17529cc0904fcd232e0074dc01de1d89512505e72"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 2,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a completely flat, uniform beige background with no texture, clouds, or atmospheric depth, making the scene look like a digital composite or 2D animation rather than a realistic sky. The kites and balloon appear as flat, cut-out shapes with sharp, unblurred edges and lack realistic lighting, shadows, or material texture, resulting in a low level of visual realism and detail.",
+            "score": 0.5
+          },
+          "naturalness": 2
+        },
+        {
+          "id": "p6__v3_style__qwen__tc_count_0190",
+          "pilot": "tc_count_0190",
+          "difficulty": "Medium",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.5,
+          "strict_pass": false,
+          "vlm_score": 1.0,
+          "calibrated_score": 0.5,
+          "calibrated_pass": false,
+          "style_score": 0.5,
+          "h3_seconds": 273.0537480218336,
+          "h3_service_seconds": 272.3724525552243,
+          "h3_amortized_load_seconds": 0.6812954666092992,
+          "coding_seconds": 325.0025157928467,
+          "coding_tokens": 21226,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0190/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 219156,
+            "sha256": "5afd55dbbac17d3c102bf60e74f8261f56dbc7351e6e812d6421b5609c017c37"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 2,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a completely flat, uniform beige background that lacks any atmospheric depth, clouds, or texture, making the scene look like a 2D cutout or composite rather than a real sky. The kites and balloon appear as static, flat sprites with no realistic lighting, shadows, or material texture, resulting in a low level of visual fidelity and naturalness.",
+            "score": 0.5
+          },
+          "naturalness": 2
+        }
+      ]
+    },
+    {
+      "id": "tc_count_0109",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt": "Four girls paint a large canvas together.",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/tc_count_0109.txt",
+      "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0109.json",
+        "sha256": "5a263861f8e5c4baf514e67388bc1737244d65579915adee218a6ce19c2f52c9"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/validation_0/lowered_ir.json",
+        "sha256": "469a5e75eb97d05cf88895041774f3653416dcd0d087765d7b9a51075dbfa7f8"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 88332,
+        "sha256": "f2d1a70e91e4a089e03a906d848959fe4f6ce1f127c1c62b4a558f1a30fbd2b2"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/render_0/cover.png",
+        "sha256": "34acbdc2d8893ca346b6bd2bf30b24dd90203dc32325e6205a155ee57ba7867c"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_count_0109/render_prompt.txt",
+        "sha256": "ad944e7ff1f497920df13e23e61e9ed49956509693861a821215dcfabe216609"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0109/style_only.png",
+        "sha256": "ea9d2a80d8c0e08ea18143e1c7fbd7295fb083337afdc1812f51707067e5d62e"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "difficulty": "Medium",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "vlm_score": 0.75,
+          "calibrated_score": 0.0,
+          "calibrated_pass": false,
+          "h3_seconds": 117.87716963949303,
+          "h3_service_seconds": 106.62344966704647,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0109.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 766920,
+            "sha256": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d"
+          },
+          "coding_tokens": 0,
+          "style_score": 1.0,
+          "source": "sealed P5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of realism with consistent material properties, such as the texture of the clothing, the wet paint on the canvas, and the wooden floor. Lighting is coherent and natural, with soft shadows and no flickering. The subjects move naturally, and there are no visible artifacts, warping, or 'flat' proxy-like appearances, maintaining a high-quality, realistic aesthetic throughout the sequence.",
+            "score": 1.0
+          },
+          "naturalness": 4
+        },
+        {
+          "id": "p6__v3__qwen__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "difficulty": "Medium",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.5,
+          "strict_pass": false,
+          "vlm_score": 0.5625,
+          "calibrated_score": 0.5,
+          "calibrated_pass": false,
+          "style_score": 0.125,
+          "h3_seconds": 155.15007147192955,
+          "h3_service_seconds": 154.59619078040123,
+          "h3_amortized_load_seconds": 0.5538806915283203,
+          "coding_seconds": 571.789370264858,
+          "coding_tokens": 32388,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_count_0109/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 458868,
+            "sha256": "568822711162b77eff4311f3900f07edf37ebb30a2b2b792f8e520c272a11b77"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 0,
+            "lighting_coherence": 2,
+            "naturalness": 0,
+            "freedom_from_flat_proxy_artifacts": 0,
+            "reason": "The video is a 2D flat vector animation, not a realistic render. It features solid, untextured colors with no material properties, shadows, or depth, resulting in a completely flat appearance. The figures are abstract silhouettes, making the scene highly unnatural and entirely composed of flat proxy artifacts.",
+            "score": 0.125
+          },
+          "naturalness": 0
+        },
+        {
+          "id": "p6__v3_style__qwen__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "difficulty": "Medium",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.875,
+          "strict_pass": true,
+          "vlm_score": 1.0,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "style_score": 0.875,
+          "h3_seconds": 304.18929700832814,
+          "h3_service_seconds": 303.50800154171884,
+          "h3_amortized_load_seconds": 0.6812954666092992,
+          "coding_seconds": 571.789370264858,
+          "coding_tokens": 32388,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0109/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 915857,
+            "sha256": "708ff976d12bbaa614db8ac443bd970da064d64e133473e5cb0bd9b43ca5aa76"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": true,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality, realistic rendering of the subjects and environment. The lighting is soft and consistent, and the materials, such as the fabric of the clothing and the texture of the paint on the canvas, are well-defined. The faces and hair of the children look natural and detailed, avoiding the common 'plastic' or overly smooth look of lower-quality AI generation. There are no obvious flat or proxy-like artifacts; the scene has good depth and realistic interaction with the environment.",
+            "score": 0.875
+          },
+          "naturalness": 3
+        }
+      ]
+    },
+    {
+      "id": "vg_sample_0141",
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": "VGIF",
+      "prompt": "Create a boutique product video in a minimalist studio. Foreground: a pair of matte white sneakers on a rotating pedestal. Midground: a stylist in a navy shirt pulls a thin satin ribbon through the laces. Background: a large circular softbox and a gray seamless wall. When the ribbon tightens, the sneaker tongue settles flat; as a result, the pedestal rotation speeds up slightly and the softbox catchlight becomes a crisp ring on the shoe leather.",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/vg_sample_0141.txt",
+      "prompt_sha256": "831efae37140d15723277b8a7389de8e331820a4d1c35a043bd36b77afca03f2",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0141.json",
+        "sha256": "d6379867bdafba00c987ceff5ce712a05b758ae8af7ba40af43fa9a23f147b69"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_03/validation_0/lowered_ir.json",
+        "sha256": "978188056f30dd842bc56d3a875090fed04a9f9f443c359b12f40973637bd052"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_03/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 54292,
+        "sha256": "e9f50942db45a9e378af41bdacea6d14e8d8d5bad5c37162b39690250735a626"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_03/render_0/cover.png",
+        "sha256": "19cee42f7f0d8b5bd21120491f491bfaeacd5a3a544824882433bebddf8d1010"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__vg_sample_0141/render_prompt.txt",
+        "sha256": "91bb5af9bf19eed8407a6a1ddeed3c9a4cdb639beef01366619afadd187a4954"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0141/style_only.png",
+        "sha256": "9fb5d29d42000a49b9734182e6b13118c98f0c15a11bbc77a21dd039785854be"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__vg_sample_0141",
+          "pilot": "vg_sample_0141",
+          "difficulty": "Hard",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.8166666666666667,
+          "strict_pass": false,
+          "vlm_score": 0.8166666666666667,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "h3_seconds": 118.71568435865144,
+          "h3_service_seconds": 107.46196438620488,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0141.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 405891,
+            "sha256": "0a44d515f7723f702f982bc96057dc3eb4f20875963cdfd290e7d2800badc2a9"
+          },
+          "coding_tokens": 0,
+          "style_score": 0.8125,
+          "source": "sealed P5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video presents a highly coherent and realistic studio environment. The lighting is soft and consistent, matching the visible softbox, and the materials of the sneakers, ribbon, and clothing appear natural with appropriate textures. The scene lacks obvious AI artifacts, flat proxy surfaces, or unnatural blending, resulting in a clean, professional product video aesthetic.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        },
+        {
+          "id": "p6__v3__qwen__vg_sample_0141",
+          "pilot": "vg_sample_0141",
+          "difficulty": "Hard",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.525,
+          "strict_pass": false,
+          "vlm_score": 0.525,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 1.0,
+          "h3_seconds": 198.38992139603943,
+          "h3_service_seconds": 197.85561567917466,
+          "h3_amortized_load_seconds": 0.5343057168647647,
+          "coding_seconds": 1491.2845068015158,
+          "coding_tokens": 92753,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__vg_sample_0141/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 501133,
+            "sha256": "c7a2a97ea1a5c906b76bba5936df49158b5dda9dacbb06e8b1f6190946ec73ee"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of photorealism, particularly in the rendering of the sneaker's matte leather texture, the subtle sheen of the satin ribbon, and the realistic skin tones of the stylist's hands. The lighting is consistent and professional, with the softbox creating a coherent, high-key studio environment that matches the minimalist aesthetic. The scene lacks common AI artifacts such as warped geometry, melting textures, or unnatural blending, resulting in a clean and believable product visualization.",
+            "score": 1.0
+          },
+          "naturalness": 4
+        },
+        {
+          "id": "p6__v3_style__qwen__vg_sample_0141",
+          "pilot": "vg_sample_0141",
+          "difficulty": "Hard",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.7166666666666667,
+          "strict_pass": false,
+          "vlm_score": 0.7166666666666667,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 1.0,
+          "h3_seconds": 282.3205207204446,
+          "h3_service_seconds": 281.78621500357985,
+          "h3_amortized_load_seconds": 0.5343057168647647,
+          "coding_seconds": 1491.2845068015158,
+          "coding_tokens": 92753,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0141/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 747089,
+            "sha256": "e8183df6522c5d0205c24f2c49d8ed152709d08dcdc1f0a903b745d03d13afdf"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits high-fidelity rendering with realistic material properties. The matte finish of the sneakers, the texture of the satin ribbon, and the fabric of the stylist's shirt are all rendered with appropriate micro-contrast and surface detail. Lighting is consistent with a studio setup, featuring a clear key light source (softbox) that creates logical highlights and shadows, including the requested catchlight on the shoe. The scene lacks the tell-tale signs of flat proxy geometry, such as uniform lighting, lack of depth, or repetitive textures, presenting a highly natural and professional appearance.",
+            "score": 1.0
+          },
+          "naturalness": 4
+        }
+      ]
+    },
+    {
+      "id": "vg_sample_0085",
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": "VGIF",
+      "prompt": "Create a sleek ad-style shot in a gym hallway: a glossy black bowling ball rolls off a short rubber ramp, clips a metal dumbbell, and the dumbbell skids into a row of upright water bottles by a mirrored wall. Bottles topple one-by-one, and the last bottle knocks a phone on a bench so it slides and stops with the screen lighting up. Keep the camera low and tracking the chain reaction.",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/vg_sample_0085.txt",
+      "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0085.json",
+        "sha256": "6290d086967f58f58d342200cf937893a6f1f7ac69cdcef9cb47f0d03eef4563"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/validation_0/lowered_ir.json",
+        "sha256": "8b0e0932fa7ea5bf7ea199a7b12bc4781013115c04cbb511b6771a0edb06e31a"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 26828,
+        "sha256": "99f3c988ab6ccbabca1c2f98989a5dfa6df3b866d5f40ae2dde2f85b23c5dd18"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/render_0/cover.png",
+        "sha256": "cbcfcaccbe250ff3f17625396bfee43a1b6db8c725f29f110120e56371e46bad"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__vg_sample_0085/render_prompt.txt",
+        "sha256": "cd4e030f30412d91be473fcbb2fe24f18fb7a72502e3a31bb0b009a6063ec1a7"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0085/style_only.png",
+        "sha256": "e7b55cc4cd2a35ecd4cc855e6941dffd0b6b94f0af6232d1c49cc9b5a67d2b11"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "difficulty": "Hard",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.6583333333333333,
+          "strict_pass": false,
+          "vlm_score": 0.6583333333333333,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "h3_seconds": 120.57358297457299,
+          "h3_service_seconds": 108.72146408880751,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0085.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 921615,
+            "sha256": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e"
+          },
+          "coding_tokens": 0,
+          "style_score": 0.8125,
+          "source": "sealed P5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of visual polish with realistic material rendering, particularly the glossy bowling ball, metallic dumbbell, and translucent water bottles. Lighting is consistent with the gym environment, featuring coherent reflections on the floor and objects. The scene feels natural and ad-like, with a smooth camera tracking the chain reaction. There are no obvious flat or proxy artifacts; objects have volume and interact plausibly with the environment, though some minor inconsistencies in object deformation (e.g., bottles) are present but do not detract significantly from the overall realistic appearance.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        },
+        {
+          "id": "p6__v3__qwen__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "difficulty": "Hard",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.525,
+          "strict_pass": false,
+          "vlm_score": 0.525,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.8125,
+          "h3_seconds": 183.66359475627542,
+          "h3_service_seconds": 183.03401159588248,
+          "h3_amortized_load_seconds": 0.62958316039294,
+          "coding_seconds": 2111.7051869109273,
+          "coding_tokens": 101994,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__vg_sample_0085/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1807102,
+            "sha256": "e8f06740fc3556b2bfc0e559cb7a1633a665be0e4a37888e30ab2b3b4c8b2d65"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality material rendering, particularly the glossy black bowling ball and the translucent, colored water bottles which show realistic refraction and specular highlights. The lighting is consistent with an indoor gym environment, casting appropriate reflections on the floor and objects. However, the naturalness is slightly compromised by the somewhat artificial, 'too clean' look of the objects and the slightly stiff, CGI-like motion of the chain reaction. There are no obvious flat proxy artifacts; the objects have volume and interact with the environment convincingly.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        },
+        {
+          "id": "p6__v3_style__qwen__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "difficulty": "Hard",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.75,
+          "strict_pass": false,
+          "vlm_score": 0.75,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.8125,
+          "h3_seconds": 284.632528077811,
+          "h3_service_seconds": 284.00294491741806,
+          "h3_amortized_load_seconds": 0.62958316039294,
+          "coding_seconds": 2111.7051869109273,
+          "coding_tokens": 101994,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0085/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1492169,
+            "sha256": "5dbc25ed47f4553e937617c40279a68f97645cb6ae9a80338aa325a35887e96c"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality, realistic materials with convincing reflections on the glossy bowling ball and transparent water bottles. Lighting is consistent with a modern gym environment, and the overall aesthetic is clean and ad-like. However, the dumbbell design is slightly stylized and the phone screen appears somewhat flat, preventing a perfect score.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        }
+      ]
+    },
+    {
+      "id": "phy_133",
+      "difficulty": "Hard",
+      "benchmark": "PhyGen",
+      "category": "PhyGen",
+      "prompt": "A delicate, fragile glass bottle is hurled with significant force towards a rugged, solid rock surface, where it collides upon impact",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/phy_133.txt",
+      "prompt_sha256": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_133.json",
+        "sha256": "8ca5f019b9b0348b9d729230eee2eac169e040185cc3f31b0a7b5826773ecb1e"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_133/sample_03/validation_0/lowered_ir.json",
+        "sha256": "eab38b2236bb39b0140f8dd62086ab889f7087270601744a46c8fbea801a8029"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_133/sample_03/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 13542,
+        "sha256": "fee0a1cd2e8bb76bcee775f024f0eba324b12ecee85bbf1d357851eb215b45eb"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_133/sample_03/render_0/cover.png",
+        "sha256": "03ad042e215909d0b4dc75977604fa358423801235c0e19acd769167716901cd"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__phy_133/render_prompt.txt",
+        "sha256": "5a2f84b3cf8ca23b705bc5fc95552212c8d5a284cef7956732903bcc6782d189"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_133/style_only.png",
+        "sha256": "e3387299a1d27686ed44c1cb7027de87260e922ec783260e9f84dcfb1ed459da"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__phy_133",
+          "pilot": "phy_133",
+          "difficulty": "Hard",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "vlm_score": 0.0,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "h3_seconds": 122.35021105532846,
+          "h3_service_seconds": 110.49809216956298,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_133.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1815712,
+            "sha256": "7193f5c00a24472a3113102f9eb5da1bb5148a46a56fd8398a7c7ddadb5cceba"
+          },
+          "coding_tokens": 0,
+          "style_score": 0.8125,
+          "source": "sealed P5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features a glass bottle with realistic refraction and surface details, set against a rugged rock environment. The lighting is consistent with an outdoor setting, casting appropriate shadows. The motion blur and camera movement are natural, and the bottle's interaction with the environment appears physically plausible. There are no obvious flat or proxy artifacts, and the overall visual quality is high.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        },
+        {
+          "id": "p6__v3__qwen__phy_133",
+          "pilot": "phy_133",
+          "difficulty": "Hard",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "vlm_score": 0.0,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.4375,
+          "h3_seconds": 167.0867332033813,
+          "h3_service_seconds": 166.48585604969412,
+          "h3_amortized_load_seconds": 0.6008771536871791,
+          "coding_seconds": 436.99366922304034,
+          "coding_tokens": 27300,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__phy_133/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1321431,
+            "sha256": "17b4e53b70a0d24ba36445724983273f4522f4c64aa801ae318360865037f0dc"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 2,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video shows a glass bottle and a rock surface with moderate detail, but the lighting is inconsistent, and the overall appearance lacks naturalness. The presence of flat proxy artifacts, such as the abrupt red screen at the end, significantly detracts from the visual quality.",
+            "score": 0.4375
+          },
+          "naturalness": 2
+        },
+        {
+          "id": "p6__v3_style__qwen__phy_133",
+          "pilot": "phy_133",
+          "difficulty": "Hard",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "vlm_score": 0.0,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.8125,
+          "h3_seconds": 283.89291874319315,
+          "h3_service_seconds": 283.29204158950597,
+          "h3_amortized_load_seconds": 0.6008771536871791,
+          "coding_seconds": 436.99366922304034,
+          "coding_tokens": 27300,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_133/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 713077,
+            "sha256": "c773a99e626ebc1c1f995c86a1276ecf092f70958862c7e5d003e1d41f7fe05c"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a glass bottle and rock surface with good material fidelity. The glass exhibits realistic refraction, reflections, and transparency, while the rock shows appropriate texture and roughness. Lighting is consistent with an outdoor setting, casting natural shadows and highlights. The scene appears natural and free from obvious flat or proxy artifacts, maintaining a coherent and believable visual presentation throughout.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        }
+      ]
+    },
+    {
+      "id": "phy_008",
+      "difficulty": "Hard",
+      "benchmark": "PhyGen",
+      "category": "PhyGen",
+      "prompt": "A tennis ball is gently placed on the surface of a bucket filled with water.",
+      "prompt_path": "experiments/20261203-p7-small-renderer-pilot/configs/prompts/phy_008.txt",
+      "prompt_sha256": "be68971ab92d2d2c28f5e49f6a7d9fa06ca75e5dca2b1db72104b6421fa37884",
+      "coding_receipt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_008.json",
+        "sha256": "0e5af7c2a110f49bf38f401d97af5e43c10cac2d868b8a87807b3ae69c161825"
+      },
+      "ir": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_008/sample_02/validation_0/lowered_ir.json",
+        "sha256": "00362a9dcb9eeef9a82b137c1e217d0eb24793d7fd1f0f0b82ce0ee443325382"
+      },
+      "proxy": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_008/sample_02/render_0/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 27071,
+        "sha256": "0ced0801da34f4369733f81e8354bb5f7db8e6ec4cfb2202026cb0f1dc78cd74"
+      },
+      "cover": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_008/sample_02/render_0/cover.png",
+        "sha256": "97924b5a22a359f8c8e6b51c272cab723c678eaad1c0403db0054711ad770a94"
+      },
+      "render_prompt": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__phy_008/render_prompt.txt",
+        "sha256": "4fee7f7a4a423b73cca3b70df87e018b5843128e767a6f039a39ebc27c62e4c6"
+      },
+      "style": {
+        "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_008/style_only.png",
+        "sha256": "cb81de67f25b2d6a0b3f420974a8f52f7da8fa5549a398c18b74c865a94940c1"
+      },
+      "frozen_h3": [
+        {
+          "id": "p5__pure__none__phy_008",
+          "pilot": "phy_008",
+          "difficulty": "Hard",
+          "method": "pure",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "strict_pass": false,
+          "vlm_score": 0.6666666666666666,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "h3_seconds": 119.16066628818712,
+          "h3_service_seconds": 107.30854740242164,
+          "coding_seconds": 0.0,
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_008.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 491603,
+            "sha256": "33e1af8c040a2b7b30430d676585c4366b6ecd498c231e3418d58c89a881adf9"
+          },
+          "coding_tokens": 0,
+          "style_score": 0.8125,
+          "source": "sealed P5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a realistic interaction between a tennis ball and water. The material properties of the fuzzy ball and the liquid surface, including ripples and refraction, are well-rendered. Lighting is consistent and soft. There are no obvious flat or proxy-like artifacts; the object integrates naturally into the scene.",
+            "score": 0.8125
+          },
+          "naturalness": 3
+        },
+        {
+          "id": "p6__v3__qwen__phy_008",
+          "pilot": "phy_008",
+          "difficulty": "Hard",
+          "method": "v3",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "strict_pass": false,
+          "vlm_score": 0.6666666666666666,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.3125,
+          "h3_seconds": 159.06363886222243,
+          "h3_service_seconds": 158.46276170853525,
+          "h3_amortized_load_seconds": 0.6008771536871791,
+          "coding_seconds": 299.2587977424264,
+          "coding_tokens": 25600,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__phy_008/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 77146,
+            "sha256": "8e616566cdacb1c8142f00510b14fd4cc0b46a56560c0a98f5fbf3642649fb47"
+          },
+          "reference_policy": {
+            "base": [],
+            "full": [
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 1,
+            "lighting_coherence": 2,
+            "naturalness": 1,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video displays a low-fidelity 3D render with significant visual artifacts. The water is a flat, opaque cyan disc with no surface tension, ripples, or transparency, and the bucket and ball lack realistic material properties (e.g., the bucket is a uniform matte red, the ball's texture is simplistic). The lighting is basic and flat, failing to create a convincing sense of depth or environment, resulting in a highly artificial and 'proxy-like' appearance.",
+            "score": 0.3125
+          },
+          "naturalness": 1
+        },
+        {
+          "id": "p6__v3_style__qwen__phy_008",
+          "pilot": "phy_008",
+          "difficulty": "Hard",
+          "method": "v3_style",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "strict_pass": false,
+          "vlm_score": 0.6666666666666666,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "style_score": 0.6875,
+          "h3_seconds": 286.55875396355987,
+          "h3_service_seconds": 285.9578768098727,
+          "h3_amortized_load_seconds": 0.6008771536871791,
+          "coding_seconds": 299.2587977424264,
+          "coding_tokens": 25600,
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_008/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 91938,
+            "sha256": "31c03ce4642f0924240a2e1c2bd9314e16e6fd02369b16d9ecf7c1ebda9d4efb"
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "source": "P6.5",
+          "vlm_pass": false,
+          "vlm_status": "PASS",
+          "original_evaluation_status": "PASS",
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 3,
+            "reason": "The video displays a clean 3D render with good material properties, such as the fuzzy texture of the tennis ball and the glossy finish of the red bucket. However, the water surface is unnaturally flat and opaque, lacking realistic refraction, transparency, or dynamic ripples upon impact, which reduces overall naturalness. The lighting is consistent but simple, and the background is a flat, featureless color, contributing to a slightly artificial look.",
+            "score": 0.6875
+          },
+          "naturalness": 2
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "seed": 42,
+    "wan_width": 832,
+    "wan_height": 480,
+    "wan_frames": 81,
+    "wan_fps": 16,
+    "native_time_mapping": "uniform source timeline 0..123/24 inclusive sampled to 81 frames; output 16fps, ~5s; same fixed 832x480 target for three small-model families",
+    "arms": [
+      {
+        "id": "fun_depth",
+        "model": "Wan2.1-Fun-1.3B-Control V1.0",
+        "steps": 50,
+        "guidance": 6.0,
+        "condition": "rendered metric-Z, percentile 2/85 inversion (Fun official Zoe convention)"
+      },
+      {
+        "id": "vace_depth",
+        "model": "Wan2.1-VACE-1.3B-diffusers",
+        "steps": 50,
+        "guidance": 5.0,
+        "condition": "rendered inverse-Z minmax; official black conditioning mask, no reference image"
+      },
+      {
+        "id": "vace_style",
+        "model": "Wan2.1-VACE-1.3B-diffusers",
+        "steps": 50,
+        "guidance": 5.0,
+        "condition": "same depth+black mask, plus exact frozen P6.5 style-only mosaic; prompt style-only guidance"
+      },
+      {
+        "id": "sdedit",
+        "model": "read-only Wan2.1-T2V-1.3B-Diffusers",
+        "steps": 50,
+        "guidance": 6.0,
+        "strength": 0.7,
+        "condition": "input frozen RGB proxy, SDEdit interpolation via native WanVideoToVideoPipeline"
+      },
+      {
+        "id": "edenlive",
+        "model": "EdenLive 5B",
+        "steps": 4,
+        "condition": "same B4 RGB proxy and deterministic proxy first frame via validated native adapter; no external ref"
+      }
+    ],
+    "smoke": "tc_spatial_0103",
+    "smoke_policy": "Fun first; all arms must deliver nonblank playable native MP4 for same predeclared case before expanding each arm. Failed technical attempts retained; no score-selected sampling or hyperparameters.",
+    "evaluation": "frozen P5/P6.5 original Medium detector, NMS=.5 calibrated cross-label tracking, independent prompt-only VLM, Hard VGIF/PhyGen adapter, same blind appearance rubric; native sampled frames; H3 scores reused by exact receipt",
+    "permanent_excluded_gpu": [
+      6
+    ],
+    "gpu_admission": "0MiB,0% util,no compute apps in two snapshots plus worker preflight; yield only own group upon foreign context"
+  },
+  "p65_summary_sha256": "dfef1fd8009678067c66b6568e89e5bc774f91e95f2c20ad21c40955a2dd57cc",
+  "p65_manifest_sha256": "a1b3bcfea8644edb534822a8ae74077e45f7760bac2696ccacdec23b130a6d31",
+  "same_case_edenlive_existing": [],
+  "edenlive_missing_comparison_added": true
+}

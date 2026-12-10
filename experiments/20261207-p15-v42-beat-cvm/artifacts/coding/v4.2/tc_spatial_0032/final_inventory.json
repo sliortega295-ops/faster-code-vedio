@@ -1,0 +1,87 @@
+{
+  "entities": [
+    {
+      "id": "balloon",
+      "label": "hot air balloon",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "envelope",
+          "shape": "sphere",
+          "size": [
+            0.9,
+            1.5,
+            0.9
+          ],
+          "pos": [
+            0,
+            0.9,
+            0
+          ],
+          "color": "red"
+        },
+        {
+          "id": "basket",
+          "shape": "box",
+          "size": [
+            0.5,
+            0.3,
+            0.5
+          ],
+          "pos": [
+            0,
+            -0.5,
+            0
+          ],
+          "color": "brown"
+        }
+      ],
+      "size": [
+        0.9,
+        2.3,
+        0.9
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "sheep",
+      "label": "sheep",
+      "shape": "quadruped",
+      "size": [
+        1.0,
+        0.6,
+        0.5
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "above",
+      "kind": "split",
+      "subjects": [
+        "balloon",
+        "sheep"
+      ],
+      "description": "balloon floats above sheep"
+    },
+    {
+      "id": "float",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "description": "balloon bobs gently",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "sheep"
+      ],
+      "description": "sheep stands still"
+    }
+  ]
+}

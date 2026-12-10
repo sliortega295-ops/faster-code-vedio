@@ -1,0 +1,162 @@
+{
+  "inventory_ids": [
+    "photographer",
+    "tripod",
+    "tree"
+  ],
+  "requirements": [
+    {
+      "id": "position_left",
+      "kind": "split",
+      "subjects": [
+        "photographer",
+        "tripod",
+        "tree"
+      ],
+      "description": "photographer and tripod on the left of the tree",
+      "direction": "left"
+    },
+    {
+      "id": "setup",
+      "kind": "motion",
+      "subjects": [
+        "photographer"
+      ],
+      "description": "photographer reaches toward tripod to set it up",
+      "signal": "rotate"
+    },
+    {
+      "id": "stationary",
+      "kind": "hold",
+      "subjects": [
+        "tree",
+        "tripod"
+      ],
+      "description": "tree and tripod remain in place"
+    }
+  ],
+  "covered_requirements": [
+    "setup",
+    "stationary"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "position_left"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "position_left"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "position_left",
+      "description": "photographer and tripod on the left of the tree"
+    }
+  ],
+  "inventory_warnings": [
+    {
+      "code": "absent_temporal_predecessor",
+      "event": "setup"
+    }
+  ],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "photographer",
+        "tripod"
+      ],
+      "gap": 0.5,
+      "requirement": "position_left"
+    },
+    {
+      "relation": "left_of",
+      "subjects": [
+        "tripod",
+        "tree"
+      ],
+      "gap": 1.0,
+      "requirement": "position_left"
+    }
+  ],
+  "events": [
+    {
+      "id": "setup",
+      "kind": "motion",
+      "subjects": [
+        "photographer"
+      ],
+      "actors": [
+        "photographer"
+      ],
+      "requirement": "setup",
+      "start": 0.5,
+      "end": 5.16,
+      "direction": "toward",
+      "frame_exit": false,
+      "evidence": [
+        "photographer"
+      ]
+    },
+    {
+      "id": "stationary",
+      "kind": "hold",
+      "subjects": [
+        "tree",
+        "tripod"
+      ],
+      "requirement": "stationary",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "tree",
+        "tripod"
+      ]
+    }
+  ],
+  "palette": {
+    "photographer": "red",
+    "tree": "green",
+    "tripod": "black"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "photographer",
+    "tripod",
+    "tree"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

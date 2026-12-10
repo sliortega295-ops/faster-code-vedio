@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "at": "2026-12-08T21:27:34.397474+00:00",
+  "leased_cards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "phases": {
+    "eden": {
+      "status": "PASS",
+      "sha256": "ad2cb613f67d37a4b441b43a33818661f95f14af010e5ddcee40c884c40ed9bf",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "eval": {
+      "status": "PASS",
+      "sha256": "83c7063c6c835e7b9e79fd27516853abe190da768604e6c86d2c1a47057ec964",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    "smoke": {
+      "status": "PASS",
+      "sha256": "8423fa60f160956e6a09a1d556d24187a100a0f2d864556ddeccf3eea1760436",
+      "leased": [
+        4,
+        5
+      ]
+    },
+    "wan": {
+      "status": "PASS",
+      "sha256": "bb9fb6e8d8804311e86911ffb85f475c04a49a91823f659bbad1ef8daf2112f6",
+      "leased": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ]
+    }
+  },
+  "all_own_processes_gone": true,
+  "live_own": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "owned_compute_apps": [],
+  "foreign_processes_never_signaled": true,
+  "foreign_compute_apps_observed": {
+    "redacted_operational_metadata": true,
+    "original_count": 4
+  },
+  "physical_zero_by_card": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": true,
+    "5": false,
+    "7": true
+  },
+  "strict_all_leased_zero": false,
+  "physical_zero_release_evidence_by_card": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      {
+        "phase": "eden",
+        "receipt": "experiments/20261208-p19-cross-renderer-generality/reports/eden_cleanup.json",
+        "sha256": "ad2cb613f67d37a4b441b43a33818661f95f14af010e5ddcee40c884c40ed9bf",
+        "at": "2026-12-08T21:08:15.468225+00:00"
+      },
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261208-p19-cross-renderer-generality/reports/eval_cleanup.json",
+        "sha256": "83c7063c6c835e7b9e79fd27516853abe190da768604e6c86d2c1a47057ec964",
+        "at": "2026-12-08T21:27:24.494511+00:00"
+      },
+      {
+        "phase": "smoke",
+        "receipt": "experiments/20261208-p19-cross-renderer-generality/reports/smoke_cleanup.json",
+        "sha256": "8423fa60f160956e6a09a1d556d24187a100a0f2d864556ddeccf3eea1760436",
+        "at": "2026-12-08T14:00:24.651637+00:00"
+      }
+    ],
+    "5": [
+      {
+        "phase": "smoke",
+        "receipt": "experiments/20261208-p19-cross-renderer-generality/reports/smoke_cleanup.json",
+        "sha256": "8423fa60f160956e6a09a1d556d24187a100a0f2d864556ddeccf3eea1760436",
+        "at": "2026-12-08T14:00:24.651637+00:00"
+      },
+      {
+        "phase": "wan",
+        "receipt": "experiments/20261208-p19-cross-renderer-generality/reports/wan_cleanup.json",
+        "sha256": "bb9fb6e8d8804311e86911ffb85f475c04a49a91823f659bbad1ef8daf2112f6",
+        "at": "2026-12-08T14:22:20.138898+00:00"
+      }
+    ],
+    "7": [
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261208-p19-cross-renderer-generality/reports/eval_cleanup.json",
+        "sha256": "83c7063c6c835e7b9e79fd27516853abe190da768604e6c86d2c1a47057ec964",
+        "at": "2026-12-08T21:27:24.494511+00:00"
+      }
+    ]
+  },
+  "smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 6
+  },
+  "unreadable": {},
+  "recorded_identity_count": 902,
+  "permanent_excluded": [
+    0,
+    6
+  ],
+  "note": "PASS means all P19 identities/context gone and zero MiB/0% on leased cards without external compute applications. Occupancy by others after release is not disturbed."
+}

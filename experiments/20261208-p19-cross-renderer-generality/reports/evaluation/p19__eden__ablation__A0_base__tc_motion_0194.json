@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "108536fcf6cddf29aeb1e116950d95ed4498b15a8a3064dd84bc87c842308c40",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "209ce5711c6d5e7e99ffb1143fd5571cfd9e750f03b7c4154360e6b188adbe67",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "209ce5711c6d5e7e99ffb1143fd5571cfd9e750f03b7c4154360e6b188adbe67",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.328259002417326,
+      "finished_at": "2026-12-08T21:23:44.186516+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:34.858135+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a black humanoid figure descending onto a green block, not a statue being lowered by a crane from a pedestal. The blue cylinder (vase) remains stationary on the ground and is never lifted. The red structure is a static crane arm with no cable or hook interacting with any object. All essential actions and subject attributes from the prompt are absent or contradicted.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 9.329795952886343,
+  "wall_seconds": 9.569107733666897,
+  "finished_at": "2026-12-08T21:23:44.187959+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_motion_0194/candidate.mp4"
+}

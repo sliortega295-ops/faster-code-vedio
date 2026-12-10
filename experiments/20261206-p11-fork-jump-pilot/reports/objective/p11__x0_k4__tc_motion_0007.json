@@ -1,0 +1,112 @@
+{
+  "job": "p11__x0_k4__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "05a6a11d2e4fda3831a6965c7fed70eb5125298049744f2598d03b6a7db9106d",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.0037869359845312954,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "ball": [
+        {
+          "box": [
+            277.8139343261719,
+            101.4668960571289,
+            490.5087890625,
+            321.6802978515625
+          ],
+          "confidence": 0.828356146812439
+        }
+      ],
+      "puppy": [
+        {
+          "box": [
+            265.4949951171875,
+            99.45390319824219,
+            499.6602478027344,
+            323.09576416015625
+          ],
+          "confidence": 0.4871538579463959
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 78,
+      "delta": [
+        9.342510223388672,
+        2.9975204467773438
+      ]
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          7.592029571533203,
+          -5.9208984375
+        ],
+        "signed_fraction": -0.008869193424688322,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 126,
+          "delta": [
+            16.934539794921875,
+            -2.9233779907226562
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": true,
+        "net_xy_px": [
+          6.483234405517578,
+          -6.228630065917969
+        ],
+        "signed_fraction": 0.007573871969062591,
+        "strict_correct": false,
+        "score": 0.007573871969062591,
+        "tracks": {
+          "sampled": 128,
+          "visible": 122,
+          "delta": [
+            15.82574462890625,
+            -3.231109619140625
+          ]
+        }
+      }
+    ],
+    "failure_diff": "ball: requested left; background-corrected signed displacement -0.9% of frame axis (positive means correct), below 3% or reversed. puppy: requested right; background-corrected signed displacement 0.8% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.8210818320512772
+}

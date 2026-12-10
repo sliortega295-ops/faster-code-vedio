@@ -1,0 +1,48 @@
+{
+  "job": "p17__A1_pbr__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a70c2060f52408b6edb8850b98d73a9d626277df22cfdb651e600ce52380ec09",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "b53aa1aee5ac1ce6da6719d058fb01a3657e00ddc2b0f407c1c8c56387ff875c",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b53aa1aee5ac1ce6da6719d058fb01a3657e00ddc2b0f407c1c8c56387ff875c",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.138110239058733,
+      "finished_at": "2026-12-08T04:26:00.488601+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:52.350374+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows the opposite of the prompt. The statue is not lowered by the crane; it remains stationary in the air and then moves upward to land on the green pedestal. The blue ceramic vase is not lifted; it remains stationary on the ground for the entire duration. The crane's hook also remains stationary and is not attached to the statue.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 8.139551278203726,
+  "wall_seconds": 8.304704573005438,
+  "finished_at": "2026-12-08T04:26:00.489956+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A1_pbr__tc_motion_0194/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "990ed2ae1d061767cf51af98f0e609b16e7fcf9788c6bc949a40174a8f9c1513",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "6e8bb44fbfe619aacc75a47fc761501ca1b0d0331c9ddb20ad181d77a14c3418",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6e8bb44fbfe619aacc75a47fc761501ca1b0d0331c9ddb20ad181d77a14c3418",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.011184759438038,
+      "finished_at": "2026-12-08T04:26:43.415288+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:34.404002+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a green vending machine within a forest setting, matching all explicit prompt requirements. The spatial composition (gorilla left, machine right, forest background) is stable across all frames. The action is a static sit, which is correctly depicted. Minor visual coherence issues include slight, unnatural morphing in the gorilla's facial features and fur texture between frames, but the overall scene remains stable and recognizable.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 9.012139461934566,
+  "wall_seconds": 9.280336812138557,
+  "finished_at": "2026-12-08T04:26:43.416168+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_spatial_0011/candidate.mp4"
+}

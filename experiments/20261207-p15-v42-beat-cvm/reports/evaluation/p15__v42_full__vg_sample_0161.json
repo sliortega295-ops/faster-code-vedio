@@ -1,0 +1,300 @@
+{
+  "job": "p15__v42_full__vg_sample_0161",
+  "pilot": "vg_sample_0161",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__vg_sample_0161/candidate.mp4",
+  "video_sha256": "299f3e0cdda731dd18c8dfbe011721ca255a15daf07a5346783948f87bd4c7d2",
+  "started_at": "2026-12-07T18:23:23.206720+00:00",
+  "benchmark": "VGIF",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "VGIF",
+    "objective": 0.6428571428571429,
+    "raw_correct": 9,
+    "dependency_correct": 9,
+    "question_count": 14,
+    "dependency_blocked_official_count": 0,
+    "blocked_total": 3,
+    "nodes": [
+      {
+        "id": "q1",
+        "question": "Is there a tall mirrored pillar visible in the scene?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Tall blue glossy pillar in center reflects the courier's image, confirming mirrored surface."
+      },
+      {
+        "id": "q2",
+        "question": "Are elevator doors visible in the scene?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Multiple elevator doors with green frames and open cabins are clearly visible."
+      },
+      {
+        "id": "q3",
+        "question": "Is a delivery courier present?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Man in red jacket, yellow reflective vest, backpack, holding phone, exits elevator."
+      },
+      {
+        "id": "q4",
+        "question": "Is the courier wearing a neon safety vest?",
+        "type": "attribute",
+        "dependency": "q3",
+        "dependency_ids": [
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Bright yellow-green high-visibility vest with reflective stripes over red jacket."
+      },
+      {
+        "id": "q5",
+        "question": "Is there a woman with a suitcase present?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Woman in yellow coat pulls a rolling suitcase out of the elevator."
+      },
+      {
+        "id": "q6",
+        "question": "Does the courier have a smartphone in hand?",
+        "type": "entity",
+        "dependency": "q3",
+        "dependency_ids": [
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "He holds a smartphone, later raising it to scan the QR code."
+      },
+      {
+        "id": "q7",
+        "question": "In the mirror reflection, is the courier framed by the open elevator doors (a frame-within-frame composition)?",
+        "type": "location",
+        "dependency": "q1 AND q2 AND q3",
+        "dependency_ids": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": false,
+        "reason": "Reflection on blue pillar shows courier, but no clear open elevator doors framing him."
+      },
+      {
+        "id": "q8",
+        "question": "Is the woman positioned outside the reflection in the direct (non-mirrored) view?",
+        "type": "location",
+        "dependency": "q1 AND q5",
+        "dependency_ids": [
+          "q1",
+          "q5"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Woman in yellow coat appears in direct right-elevator view, not in pillar reflection."
+      },
+      {
+        "id": "q9",
+        "question": "Does the courier walk toward the mirrored pillar during the clip?",
+        "type": "action",
+        "dependency": "q1 AND q3",
+        "dependency_ids": [
+          "q1",
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Courier exits left elevator and walks toward central blue mirrored pillar."
+      },
+      {
+        "id": "q10",
+        "question": "Does the courier raise the phone to scan a QR code on the pillar?",
+        "type": "action",
+        "dependency": "q6 AND q9",
+        "dependency_ids": [
+          "q6",
+          "q9"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Courier raises phone toward pillar; close-up shows scanner app aimed at posted QR code."
+      },
+      {
+        "id": "q11",
+        "question": "After the scan, does the elevator control panel appear unlocked (e.g., lights/status change)?",
+        "type": "state",
+        "dependency": "q10",
+        "dependency_ids": [
+          "q10"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": false,
+        "reason": "Panel display keeps same red floor digits; no visible lock icon or green unlock light change."
+      },
+      {
+        "id": "q12",
+        "question": "Do the elevator doors slide shut behind the courier's reflected figure?",
+        "type": "action",
+        "dependency": "q2 AND q7 AND q11",
+        "dependency_ids": [
+          "q2",
+          "q7",
+          "q11"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q7",
+          "q11"
+        ],
+        "correct": false,
+        "reason": "Left elevator doors remain open behind courier; no sliding motion visible in reflection."
+      },
+      {
+        "id": "q13",
+        "question": "Does the floor indicator glow after the panel unlocks?",
+        "type": "state",
+        "dependency": "q11",
+        "dependency_ids": [
+          "q11"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q11"
+        ],
+        "correct": false,
+        "reason": "No unlock change shown; panel only displays steady red floor digits."
+      },
+      {
+        "id": "q14",
+        "question": "Is it shown that the panel unlocking is followed by the doors closing and the indicator lighting up (cause-effect sequence)?",
+        "type": "causal",
+        "dependency": "q11 AND q12 AND q13",
+        "dependency_ids": [
+          "q11",
+          "q12",
+          "q13"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q11",
+          "q12",
+          "q13"
+        ],
+        "correct": false,
+        "reason": "No door closing or indicator light change shown; panel keeps steady red digits after scan."
+      }
+    ],
+    "qa_rounds": 6,
+    "rubric": {
+      "scores": {
+        "Cin": {
+          "score": 3,
+          "reason": "Stable push-in and clean lighting, but courier is framed in direct view rather than the reflection; door-closing beat missing, generic ad tone."
+        },
+        "Pur": {
+          "score": 3,
+          "reason": "Potted plant, wall signs, and extra elevator bays add unprompted elements; main specified entities otherwise present."
+        },
+        "Mot": {
+          "score": 4,
+          "reason": "Courier walk, phone raise, and camera push-in are fluid; reflection updates smoothly; no door motion to evaluate."
+        },
+        "Phy": {
+          "score": 4,
+          "reason": "Reflection geometry and scan-to-indicator glow are coherent; no clipping or impossible motion; missing door closure is a content gap, not a violation."
+        }
+      },
+      "summary": "A neon-vest courier scans a QR code on a mirrored elevator pillar while a woman with a suitcase waits nearby; the indicator glows but the doors never close, and minor extras like a plant and wall signs appear."
+    },
+    "mean_raw_rubric": 3.5,
+    "subjective_code": 0.7,
+    "subjective_paper": 0.625,
+    "score": 0.6714285714285715,
+    "score_paper": 0.6339285714285714,
+    "causal_correct": 0,
+    "causal_count": 1,
+    "pass": false,
+    "failure_tags": {
+      "camera_view": 2
+    },
+    "blocked_ids": [
+      "q12",
+      "q13",
+      "q14"
+    ],
+    "direct_failure_ids": [
+      "q7",
+      "q11"
+    ],
+    "video_sample_fps": 6
+  },
+  "finished_at": "2026-12-07T18:29:19.056114+00:00"
+}

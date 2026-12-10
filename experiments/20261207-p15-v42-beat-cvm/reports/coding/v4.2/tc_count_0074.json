@@ -1,0 +1,417 @@
+{
+  "status": "FAIL",
+  "pilot": "tc_count_0074",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:20:51.677557+00:00",
+        "inventory_sha256": "3f52afb6e5004d305f75ce8faa8ed143d9e7771c0eb2e1c69cef970529336f97",
+        "plan_sha256": "5a5b49323fb69a53f247bcde8bbe1aabef10b1c086606deb658cbd49dcef5b4a",
+        "error": {
+          "type": "CompilerError",
+          "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "invalid_frame_exit_declaration",
+              "event": "fly",
+              "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.4390220418572426,
+        "finished_at": "2026-12-07T16:20:52.116581+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0074/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:20:40.127774+00:00",
+        "inventory_sha256": "96b4dfbd274406ff8a7891d527fe6e5cf86e62378a0e6b8b8de5f4e2e0a7ee03",
+        "plan_sha256": "6c17a955987cee6551e2625ea61612c2c48a1e3c14e29ba3e469cf72db768fa0",
+        "error": {
+          "type": "CompilerError",
+          "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "invalid_frame_exit_declaration",
+              "event": "fly",
+              "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.4057227335870266,
+        "finished_at": "2026-12-07T16:20:40.533498+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0074/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:23:17.000127+00:00",
+        "inventory_sha256": "4af9f6fd6a3dcb89a7647485e639f15d75cf34d562b7926187cf9502dc6c6592",
+        "plan_sha256": "212c7fe3d037f840480ad095aad0774079af556a685b3001678b14cb598f6d03",
+        "error": {
+          "type": "CompilerError",
+          "message": "ambiguous_planarity: {'size': [1.0, 1.0, 1.0], 'want': 'flat surface must declare a unique thin normal axis; use a volumetric primitive/composite for a 3D actor'}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 534, in lower\n    if e[\"shape\"]==\"plane\":plane_axis(e[\"size\"])\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 469, in plane_axis\n    raise CompilerError(\"ambiguous_planarity\",size=size,want=\"flat surface must declare a unique thin normal axis; use a volumetric primitive/composite for a 3D actor\")\nir_v42.CompilerError: ambiguous_planarity: {'size': [1.0, 1.0, 1.0], 'want': 'flat surface must declare a unique thin normal axis; use a volumetric primitive/composite for a 3D actor'}\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "ambiguous_planarity",
+              "size": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "want": "flat surface must declare a unique thin normal axis; use a volumetric primitive/composite for a 3D actor"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.46722033619880676,
+        "finished_at": "2026-12-07T16:23:17.467348+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0074/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:24:41.754569+00:00",
+        "inventory_sha256": "cf6f2d20ccbab050cd421517538265cbdb97473ddd581ec0210a7e3299d110b9",
+        "plan_sha256": "7476b19dda465a83db1ce8303a681815969728a9ffec7a11709be718049b22b0",
+        "error": {
+          "type": "ValueError",
+          "message": "self inside",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 592, in lower\n    if x[\"inside\"]==i:raise ValueError(\"self inside\")\nValueError: self inside\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "lower_or_runtime",
+              "message": "self inside"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.44682787358760834,
+        "finished_at": "2026-12-07T16:24:42.201399+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0074/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "INVALID_IR",
+    "compile_ok": false,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:20:51.677557+00:00",
+    "inventory_sha256": "3f52afb6e5004d305f75ce8faa8ed143d9e7771c0eb2e1c69cef970529336f97",
+    "plan_sha256": "5a5b49323fb69a53f247bcde8bbe1aabef10b1c086606deb658cbd49dcef5b4a",
+    "error": {
+      "type": "CompilerError",
+      "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "invalid_frame_exit_declaration",
+          "event": "fly",
+          "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+        }
+      ],
+      "omitted": 0
+    },
+    "wall_seconds": 0.4390220418572426,
+    "finished_at": "2026-12-07T16:20:52.116581+00:00"
+  },
+  "selected_validation": {
+    "status": "INVALID_IR",
+    "compile_ok": false,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:20:51.677557+00:00",
+    "inventory_sha256": "3f52afb6e5004d305f75ce8faa8ed143d9e7771c0eb2e1c69cef970529336f97",
+    "plan_sha256": "5a5b49323fb69a53f247bcde8bbe1aabef10b1c086606deb658cbd49dcef5b4a",
+    "error": {
+      "type": "CompilerError",
+      "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "invalid_frame_exit_declaration",
+          "event": "fly",
+          "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+        }
+      ],
+      "omitted": 0
+    },
+    "wall_seconds": 0.4390220418572426,
+    "finished_at": "2026-12-07T16:20:52.116581+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "INVALID_IR",
+    "compile_ok": false,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:20:51.677557+00:00",
+    "inventory_sha256": "3f52afb6e5004d305f75ce8faa8ed143d9e7771c0eb2e1c69cef970529336f97",
+    "plan_sha256": "5a5b49323fb69a53f247bcde8bbe1aabef10b1c086606deb658cbd49dcef5b4a",
+    "error": {
+      "type": "CompilerError",
+      "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "invalid_frame_exit_declaration",
+          "event": "fly",
+          "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+        }
+      ],
+      "omitted": 0
+    },
+    "wall_seconds": 0.4390220418572426,
+    "finished_at": "2026-12-07T16:20:52.116581+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:24:42.270786+00:00",
+      "prior_validation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10000,
+        0.0,
+        0.0
+      ],
+      "candidate_validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:25:01.318132+00:00",
+        "inventory_sha256": "3f52afb6e5004d305f75ce8faa8ed143d9e7771c0eb2e1c69cef970529336f97",
+        "plan_sha256": "5a5b49323fb69a53f247bcde8bbe1aabef10b1c086606deb658cbd49dcef5b4a",
+        "error": {
+          "type": "CompilerError",
+          "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "invalid_frame_exit_declaration",
+              "event": "fly",
+              "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.39951981976628304,
+        "finished_at": "2026-12-07T16:25:01.717652+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T16:25:01.775853+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:25:01.776729+00:00",
+      "prior_validation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -10000,
+        0.0,
+        0.0
+      ],
+      "candidate_validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:25:21.434963+00:00",
+        "inventory_sha256": "3f52afb6e5004d305f75ce8faa8ed143d9e7771c0eb2e1c69cef970529336f97",
+        "plan_sha256": "5a5b49323fb69a53f247bcde8bbe1aabef10b1c086606deb658cbd49dcef5b4a",
+        "error": {
+          "type": "CompilerError",
+          "message": "invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 667, in lower\n    raise CompilerError(\"invalid_frame_exit_declaration\",event=e[\"id\"],want=\"explicit appear/disappear requirement describing entering/leaving the frame\")\nir_v42.CompilerError: invalid_frame_exit_declaration: {'event': 'fly', 'want': 'explicit appear/disappear requirement describing entering/leaving the frame'}\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "invalid_frame_exit_declaration",
+              "event": "fly",
+              "want": "explicit appear/disappear requirement describing entering/leaving the frame"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.4390372894704342,
+        "finished_at": "2026-12-07T16:25:21.874003+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T16:25:21.940804+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T16:25:21.941721+00:00",
+    "audit_calls": 0,
+    "visual_repair_calls": 0,
+    "accepted": false,
+    "audit": null,
+    "status": "SKIP_UNEXECUTABLE",
+    "finished_at": "2026-12-07T16:25:21.941740+00:00"
+  },
+  "compile_ok": false,
+  "gate_pass": false,
+  "prompt_sha256": "de3256aac02fa971aa843f157e8c6de8457744ab84928d92e4b3739f3948ab93",
+  "delivery": "NO_EXECUTABLE_IR",
+  "coding_cost": {
+    "input_tokens": 14281,
+    "cached_input_tokens": 0,
+    "output_tokens": 11929,
+    "reasoning_tokens": 8928,
+    "total_tokens": 26210,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 0,
+    "model_seconds_sum": 616.1153331175447,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 14281,
+    "cached_input_tokens": 0,
+    "output_tokens": 11929,
+    "reasoning_tokens": 8928,
+    "total_tokens": 26210,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 0,
+    "model_seconds_sum": 616.1153331175447,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 14281,
+    "cached_input_tokens": 0,
+    "output_tokens": 11929,
+    "reasoning_tokens": 8928,
+    "total_tokens": 26210,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 0,
+    "model_seconds_sum": 616.1153331175447,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 321.92074489593506,
+    "cpu_union_s": 2.5973591804504395,
+    "llm_cpu_union_s": 323.20613503456116,
+    "overlap_s": 1.3119690418243408,
+    "llm_calls_sum_s": 616.1283805370331,
+    "cpu_calls_sum_s": 2.5973591804504395
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 323.93385035172105,
+  "finished_at": "2026-12-07T16:25:21.957653+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "UNEXECUTABLE",
+    "delivery_score": 0.0,
+    "strict_pass": false
+  }
+}

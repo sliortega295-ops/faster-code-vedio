@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__cvm__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "be5bb0284fe05eac5b49427d26be9cc982afc1f8c4b5f5e2e4660a1258c26bd1",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "2e0dabe0f756e020c880d2815ead580246bfb9918f6748f0115efc3f64eaea5c",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2e0dabe0f756e020c880d2815ead580246bfb9918f6748f0115efc3f64eaea5c",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 143,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.028213139623404,
+      "finished_at": "2026-12-08T21:21:43.465237+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:32.436919+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a tractor moving left and leaving deep, defined tracks. The video shows a large, non-tractor agricultural implement (a seeder or planter) moving from right to left. The machine's body and wheels are heavily distorted and morphing between frames, and it is not leaving the 'deep defined tracks' specified, but rather kicking up a cloud of dust. The subject is fundamentally incorrect and the action is not as described.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 11.029197730123997,
+  "wall_seconds": 11.342520900070667,
+  "finished_at": "2026-12-08T21:21:43.466142+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__cvm__tc_motion_0115/candidate.mp4"
+}

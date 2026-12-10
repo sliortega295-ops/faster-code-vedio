@@ -1,0 +1,268 @@
+{
+  "inventory_ids": [
+    "barista",
+    "grinder",
+    "cup",
+    "saucer",
+    "chime",
+    "laundry",
+    "cart",
+    "board"
+  ],
+  "requirements": [
+    {
+      "id": "grind",
+      "kind": "motion",
+      "subjects": [
+        "barista",
+        "grinder"
+      ],
+      "description": "barista rotates grinder handle",
+      "signal": "rotate"
+    },
+    {
+      "id": "pour",
+      "kind": "motion",
+      "subjects": [
+        "barista",
+        "cup"
+      ],
+      "description": "barista tilts cup to pour latte art into red cup",
+      "signal": "rotate"
+    },
+    {
+      "id": "land",
+      "kind": "motion",
+      "subjects": [
+        "cup"
+      ],
+      "description": "red cup translates down onto saucer",
+      "direction": "down",
+      "signal": "contact"
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "cup"
+      ],
+      "description": "foam rosette settles slightly",
+      "signal": "scale"
+    },
+    {
+      "id": "ring",
+      "kind": "motion",
+      "subjects": [
+        "chime"
+      ],
+      "description": "wind chime tubes swing from vibration",
+      "signal": "rotate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "laundry",
+        "cart",
+        "board",
+        "saucer"
+      ],
+      "description": "set pieces remain stationary"
+    }
+  ],
+  "covered_requirements": [
+    "grind",
+    "pour",
+    "ring",
+    "settle",
+    "still"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "land",
+      "event": "land"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "land",
+      "description": "red cup translates down onto saucer"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 2,
+    "total_translation": 0.0925,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "dolly_in",
+    "view": "three_quarter",
+    "fov": 50
+  },
+  "requested_camera": {
+    "intent": "dolly_in",
+    "view": "three_quarter",
+    "fov": 50
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "grind",
+      "kind": "motion",
+      "subjects": [
+        "barista",
+        "grinder"
+      ],
+      "actors": [
+        "barista",
+        "grinder"
+      ],
+      "requirement": "grind",
+      "start": 0.5,
+      "end": 2.5,
+      "signal": "rotate",
+      "evidence": [
+        "barista",
+        "grinder"
+      ]
+    },
+    {
+      "id": "pour",
+      "kind": "motion",
+      "subjects": [
+        "barista",
+        "cup"
+      ],
+      "actors": [
+        "barista",
+        "cup"
+      ],
+      "requirement": "pour",
+      "start": 2.5,
+      "end": 3.5,
+      "signal": "rotate",
+      "evidence": [
+        "barista",
+        "cup"
+      ]
+    },
+    {
+      "id": "land",
+      "kind": "contact",
+      "subjects": [
+        "cup",
+        "saucer"
+      ],
+      "actors": [
+        "cup"
+      ],
+      "requirement": "land",
+      "start": 3.5,
+      "end": 4.2,
+      "direction": "down",
+      "after": "pour",
+      "frame_exit": false,
+      "evidence": [
+        "cup",
+        "saucer"
+      ]
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "cup"
+      ],
+      "actors": [
+        "cup"
+      ],
+      "requirement": "settle",
+      "start": 4.2,
+      "end": 4.5,
+      "signal": "scale",
+      "after": "land",
+      "evidence": [
+        "cup"
+      ]
+    },
+    {
+      "id": "ring",
+      "kind": "motion",
+      "subjects": [
+        "chime"
+      ],
+      "actors": [
+        "chime"
+      ],
+      "requirement": "ring",
+      "start": 4.4,
+      "end": 5.16,
+      "signal": "rotate",
+      "after": "land",
+      "evidence": [
+        "chime"
+      ]
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "laundry",
+        "cart",
+        "board",
+        "saucer"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "laundry",
+        "cart",
+        "board",
+        "saucer"
+      ]
+    }
+  ],
+  "palette": {
+    "barista": "red",
+    "board": "green",
+    "cart": "black",
+    "chime": "blue",
+    "cup": "yellow",
+    "grinder": "cyan",
+    "laundry": "pink",
+    "saucer": "lime"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "barista",
+    "grinder",
+    "cup",
+    "saucer",
+    "chime",
+    "laundry",
+    "cart",
+    "board"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

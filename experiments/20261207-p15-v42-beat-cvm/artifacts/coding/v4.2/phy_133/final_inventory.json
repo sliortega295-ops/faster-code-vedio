@@ -1,0 +1,94 @@
+{
+  "entities": [
+    {
+      "id": "bottle",
+      "label": "glass bottle",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "cylinder",
+          "size": [
+            0.3,
+            0.55,
+            0.3
+          ],
+          "pos": [
+            0,
+            -0.1,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "neck",
+          "shape": "cylinder",
+          "size": [
+            0.12,
+            0.18,
+            0.12
+          ],
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "mouth",
+          "shape": "cylinder",
+          "size": [
+            0.14,
+            0.05,
+            0.14
+          ],
+          "pos": [
+            0,
+            0.42,
+            0
+          ],
+          "color": "gray"
+        }
+      ],
+      "size": [
+        0.3,
+        0.8200000000000001,
+        0.3
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "rock",
+      "label": "rock surface",
+      "shape": "box",
+      "size": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "hurl",
+      "kind": "motion",
+      "subjects": [
+        "bottle"
+      ],
+      "description": "bottle hurled with significant force toward rock",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "collide",
+      "kind": "contact",
+      "subjects": [
+        "bottle",
+        "rock"
+      ],
+      "description": "bottle collides with rock surface on impact"
+    }
+  ]
+}

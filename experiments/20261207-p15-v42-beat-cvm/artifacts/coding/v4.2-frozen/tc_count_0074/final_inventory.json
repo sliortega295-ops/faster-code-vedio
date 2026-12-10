@@ -1,0 +1,54 @@
+{
+  "entities": [
+    {
+      "shape": "winged",
+      "size": [
+        1.2,
+        0.5,
+        2.0
+      ],
+      "id": "a",
+      "label": "airplane 1",
+      "color": "red",
+      "role": "hero"
+    },
+    {
+      "shape": "winged",
+      "size": [
+        1.2,
+        0.5,
+        2.0
+      ],
+      "id": "b",
+      "label": "airplane 2",
+      "color": "blue",
+      "role": "hero"
+    },
+    {
+      "shape": "winged",
+      "size": [
+        1.2,
+        0.5,
+        2.0
+      ],
+      "id": "c",
+      "label": "airplane 3",
+      "color": "white",
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "fly",
+      "kind": "motion",
+      "subjects": [
+        "a",
+        "b",
+        "c"
+      ],
+      "description": "three airplanes fly across the sky",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ]
+}

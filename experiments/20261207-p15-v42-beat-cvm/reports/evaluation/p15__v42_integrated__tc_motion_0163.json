@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_integrated__tc_motion_0163",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2fdf67d5a2e1cde8a8a3d02a7c3e326f9ffc6b308c865efc03e00459a563db9a",
+  "prompt_sha256": "2df7cd72327ff9906aa0c8a6d9d3b781d0e8d41a8b1de1defeafc41706271b13",
+  "request_sha256": "b374d154a326da35ccd1b2dd82de147ab26146dc59ebd922f664e59ef1150327",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b374d154a326da35ccd1b2dd82de147ab26146dc59ebd922f664e59ef1150327",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 141,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.338164575397968,
+      "finished_at": "2026-12-07T18:32:30.093282+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:32:21.755019+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single orange tennis ball on a clay court. The ball appears in the upper left (Frame 16), descends along a consistent trajectory (Frames 24-57), makes contact with the court surface (Frames 65-73), and then comes to rest on the clay (Frames 82-123). The scene, subject, and action fully align with the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.339292384684086,
+  "wall_seconds": 8.498192459344864,
+  "finished_at": "2026-12-07T18:32:30.094337+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 141,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0163",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__tc_motion_0163/candidate.mp4"
+}

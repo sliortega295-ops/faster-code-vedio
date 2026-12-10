@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "65a4fdea1dc743473b8ce37a11352d802cf3a30da20015f3960e784d2236c7b0",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "0f4e0cd6e5a1eae62c908ba0a6b291793e9e430f8394b8c8c5b2ea523445e037",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0f4e0cd6e5a1eae62c908ba0a6b291793e9e430f8394b8c8c5b2ea523445e037",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.92308409884572,
+      "finished_at": "2026-12-08T01:03:04.527477+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:56.604265+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a girl in a pink dress walking on the left side of a large grey elephant. The spatial relationship (girl on the left, elephant on the right) is maintained throughout the sequence. The walking animation for both characters is smooth and synchronized, and the background scrolls appropriately to indicate forward motion. All elements requested in the prompt are present and correctly depicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.924339201301336,
+  "wall_seconds": 8.1622871235013,
+  "finished_at": "2026-12-08T01:03:04.528637+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_spatial_0088/candidate.mp4"
+}

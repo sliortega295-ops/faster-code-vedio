@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__cvm__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7cb101d3fdb97b930e73e08000a6088a82ad6d8bdfa746485677be145458c3cd",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "088b88234f7a1fc4af4b34d294e6cba2c7087aeb4ed0fb2d50ade5afd683c1a8",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "088b88234f7a1fc4af4b34d294e6cba2c7087aeb4ed0fb2d50ade5afd683c1a8",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.013681512326002,
+      "finished_at": "2026-12-08T21:21:10.624692+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:01.610909+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a girl in a red dress walking on the left side of a large grey elephant. The spatial relationship (girl on the left, elephant on the right) is maintained throughout the sequence. The walking animation for both characters is smooth and continuous, and the 3D environment remains stable with no temporal artifacts or identity swaps.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 9.014722187072039,
+  "wall_seconds": 9.32575860619545,
+  "finished_at": "2026-12-08T21:21:10.625656+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__cvm__tc_spatial_0088/candidate.mp4"
+}

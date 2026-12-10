@@ -1,0 +1,324 @@
+{
+  "entities": [
+    {
+      "id": "barista",
+      "label": "barista",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "torso",
+          "shape": "capsule",
+          "size": [
+            0.4,
+            0.55,
+            0.3
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "head",
+          "shape": "sphere",
+          "size": [
+            0.24,
+            0.24,
+            0.24
+          ],
+          "pos": [
+            0,
+            0.45,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "apron",
+          "shape": "box",
+          "size": [
+            0.36,
+            0.5,
+            0.06
+          ],
+          "pos": [
+            0,
+            -0.05,
+            0.17
+          ],
+          "color": "tan"
+        }
+      ],
+      "size": [
+        0.4,
+        0.8700000000000001,
+        0.35
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "grinder",
+      "label": "grinder",
+      "shape": "box",
+      "size": [
+        0.18,
+        0.28,
+        0.18
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "cup",
+      "label": "red cup",
+      "shape": "cylinder",
+      "size": [
+        0.14,
+        0.16,
+        0.14
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "saucer",
+      "label": "saucer",
+      "shape": "cylinder",
+      "size": [
+        0.22,
+        0.03,
+        0.22
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "chime",
+      "label": "wind chime",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "top",
+          "shape": "cylinder",
+          "size": [
+            0.18,
+            0.04,
+            0.18
+          ],
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "color": "silver"
+        },
+        {
+          "id": "tube_a",
+          "shape": "cylinder",
+          "size": [
+            0.03,
+            0.25,
+            0.03
+          ],
+          "pos": [
+            -0.05,
+            0.1,
+            0
+          ],
+          "color": "silver"
+        },
+        {
+          "id": "tube_b",
+          "shape": "cylinder",
+          "size": [
+            0.03,
+            0.22,
+            0.03
+          ],
+          "pos": [
+            0,
+            0.1,
+            0
+          ],
+          "color": "silver"
+        },
+        {
+          "id": "tube_c",
+          "shape": "cylinder",
+          "size": [
+            0.03,
+            0.2,
+            0.03
+          ],
+          "pos": [
+            0.05,
+            0.1,
+            0
+          ],
+          "color": "silver"
+        }
+      ],
+      "size": [
+        0.18,
+        0.345,
+        0.18
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "laundry",
+      "label": "laundry lines",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "line_a",
+          "shape": "box",
+          "size": [
+            2.5,
+            0.02,
+            0.02
+          ],
+          "pos": [
+            0,
+            1.2,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "line_b",
+          "shape": "box",
+          "size": [
+            2.5,
+            0.02,
+            0.02
+          ],
+          "pos": [
+            0,
+            1.0,
+            0.15
+          ],
+          "color": "white"
+        },
+        {
+          "id": "cloth_a",
+          "shape": "box",
+          "size": [
+            0.25,
+            0.3,
+            0.02
+          ],
+          "pos": [
+            -0.5,
+            0.95,
+            0
+          ],
+          "color": "blue"
+        },
+        {
+          "id": "cloth_b",
+          "shape": "box",
+          "size": [
+            0.2,
+            0.25,
+            0.02
+          ],
+          "pos": [
+            0.4,
+            0.8,
+            0.15
+          ],
+          "color": "yellow"
+        }
+      ],
+      "size": [
+        2.5,
+        0.5349999999999999,
+        0.17
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "cart",
+      "label": "street cart",
+      "shape": "wheeled",
+      "size": [
+        0.8,
+        0.6,
+        0.5
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "board",
+      "label": "chalk menu board",
+      "shape": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.04
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "grind",
+      "kind": "motion",
+      "subjects": [
+        "barista",
+        "grinder"
+      ],
+      "description": "barista rotates grinder handle",
+      "signal": "rotate"
+    },
+    {
+      "id": "pour",
+      "kind": "motion",
+      "subjects": [
+        "barista",
+        "cup"
+      ],
+      "description": "barista tilts cup to pour latte art into red cup",
+      "signal": "rotate"
+    },
+    {
+      "id": "land",
+      "kind": "motion",
+      "subjects": [
+        "cup"
+      ],
+      "description": "red cup translates down onto saucer",
+      "direction": "down",
+      "signal": "contact"
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "cup"
+      ],
+      "description": "foam rosette settles slightly",
+      "signal": "scale"
+    },
+    {
+      "id": "ring",
+      "kind": "motion",
+      "subjects": [
+        "chime"
+      ],
+      "description": "wind chime tubes swing from vibration",
+      "signal": "rotate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "laundry",
+        "cart",
+        "board",
+        "saucer"
+      ],
+      "description": "set pieces remain stationary"
+    }
+  ]
+}

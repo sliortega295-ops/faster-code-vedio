@@ -1,0 +1,822 @@
+{
+  "stage": "P17",
+  "frozen_at": "2026-12-07T19:16:48.556253+00:00",
+  "selection": {
+    "status": "FROZEN",
+    "at": "2026-12-08T01:33:23.680141+00:00",
+    "seed": 20261208,
+    "rule": "one Python random.Random(20261208) stream; sorted ID buckets in Dev then Holdout, Spatial/Motion/Count order; shuffle each bucket and take first 2; no score, proxy quality, or rendering outcome used",
+    "buckets": [
+      {
+        "cohort": "Dev",
+        "category": "spatial_relationships",
+        "sorted_ids": [
+          "tc_spatial_0006",
+          "tc_spatial_0018",
+          "tc_spatial_0032",
+          "tc_spatial_0103"
+        ],
+        "shuffled_ids": [
+          "tc_spatial_0103",
+          "tc_spatial_0006",
+          "tc_spatial_0032",
+          "tc_spatial_0018"
+        ],
+        "selected_ids": [
+          "tc_spatial_0103",
+          "tc_spatial_0006"
+        ]
+      },
+      {
+        "cohort": "Dev",
+        "category": "motion_binding",
+        "sorted_ids": [
+          "tc_motion_0007",
+          "tc_motion_0113",
+          "tc_motion_0163",
+          "tc_motion_0194"
+        ],
+        "shuffled_ids": [
+          "tc_motion_0194",
+          "tc_motion_0007",
+          "tc_motion_0113",
+          "tc_motion_0163"
+        ],
+        "selected_ids": [
+          "tc_motion_0194",
+          "tc_motion_0007"
+        ]
+      },
+      {
+        "cohort": "Dev",
+        "category": "generative_numeracy",
+        "sorted_ids": [
+          "tc_count_0074",
+          "tc_count_0109",
+          "tc_count_0170",
+          "tc_count_0190"
+        ],
+        "shuffled_ids": [
+          "tc_count_0170",
+          "tc_count_0109",
+          "tc_count_0074",
+          "tc_count_0190"
+        ],
+        "selected_ids": [
+          "tc_count_0170",
+          "tc_count_0109"
+        ]
+      },
+      {
+        "cohort": "Holdout",
+        "category": "spatial_relationships",
+        "sorted_ids": [
+          "tc_spatial_0011",
+          "tc_spatial_0088",
+          "tc_spatial_0175",
+          "tc_spatial_0186"
+        ],
+        "shuffled_ids": [
+          "tc_spatial_0011",
+          "tc_spatial_0088",
+          "tc_spatial_0175",
+          "tc_spatial_0186"
+        ],
+        "selected_ids": [
+          "tc_spatial_0011",
+          "tc_spatial_0088"
+        ]
+      },
+      {
+        "cohort": "Holdout",
+        "category": "motion_binding",
+        "sorted_ids": [
+          "tc_motion_0067",
+          "tc_motion_0085",
+          "tc_motion_0115",
+          "tc_motion_0173"
+        ],
+        "shuffled_ids": [
+          "tc_motion_0085",
+          "tc_motion_0173",
+          "tc_motion_0067",
+          "tc_motion_0115"
+        ],
+        "selected_ids": [
+          "tc_motion_0085",
+          "tc_motion_0173"
+        ]
+      },
+      {
+        "cohort": "Holdout",
+        "category": "generative_numeracy",
+        "sorted_ids": [
+          "tc_count_0033",
+          "tc_count_0066",
+          "tc_count_0070",
+          "tc_count_0162"
+        ],
+        "shuffled_ids": [
+          "tc_count_0070",
+          "tc_count_0033",
+          "tc_count_0162",
+          "tc_count_0066"
+        ],
+        "selected_ids": [
+          "tc_count_0070",
+          "tc_count_0033"
+        ]
+      }
+    ],
+    "no_replacements": true,
+    "score_files_not_read_for_sampling": true
+  },
+  "sources": {
+    "CVB": {
+      "commit": "5463a61533ffe04c2fbaac99010e176a7fff0995",
+      "prompt_only": true
+    },
+    "VGIF": {
+      "commit": "86a76525eeb2087097f4dd829edff114e69456ce",
+      "data_sha256": "94abd05923cf8fcd3d57160567f46313bb49be4f1298a1a68c5e951aa0069d08"
+    },
+    "PhyGen": {
+      "commit": "f8642cb796f3bcb01f0b7c1b2ec53b75d357c739",
+      "files": {
+        "prompts.json": "f09559115cf436392b8d1e039b3cff1af949017ad5de5c88e0cc897998005f0c",
+        "single_question.json": "e3f3668dc04c647f025d65734a87d692bae7fb4a07f61d9a8891b1701267edfa",
+        "multi_question.json": "7715550641df0b666b82feb0cb1692e2ba81367af282feb73bc61adc47029e66",
+        "video_question.json": "61d7e0d635771eaa24617a32c961f588e105af78d0dc5fa704d7d76ba31eb8b5",
+        "explicit_prompts.json": "23e8a0b64cb0f82bceb0345fdade79ad4236364d82f4a23b7a612967aaf72234"
+      }
+    },
+    "T2V-CompBench": {
+      "commit": "dd5eff7b93af0550b9efa2bdabbb21b3b017ceda",
+      "branch": "V2",
+      "url": "https://github.com/KaiyueSun98/T2V-CompBench",
+      "arxiv": "https://arxiv.org/abs/2407.14505"
+    }
+  },
+  "generation": {
+    "seed": 42,
+    "updates": 20,
+    "scheduler_input_steps": 21,
+    "width": 960,
+    "height": 544,
+    "fps": 24,
+    "frames": 124,
+    "pure": "native t2va, prompt alone",
+    "direct_spec": "video-only ref2va, keep=5, original text + unchanged BAM-4D color legend, no image; failure diff only coding",
+    "core_source_hashes": {
+      "scripts/bam4d.js": "5a7d1b87de5043bad148dc7e87f28bb6a08a387b9d9ea31f39272f20ced37c89",
+      "scripts/bam_schema.py": "a4a0498ec886bc42c1c12fce28f76220c340d3b31d6abe5707a10193af985bc7",
+      "scripts/bam_runner.py": "8460071dc83d48274a75245f6309e8050ce26603b97d8c8ca5f7c6f00c97f786",
+      "scripts/coding_driver.py": "2b87099baae798b26824f529b92c9c7493692fa3c5a508a66cbb94ec873a05d5",
+      "scripts/coding_model.py": "bd28c0952668c9cc3d87eab54a78a630dcf1c03a0263fb9d213054653b2deac9",
+      "configs/bam_schema_prompt.txt": "921e84b466b309934954dfa265f23cce0ee1f014fd84f452b6277326810d8ee2",
+      "configs/bam_visual_prompt.txt": "6918882e242cc2de82209b683e5b57f6353a4425a5f1139d6ec550fa3cf0bec5",
+      "artifacts/vendor/three.module.js": "39e62f76ce2c8fcb943b6e271679bd64e04edda17baa7c7cc3d217c799f45513"
+    },
+    "p45_finalization_sha256": "c2491ea0257aa59923b5b6f61629d478f76084c168994e308378b0525c3e7b04"
+  },
+  "objective_policy": {
+    "implementation": "P5 adapted CompBench V2, not leaderboard-compatible: same DINO-tiny family HF conversion; SAM ViT-B first-frame masks + official bundled CoTracker3 scaled_offline sparse tracks in place of full DOT; 16 equally time-spaced frames; official-style spatial 2D and count formulas; foreground-background relative motion",
+    "detector": "IDEA-Research/grounding-dino-tiny@a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sam": "facebook/sam-vit-base@70c1a07f894ebb5b307fd9eaa97b9dfc16068f",
+    "tracker": "facebook/cotracker3@bf55ea50d4390e1820a267f131cd6587240fb2c5",
+    "detector_box_threshold_spatial_motion": 0.35,
+    "detector_box_threshold_count": 0.4,
+    "text_threshold": 0.25,
+    "nms_iou": 0.9,
+    "spatial_count_strict": "all specified relations/counts correct in >=12 of 16 frames",
+    "motion_strict": "every target correct background-compensated axis direction, displacement >=3% frame axis, visible at first+last for >=8 sampled foreground tracks; background >=8 tracks; otherwise fail",
+    "motion_score": "mean clipped abs(target-direction net displacement)/frame dimension, zero for absent, wrong-direction targets; report direction pass separately (not official leaderboard scaling)",
+    "gate": "Medium strict objective; no hidden QA labels; object labels/directions/counts all literal prompt facts",
+    "independence": "same detector for gate and final Medium primary pass; additionally independent prompt-only VLM score and pass"
+  },
+  "evaluation": {
+    "gate": "Easy/Hard: prompt-only lightweight Qwen nonthinking, 16 chronological frames, conservative all critical prompt requirements met; no reference/official QA; failure evidence only <=200 Qwen tokens; technical failure fail closed with explicit marker",
+    "final_easy_medium": "independent prompt-only Qwen rubric content/layout/action-time/visual coherence each integer 0..4; normalized mean; VLM strict all >=3 and no critical mismatch; Medium strict primary objective. No official CVB reference used.",
+    "final_hard": "exact P4.5/P3 evaluate_p3.py adapted VGIF-Score + PhyGenEval, thresholds unchanged; isolated from coding and gates",
+    "missing": "all denominators fixed; missing output not passed, score null; complete-case mean and lower-bound zero imputation separate",
+    "video_first": "reuse same Pure seed42 video and gate for both backbones; passed -> no coding and no second H3; failed -> one new independent full BAM v2 coding call sequence with observed failure text; no official QA"
+  },
+  "matrix": {
+    "tasks": 12,
+    "stage": "P16"
+  },
+  "rows": [
+    {
+      "id": "tc_spatial_0103",
+      "cohort": "Dev",
+      "category": "spatial_relationships",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A hot air balloon floating under a sheep",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0103/prompt.txt",
+      "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0103/entry.json",
+      "entry_sha256": "17501750d8b0a11c98d18e06cc5778037741e390e10862beb08f8c284dc6c935",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0103/fitted_ir.json",
+        "sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0103/render_prompt.txt",
+        "sha256": "6756d19798111eb5d1d82b37a6882643e99091249829a3e825a420f7211ecca4",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0103/full20_mosaic.png",
+        "sha256": "44ad344df99d9e9c05427e513c63a3ce9e42f1791dd51a212cfa76b6999e285a",
+        "original_path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_spatial_0103/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2-frozen/tc_spatial_0103.json",
+        "sha256": "e4d60932f39c0f76f76c7916371ba2600f11b4eba7548eae51a516dcbda854dd"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 16653,
+        "sha256": "f94fbff0c51bc195b3259cd38e0dc3ac0f8ebf357a5494408e701726d766a1d0"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__tc_spatial_0103.json",
+        "sha256": "7fe67559c9ac1b88f76f8ae1a42f42643c910ebb0635f628df93f7f27455baa1"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_spatial_0006",
+      "cohort": "Dev",
+      "category": "spatial_relationships",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A photographer setting up a tripod on the left of a tree",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0006/prompt.txt",
+      "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0006/entry.json",
+      "entry_sha256": "7515a15416526be7f2f47560e0350d8c5b04b576454e419a6de79c01d4d63acf",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0006/fitted_ir.json",
+        "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0006/render_prompt.txt",
+        "sha256": "ee769da205f016fc8b662be7826ced77272855f5c69484080c3a64714f8de4eb",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0006/full20_mosaic.png",
+        "sha256": "e2e8fa815c82da44a355a97a5390d1455f635c51ce4f00c0afae664b373273ee",
+        "original_path": "experiments/20261204-p8-v32-main20/artifacts/style_ref/tc_spatial_0006/reference.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2-frozen/tc_spatial_0006.json",
+        "sha256": "f920116671d99f291e7e7afc6a0e39ec10ab42b17d668167566af4da7016f69f"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 21642,
+        "sha256": "d2129209bf11734673fec54e4a6e6389d4f218619db681477aded4334e040252"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__tc_spatial_0006.json",
+        "sha256": "14feb4759a79018551028ffc84876afe155fffd0ba8502c2503ad1fc00f25f6a"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_motion_0194",
+      "cohort": "Dev",
+      "category": "motion_binding",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A statue is lowered downward by a crane from the pedestal and a ceramic vase is lifted upwards.",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0194/prompt.txt",
+      "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0194/entry.json",
+      "entry_sha256": "3f09bf3265d057e36b6ac8f4d8d1601b02fe2822e634fe52ba362fcc0d546313",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0194/fitted_ir.json",
+        "sha256": "db6fd61c90379013b21202c7a8b28fcba974a0848f5a922ab4f372a62486c20c",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0194/symbolic/round_01/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0194/render_prompt.txt",
+        "sha256": "e31ca58961f6e1487a3e6d27cd14fbd5f325f31801d7044ac578b19b411c41d4",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0194/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0194/full20_mosaic.png",
+        "sha256": "066f156e15ac092805b61f7e8f353b435e3bcbcba23bf63ca150bc52d1c572a4",
+        "original_path": "experiments/20261204-p8-v32-main20/artifacts/style_ref/tc_motion_0194/reference.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2-frozen/tc_motion_0194.json",
+        "sha256": "f434dd5383092e238a0e99c4d4238bb8fd9a2dee7e48ceb54606924504dcea05"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0194/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 41323,
+        "sha256": "a3dc535380316c3330f226f4f0a95a80f0f42ccbd1047d4221747445f20b66dc"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__tc_motion_0194.json",
+        "sha256": "ba6c4752c04a796e7b1f791eee90488cb05b2d71e96d175308164168215a5a5e"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_motion_0007",
+      "cohort": "Dev",
+      "category": "motion_binding",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A ball rolls left while a puppy dashes right",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0007/prompt.txt",
+      "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0007/entry.json",
+      "entry_sha256": "4909c7eec4d992322687e6c3e1325f07017d02e2f45aa003a9f4fe7b4e233bb0",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0007/fitted_ir.json",
+        "sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0007/render_prompt.txt",
+        "sha256": "1468ae47a072bb12a784091546ff356beba0081df0230597547fbb9e63279195",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0007/full20_mosaic.png",
+        "sha256": "412be4615c0ee2ef5f6b21b222a0ea4efe462a3ee8a6950a436f390dba9141e4",
+        "original_path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_motion_0007/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2-frozen/tc_motion_0007.json",
+        "sha256": "eb6a66ab4b9cd760d5e1bc048435fd202278df184fe8fc947f4c88543c945eda"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 62368,
+        "sha256": "400d026745fc11a15e3638e155e5c75ca85b2e4d076e5a63f9cbbb2e3d804547"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__tc_motion_0007.json",
+        "sha256": "d352c9d7531554e12faaf4be32ec6172654e111f21902d06cd0c6130ff31a720"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_count_0170",
+      "cohort": "Dev",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "Two chairs sit around a campfire, and three people roasting marshmallows.",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0170/prompt.txt",
+      "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0170/entry.json",
+      "entry_sha256": "6d3957cf6dd4c541308e50096cb27cb9406401c7c5bc46f5f3c58d726174ed42",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0170/fitted_ir.json",
+        "sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0170/render_prompt.txt",
+        "sha256": "be4c2725b8b0e29342b2fb302a807d25be608c91149ccfaeb81bb79ab940fee1",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0170/full20_mosaic.png",
+        "sha256": "ac3f6c29d563fc32672da8eaa413070a3d54197a3cf05d357fb5c23533ac3722",
+        "original_path": "experiments/20261204-p8-v32-main20/artifacts/style_ref/tc_count_0170/reference.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2-frozen/tc_count_0170.json",
+        "sha256": "96b7f9863ed769dee0f22c052ccc388fe1f4a09deba1aa430e7f5caa981874a2"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 21775,
+        "sha256": "187bb55818baa95be395199e8f75e512e19fe833762c57ff71cb8ffaa7624730"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__tc_count_0170.json",
+        "sha256": "cb9f505b5ffa0fd8cffc050679ce809474a38da3982edcaf52bdf69d5f29545c"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_count_0109",
+      "cohort": "Dev",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "Four girls paint a large canvas together.",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0109/prompt.txt",
+      "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0109/entry.json",
+      "entry_sha256": "7a9de4c56695a08afe219ef4f6bedc12019497654b5bbfad4a6e2d1389fb492d",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0109/fitted_ir.json",
+        "sha256": "cdef19cf218d100f7fba7441f9f0f29dba5b61e5b7a6eec03c55f45d507cb5bc",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0109/symbolic/round_01/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0109/render_prompt.txt",
+        "sha256": "4f8b4c4bb73f4b34a4e0c749eb689575e916dc8d30b87d9c7aa733b81e9a7661",
+        "original_path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0109/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0109/full20_mosaic.png",
+        "sha256": "ea9d2a80d8c0e08ea18143e1c7fbd7295fb083337afdc1812f51707067e5d62e",
+        "original_path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0109/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2-frozen/tc_count_0109.json",
+        "sha256": "65d02376bdfe10d21aa3c60dd9bae2b2aaff9c126d63724770ed9abfd29d49bc"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0109/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 44512,
+        "sha256": "e1316412736afdc681b633dc3a77e5cc27498b963decbf8b494393bba11c4a02"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__tc_count_0109.json",
+        "sha256": "2ed6a5ac8e85481f00e828da11a38a8674e5f6c0d2d01c5161c366932c692d84"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_spatial_0011",
+      "cohort": "Holdout",
+      "category": "spatial_relationships",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A gorilla sitting on the left side of a vending machine in a forest",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0011/prompt.txt",
+      "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0011/entry.json",
+      "entry_sha256": "d9e8563f86f806dc7145a5bad78f29adb48af2aaaf149953179f5e0381918fa5",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0011/fitted_ir.json",
+        "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0011/render_prompt.txt",
+        "sha256": "7a54008b6169c1198db43498e1768b274026eaf82aecd0ac074071a09066b054",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0011/full20_mosaic.png",
+        "sha256": "e7facdfca0b146d6855afcba55161d66afd4280e0ad71c9c393b9a78e204e80e",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_spatial_0011/full20/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_spatial_0011.json",
+        "sha256": "2382605ba6f846bf30a9eb1194ad34c1bfa328acb4287051b64d0607231bfb30"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 31139,
+        "sha256": "8c21357941eea414acb9e41580db57288876073af6e5f35c794f27e73c32121e"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_spatial_0011.json",
+        "sha256": "170b5ba18612fdd618aef6fa02c582c3b10d82c5915cbcaca7d1c376f77c9194"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_spatial_0088",
+      "cohort": "Holdout",
+      "category": "spatial_relationships",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A girl walking on the left of an elephant",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0088/prompt.txt",
+      "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0088/entry.json",
+      "entry_sha256": "f9ee2711988a80a1a4ea6808cbc91097ab90547aefa15a6367c6868e322aade8",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0088/fitted_ir.json",
+        "sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0088/render_prompt.txt",
+        "sha256": "21c4d9915ae8d1e5da6e68c3308087efe6de679656a74cf294a81bc3879fb39c",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_spatial_0088/full20_mosaic.png",
+        "sha256": "f92c0dcda463989d6837169abd4e8e59d997a090150e28f0f5d45ce824cc3907",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_spatial_0088/full20/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_spatial_0088.json",
+        "sha256": "4e79b3565483b578d705cd5c1d11bc9e39311f01f93809632fa6d3ab8b51d4b5"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 67026,
+        "sha256": "5a47b50f74eb21e2a29df7f8402a58b01d7c02c435c6f642dd22b501f3f75229"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_spatial_0088.json",
+        "sha256": "cd27c6b0fd2dd4fb5aa127fbb66b209f67749dc98977c0cfd9b926015f650401"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_motion_0085",
+      "cohort": "Holdout",
+      "category": "motion_binding",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A toy car drives from left to right, passing miniature buildings and trees",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0085/prompt.txt",
+      "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0085/entry.json",
+      "entry_sha256": "96845490186034f59f9e1c3fd87cb881c3d5c293b313b1cbb5a62ca0c2e1d17b",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0085/fitted_ir.json",
+        "sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0085/render_prompt.txt",
+        "sha256": "e43a3270bfd858650520561a54b2ed6995f9570aa42d7deb39988905c6be9610",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0085/full20_mosaic.png",
+        "sha256": "5ae47e7c81c005263d1b9d91e02e51761ea64916414b62a939f08d5d32394abd",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_motion_0085/full20/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_motion_0085.json",
+        "sha256": "1ee6297b9a1ae7ed68a0e6f36c8fb6416eda3341a9030d83384c727996c3b971"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 67375,
+        "sha256": "af317b318f0aefbc72e3849f38aecd8aab3694baa936c0f0bf56a5c2dabb317e"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_motion_0085.json",
+        "sha256": "904c01fbe96d2bd1c2bd40164b0dd28fce2f8e0e4c5ddc6bec48a923ef3fbdaa"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_motion_0173",
+      "cohort": "Holdout",
+      "category": "motion_binding",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "A balloon descends downward from the mid-air, leaving it to rest on the sandy beach.",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0173/prompt.txt",
+      "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0173/entry.json",
+      "entry_sha256": "0cc7484c9dbe76392f4ae5f9c5ce6ebe6dc67ab9530f1a4771505f25b2774b2d",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0173/fitted_ir.json",
+        "sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0173/render_prompt.txt",
+        "sha256": "28be399203aad4a719414c626658fb90b76e0d097d206c0819cbdf393491545c",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_motion_0173/full20_mosaic.png",
+        "sha256": "f2dad7e4e92c18ab9d9bf9a02dd3fe5562ccc1d7dd220f8d8ad05f51ab4613af",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_motion_0173/full20/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_motion_0173.json",
+        "sha256": "044b2e7a69fcb3e509e1a65a024d6dc91d42366fdcddf48d8cd292399e7bf101"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 24280,
+        "sha256": "0920782e16a207fb783b3003bd78e8ddc6c4f9783000486ce312b686fdf32ed6"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_motion_0173.json",
+        "sha256": "07a31217c1a1b88337f7ccf7d3dd8a02512504ff55bfecb779e14839535078c8"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_count_0070",
+      "cohort": "Holdout",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "Three pandas munch bamboo in the garden.",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0070/prompt.txt",
+      "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0070/entry.json",
+      "entry_sha256": "ce8bb7030bbf5b5514bb6bb4023025a892789e4d718eaba8b0a395c155f57ccb",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0070/fitted_ir.json",
+        "sha256": "a143811d84baa26ebdf31727408048593692ab8699404a4e37356205130b2950",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0070/semantic/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0070/render_prompt.txt",
+        "sha256": "77de21d72091f0ca6e420739cc29b62d7e38d32cddf7c23f8fbceff76a328942",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0070/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0070/full20_mosaic.png",
+        "sha256": "2aa9168372aac9294a6df1e432156cc05b8e33a48703c1e81ec9e77360e0a58c",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_count_0070/full20/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_count_0070.json",
+        "sha256": "7f0d7e918102da204ed7b973c5976fca4f7bcb5ad8e32c770882fce9f75d10c8"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0070/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 158787,
+        "sha256": "a4648bfed4ffd93398a91418accc1c8c69e1fdf5d4ea2409949ae83de68ddd4e"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_count_0070.json",
+        "sha256": "8a6bf488b018b37a95fa3087a81d44cb1bf4646eef8820707d8e6e51370a6b92"
+      },
+      "parseability_verified": true
+    },
+    {
+      "id": "tc_count_0033",
+      "cohort": "Holdout",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "prompt": "Two motorcycles glide down the highway.",
+      "prompt_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0033/prompt.txt",
+      "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+      "entry_path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0033/entry.json",
+      "entry_sha256": "8061a0b2bd7847e975967b802387d2c629e9acd564d030f1c6d0d95608d5270b",
+      "fitted_ir": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0033/fitted_ir.json",
+        "sha256": "3546d8ac56df3cea8c30cab5cf8e34bfd6b3f72c51f18144de85d771f2931c61",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0033/symbolic/round_01/validation/lowered_ir.json"
+      },
+      "render_prompt": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0033/render_prompt.txt",
+        "sha256": "40a268b5027bea41409c35437628e9f1a2a7dbf92bd5c043730901e4262a3935",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0033/render_prompt.txt"
+      },
+      "style_ref": {
+        "path": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/inputs/tc_count_0033/full20_mosaic.png",
+        "sha256": "c553e98113e4b62efd3d4be65b1f8852b3e58597cd2df62bdcb5b3e185ec7d19",
+        "original_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_count_0033/full20/style_only.png"
+      },
+      "source_coding_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_count_0033.json",
+        "sha256": "611c0ef9cb624d50722ac279bcd9032ae2bc79c3085b883f154c58bc5a33dcee"
+      },
+      "historical_proxy": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0033/final_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 96525,
+        "sha256": "51c5f9c7fc520831bcd1ddb10d0ce1edbf718d1aef0e3f0b82c0c5d20142efff"
+      },
+      "historical_generation_receipt": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_count_0033.json",
+        "sha256": "f31fd62c9767f1484fd970defa130985f340f06e6d2acd4a8209982c5d2afeca"
+      },
+      "parseability_verified": true
+    }
+  ]
+}

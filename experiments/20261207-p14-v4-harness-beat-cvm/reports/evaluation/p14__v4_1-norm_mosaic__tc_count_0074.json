@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_count_0074",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4aa7687f1e44f9ef892dec08388f2697c1b380695f4f87b2c16004ec344fb0fb",
+  "prompt_sha256": "de3256aac02fa971aa843f157e8c6de8457744ab84928d92e4b3739f3948ab93",
+  "request_sha256": "e8c6c357e60978e75c212f95c24c965097bfd962377da52b5ac9583eb97d7014",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e8c6c357e60978e75c212f95c24c965097bfd962377da52b5ac9583eb97d7014",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 159,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.039203461259604,
+      "finished_at": "2026-12-07T15:18:45.171711+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:37.132165+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt specifies exactly three airplanes, but the video clearly shows a fourth green-and-white aircraft entering from the left starting around 2.0s and remaining visible through the end. The three primary planes (white, purple, dark) are present and maintain consistent identities and a coherent diagonal formation, and they move steadily across the sky, satisfying the motion aspect. However, the explicit count requirement is violated by the extra aircraft, and the formation drifts and reconfigures over time rather than staying a stable three-plane group.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.040207471698523,
+  "wall_seconds": 8.279601287096739,
+  "finished_at": "2026-12-07T15:18:45.172391+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 159,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0074",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_count_0074/candidate.mp4"
+}

@@ -1,0 +1,84 @@
+{
+  "placements": [
+    {
+      "id": "table",
+      "pos": [
+        0,
+        0.075,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "egg",
+      "pos": [
+        -1.2,
+        0.36,
+        0
+      ],
+      "support": "table"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "egg",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1.2,
+            0.36,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            1.2,
+            0.36,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "egg",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -177
+          }
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "egg"
+      ],
+      "requirement": "roll",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "after": "still",
+      "frame_exit": false
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "table"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

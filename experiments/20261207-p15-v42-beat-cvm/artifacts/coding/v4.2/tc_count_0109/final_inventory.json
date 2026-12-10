@@ -1,0 +1,88 @@
+{
+  "entities": [
+    {
+      "id": "canvas",
+      "label": "large canvas",
+      "shape": "plane",
+      "size": [
+        3,
+        2,
+        0.05
+      ],
+      "role": "hero"
+    },
+    {
+      "shape": "biped",
+      "size": [
+        0.4,
+        1.6,
+        0.3
+      ],
+      "id": "g1",
+      "label": "girl one",
+      "color": "red",
+      "role": "hero"
+    },
+    {
+      "shape": "biped",
+      "size": [
+        0.4,
+        1.6,
+        0.3
+      ],
+      "id": "g2",
+      "label": "girl two",
+      "color": "blue",
+      "role": "hero"
+    },
+    {
+      "shape": "biped",
+      "size": [
+        0.4,
+        1.6,
+        0.3
+      ],
+      "id": "g3",
+      "label": "girl three",
+      "color": "green",
+      "role": "hero"
+    },
+    {
+      "shape": "biped",
+      "size": [
+        0.4,
+        1.6,
+        0.3
+      ],
+      "id": "g4",
+      "label": "girl four",
+      "color": "yellow",
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "facing",
+      "kind": "split",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "description": "girls stand in a row facing the canvas"
+    },
+    {
+      "id": "paint",
+      "kind": "motion",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "description": "each girl raises arm and strokes toward canvas",
+      "signal": "rotate"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "inventory_ids": [
+    "ball"
+  ],
+  "requirements": [
+    {
+      "id": "throw",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball thrown forcefully downward",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "impact",
+      "kind": "deform",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball squashes on ground impact",
+      "signal": "scale"
+    }
+  ],
+  "covered_requirements": [
+    "impact",
+    "throw"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "throw",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "throw",
+      "start": 0,
+      "end": 0.9,
+      "direction": "down",
+      "after": "impact",
+      "frame_exit": false,
+      "evidence": [
+        "ball"
+      ]
+    },
+    {
+      "id": "impact",
+      "kind": "deform",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "impact",
+      "start": 0.9,
+      "end": 1.4,
+      "signal": "scale",
+      "after": "throw",
+      "evidence": [
+        "ball"
+      ]
+    }
+  ],
+  "palette": {
+    "ball": "red"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "ball"
+  ],
+  "directional_events": [
+    "throw"
+  ],
+  "environment_audit": {
+    "all_foreground_free": true,
+    "ground_required": true,
+    "grounded_foreground": false,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {
+      "ground_required": true
+    },
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "ball": "red"
+  }
+}

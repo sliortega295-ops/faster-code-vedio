@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c0a48b3cf3fb9dbd6e7169248ba2fd4906a1ce8a00848889f7c49716eb85a80c",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "b38d1a48d13009144a5bf1fe6bd0ac9997c6f75219206b03b211cf757d7e94b3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b38d1a48d13009144a5bf1fe6bd0ac9997c6f75219206b03b211cf757d7e94b3",
+      "usage": {
+        "input_tokens": 2355,
+        "cached_input_tokens": 0,
+        "output_tokens": 120,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.961355194449425,
+      "finished_at": "2026-12-08T09:53:21.844118+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:09.882595+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames consistently show a single green tractor pulling a red tillage implement, moving forward along a plowed field. The farmhouse is clearly positioned to the left of the tractor's path, meaning the tractor is on the right of the farmhouse. The camera tracks the tractor smoothly, and the scene remains stable and natural throughout the sequence.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 11.96247073635459,
+  "wall_seconds": 12.435190163552761,
+  "finished_at": "2026-12-08T09:53:21.845087+00:00",
+  "usage": {
+    "input_tokens": 2355,
+    "cached_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_spatial_0175/candidate.mp4"
+}

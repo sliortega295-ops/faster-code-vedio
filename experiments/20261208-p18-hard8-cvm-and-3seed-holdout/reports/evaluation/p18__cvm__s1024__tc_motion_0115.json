@@ -1,0 +1,48 @@
+{
+  "job": "p18__cvm__s1024__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ca047886a6544f2e375e796b854480fc6ce78f7e128ee00dbc1911de062093b7",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "d6dd867210011fdc5ad37ebb62c76273af753148d432bb68474f4dc4d9b08057",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d6dd867210011fdc5ad37ebb62c76273af753148d432bb68474f4dc4d9b08057",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.069002974778414,
+      "finished_at": "2026-12-08T09:55:48.710883+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:39.641780+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video shows a red tractor moving from the right side of the frame to the left across a tilled field. As it moves, its large tires leave distinct, deep tracks in the soil, which are clearly visible and accumulate behind the vehicle. The subject, action, and environmental details fully match the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 9.069976426661015,
+  "wall_seconds": 9.33098378404975,
+  "finished_at": "2026-12-08T09:55:48.711782+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__s1024__tc_motion_0115/candidate.mp4"
+}

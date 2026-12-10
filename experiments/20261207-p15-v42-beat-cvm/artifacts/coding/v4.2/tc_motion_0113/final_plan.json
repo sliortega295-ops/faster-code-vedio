@@ -1,0 +1,88 @@
+{
+  "placements": [
+    {
+      "id": "suitcase",
+      "pos": [
+        2.2,
+        0.39,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "suitcase",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            2.2,
+            0.39,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -2.2,
+            0.39,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "wheel_l",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 120
+          }
+        },
+        {
+          "id": "wheel_r",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 120
+          }
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "roll_left",
+      "kind": "motion",
+      "subjects": [
+        "suitcase"
+      ],
+      "actors": [
+        "suitcase"
+      ],
+      "requirement": "roll_left",
+      "start": 0,
+      "end": 5.168,
+      "direction": "left",
+      "frame_exit": false
+    },
+    {
+      "id": "wheels_spin",
+      "kind": "motion",
+      "subjects": [
+        "suitcase"
+      ],
+      "actors": [
+        "suitcase"
+      ],
+      "requirement": "wheels_spin",
+      "start": 0,
+      "end": 5.168,
+      "signal": "rotate"
+    }
+  ],
+  "environment": {
+    "ground_required": true,
+    "background_color_requested": false
+  }
+}

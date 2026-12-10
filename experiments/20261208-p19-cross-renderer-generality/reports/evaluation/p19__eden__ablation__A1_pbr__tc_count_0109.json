@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d5d3a92302bd71eafeabe12704f454ecc87bc132ae59acd467b8bf747050b42d",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "b277e2dcaea896283020937002035719935b84a2ed0b0a04269aa87921f8f8b2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b277e2dcaea896283020937002035719935b84a2ed0b0a04269aa87921f8f8b2",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.334180131554604,
+      "finished_at": "2026-12-08T21:24:33.970279+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:26.635981+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "Four figures and a large flat canvas are present, but no painting action occurs: all figures remain static with no brushes, no paint application, and no interaction with the canvas across all frames. The core requested action is absent.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 7.335406344383955,
+  "wall_seconds": 7.587156746536493,
+  "finished_at": "2026-12-08T21:24:33.971417+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_count_0109/candidate.mp4"
+}

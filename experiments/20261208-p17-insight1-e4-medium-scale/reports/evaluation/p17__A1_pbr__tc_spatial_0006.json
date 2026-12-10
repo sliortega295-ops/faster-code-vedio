@@ -1,0 +1,48 @@
+{
+  "job": "p17__A1_pbr__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "6d4db6cc85f09a9ca7d5609789a777c75580a86877efa4e1135bcf57d6e8a958",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "5e2b0c7e09c3067cb7f189e5edef3e5c04f605a8bdfe6ee847c6cb456f5f5411",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "5e2b0c7e09c3067cb7f189e5edef3e5c04f605a8bdfe6ee847c6cb456f5f5411",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.951888289302588,
+      "finished_at": "2026-12-08T04:25:52.180579+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:43.228578+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The scene correctly places a figure in red (photographer) to the left of a tree with a tripod in between, satisfying the spatial layout. However, the core action of 'setting up' is absent; the tripod is fully assembled and stationary in every frame, and the figure remains static. The camera slowly zooms out, but no setup interaction occurs.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.952687967568636,
+  "wall_seconds": 9.153921324759722,
+  "finished_at": "2026-12-08T04:25:52.181295+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A1_pbr__tc_spatial_0006/candidate.mp4"
+}

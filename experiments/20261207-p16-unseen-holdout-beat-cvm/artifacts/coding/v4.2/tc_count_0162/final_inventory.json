@@ -1,0 +1,58 @@
+{
+  "entities": [
+    {
+      "id": "cat",
+      "label": "lounging cat",
+      "shape": "quadruped",
+      "size": [
+        1.2,
+        0.5,
+        0.5
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "bird1",
+      "label": "first bird",
+      "shape": "winged",
+      "size": [
+        1.0,
+        0.25,
+        1.5
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "bird2",
+      "label": "second bird",
+      "shape": "winged",
+      "size": [
+        1.0,
+        0.25,
+        1.5
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "lounge",
+      "kind": "hold",
+      "subjects": [
+        "cat"
+      ],
+      "description": "cat lounges low in garden"
+    },
+    {
+      "id": "swoop",
+      "kind": "motion",
+      "subjects": [
+        "bird1",
+        "bird2"
+      ],
+      "description": "two birds swoop overhead",
+      "direction": "down",
+      "signal": "translate"
+    }
+  ]
+}

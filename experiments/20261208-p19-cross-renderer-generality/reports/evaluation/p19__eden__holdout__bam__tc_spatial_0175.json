@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "39b06501d0fc7a2c0aea9638fb23064565339c80049b935a102d2e1801ec23e2",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "8bbb7e39d808ad68ba97925d85e8a23a6a070ef97ae652ec6278249ea81b2144",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8bbb7e39d808ad68ba97925d85e8a23a6a070ef97ae652ec6278249ea81b2144",
+      "usage": {
+        "input_tokens": 2355,
+        "cached_input_tokens": 0,
+        "output_tokens": 158,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.184678982943296,
+      "finished_at": "2026-12-08T21:20:32.604231+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:22.419440+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a green tractor moving from the right side of the screen towards a grey building with a red roof on the left. While the tractor is initially to the right of the building, it is not plowing; it is simply driving on a flat, grid-like surface. The action of 'plowing' is completely absent. The building is a simple block and does not strongly resemble a 'farmhouse'. The tractor's movement is a simple translation, not an interaction with the ground that would constitute plowing.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 10.185826759785414,
+  "wall_seconds": 10.442449428141117,
+  "finished_at": "2026-12-08T21:20:32.605297+00:00",
+  "usage": {
+    "input_tokens": 2355,
+    "cached_input_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_spatial_0175/candidate.mp4"
+}

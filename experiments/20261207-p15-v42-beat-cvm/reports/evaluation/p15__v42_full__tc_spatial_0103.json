@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "28938d01dd696ddaba11a4938fa39597491a9ebe3c2fb2af8c1176a7fa8dcb0b",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "31a61c12d6e8efd61d9ce6cb81a63d4037f725a928220ff5755dd4ec1f59b233",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "31a61c12d6e8efd61d9ce6cb81a63d4037f725a928220ff5755dd4ec1f59b233",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.70842282474041,
+      "finished_at": "2026-12-07T18:32:02.161568+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:31:55.453041+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a red hot air balloon and a green sheep, but the sheep is positioned above the balloon and drifts to the upper right, not under it. The prompt's essential spatial requirement (balloon under a sheep) is contradicted. The sheep's appearance is also unnatural (bright green, cutout look), and there is no meaningful floating motion or interaction.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 6.709701664745808,
+  "wall_seconds": 6.879115097224712,
+  "finished_at": "2026-12-07T18:32:02.162770+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_spatial_0103/candidate.mp4"
+}

@@ -1,0 +1,142 @@
+{
+  "inventory_ids": [
+    "girl",
+    "elephant"
+  ],
+  "requirements": [
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "girl"
+      ],
+      "description": "girl walks",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "left_of",
+      "kind": "split",
+      "subjects": [
+        "girl",
+        "elephant"
+      ],
+      "description": "girl is on the left of elephant"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "elephant"
+      ],
+      "description": "elephant stands still"
+    }
+  ],
+  "covered_requirements": [
+    "still",
+    "walk"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "left_of"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "left_of",
+      "description": "girl is on the left of elephant"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "girl",
+        "elephant"
+      ],
+      "requirement": "left_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "girl"
+      ],
+      "actors": [
+        "girl"
+      ],
+      "requirement": "walk",
+      "start": 0,
+      "end": 5.16,
+      "direction": "left",
+      "after": "left_of",
+      "frame_exit": false,
+      "evidence": [
+        "girl"
+      ]
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "elephant"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "elephant"
+      ]
+    }
+  ],
+  "palette": {
+    "elephant": "red",
+    "girl": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "girl",
+    "elephant"
+  ],
+  "directional_events": [
+    "walk"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

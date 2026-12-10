@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d9680877b695712144c8ff2a793b76b49acc0d831b81da28c993f62ca1b349b0",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "55d8c3856ef8cc13f35a2358dcc6ebb6c85f839c15168f59458c27dc0ae72f4f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "55d8c3856ef8cc13f35a2358dcc6ebb6c85f839c15168f59458c27dc0ae72f4f",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 117,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.883306797593832,
+      "finished_at": "2026-12-08T21:23:09.523462+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:00.640024+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The scene shows a red sphere on a brown cube with a green object above it; there is no hot air balloon and no sheep. The required 'floating' action is absent (all frames are static). The spatial relationship is reversed: the green object is above the red sphere, not the balloon under a sheep.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 8.884204793721437,
+  "wall_seconds": 9.11191689223051,
+  "finished_at": "2026-12-08T21:23:09.524260+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_spatial_0103/candidate.mp4"
+}

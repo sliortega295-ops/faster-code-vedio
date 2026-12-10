@@ -1,0 +1,112 @@
+{
+  "job": "p17__A2_shadow2048__tc_motion_0194",
+  "status": "PASS",
+  "video_sha256": "9d229a4e01180c794fc0fc33eb23799cbca997687b045a5c7423f0ccc71bb594",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.28505207697550455,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.5,
+    "first_frame_boxes": {
+      "statue": [
+        {
+          "box": [
+            405.18328857421875,
+            290.433837890625,
+            451.0311279296875,
+            404.5657653808594
+          ],
+          "confidence": 0.6033584475517273
+        }
+      ],
+      "ceramic vase": [
+        {
+          "box": [
+            663.6385498046875,
+            382.5460510253906,
+            713.2510986328125,
+            478.9151611328125
+          ],
+          "confidence": 0.8812174201011658
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 91,
+      "delta": [
+        0.266387939453125,
+        0.053863525390625
+      ]
+    },
+    "objects": [
+      {
+        "object": "statue",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -0.174163818359375,
+          0.069183349609375
+        ],
+        "signed_fraction": 0.00014413197835286458,
+        "strict_correct": false,
+        "score": 0.00014413197835286458,
+        "tracks": {
+          "sampled": 128,
+          "visible": 115,
+          "delta": [
+            0.09222412109375,
+            0.123046875
+          ]
+        }
+      },
+      {
+        "object": "ceramic vase",
+        "required_direction": "up",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -0.07977294921875,
+          -273.580810546875
+        ],
+        "signed_fraction": 0.5699600219726563,
+        "strict_correct": true,
+        "score": 0.5699600219726563,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.186614990234375,
+            -273.5269470214844
+          ]
+        }
+      }
+    ],
+    "failure_diff": "statue: requested down; background-corrected signed displacement 0.0% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.6188855767250061
+}

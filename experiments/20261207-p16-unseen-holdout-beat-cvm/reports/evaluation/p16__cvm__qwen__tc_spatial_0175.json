@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "cd51e07b980bae777d1d8b3df84239a0d47fef8029677508aa42d5041c1eb3f7",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "a516e01caddd4685d55bfd5bea9bf55618e7d6c4e40ade89007ada34b7918511",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a516e01caddd4685d55bfd5bea9bf55618e7d6c4e40ade89007ada34b7918511",
+      "usage": {
+        "input_tokens": 2355,
+        "cached_input_tokens": 0,
+        "output_tokens": 135,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 12.608923383057117,
+      "finished_at": "2026-12-08T01:02:46.185900+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:33.576072+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a red tractor with a plow attachment moving from left to right across a green field, leaving a brown furrow behind. A farmhouse with a red roof is consistently positioned on the left side of the frame, placing the tractor to its right. The action of plowing is continuous and the spatial relationship between the tractor and the farmhouse is maintained throughout the sequence, fully satisfying the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 12.610511243343353,
+  "wall_seconds": 12.84156884253025,
+  "finished_at": "2026-12-08T01:02:46.186601+00:00",
+  "usage": {
+    "input_tokens": 2355,
+    "cached_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_spatial_0175/candidate.mp4"
+}

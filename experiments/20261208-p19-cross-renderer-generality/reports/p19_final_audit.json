@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "at": "2026-12-09T05:12:25.635060+00:00",
+  "previous_automatic_seal": {
+    "summary_sha256": "3f2e7c8e9b629566f15fe38ec7ac1c1da1a39af309fe66396e5932259b414c42",
+    "report_sha256": "044285469bba0ca31626cf23bc66c4514c39e2788b9bc5f19150d4dc7e49163e",
+    "stage_done_sha256": "e23647fa7260d328895fe5a1751310251f3f9f6d04f67339d461a697f9a090bd",
+    "ablation_figure_sha256": "2e32adee5d6fefa83fd29dfa70c3b7db3904d933a6307057501055bfcdc4bd17"
+  },
+  "new_video_hashes_verified": 114,
+  "all_eval_hashes_verified": 456,
+  "no_scores_or_models_changed": true,
+  "visual_audit": {
+    "path": "experiments/20261208-p19-cross-renderer-generality/reports/p19_visual_audit.md",
+    "sha256": "8d229d804dba4e2a0e22a363d091a40488c1de91991a5c1139cff1daad748379",
+    "reviewed": 114,
+    "frames_per_video": 3,
+    "human_review_posthoc": true
+  },
+  "guard_events": {
+    "smoke": {
+      "sha256": "4e6f32a45232b3d784c2bbe26f05f52170df33ff0a5ee0454145f81223f5925e",
+      "counts": {
+        "LEASE": 2,
+        "EXIT": 2
+      },
+      "leased": [
+        4,
+        5
+      ],
+      "pre_cuda_yields": 0
+    },
+    "wan": {
+      "sha256": "c41e977ae941b944a05080631f402d881345c683e3d9caf4f8d232aa64296037",
+      "counts": {
+        "LEASE": 7,
+        "FOREIGN_OCCUPANCY_YIELD": 4,
+        "EXIT": 7
+      },
+      "leased": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "pre_cuda_yields": 0
+    },
+    "eden": {
+      "sha256": "059d90a595f43b8dd1e4319d92d75aa109ea055626e6f61756040558b4ed3f05",
+      "counts": {
+        "LEASE": 100,
+        "FOREIGN_OCCUPANCY_YIELD": 34,
+        "EXIT": 100,
+        "UNATTRIBUTED_OCCUPANCY_YIELD": 2
+      },
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "pre_cuda_yields": 63
+    },
+    "eval": {
+      "sha256": "11e42b3c9eb2e079cd743c2c8cbbd6ed2324ddee161c1223076dcaebfff13c28",
+      "counts": {
+        "LEASE": 9,
+        "EXIT": 9,
+        "FOREIGN_OCCUPANCY_YIELD": 5
+      },
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "pre_cuda_yields": 3
+    }
+  },
+  "no_live_own_pid": true,
+  "cleanup_sha256": "3780fd3b4b1b9c33eb5183a70352e621385519a336c8e295b31e60712ca54506",
+  "physical_zero_at_seal": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": true,
+    "5": false,
+    "7": true
+  },
+  "external_reoccupation_at_seal": [
+    {
+      "gpu": 1,
+      "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "pid": 4044556,
+      "used_mib": 108168
+    },
+    {
+      "gpu": 2,
+      "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "pid": 4044557,
+      "used_mib": 108168
+    },
+    {
+      "gpu": 3,
+      "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+      "pid": 4044558,
+      "used_mib": 108168
+    },
+    {
+      "gpu": 5,
+      "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+      "pid": 3666637,
+      "used_mib": 28108
+    }
+  ],
+  "depth_rgb_max_mae": 1.9314038753509521,
+  "depth_hook_rgb_max_mae": 0.0,
+  "new_figure": "spacing and CPU time confidence bars only"
+}

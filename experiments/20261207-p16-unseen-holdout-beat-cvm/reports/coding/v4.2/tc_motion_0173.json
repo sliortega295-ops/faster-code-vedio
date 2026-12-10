@@ -1,0 +1,3009 @@
+{
+  "status": "PASS",
+  "pilot": "tc_motion_0173",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 2,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:20:22.776356+00:00",
+        "inventory_sha256": "1c895a53bafbec44efce61c8c39b2eb4fbc2fb4764f99593c6311fb7e9c508b4",
+        "plan_sha256": "547dfa4bf46eaa483dc8f442561e86eec2c73453c11fd7ff3f481841440a49af",
+        "lower_seconds": 0.0015627704560756683,
+        "compile": {
+          "ok": true,
+          "seconds": 2.094400001525879,
+          "meshes": 3,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04603981226682663,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 1,
+        "projection_failed": 3,
+        "extended_failed": 2,
+        "rgb_failed": 1,
+        "world_seconds": 0.017400001525878905,
+        "projection_seconds": 1.5697999992370606,
+        "extended_seconds": 0.02839999771118164,
+        "safe_margin": 0.5,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "descend": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "rest",
+              "resolved_event": "rest",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 60,
+              "successor_onset_frame": 1
+            }
+          },
+          "rest": {
+            "frame": 60,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.159084953194778,
+            "bbox_px": [
+              422.82001477649294,
+              86.54221453795924,
+              537.1799852235071,
+              206.81099287097396
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "beach",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              129.96156429311725,
+              399.3092898335416,
+              830.0384357068828,
+              478.7199999999999
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 90.1009,
+            "max_occlusion": 0.0056,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 28,
+            "safe_margin": 1
+          },
+          {
+            "id": "beach",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "beach"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 60.3446,
+            "max_occlusion": 0.9159,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 15,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "descend",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 60,
+            "valid_frames": 60,
+            "longest_valid_frames": 60,
+            "latent_cells_any": 15,
+            "latent_cells_full": 15,
+            "safe_margin": 1
+          },
+          {
+            "id": "rest",
+            "type": "contact",
+            "targets": [
+              "balloon",
+              "beach"
+            ],
+            "unit_targets": [
+              "balloon",
+              "beach"
+            ],
+            "declared_frames": 64,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.690374472447185,
+              3.3508811759895125,
+              11.357804759862514
+            ],
+            "target": [
+              0,
+              1.6724999925494193,
+              0
+            ],
+            "span": 5.394649649431349
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3,
+              -0.10500000298023228,
+              -2
+            ],
+            "max": [
+              3,
+              3.449999988079071,
+              2
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "beach"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "descend",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 60,
+            "old_visible_evidence": 60,
+            "signed_px": 246.3501,
+            "raw_signed_px": 246.3501,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 59,
+                "net_px": 246.3501,
+                "raw_px": 246.3501
+              }
+            ],
+            "net_peak_px": 246.3501,
+            "net_vector": [
+              0.015399999999999636,
+              246.35009999999997
+            ],
+            "world_move": 2.4682,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "rest",
+              "resolved_event": "rest",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 60,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "24b482406b06b396e2b4381d48d2146654071474aa3db300d5330a214f2fb569"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "8ba25ba2f28d9d67aaca07d6558d2f7cebe1b417a083f38dae607fabd21c0053"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:rest",
+              "id": "rest",
+              "response_frames": 0
+            },
+            {
+              "code": "event_bandwidth:rest",
+              "event": "rest",
+              "want": 8
+            },
+            {
+              "code": "occlusion:beach",
+              "id": "beach",
+              "f": 60,
+              "occ": 0.9159,
+              "want": "<=.90"
+            },
+            {
+              "code": "event_order:descend",
+              "id": "descend",
+              "event": "descend",
+              "reason": "observed successor begins before predecessor"
+            },
+            {
+              "code": "rgb_contrast:beach",
+              "id": "beach",
+              "median_rgb_l2": 31.22655,
+              "want": 55,
+              "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+            },
+            {
+              "code": "ground:balloon",
+              "id": "balloon",
+              "f": 60,
+              "bottom": -0.105
+            },
+            {
+              "code": "subject_presence:beach",
+              "id": "beach",
+              "want": 8
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_00/validation_0/preview.png",
+          "sha256": "afb769ba959d14b62bc2eda590456fb465c69fad960bf3ed2701b56b0f172be5"
+        },
+        "wall_seconds": 6.584297690540552,
+        "finished_at": "2026-12-07T20:20:29.360659+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_01",
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 87, in initial\n    raw=initial_call(row,version,i,\"inventory\",inventory_messages(row[\"prompt\"]),inventory_schema(),base,reuse)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 80, in initial_call\n    return request(messages,base/(kind+\"_call\"),schema=schema,seed=42+i,temperature=.75,max_tokens=12000)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      }
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:19:44.671321+00:00",
+        "inventory_sha256": "53a630980059e25452b157644fd09a63bd54e6bb6bd30d179a9d89c8c692bb94",
+        "plan_sha256": "15b6aedbb54e5fac29fd07201ff7ed7041fe0afa69ece6c3be9048b1b0cf8451",
+        "lower_seconds": 0.001404404640197754,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4170999984741211,
+          "meshes": 2,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.030025701969861984,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.010799999237060548,
+        "projection_seconds": 1.7322000007629395,
+        "extended_seconds": 0.022700000762939453,
+        "safe_margin": 0.9372,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "descend": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "beach",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "rest": {
+            "frame": 96,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "descend",
+              "resolved_event": "descend",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 96
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.2756118052658555,
+            "bbox_px": [
+              452.63999891281134,
+              149.93282206462538,
+              507.3600010871888,
+              200.55179482043155
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "beach",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000022,
+              339.48905451156793,
+              844.8,
+              441.0297489720317
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {
+            "ground_color_requested": true,
+            "background_color_requested": false
+          },
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 43.0562,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 7,
+            "safe_margin": 0.7488
+          },
+          {
+            "id": "beach",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "beach"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 171.38,
+            "max_occlusion": 0.5053,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 113,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "descend",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 96,
+            "valid_frames": 96,
+            "longest_valid_frames": 96,
+            "latent_cells_any": 24,
+            "latent_cells_full": 24,
+            "safe_margin": 1
+          },
+          {
+            "id": "rest",
+            "type": "contact",
+            "targets": [
+              "balloon",
+              "beach"
+            ],
+            "unit_targets": [
+              "balloon",
+              "beach"
+            ],
+            "declared_frames": 28,
+            "valid_frames": 28,
+            "longest_valid_frames": 28,
+            "latent_cells_any": 7,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.40955932139031,
+              4.110265933852528,
+              16.648911666815895
+            ],
+            "target": [
+              0,
+              1.6500000059604645,
+              0
+            ],
+            "span": 7.51622795838306
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -4,
+              1.4013630716730365e-18,
+              -4
+            ],
+            "max": [
+              4,
+              3.300000011920929,
+              4
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "beach"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "descend",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 96,
+            "old_visible_evidence": 96,
+            "signed_px": 189.9452,
+            "raw_signed_px": 189.9452,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 95,
+                "net_px": 189.9452,
+                "raw_px": 189.9452
+              }
+            ],
+            "net_peak_px": 189.9452,
+            "net_vector": [
+              -0.10419999999999163,
+              189.9452
+            ],
+            "world_move": 2.6471,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "beach",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "4b4d95a41b8edd48228a1a35bb8145951fdab423b3ffc5248f0f0a833ec96553"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "afb071c943d31d768c973f1490186a22e52f00934e15605d7d10cde695c03d79"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:rest",
+              "id": "rest",
+              "response_frames": 0
+            },
+            {
+              "code": "framing48:balloon",
+              "id": "balloon",
+              "diameter": 43.0562,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:descend",
+              "id": "descend",
+              "event": "descend",
+              "reason": "unknown temporal event ID"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02/validation_0/preview.png",
+          "sha256": "a4dfc21d61feada79efcf16ddd5768faece6ce17a198fcc451862e26a6d3bab7"
+        },
+        "wall_seconds": 5.029468595981598,
+        "finished_at": "2026-12-07T20:19:49.700796+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_03",
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 87, in initial\n    raw=initial_call(row,version,i,\"inventory\",inventory_messages(row[\"prompt\"]),inventory_schema(),base,reuse)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 80, in initial_call\n    return request(messages,base/(kind+\"_call\"),schema=schema,seed=42+i,temperature=.75,max_tokens=12000)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      }
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:19:44.671321+00:00",
+    "inventory_sha256": "53a630980059e25452b157644fd09a63bd54e6bb6bd30d179a9d89c8c692bb94",
+    "plan_sha256": "15b6aedbb54e5fac29fd07201ff7ed7041fe0afa69ece6c3be9048b1b0cf8451",
+    "lower_seconds": 0.001404404640197754,
+    "compile": {
+      "ok": true,
+      "seconds": 0.4170999984741211,
+      "meshes": 2,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.030025701969861984,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 3,
+    "rgb_failed": 0,
+    "world_seconds": 0.010799999237060548,
+    "projection_seconds": 1.7322000007629395,
+    "extended_seconds": 0.022700000762939453,
+    "safe_margin": 0.9372,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "descend": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "beach",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      "rest": {
+        "frame": 96,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "descend",
+          "resolved_event": "descend",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 96
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "balloon",
+        "f": 0,
+        "border_margin": 0.2756118052658555,
+        "bbox_px": [
+          452.63999891281134,
+          149.93282206462538,
+          507.3600010871888,
+          200.55179482043155
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "beach",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.20000000000022,
+          339.48905451156793,
+          844.8,
+          441.0297489720317
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {
+        "ground_color_requested": true,
+        "background_color_requested": false
+      },
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "balloon",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "balloon"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 43.0562,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 7,
+        "safe_margin": 0.7488
+      },
+      {
+        "id": "beach",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "beach"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 171.38,
+        "max_occlusion": 0.5053,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 113,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "descend",
+        "type": "motion",
+        "targets": [
+          "balloon"
+        ],
+        "unit_targets": [
+          "balloon"
+        ],
+        "declared_frames": 96,
+        "valid_frames": 96,
+        "longest_valid_frames": 96,
+        "latent_cells_any": 24,
+        "latent_cells_full": 24,
+        "safe_margin": 1
+      },
+      {
+        "id": "rest",
+        "type": "contact",
+        "targets": [
+          "balloon",
+          "beach"
+        ],
+        "unit_targets": [
+          "balloon",
+          "beach"
+        ],
+        "declared_frames": 28,
+        "valid_frames": 28,
+        "longest_valid_frames": 28,
+        "latent_cells_any": 7,
+        "latent_cells_full": 7,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          5.40955932139031,
+          4.110265933852528,
+          16.648911666815895
+        ],
+        "target": [
+          0,
+          1.6500000059604645,
+          0
+        ],
+        "span": 7.51622795838306
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -4,
+          1.4013630716730365e-18,
+          -4
+        ],
+        "max": [
+          4,
+          3.300000011920929,
+          4
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "balloon",
+        "beach"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "descend",
+        "kind": "motion",
+        "targets": [
+          "balloon"
+        ],
+        "declared_frames": 96,
+        "old_visible_evidence": 96,
+        "signed_px": 189.9452,
+        "raw_signed_px": 189.9452,
+        "direction": "down",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "balloon",
+            "end_frame": 95,
+            "net_px": 189.9452,
+            "raw_px": 189.9452
+          }
+        ],
+        "net_peak_px": 189.9452,
+        "net_vector": [
+          -0.10419999999999163,
+          189.9452
+        ],
+        "world_move": 2.6471,
+        "rotation_deg": 0,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "beach",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02/validation_0/lowered_ir.json",
+      "sha256": "4b4d95a41b8edd48228a1a35bb8145951fdab423b3ffc5248f0f0a833ec96553"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02/validation_0/rgb_qa.json",
+      "sha256": "afb071c943d31d768c973f1490186a22e52f00934e15605d7d10cde695c03d79"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:rest",
+          "id": "rest",
+          "response_frames": 0
+        },
+        {
+          "code": "framing48:balloon",
+          "id": "balloon",
+          "diameter": 43.0562,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "event_order:descend",
+          "id": "descend",
+          "event": "descend",
+          "reason": "unknown temporal event ID"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/candidates/sample_02/validation_0/preview.png",
+      "sha256": "a4dfc21d61feada79efcf16ddd5768faece6ce17a198fcc451862e26a6d3bab7"
+    },
+    "wall_seconds": 5.029468595981598,
+    "finished_at": "2026-12-07T20:19:49.700796+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:29:43.835690+00:00",
+    "inventory_sha256": "70e5bd865db9d02ed2d0a8f1bf250b2773b43c30e5d64088f828ee7bd7489664",
+    "plan_sha256": "267f5110c13d689f0152e7960c4a532fea954a27759949cc001faf5af86ad2ad",
+    "lower_seconds": 0.0014222152531147003,
+    "compile": {
+      "ok": true,
+      "seconds": 1.2543000030517577,
+      "meshes": 2,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.047546714544296265,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": false,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 1,
+    "world_seconds": 0.018200000762939452,
+    "projection_seconds": 1.9112000007629395,
+    "extended_seconds": 0.024799999237060548,
+    "safe_margin": 0.9696,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "descend": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "beach",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      "rest": {
+        "frame": 96,
+        "basis": "realized contact trigger",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "descend",
+          "resolved_event": "descend",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 96
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "balloon",
+        "f": 0,
+        "border_margin": 0.2711514420609965,
+        "bbox_px": [
+          448.0800005435944,
+          147.5063844811821,
+          511.9199994564056,
+          206.56184934392743
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "beach",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.20000000000016,
+          341.2808629815943,
+          844.8,
+          442.82155744205807
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {
+        "ground_color_requested": true,
+        "background_color_requested": false
+      },
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "balloon",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "balloon"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 50.0573,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 8,
+        "safe_margin": 0.8783
+      },
+      {
+        "id": "beach",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "beach"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 229.4137,
+        "max_occlusion": 0.1143,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 192,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "descend",
+        "type": "motion",
+        "targets": [
+          "balloon"
+        ],
+        "unit_targets": [
+          "balloon"
+        ],
+        "declared_frames": 96,
+        "valid_frames": 96,
+        "longest_valid_frames": 96,
+        "latent_cells_any": 24,
+        "latent_cells_full": 24,
+        "safe_margin": 1
+      },
+      {
+        "id": "rest",
+        "type": "contact",
+        "targets": [
+          "balloon",
+          "beach"
+        ],
+        "unit_targets": [
+          "balloon",
+          "beach"
+        ],
+        "declared_frames": 28,
+        "valid_frames": 28,
+        "longest_valid_frames": 28,
+        "latent_cells_any": 7,
+        "latent_cells_full": 7,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          5.416030639046897,
+          4.138209078206428,
+          16.668828334631407
+        ],
+        "target": [
+          0,
+          1.6749999970197678,
+          0
+        ],
+        "span": 7.51622795838306
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -4,
+          1.4013630716730365e-18,
+          -4
+        ],
+        "max": [
+          4,
+          3.3499999940395355,
+          4
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "balloon",
+        "beach"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "descend",
+        "kind": "motion",
+        "targets": [
+          "balloon"
+        ],
+        "declared_frames": 96,
+        "old_visible_evidence": 96,
+        "signed_px": 186.3044,
+        "raw_signed_px": 186.3044,
+        "direction": "down",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "balloon",
+            "end_frame": 95,
+            "net_px": 186.3044,
+            "raw_px": 186.3044
+          }
+        ],
+        "net_peak_px": 186.3044,
+        "net_vector": [
+          -0.07140000000003965,
+          186.30440000000002
+        ],
+        "world_move": 2.5977,
+        "rotation_deg": 0,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "beach",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/lowered_ir.json",
+      "sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/rgb_qa.json",
+      "sha256": "d5b6081aeec4e1a7af99ebaedcca71d349d8b07153e2b9bdb45624940b963426"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_order:descend",
+          "id": "descend",
+          "event": "descend",
+          "reason": "unknown temporal event ID"
+        },
+        {
+          "code": "rgb_contrast:beach",
+          "id": "beach",
+          "median_rgb_l2": 0.0,
+          "want": 55,
+          "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/preview.png",
+      "sha256": "f029edaae51b9f74ec7e8d3b77a0fa6675de853bf452fb36a2a78ca862b4c8f9"
+    },
+    "wall_seconds": 6.061221223324537,
+    "finished_at": "2026-12-07T20:29:49.896920+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:29:43.835690+00:00",
+    "inventory_sha256": "70e5bd865db9d02ed2d0a8f1bf250b2773b43c30e5d64088f828ee7bd7489664",
+    "plan_sha256": "267f5110c13d689f0152e7960c4a532fea954a27759949cc001faf5af86ad2ad",
+    "lower_seconds": 0.0014222152531147003,
+    "compile": {
+      "ok": true,
+      "seconds": 1.2543000030517577,
+      "meshes": 2,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.047546714544296265,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": false,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 1,
+    "world_seconds": 0.018200000762939452,
+    "projection_seconds": 1.9112000007629395,
+    "extended_seconds": 0.024799999237060548,
+    "safe_margin": 0.9696,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "descend": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "beach",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      "rest": {
+        "frame": 96,
+        "basis": "realized contact trigger",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "descend",
+          "resolved_event": "descend",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 96
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "balloon",
+        "f": 0,
+        "border_margin": 0.2711514420609965,
+        "bbox_px": [
+          448.0800005435944,
+          147.5063844811821,
+          511.9199994564056,
+          206.56184934392743
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "beach",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.20000000000016,
+          341.2808629815943,
+          844.8,
+          442.82155744205807
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {
+        "ground_color_requested": true,
+        "background_color_requested": false
+      },
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "balloon",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "balloon"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 50.0573,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 8,
+        "safe_margin": 0.8783
+      },
+      {
+        "id": "beach",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "beach"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 229.4137,
+        "max_occlusion": 0.1143,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 192,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "descend",
+        "type": "motion",
+        "targets": [
+          "balloon"
+        ],
+        "unit_targets": [
+          "balloon"
+        ],
+        "declared_frames": 96,
+        "valid_frames": 96,
+        "longest_valid_frames": 96,
+        "latent_cells_any": 24,
+        "latent_cells_full": 24,
+        "safe_margin": 1
+      },
+      {
+        "id": "rest",
+        "type": "contact",
+        "targets": [
+          "balloon",
+          "beach"
+        ],
+        "unit_targets": [
+          "balloon",
+          "beach"
+        ],
+        "declared_frames": 28,
+        "valid_frames": 28,
+        "longest_valid_frames": 28,
+        "latent_cells_any": 7,
+        "latent_cells_full": 7,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          5.416030639046897,
+          4.138209078206428,
+          16.668828334631407
+        ],
+        "target": [
+          0,
+          1.6749999970197678,
+          0
+        ],
+        "span": 7.51622795838306
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -4,
+          1.4013630716730365e-18,
+          -4
+        ],
+        "max": [
+          4,
+          3.3499999940395355,
+          4
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "balloon",
+        "beach"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "descend",
+        "kind": "motion",
+        "targets": [
+          "balloon"
+        ],
+        "declared_frames": 96,
+        "old_visible_evidence": 96,
+        "signed_px": 186.3044,
+        "raw_signed_px": 186.3044,
+        "direction": "down",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "balloon",
+            "end_frame": 95,
+            "net_px": 186.3044,
+            "raw_px": 186.3044
+          }
+        ],
+        "net_peak_px": 186.3044,
+        "net_vector": [
+          -0.07140000000003965,
+          186.30440000000002
+        ],
+        "world_move": 2.5977,
+        "rotation_deg": 0,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "beach",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/lowered_ir.json",
+      "sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/rgb_qa.json",
+      "sha256": "d5b6081aeec4e1a7af99ebaedcca71d349d8b07153e2b9bdb45624940b963426"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_order:descend",
+          "id": "descend",
+          "event": "descend",
+          "reason": "unknown temporal event ID"
+        },
+        {
+          "code": "rgb_contrast:beach",
+          "id": "beach",
+          "median_rgb_l2": 0.0,
+          "want": 55,
+          "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/preview.png",
+      "sha256": "f029edaae51b9f74ec7e8d3b77a0fa6675de853bf452fb36a2a78ca862b4c8f9"
+    },
+    "wall_seconds": 6.061221223324537,
+    "finished_at": "2026-12-07T20:29:49.896920+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T20:27:39.076993+00:00",
+      "prior_validation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        -3,
+        1.0,
+        0.9372
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:28:39.608763+00:00",
+        "inventory_sha256": "70e5bd865db9d02ed2d0a8f1bf250b2773b43c30e5d64088f828ee7bd7489664",
+        "plan_sha256": "f85106624758971b12d49414c82fc2bf350ca645609cb221c62a582f709bfdb9",
+        "lower_seconds": 0.001410890370607376,
+        "compile": {
+          "ok": true,
+          "seconds": 0.49570000076293946,
+          "meshes": 2,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05351606011390686,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 4,
+        "extended_failed": 6,
+        "rgb_failed": 0,
+        "world_seconds": 0.021099998474121095,
+        "projection_seconds": 0.9868999977111816,
+        "extended_seconds": 0.021700000762939452,
+        "safe_margin": 0.4702,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "descend": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "beach",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "rest": {
+            "frame": 96,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "descend",
+              "resolved_event": "descend",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 96
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.4457210800893883,
+            "bbox_px": [
+              448.08000054359434,
+              242.47226756862725,
+              511.9199994564056,
+              301.5277324313726
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "beach",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.2000000000001,
+              246.3149798941491,
+              844.8,
+              347.8556743546129
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {
+            "ground_color_requested": true,
+            "background_color_requested": false
+          },
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 50.2097,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 12,
+            "safe_margin": 0.8807
+          },
+          {
+            "id": "beach",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "beach"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "descend",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 96,
+            "valid_frames": 96,
+            "longest_valid_frames": 96,
+            "latent_cells_any": 24,
+            "latent_cells_full": 24,
+            "safe_margin": 1
+          },
+          {
+            "id": "rest",
+            "type": "contact",
+            "targets": [
+              "balloon",
+              "beach"
+            ],
+            "unit_targets": [
+              "balloon",
+              "beach"
+            ],
+            "declared_frames": 28,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.203086704882788,
+              2.716362238977693,
+              16.013454294113195
+            ],
+            "target": [
+              0,
+              0.34999999403953574,
+              0
+            ],
+            "span": 7.51622795838306
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -4,
+              1.4013630716730365e-18,
+              -4
+            ],
+            "max": [
+              4,
+              0.6999999880790715,
+              4
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "beach"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "descend",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 96,
+            "old_visible_evidence": 96,
+            "signed_px": 0,
+            "raw_signed_px": 0,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 95,
+                "net_px": 0,
+                "raw_px": 0
+              }
+            ],
+            "net_peak_px": 0,
+            "net_vector": null,
+            "world_move": 0,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "FAIL",
+              "after": "beach",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "5b18069f9f5a23bef841f26142a364f610d0dfcf57326ab35e6a062c77c5a02c"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "c70a13245e1102826a373bb39ab037d8a7c876c8a59c202ab8e8d921b9726438"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:descend",
+              "event": "descend",
+              "subjects": [
+                "balloon"
+              ],
+              "direction": "down",
+              "signed_px": 0,
+              "raw_signed_px": 0,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:descend",
+              "id": "descend",
+              "signed_px": 0,
+              "raw_signed_px": 0,
+              "direction": "down"
+            },
+            {
+              "code": "event_signal:rest",
+              "id": "rest",
+              "response_frames": 0
+            },
+            {
+              "code": "event_effect:descend",
+              "event": "descend",
+              "subjects": [
+                "balloon"
+              ]
+            },
+            {
+              "code": "diameter:beach",
+              "id": "beach",
+              "f": 0,
+              "d": 0,
+              "want": 32
+            },
+            {
+              "code": "event_bandwidth:rest",
+              "event": "rest",
+              "want": 8
+            },
+            {
+              "code": "occlusion:beach",
+              "id": "beach",
+              "f": 0,
+              "occ": 1,
+              "want": "<=.90"
+            },
+            {
+              "code": "framing48:beach",
+              "id": "beach",
+              "diameter": 0,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 3
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_01/validation/preview.png",
+          "sha256": "a00e4f7ba0c5b68117766b9ef66b36379b19917ea1798fa58ec9ed96c7939991"
+        },
+        "wall_seconds": 4.400509882718325,
+        "finished_at": "2026-12-07T20:28:44.009281+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T20:28:44.095776+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": true,
+      "started_at": "2026-12-07T20:28:44.097606+00:00",
+      "prior_validation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        -3,
+        1.0,
+        0.9372
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:29:43.835690+00:00",
+        "inventory_sha256": "70e5bd865db9d02ed2d0a8f1bf250b2773b43c30e5d64088f828ee7bd7489664",
+        "plan_sha256": "267f5110c13d689f0152e7960c4a532fea954a27759949cc001faf5af86ad2ad",
+        "lower_seconds": 0.0014222152531147003,
+        "compile": {
+          "ok": true,
+          "seconds": 1.2543000030517577,
+          "meshes": 2,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.047546714544296265,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 1,
+        "world_seconds": 0.018200000762939452,
+        "projection_seconds": 1.9112000007629395,
+        "extended_seconds": 0.024799999237060548,
+        "safe_margin": 0.9696,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "descend": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "beach",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "rest": {
+            "frame": 96,
+            "basis": "realized contact trigger",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "descend",
+              "resolved_event": "descend",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 96
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.2711514420609965,
+            "bbox_px": [
+              448.0800005435944,
+              147.5063844811821,
+              511.9199994564056,
+              206.56184934392743
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "beach",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000016,
+              341.2808629815943,
+              844.8,
+              442.82155744205807
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {
+            "ground_color_requested": true,
+            "background_color_requested": false
+          },
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 50.0573,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 8,
+            "safe_margin": 0.8783
+          },
+          {
+            "id": "beach",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "beach"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 229.4137,
+            "max_occlusion": 0.1143,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 192,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "descend",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 96,
+            "valid_frames": 96,
+            "longest_valid_frames": 96,
+            "latent_cells_any": 24,
+            "latent_cells_full": 24,
+            "safe_margin": 1
+          },
+          {
+            "id": "rest",
+            "type": "contact",
+            "targets": [
+              "balloon",
+              "beach"
+            ],
+            "unit_targets": [
+              "balloon",
+              "beach"
+            ],
+            "declared_frames": 28,
+            "valid_frames": 28,
+            "longest_valid_frames": 28,
+            "latent_cells_any": 7,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.416030639046897,
+              4.138209078206428,
+              16.668828334631407
+            ],
+            "target": [
+              0,
+              1.6749999970197678,
+              0
+            ],
+            "span": 7.51622795838306
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -4,
+              1.4013630716730365e-18,
+              -4
+            ],
+            "max": [
+              4,
+              3.3499999940395355,
+              4
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "beach"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "descend",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 96,
+            "old_visible_evidence": 96,
+            "signed_px": 186.3044,
+            "raw_signed_px": 186.3044,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 95,
+                "net_px": 186.3044,
+                "raw_px": 186.3044
+              }
+            ],
+            "net_peak_px": 186.3044,
+            "net_vector": [
+              -0.07140000000003965,
+              186.30440000000002
+            ],
+            "world_move": 2.5977,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "beach",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "d5b6081aeec4e1a7af99ebaedcca71d349d8b07153e2b9bdb45624940b963426"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_order:descend",
+              "id": "descend",
+              "event": "descend",
+              "reason": "unknown temporal event ID"
+            },
+            {
+              "code": "rgb_contrast:beach",
+              "id": "beach",
+              "median_rgb_l2": 0.0,
+              "want": 55,
+              "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/preview.png",
+          "sha256": "f029edaae51b9f74ec7e8d3b77a0fa6675de853bf452fb36a2a78ca862b4c8f9"
+        },
+        "wall_seconds": 6.061221223324537,
+        "finished_at": "2026-12-07T20:29:49.896920+00:00"
+      },
+      "repair_kind": "patch",
+      "state": {
+        "inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/inventory.json",
+        "plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/plan.json",
+        "validation": {
+          "status": "PASS",
+          "compile_ok": true,
+          "gate_pass": false,
+          "started_at": "2026-12-07T20:29:43.835690+00:00",
+          "inventory_sha256": "70e5bd865db9d02ed2d0a8f1bf250b2773b43c30e5d64088f828ee7bd7489664",
+          "plan_sha256": "267f5110c13d689f0152e7960c4a532fea954a27759949cc001faf5af86ad2ad",
+          "lower_seconds": 0.0014222152531147003,
+          "compile": {
+            "ok": true,
+            "seconds": 1.2543000030517577,
+            "meshes": 2,
+            "subjects": 2,
+            "bandwidth_units": 2
+          },
+          "camera_seconds": 0.047546714544296265,
+          "world_pass": true,
+          "projection_pass": true,
+          "dual_pass": true,
+          "extended_pass": false,
+          "rgb_contrast_pass": false,
+          "world_failed": 0,
+          "projection_failed": 0,
+          "extended_failed": 1,
+          "rgb_failed": 1,
+          "world_seconds": 0.018200000762939452,
+          "projection_seconds": 1.9112000007629395,
+          "extended_seconds": 0.024799999237060548,
+          "safe_margin": 0.9696,
+          "requirement_coverage": 1,
+          "contract_audit": [],
+          "inventory_warnings": [],
+          "observed_event_onsets": {
+            "descend": {
+              "frame": 1,
+              "basis": "observed pose and screen motion",
+              "signal_pass": true,
+              "order_check": {
+                "status": "FAIL",
+                "after": "beach",
+                "resolved_event": null,
+                "resolution": "event_id",
+                "predecessor_onset_frame": null,
+                "successor_onset_frame": 1
+              }
+            },
+            "rest": {
+              "frame": 96,
+              "basis": "realized contact trigger",
+              "signal_pass": true,
+              "order_check": {
+                "status": "PASS",
+                "after": "descend",
+                "resolved_event": "descend",
+                "resolution": "event_id",
+                "predecessor_onset_frame": 1,
+                "successor_onset_frame": 96
+              }
+            }
+          },
+          "border_margins": [
+            {
+              "id": "balloon",
+              "f": 0,
+              "border_margin": 0.2711514420609965,
+              "bbox_px": [
+                448.0800005435944,
+                147.5063844811821,
+                511.9199994564056,
+                206.56184934392743
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "beach",
+              "f": 0,
+              "border_margin": 0.12000000000000005,
+              "bbox_px": [
+                115.20000000000016,
+                341.2808629815943,
+                844.8,
+                442.82155744205807
+              ],
+              "want": 0.08
+            }
+          ],
+          "environment_audit": {
+            "all_foreground_free": false,
+            "ground_required": true,
+            "grounded_foreground": true,
+            "explicit_surface": false,
+            "ballistic_ground": false,
+            "requested": {
+              "ground_color_requested": true,
+              "background_color_requested": false
+            },
+            "resolved": {
+              "ground": true,
+              "background": "neutral_sky",
+              "ground_color": "neutral_ground",
+              "ground_y": 0
+            }
+          },
+          "spatial": [
+            {
+              "id": "balloon",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "balloon"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 50.0573,
+              "max_occlusion": 0,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 8,
+              "safe_margin": 0.8783
+            },
+            {
+              "id": "beach",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "beach"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 229.4137,
+              "max_occlusion": 0.1143,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 192,
+              "safe_margin": 1
+            }
+          ],
+          "events": [
+            {
+              "id": "descend",
+              "type": "motion",
+              "targets": [
+                "balloon"
+              ],
+              "unit_targets": [
+                "balloon"
+              ],
+              "declared_frames": 96,
+              "valid_frames": 96,
+              "longest_valid_frames": 96,
+              "latent_cells_any": 24,
+              "latent_cells_full": 24,
+              "safe_margin": 1
+            },
+            {
+              "id": "rest",
+              "type": "contact",
+              "targets": [
+                "balloon",
+                "beach"
+              ],
+              "unit_targets": [
+                "balloon",
+                "beach"
+              ],
+              "declared_frames": 28,
+              "valid_frames": 28,
+              "longest_valid_frames": 28,
+              "latent_cells_any": 7,
+              "latent_cells_full": 7,
+              "safe_margin": 1
+            }
+          ],
+          "camera_fit": {
+            "camera": {
+              "mode": "orthographic",
+              "pos": [
+                5.416030639046897,
+                4.138209078206428,
+                16.668828334631407
+              ],
+              "target": [
+                0,
+                1.6749999970197678,
+                0
+              ],
+              "span": 7.51622795838306
+            },
+            "fit_frames": 1,
+            "world_bounds": {
+              "min": [
+                -4,
+                1.4013630716730365e-18,
+                -4
+              ],
+              "max": [
+                4,
+                3.3499999940395355,
+                4
+              ]
+            },
+            "intent": "fixed",
+            "requested_view": "three_quarter",
+            "geometry_rescaled": false,
+            "foreground_only": true,
+            "framed_ids": [
+              "balloon",
+              "beach"
+            ],
+            "motion_preserving": true
+          },
+          "directional_measures": [
+            {
+              "id": "descend",
+              "kind": "motion",
+              "targets": [
+                "balloon"
+              ],
+              "declared_frames": 96,
+              "old_visible_evidence": 96,
+              "signed_px": 186.3044,
+              "raw_signed_px": 186.3044,
+              "direction": "down",
+              "direction_min_px": 81.6,
+              "by_actor": [
+                {
+                  "id": "balloon",
+                  "end_frame": 95,
+                  "net_px": 186.3044,
+                  "raw_px": 186.3044
+                }
+              ],
+              "net_peak_px": 186.3044,
+              "net_vector": [
+                -0.07140000000003965,
+                186.30440000000002
+              ],
+              "world_move": 2.5977,
+              "rotation_deg": 0,
+              "signal_pass": true,
+              "pass": false,
+              "observed_onset_frame": 1,
+              "onset_basis": "observed pose and screen motion",
+              "order_check": {
+                "status": "FAIL",
+                "after": "beach",
+                "resolved_event": null,
+                "resolution": "event_id",
+                "predecessor_onset_frame": null,
+                "successor_onset_frame": 1
+              }
+            }
+          ],
+          "fitted_ir": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/lowered_ir.json",
+            "sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7"
+          },
+          "rgb_qa": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/rgb_qa.json",
+            "sha256": "d5b6081aeec4e1a7af99ebaedcca71d349d8b07153e2b9bdb45624940b963426"
+          },
+          "diagnostics": {
+            "errors": [
+              {
+                "code": "event_order:descend",
+                "id": "descend",
+                "event": "descend",
+                "reason": "unknown temporal event ID"
+              },
+              {
+                "code": "rgb_contrast:beach",
+                "id": "beach",
+                "median_rgb_l2": 0.0,
+                "want": 55,
+                "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+              }
+            ],
+            "omitted": 0
+          },
+          "preview": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/preview.png",
+            "sha256": "f029edaae51b9f74ec7e8d3b77a0fa6675de853bf452fb36a2a78ca862b4c8f9"
+          },
+          "wall_seconds": 6.061221223324537,
+          "finished_at": "2026-12-07T20:29:49.896920+00:00"
+        }
+      },
+      "finished_at": "2026-12-07T20:29:49.984677+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T20:29:49.987058+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Identity mismatch: the requested 'balloon' is rendered as a small, dark red sphere (resembling a ball) rather than a balloon, and the 'sandy beach' is represented by a flat green geometric shape instead of sand."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "started_at": "2026-12-07T20:31:09.629568+00:00",
+      "inventory_sha256": "396590dea71f656601a7a8bcc02f9c8c2fd6a56411dddfc8f47610817a9906a7",
+      "plan_sha256": "e6466f9609258bb8cb081e2acb0a6fc37368161fe49078b735c48c868dd0d09c",
+      "lower_seconds": 0.0014104805886745453,
+      "compile": {
+        "ok": true,
+        "seconds": 5.774800003051758,
+        "meshes": 2,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.028637848794460297,
+      "world_pass": false,
+      "projection_pass": true,
+      "dual_pass": false,
+      "extended_pass": false,
+      "rgb_contrast_pass": false,
+      "world_failed": 1,
+      "projection_failed": 0,
+      "extended_failed": 4,
+      "rgb_failed": 1,
+      "world_seconds": 0.01110000228881836,
+      "projection_seconds": 1.6581000022888184,
+      "extended_seconds": 0.021099998474121095,
+      "safe_margin": 0.9604,
+      "requirement_coverage": 1,
+      "contract_audit": [],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "descend": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "beach",
+            "resolved_event": null,
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "rest": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "descend",
+            "resolved_event": "descend",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": null
+          }
+        }
+      },
+      "border_margins": [
+        {
+          "id": "balloon",
+          "f": 0,
+          "border_margin": 0.3385135647528341,
+          "bbox_px": [
+            449.59999999999997,
+            184.15137922554175,
+            510.4,
+            240.39468005264075
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "beach",
+          "f": 0,
+          "border_margin": 0.12000000000000005,
+          "bbox_px": [
+            115.20000000000016,
+            304.8474112750403,
+            844.8,
+            406.3881057355041
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {
+          "ground_color_requested": true,
+          "background_color_requested": false
+        },
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "balloon",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "balloon"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 47.8731,
+          "max_occlusion": 0,
+          "safe_fraction": 0.1694,
+          "min_grid_cells_25pct": 8,
+          "safe_margin": 0.8415
+        },
+        {
+          "id": "beach",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "beach"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 171.2759,
+          "max_occlusion": 0.506,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 110,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "descend",
+          "type": "motion",
+          "targets": [
+            "balloon"
+          ],
+          "unit_targets": [
+            "balloon"
+          ],
+          "declared_frames": 96,
+          "valid_frames": 96,
+          "longest_valid_frames": 96,
+          "latent_cells_any": 24,
+          "latent_cells_full": 24,
+          "safe_margin": 1
+        },
+        {
+          "id": "rest",
+          "type": "contact",
+          "targets": [
+            "balloon",
+            "beach"
+          ],
+          "unit_targets": [
+            "balloon",
+            "beach"
+          ],
+          "declared_frames": 28,
+          "valid_frames": 28,
+          "longest_valid_frames": 28,
+          "latent_cells_any": 7,
+          "latent_cells_full": 7,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            7.9536762007061865,
+            5.367329507915298,
+            24.47889830293605
+          ],
+          "target": [
+            0,
+            1.75,
+            0
+          ],
+          "span": 11.27434193757459
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -6,
+            3.673476013123494e-19,
+            -6
+          ],
+          "max": [
+            6,
+            3.5,
+            6
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "balloon",
+          "beach"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "descend",
+          "kind": "motion",
+          "targets": [
+            "balloon"
+          ],
+          "declared_frames": 96,
+          "old_visible_evidence": 96,
+          "signed_px": 115.9531,
+          "raw_signed_px": 115.9531,
+          "direction": "down",
+          "direction_min_px": 81.6,
+          "by_actor": [
+            {
+              "id": "balloon",
+              "end_frame": 95,
+              "net_px": 115.9531,
+              "raw_px": 115.9531
+            }
+          ],
+          "net_peak_px": 115.9531,
+          "net_vector": [
+            0.024599999999963984,
+            115.9531
+          ],
+          "world_move": 2.4245,
+          "rotation_deg": 0,
+          "signal_pass": true,
+          "pass": false,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "FAIL",
+            "after": "beach",
+            "resolved_event": null,
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/semantic/validation/lowered_ir.json",
+        "sha256": "df55e021c651c93f92866498a72d15d2ad96e7469139f7b42d384bb42cdae5ab"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/semantic/validation/rgb_qa.json",
+        "sha256": "8e7004cbd3674925b3395c6450911e72010c92f37b4feb8eb5b03e9ff4df170c"
+      },
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_signal:rest",
+            "id": "rest"
+          },
+          {
+            "code": "framing48:balloon",
+            "id": "balloon",
+            "diameter": 47.8731,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "event_order:descend",
+            "id": "descend",
+            "event": "descend",
+            "reason": "unknown temporal event ID"
+          },
+          {
+            "code": "event_order:rest",
+            "id": "rest",
+            "event": "rest",
+            "reason": "unobserved event onset"
+          },
+          {
+            "code": "rgb_contrast:beach",
+            "id": "beach",
+            "median_rgb_l2": 0.0,
+            "want": 55,
+            "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+          },
+          {
+            "code": "contact:rest",
+            "event": "rest",
+            "subjects": [
+              "balloon",
+              "beach"
+            ]
+          }
+        ],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/semantic/validation/preview.png",
+        "sha256": "f6821db114ac86d783d753844283fe7f244e5a3cc303fff17cfd4ba812b8144c"
+      },
+      "wall_seconds": 10.307561498135328,
+      "finished_at": "2026-12-07T20:31:19.937136+00:00"
+    },
+    "nonregression_pass": false,
+    "rejection_reasons": [
+      "world_pass_regressed",
+      "world_failed_increased",
+      "dual_pass_regressed"
+    ],
+    "status": "PASS",
+    "finished_at": "2026-12-07T20:31:20.005065+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 24280,
+    "sha256": "0920782e16a207fb783b3003bd78e8ddc6c4f9783000486ce312b686fdf32ed6"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/render_prompt.txt",
+    "sha256": "28be399203aad4a719414c626658fb90b76e0d097d206c0819cbdf393491545c"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/lowered_ir.json",
+    "sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/symbolic/round_02/validation/preview.png",
+    "sha256": "f029edaae51b9f74ec7e8d3b77a0fa6675de853bf452fb36a2a78ca862b4c8f9"
+  },
+  "render_seconds": 4.987533584237099,
+  "proxy_cpu_wall_s": 9.032256420701742,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 11890,
+    "cached_input_tokens": 0,
+    "output_tokens": 32239,
+    "reasoning_tokens": 6805,
+    "total_tokens": 44129,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1454.2213343307376,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 11890,
+    "cached_input_tokens": 0,
+    "output_tokens": 32239,
+    "reasoning_tokens": 6805,
+    "total_tokens": 44129,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1454.2213343307376,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 11890,
+    "cached_input_tokens": 0,
+    "output_tokens": 32239,
+    "reasoning_tokens": 6805,
+    "total_tokens": 44129,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1454.2213343307376,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 740.8625347614288,
+    "cpu_union_s": 41.415228605270386,
+    "llm_cpu_union_s": 770.663985490799,
+    "overlap_s": 11.613777875900269,
+    "llm_calls_sum_s": 1454.2240068912506,
+    "cpu_calls_sum_s": 41.415228605270386
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 771.6754051446915,
+  "finished_at": "2026-12-07T20:31:37.417406+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7",
+      "started_at": "2026-12-07T20:31:29.436746+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f000.png",
+          "sha256": "4a64f2db830e8612d9ca23f7d61829d3abb8aae17f8d43e2af67f4a58a41b631"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f018.png",
+          "sha256": "a544cdccc170e3f90b8dec240fc562b01abb795b718e28d81a7661e955b1324f"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f035.png",
+          "sha256": "367897dda7f4abf3905872a328e2d758a526c4bd4dd5fe838192cc4a3562cb88"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f053.png",
+          "sha256": "55888e651d3670bbfe93d356478f7e2c5368c94d2751876e1249991fdd086e0b"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f070.png",
+          "sha256": "1dc8ef322476a1f416dd35cb4981318591ff9977c95e48d976c4265b0f63d9ff"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f088.png",
+          "sha256": "b73d162a1eb3dcb2ac0b7152efef37875f3f20fd08f7ae132ecc38ac748cc42b"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f105.png",
+          "sha256": "b26df62b0907ea4c9af03f86628b0520da928b739df77f3761447463f603897a"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/blind/f123.png",
+          "sha256": "e6d393ac68f66f583bf890bcab964c05b80ca5e5c9bb4532db014719cdc70713"
+        }
+      ],
+      "fitted_ir_sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7",
+      "deterministic_seek": true,
+      "wall_seconds": 2.528661757707596,
+      "finished_at": "2026-12-07T20:31:31.965335+00:00"
+    },
+    "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+    "fitted_ir_sha256": "de11432cc0483ab735c465e62509ab7e797f996e1f39a14783a287743c86aef7",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 3,
+      "action": 4,
+      "reason": "The scene contains a red sphere (balloon) and a green flat shape, but the ground is a grey grid, not a sandy beach, missing a key entity attribute. The layout uses a static camera with clear spatial separation between the sky and ground. The action is fully depicted, showing the balloon descending from mid-air and coming to rest on the surface.",
+      "score": 0.75,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4210,
+      "cached_input_tokens": 0,
+      "output_tokens": 106,
+      "reasoning_tokens": 0,
+      "total_tokens": 4316,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 5.375495802611113,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

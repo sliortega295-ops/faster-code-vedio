@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "at": "2026-12-07T06:40:22.684786+00:00",
+  "leased": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "own_identities": 316,
+  "live_owned": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "final_nvml": {
+    "redacted_operational_metadata": true,
+    "original_count": 7
+  },
+  "final_smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 6
+  },
+  "stage_receipts": [
+    {
+      "status": "PASS",
+      "at": "2026-12-07T06:09:52.114390+00:00",
+      "stage": "part_a",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "live_owned": {
+        "redacted_operational_metadata": true,
+        "original_count": 0
+      },
+      "own_identities": {
+        "redacted_operational_metadata": true,
+        "original_count": 111
+      },
+      "final_nvml": {
+        "redacted_operational_metadata": true,
+        "original_count": 7
+      },
+      "final_smi": {
+        "redacted_operational_metadata": true,
+        "original_count": 6
+      },
+      "note": "Cleanup requires zero P11 process identities; exact 0MiB/0% on cards with no external PID. No foreign process is signaled."
+    },
+    {
+      "status": "PASS",
+      "at": "2026-12-07T06:40:10.939111+00:00",
+      "stage": "part_b_eval",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "live_owned": {
+        "redacted_operational_metadata": true,
+        "original_count": 0
+      },
+      "own_identities": {
+        "redacted_operational_metadata": true,
+        "original_count": 205
+      },
+      "final_nvml": {
+        "redacted_operational_metadata": true,
+        "original_count": 7
+      },
+      "final_smi": {
+        "redacted_operational_metadata": true,
+        "original_count": 6
+      },
+      "note": "Cleanup requires zero P11 process identities; exact 0MiB/0% on cards with no external PID. No foreign process is signaled."
+    }
+  ],
+  "excluded": [
+    0,
+    6
+  ],
+  "note": "No P11 context/PID. Each leased card without external PID is exactly zero MiB and zero util; excluded/foreign jobs never signaled."
+}

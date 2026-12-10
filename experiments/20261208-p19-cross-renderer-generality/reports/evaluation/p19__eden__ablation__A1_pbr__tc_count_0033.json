@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b83daa61d5089478855c69b41f4684f91663070c9dc0262595d6c59b69cbbbc5",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "a5c89c4a2449095d800c51c30b95bcba9aa316377333b2ad99adfda9b2cb9478",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a5c89c4a2449095d800c51c30b95bcba9aa316377333b2ad99adfda9b2cb9478",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.141961306333542,
+      "finished_at": "2026-12-08T21:26:11.145089+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:26:01.003012+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows two abstract, blocky 3D objects on a plain gray plane, not motorcycles. There is no highway, no wheels, no handlebars, and no recognizable motorcycle structure. The objects do not 'glide down a highway'; they remain nearly static with only minor positional drift. The core subject (motorcycles) and setting (highway) are absent, and the action (gliding down) is not depicted.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 10.14330730587244,
+  "wall_seconds": 10.38218516483903,
+  "finished_at": "2026-12-08T21:26:11.146349+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_count_0033/candidate.mp4"
+}

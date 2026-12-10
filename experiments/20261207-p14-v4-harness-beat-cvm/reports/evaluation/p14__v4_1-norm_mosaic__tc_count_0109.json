@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c0581e68f1e430b8145efe07251cc50882d2cef57eb967abb5a9d66dd9dba57e",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "60822af2abd5499138c1839bbd479ba56f1cc08f95165810dc6c08ea42ad0858",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "60822af2abd5499138c1839bbd479ba56f1cc08f95165810dc6c08ea42ad0858",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.012794390320778,
+      "finished_at": "2026-12-07T15:18:43.671262+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:37.658379+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Frames consistently show four girls (red, blue, green, orange shirts) painting a large canvas on an easel. They hold brushes, apply paint, and the canvas progresses from black to a painted scene, matching the prompt. Spatial arrangement and identities remain stable across cuts, and actions (brushing, mixing, painting) are coherent and temporally ordered.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 6.013692542910576,
+  "wall_seconds": 6.283166281878948,
+  "finished_at": "2026-12-07T15:18:43.672094+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_count_0109/candidate.mp4"
+}

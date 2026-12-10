@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4913c116522022ead2c18201cbde9cea45412e5b8465fc840ec1b860decd200f",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "79ed98daee086d2b6cec8853fbe13fc0fe16229ac603bc407d3c43fe5114805f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "79ed98daee086d2b6cec8853fbe13fc0fe16229ac603bc407d3c43fe5114805f",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.646980095654726,
+      "finished_at": "2026-12-08T04:26:08.846749+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:59.199708+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a static scene where the black statue and the blue ceramic vase remain in their initial positions on the table. The prompt requires the statue to be lowered by a crane and the vase to be lifted upwards, but no such movement occurs. The crane's hook is stationary, and the objects do not interact with it or change their vertical position.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 9.648065559566021,
+  "wall_seconds": 9.78438288345933,
+  "finished_at": "2026-12-08T04:26:08.847790+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_motion_0194/candidate.mp4"
+}

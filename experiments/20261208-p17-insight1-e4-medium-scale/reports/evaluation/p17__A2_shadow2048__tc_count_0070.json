@@ -1,0 +1,48 @@
+{
+  "job": "p17__A2_shadow2048__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "286914ae9472a8a77c460a6156725bc0f50aa1860c040ae3037e234ac8df8215",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "0c544806171b2c5092d3e687b5d3e144882a333cb477c1500ce3f280daf0ea2b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0c544806171b2c5092d3e687b5d3e144882a333cb477c1500ce3f280daf0ea2b",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.4157376550138,
+      "finished_at": "2026-12-08T04:27:28.175514+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:19.759597+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires three pandas, but the video only ever shows two pandas at a time. Frames 0-65 show a group of three, but from frame 73 onward the scene cuts to a different shot with only two pandas sitting on a bench. The count of three is not maintained, and the scene changes abruptly, breaking persistent identity and layout. The action of munching bamboo is present and consistent, but the core subject count requirement is violated.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.417883817106485,
+  "wall_seconds": 8.760450154542923,
+  "finished_at": "2026-12-08T04:27:28.177524+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A2_shadow2048__tc_count_0070/candidate.mp4"
+}

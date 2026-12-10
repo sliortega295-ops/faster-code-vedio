@@ -1,0 +1,302 @@
+{
+  "job": "p13__draft_mosaic__vg_sample_0141",
+  "pilot": "vg_sample_0141",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/vg_sample_0141/draft_mosaic.mp4",
+  "video_sha256": "5d0adaeccc8e6ec2bc9b5fddfc48267374b1731941e463d8cc7eaaf885d5fddf",
+  "started_at": "2026-12-07T11:55:13.188877+00:00",
+  "benchmark": "VGIF",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "VGIF",
+    "objective": 0.8666666666666667,
+    "raw_correct": 13,
+    "dependency_correct": 13,
+    "question_count": 15,
+    "dependency_blocked_official_count": 0,
+    "blocked_total": 1,
+    "nodes": [
+      {
+        "id": "q1",
+        "question": "Is a pair of sneakers shown as the main product in the foreground?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "White sneakers centered in foreground as main product throughout."
+      },
+      {
+        "id": "q2",
+        "question": "Do the sneakers appear matte and white (not glossy or colored)?",
+        "type": "attribute",
+        "dependency": "q1",
+        "dependency_ids": [
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "White leather uppers with soft non-reflective finish, no color tint visible."
+      },
+      {
+        "id": "q3",
+        "question": "Is there a rotating pedestal visible under the sneakers?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Black circular pedestal under shoes, rotating to show angles."
+      },
+      {
+        "id": "q4",
+        "question": "Are the sneakers placed on the rotating pedestal in the foreground framing?",
+        "type": "location",
+        "dependency": "q1 AND q3",
+        "dependency_ids": [
+          "q1",
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Sneakers sit on black circular pedestal centered in foreground, rotating by end."
+      },
+      {
+        "id": "q5",
+        "question": "Is a stylist visible in the midground interacting with the shoes?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Person in dark shirt behind shoes, hands tying laces."
+      },
+      {
+        "id": "q6",
+        "question": "Is the stylist wearing a navy shirt?",
+        "type": "attribute",
+        "dependency": "q5",
+        "dependency_ids": [
+          "q5"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Person behind shoes wears a dark navy blue button-up shirt."
+      },
+      {
+        "id": "q7",
+        "question": "Is a thin satin ribbon visible being used with the laces?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Gold satin ribbon tied around the laces mid-video."
+      },
+      {
+        "id": "q8",
+        "question": "Does the stylist pull the ribbon through the sneaker laces?",
+        "type": "action",
+        "dependency": "q5 AND q7 AND q1",
+        "dependency_ids": [
+          "q5",
+          "q7",
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Gold ribbon threaded through top lace eyelets and tied mid-video."
+      },
+      {
+        "id": "q9",
+        "question": "Does the ribbon tighten on the laces (visibly pulling snug)?",
+        "type": "state",
+        "dependency": "q8",
+        "dependency_ids": [
+          "q8"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Gold ribbon pulled and tied taut around top laces, forming snug band."
+      },
+      {
+        "id": "q10",
+        "question": "After tightening, does the sneaker tongue settle flat rather than sticking up?",
+        "type": "state",
+        "dependency": "q9 AND q1",
+        "dependency_ids": [
+          "q9",
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Tongue lies flat under laces and ribbon, not protruding upward in final frames."
+      },
+      {
+        "id": "q11",
+        "question": "After the tongue settles flat, does the pedestal rotation speed up slightly?",
+        "type": "causal",
+        "dependency": "q10 AND q3",
+        "dependency_ids": [
+          "q10",
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": false,
+        "reason": "No clear speed increase; pedestal rotation appears steady after tongue is flat."
+      },
+      {
+        "id": "q12",
+        "question": "Is a large circular softbox visible in the background?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Large circular softbox light visible in background."
+      },
+      {
+        "id": "q13",
+        "question": "Is there a gray seamless backdrop wall in the background?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Gray seamless backdrop wall behind the setup."
+      },
+      {
+        "id": "q14",
+        "question": "Are the circular softbox and gray wall clearly behind the sneakers (background relative to the product)?",
+        "type": "location",
+        "dependency": "q12 AND q13 AND q1",
+        "dependency_ids": [
+          "q12",
+          "q13",
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Softbox and gray backdrop positioned clearly behind the shoes in background."
+      },
+      {
+        "id": "q15",
+        "question": "After the rotation speeds up, does a crisp ring-shaped catchlight appear on the sneaker surface?",
+        "type": "causal",
+        "dependency": "q11 AND q12 AND q1",
+        "dependency_ids": [
+          "q11",
+          "q12",
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q11"
+        ],
+        "correct": false,
+        "reason": "No crisp ring-shaped catchlight; sneaker surface shows only soft diffuse highlights."
+      }
+    ],
+    "qa_rounds": 6,
+    "rubric": {
+      "scores": {
+        "Cin": {
+          "score": 3,
+          "reason": "Clean three-plane composition and soft studio lighting, but the crisp ring catchlight beat is absent and camera stays static."
+        },
+        "Pur": {
+          "score": 3,
+          "reason": "Adds a second white ribbon and a white table surface beyond the specified single satin ribbon and studio elements."
+        },
+        "Mot": {
+          "score": 3,
+          "reason": "Hand and ribbon motion show ghosting artifacts, and the pedestal jumps from still to rotating rather than speeding up smoothly."
+        },
+        "Phy": {
+          "score": 3,
+          "reason": "Ribbon wraps over laces instead of threading, tongue never settles flat, rotation starts abruptly, and no ring catchlight change occurs."
+        }
+      },
+      "summary": "A well-composed minimalist product video staging the correct elements, but the tighten-to-settle-to-speed-up-to-ring-catchlight causal chain is largely missing with minor extra props and motion artifacts."
+    },
+    "mean_raw_rubric": 3.0,
+    "subjective_code": 0.6,
+    "subjective_paper": 0.5,
+    "score": 0.7333333333333334,
+    "score_paper": 0.6833333333333333,
+    "causal_correct": 0,
+    "causal_count": 2,
+    "pass": false,
+    "failure_tags": {
+      "physical_causal": 1
+    },
+    "blocked_ids": [
+      "q15"
+    ],
+    "direct_failure_ids": [
+      "q11"
+    ],
+    "video_sample_fps": 6
+  },
+  "finished_at": "2026-12-07T12:02:17.945976+00:00"
+}

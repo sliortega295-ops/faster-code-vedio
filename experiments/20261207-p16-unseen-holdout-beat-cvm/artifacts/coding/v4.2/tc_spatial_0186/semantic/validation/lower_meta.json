@@ -1,0 +1,119 @@
+{
+  "inventory_ids": [
+    "box",
+    "penguin"
+  ],
+  "requirements": [
+    {
+      "id": "pos",
+      "kind": "split",
+      "subjects": [
+        "penguin",
+        "box"
+      ],
+      "description": "penguin is to the right of box"
+    },
+    {
+      "id": "waddle",
+      "kind": "motion",
+      "subjects": [
+        "penguin"
+      ],
+      "description": "penguin waddles forward",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "waddle"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "pos"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "pos",
+      "description": "penguin is to the right of box"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "right_of",
+      "subjects": [
+        "penguin",
+        "box"
+      ],
+      "requirement": "pos"
+    }
+  ],
+  "events": [
+    {
+      "id": "waddle",
+      "kind": "motion",
+      "subjects": [
+        "penguin"
+      ],
+      "actors": [
+        "penguin"
+      ],
+      "requirement": "waddle",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "frame_exit": false,
+      "evidence": [
+        "penguin"
+      ]
+    }
+  ],
+  "palette": {
+    "box": "red",
+    "penguin": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "box",
+    "penguin"
+  ],
+  "directional_events": [
+    "waddle"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

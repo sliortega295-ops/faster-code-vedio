@@ -1,0 +1,117 @@
+{
+  "inventory_ids": [
+    "ball",
+    "court"
+  ],
+  "requirements": [
+    {
+      "id": "drop",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "tennis ball drops downward",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "land",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "court"
+      ],
+      "description": "ball lands back onto the clay court"
+    }
+  ],
+  "covered_requirements": [
+    "drop",
+    "land"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "drop",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "drop",
+      "start": 0,
+      "end": 1.2,
+      "direction": "down",
+      "frame_exit": false,
+      "evidence": [
+        "ball"
+      ]
+    },
+    {
+      "id": "land",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "court"
+      ],
+      "requirement": "land",
+      "start": 1.2,
+      "end": 2.5,
+      "after": "drop",
+      "evidence": [
+        "ball",
+        "court"
+      ]
+    }
+  ],
+  "palette": {
+    "ball": "red",
+    "court": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "ball",
+    "court"
+  ],
+  "directional_events": [
+    "drop"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "id": "a",
+      "label": "round demonstrator",
+      "role": "hero",
+      "shape": "sphere",
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "color": "black"
+    },
+    {
+      "id": "b",
+      "label": "upright demonstrator",
+      "role": "hero",
+      "shape": "box",
+      "size": [
+        0.8,
+        1.2,
+        0.8
+      ],
+      "color": "silver"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "move",
+      "kind": "motion",
+      "subjects": [
+        "a"
+      ],
+      "description": "round demonstrator moves right",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "b"
+      ],
+      "description": "upright demonstrator remains stationary"
+    }
+  ]
+}

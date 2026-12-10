@@ -1,0 +1,47 @@
+{
+  "entities": [
+    {
+      "id": "box",
+      "label": "box",
+      "shape": "box",
+      "size": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "penguin",
+      "label": "penguin",
+      "shape": "biped",
+      "size": [
+        0.5,
+        1.0,
+        0.4
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "pos",
+      "kind": "split",
+      "subjects": [
+        "penguin",
+        "box"
+      ],
+      "description": "penguin is to the right of box"
+    },
+    {
+      "id": "waddle",
+      "kind": "motion",
+      "subjects": [
+        "penguin"
+      ],
+      "description": "penguin waddles forward",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ]
+}

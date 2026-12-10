@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d1e8a463bc4b04e39f16c30cd9570aca2ef942454e7fc785108ce907da504132",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "db153fb27a8b566ae4a38cb19918efa8d43b35f6d697af50d50e1ad77968da1f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "db153fb27a8b566ae4a38cb19918efa8d43b35f6d697af50d50e1ad77968da1f",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.15793051570654,
+      "finished_at": "2026-12-08T01:03:25.089743+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:16.931711+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A green balloon is present and the camera reveals a sandy beach, but the balloon never descends to rest on the sand. Across all frames (0.0s to 5.125s) the balloon remains suspended in the air above the beach, with its string trailing down but the balloon itself not making contact with the ground. The core action of 'descending to rest on the sandy beach' is not completed.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.15899546444416,
+  "wall_seconds": 8.379852093756199,
+  "finished_at": "2026-12-08T01:03:25.090732+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_motion_0173/candidate.mp4"
+}

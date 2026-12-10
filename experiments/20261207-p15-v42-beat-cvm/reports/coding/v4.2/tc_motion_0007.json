@@ -1,0 +1,2839 @@
+{
+  "status": "PASS",
+  "pilot": "tc_motion_0007",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 3,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:44:31.477977+00:00",
+        "inventory_sha256": "45b229eff0191f641fd00055d60ab9ff39f8909ee7a004c3514bc9213fde6c3f",
+        "plan_sha256": "56cc2ca4f72958c8c40c23ef3ae24909ea6f73f362920549526e8bf6e3ba6482",
+        "lower_seconds": 0.0013071522116661072,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5392000007629395,
+          "meshes": 10,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.044786885380744934,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.018900001525878906,
+        "projection_seconds": 2.6875999984741212,
+        "extended_seconds": 0.027099998474121093,
+        "safe_margin": 0.8668,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "roll": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "dash": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "ball",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              775.4004292878988,
+              258.60641046911076,
+              844.8,
+              322.8047810749041
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "puppy",
+            "f": 123,
+            "border_margin": 0.12019611944763492,
+            "bbox_px": [
+              765.9220452872075,
+              250.95844747431036,
+              844.6117253302705,
+              321.876752459713
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "ball",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "ball"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 48.769,
+            "max_occlusion": 0.2044,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 8,
+            "safe_margin": 0.857
+          },
+          {
+            "id": "puppy",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "puppy"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 36.7374,
+            "max_occlusion": 0.547,
+            "safe_fraction": 0.9435,
+            "min_grid_cells_25pct": 6,
+            "safe_margin": 0.6102
+          }
+        ],
+        "events": [
+          {
+            "id": "roll",
+            "type": "motion",
+            "targets": [
+              "ball"
+            ],
+            "unit_targets": [
+              "ball"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "dash",
+            "type": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "unit_targets": [
+              "puppy"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.4982588120711027,
+              1.3733790776772865,
+              7.752869170038686
+            ],
+            "target": [
+              -0.02080108359133126,
+              0.22771140617002814,
+              0
+            ],
+            "span": 3.9509178110777876
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.747999995946884,
+              0,
+              -0.20000000298023224
+            ],
+            "max": [
+              2.7063978287642216,
+              0.45542281234005627,
+              0.20000000298023224
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "ball",
+            "puppy"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll",
+            "kind": "motion",
+            "targets": [
+              "ball"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 649.225,
+            "raw_signed_px": 649.225,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "ball",
+                "end_frame": 123,
+                "net_px": 649.225,
+                "raw_px": 649.225
+              }
+            ],
+            "net_peak_px": 649.8957,
+            "net_vector": [
+              -649.2249999999999,
+              -29.519200000000012
+            ],
+            "world_move": 4.9584,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          },
+          {
+            "id": "dash",
+            "kind": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 649.2421,
+            "raw_signed_px": 649.2421,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "puppy",
+                "end_frame": 123,
+                "net_px": 649.2421,
+                "raw_px": 649.2421
+              }
+            ],
+            "net_peak_px": 649.9257,
+            "net_vector": [
+              649.2421,
+              29.801199999999994
+            ],
+            "world_move": 4.9584,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "dca94ab0ba2e4c3c9b84bd01435f7be47296513487c8555a1d4e09bf67cc1bf8"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "24509b86c7ef5ce4757b2df0de8bf076fbf2ddb35d57893330f6296a2b05d2ea"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "framing48:puppy",
+              "id": "puppy",
+              "diameter": 36.7374,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "penetration:ball:puppy",
+              "ids": [
+                "ball",
+                "puppy"
+              ],
+              "f": 61,
+              "ratio": 1,
+              "want": "overlap depth <= 25% minimum edge"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_00/validation_0/preview.png",
+          "sha256": "b9a3dd40acdc3b4bb806ba76794fc0fc39bc8ac332016370e516006220916f6c"
+        },
+        "wall_seconds": 6.156413160264492,
+        "finished_at": "2026-12-07T16:44:37.634398+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:43:22.409570+00:00",
+        "inventory_sha256": "33c9ca6392910af7e5e2338117b6ea8894758f49c72777c0bf82751669ee1e89",
+        "plan_sha256": "931ed7203bbf9284bfa8b5df388522614dd5b6e981154af8537bcf44c0b836c4",
+        "lower_seconds": 0.0014813989400863647,
+        "compile": {
+          "ok": true,
+          "seconds": 1.4085,
+          "meshes": 10,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04945285618305206,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 1,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.024599998474121094,
+        "projection_seconds": 2.453099998474121,
+        "extended_seconds": 0.03369999694824219,
+        "safe_margin": 0.8449,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [
+          {
+            "code": "primitive_local_spin",
+            "id": "ball"
+          }
+        ],
+        "observed_event_onsets": {
+          "roll": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "dash",
+              "resolved_event": "dash",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          },
+          "dash": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "roll",
+              "resolved_event": "roll",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "ball",
+            "f": 123,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              219.169968393728,
+              202.52274098188846,
+              302.5108322729163
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "puppy",
+            "f": 96,
+            "border_margin": 0.12060310579988176,
+            "bbox_px": [
+              768.992047022562,
+              260.3491151831058,
+              844.2210184321135,
+              330.74414657461034
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "ball",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "ball"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 50.159,
+            "max_occlusion": 0.2019,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 10,
+            "safe_margin": 0.8799
+          },
+          {
+            "id": "puppy",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "puppy"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 123,
+            "longest_clear_frames": 72,
+            "min_diam_px": 31.9951,
+            "max_occlusion": 0.6319,
+            "safe_fraction": 0.9516,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0.4999
+          }
+        ],
+        "events": [
+          {
+            "id": "roll",
+            "type": "motion",
+            "targets": [
+              "ball"
+            ],
+            "unit_targets": [
+              "ball"
+            ],
+            "declared_frames": 120,
+            "valid_frames": 120,
+            "longest_valid_frames": 120,
+            "latent_cells_any": 30,
+            "latent_cells_full": 30,
+            "safe_margin": 1
+          },
+          {
+            "id": "dash",
+            "type": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "unit_targets": [
+              "puppy"
+            ],
+            "declared_frames": 96,
+            "valid_frames": 95,
+            "longest_valid_frames": 51,
+            "latent_cells_any": 24,
+            "latent_cells_full": 23,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.0343475172574275,
+              1.7437183549272557,
+              9.407411382284582
+            ],
+            "target": [
+              -0.02230573141246439,
+              0.3535533905932738,
+              0
+            ],
+            "span": 4.797254739644165
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.323611476891625,
+              0,
+              -0.25
+            ],
+            "max": [
+              3.279000014066696,
+              0.7071067811865476,
+              0.25
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "ball",
+            "puppy"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll",
+            "kind": "motion",
+            "targets": [
+              "ball"
+            ],
+            "declared_frames": 120,
+            "old_visible_evidence": 120,
+            "signed_px": 588.1519,
+            "raw_signed_px": 588.1519,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "ball",
+                "end_frame": 119,
+                "net_px": 588.1519,
+                "raw_px": 588.1519
+              }
+            ],
+            "net_peak_px": 589.1659,
+            "net_vector": [
+              -588.1519,
+              -34.55079999999998
+            ],
+            "world_move": 5.4546,
+            "rotation_deg": 1239.5833,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "dash",
+              "resolved_event": "dash",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          },
+          {
+            "id": "dash",
+            "kind": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "declared_frames": 96,
+            "old_visible_evidence": 51,
+            "signed_px": 640.3323,
+            "raw_signed_px": 640.3323,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "puppy",
+                "end_frame": 95,
+                "net_px": 640.3323,
+                "raw_px": 640.3323
+              }
+            ],
+            "net_peak_px": 640.9739,
+            "net_vector": [
+              640.3323,
+              28.67180000000002
+            ],
+            "world_move": 5.9375,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "roll",
+              "resolved_event": "roll",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "e048d398c454535ed54219a8dbf3a3bb126510e3bbbbeb92b36162af85795bcc"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "ba6e24f1c11ea926fd7580e990b96319d0528250709bf76f70b315f2b8956de2"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "diameter:puppy",
+              "id": "puppy",
+              "f": 51,
+              "d": 31.9951,
+              "want": 32
+            },
+            {
+              "code": "framing48:puppy",
+              "id": "puppy",
+              "diameter": 31.9951,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "penetration:ball:puppy",
+              "ids": [
+                "ball",
+                "puppy"
+              ],
+              "f": 50,
+              "ratio": 1,
+              "want": "overlap depth <= 25% minimum edge"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_01/validation_0/preview.png",
+          "sha256": "b74864ea157e2d1b3b27dcd2b7193730cfd0fe71a5322db1cde39058e158b21a"
+        },
+        "wall_seconds": 6.815726567059755,
+        "finished_at": "2026-12-07T16:43:29.225304+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_02",
+      "error": {
+        "type": "ValueError",
+        "message": "requirement has invalid/duplicate subjects: dash_right",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 202, in expand\n    if not set(r[\"subjects\"])<=ids or len(set(r[\"subjects\"]))!=len(r[\"subjects\"]):raise ValueError(\"requirement has invalid/duplicate subjects: \"+r[\"id\"])\nValueError: requirement has invalid/duplicate subjects: dash_right\n"
+      }
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:45:54.407732+00:00",
+        "inventory_sha256": "d08c083bf5a99eb73fb927fae63daeddcaea76fd0d94f5f73e29870085ef729c",
+        "plan_sha256": "ff691de407f674138338ae5613b0d6804f1c9d376f7a1f17994a3cefad7b9a79",
+        "lower_seconds": 0.0024587251245975494,
+        "compile": {
+          "ok": true,
+          "seconds": 0.29789999771118164,
+          "meshes": 10,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05328616872429848,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.02660000228881836,
+        "projection_seconds": 2.421099998474121,
+        "extended_seconds": 0.03289999771118164,
+        "safe_margin": 0.9954,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [
+          {
+            "code": "primitive_local_spin",
+            "id": "ball"
+          }
+        ],
+        "observed_event_onsets": {
+          "roll_left": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "spin",
+              "resolved_event": "spin",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          },
+          "spin": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "dash_right": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "ball",
+            "f": 96,
+            "border_margin": 0.1200000000000001,
+            "bbox_px": [
+              115.2000000000001,
+              210.80659243409298,
+              213.3191061091208,
+              305.34228653073353
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "puppy",
+            "f": 72,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              746.4729675031222,
+              252.5279557307426,
+              844.8,
+              333.75320733131537
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "ball",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "ball"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 58.4583,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 11,
+            "safe_margin": 0.9788
+          },
+          {
+            "id": "puppy",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "puppy"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 62.5004,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 14,
+            "safe_margin": 0.9984
+          }
+        ],
+        "events": [
+          {
+            "id": "roll_left",
+            "type": "motion",
+            "targets": [
+              "ball"
+            ],
+            "unit_targets": [
+              "ball"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 72,
+            "longest_valid_frames": 72,
+            "latent_cells_any": 18,
+            "latent_cells_full": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "spin",
+            "type": "motion",
+            "targets": [
+              "ball"
+            ],
+            "unit_targets": [
+              "ball"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 72,
+            "longest_valid_frames": 72,
+            "latent_cells_any": 18,
+            "latent_cells_full": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "dash_right",
+            "type": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "unit_targets": [
+              "puppy"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 72,
+            "longest_valid_frames": 72,
+            "latent_cells_any": 18,
+            "latent_cells_full": 18,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.330759198179245,
+              1.3437316577211376,
+              7.163223951858478
+            ],
+            "target": [
+              -0.0018998121534381518,
+              0.28283905195580317,
+              -0.015962282085941276
+            ],
+            "span": 3.6676738583450845
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.5177996383735723,
+              -1.3877787807814457e-17,
+              -0.2319245671521148
+            ],
+            "max": [
+              2.514000014066696,
+              0.5656781039116063,
+              0.20000000298023224
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "ball",
+            "puppy"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll_left",
+            "kind": "motion",
+            "targets": [
+              "ball"
+            ],
+            "declared_frames": 72,
+            "old_visible_evidence": 72,
+            "signed_px": 278.4262,
+            "raw_signed_px": 278.4262,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "ball",
+                "end_frame": 71,
+                "net_px": 278.4262,
+                "raw_px": 278.4262
+              }
+            ],
+            "net_peak_px": 279.3072,
+            "net_vector": [
+              -278.4262,
+              -22.166600000000017
+            ],
+            "world_move": 1.9733,
+            "rotation_deg": 565.0417,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "spin",
+              "resolved_event": "spin",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          },
+          {
+            "id": "dash_right",
+            "kind": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "declared_frames": 72,
+            "old_visible_evidence": 72,
+            "signed_px": 236.6683,
+            "raw_signed_px": 236.6683,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "puppy",
+                "end_frame": 71,
+                "net_px": 236.6683,
+                "raw_px": 236.6683
+              }
+            ],
+            "net_peak_px": 236.9136,
+            "net_vector": [
+              236.66830000000004,
+              10.77879999999999
+            ],
+            "world_move": 1.6764,
+            "rotation_deg": 44,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "13e6a61b584e660e271792d6531d0f04d2a689e6d4e2aee1e8c8327d78d4c896"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "8574cd07678c2fa16df62f2be431c79e002c92145d9fb9c09ca2c5ab6eb06b8e"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/preview.png",
+          "sha256": "2fd47d43926a8326b133e83dd6625403e29aaa629204711eff91fd1fd332f342"
+        },
+        "wall_seconds": 5.860687483102083,
+        "finished_at": "2026-12-07T16:46:00.268424+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:45:54.407732+00:00",
+    "inventory_sha256": "d08c083bf5a99eb73fb927fae63daeddcaea76fd0d94f5f73e29870085ef729c",
+    "plan_sha256": "ff691de407f674138338ae5613b0d6804f1c9d376f7a1f17994a3cefad7b9a79",
+    "lower_seconds": 0.0024587251245975494,
+    "compile": {
+      "ok": true,
+      "seconds": 0.29789999771118164,
+      "meshes": 10,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05328616872429848,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.02660000228881836,
+    "projection_seconds": 2.421099998474121,
+    "extended_seconds": 0.03289999771118164,
+    "safe_margin": 0.9954,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [
+      {
+        "code": "primitive_local_spin",
+        "id": "ball"
+      }
+    ],
+    "observed_event_onsets": {
+      "roll_left": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "spin",
+          "resolved_event": "spin",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 1
+        }
+      },
+      "spin": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "dash_right": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "ball",
+        "f": 96,
+        "border_margin": 0.1200000000000001,
+        "bbox_px": [
+          115.2000000000001,
+          210.80659243409298,
+          213.3191061091208,
+          305.34228653073353
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "puppy",
+        "f": 72,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          746.4729675031222,
+          252.5279557307426,
+          844.8,
+          333.75320733131537
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "ball",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "ball"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 58.4583,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 11,
+        "safe_margin": 0.9788
+      },
+      {
+        "id": "puppy",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "puppy"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 62.5004,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 14,
+        "safe_margin": 0.9984
+      }
+    ],
+    "events": [
+      {
+        "id": "roll_left",
+        "type": "motion",
+        "targets": [
+          "ball"
+        ],
+        "unit_targets": [
+          "ball"
+        ],
+        "declared_frames": 72,
+        "valid_frames": 72,
+        "longest_valid_frames": 72,
+        "latent_cells_any": 18,
+        "latent_cells_full": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "spin",
+        "type": "motion",
+        "targets": [
+          "ball"
+        ],
+        "unit_targets": [
+          "ball"
+        ],
+        "declared_frames": 72,
+        "valid_frames": 72,
+        "longest_valid_frames": 72,
+        "latent_cells_any": 18,
+        "latent_cells_full": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "dash_right",
+        "type": "motion",
+        "targets": [
+          "puppy"
+        ],
+        "unit_targets": [
+          "puppy"
+        ],
+        "declared_frames": 72,
+        "valid_frames": 72,
+        "longest_valid_frames": 72,
+        "latent_cells_any": 18,
+        "latent_cells_full": 18,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.330759198179245,
+          1.3437316577211376,
+          7.163223951858478
+        ],
+        "target": [
+          -0.0018998121534381518,
+          0.28283905195580317,
+          -0.015962282085941276
+        ],
+        "span": 3.6676738583450845
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.5177996383735723,
+          -1.3877787807814457e-17,
+          -0.2319245671521148
+        ],
+        "max": [
+          2.514000014066696,
+          0.5656781039116063,
+          0.20000000298023224
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "ball",
+        "puppy"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "roll_left",
+        "kind": "motion",
+        "targets": [
+          "ball"
+        ],
+        "declared_frames": 72,
+        "old_visible_evidence": 72,
+        "signed_px": 278.4262,
+        "raw_signed_px": 278.4262,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "ball",
+            "end_frame": 71,
+            "net_px": 278.4262,
+            "raw_px": 278.4262
+          }
+        ],
+        "net_peak_px": 279.3072,
+        "net_vector": [
+          -278.4262,
+          -22.166600000000017
+        ],
+        "world_move": 1.9733,
+        "rotation_deg": 565.0417,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "spin",
+          "resolved_event": "spin",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 1
+        }
+      },
+      {
+        "id": "dash_right",
+        "kind": "motion",
+        "targets": [
+          "puppy"
+        ],
+        "declared_frames": 72,
+        "old_visible_evidence": 72,
+        "signed_px": 236.6683,
+        "raw_signed_px": 236.6683,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "puppy",
+            "end_frame": 71,
+            "net_px": 236.6683,
+            "raw_px": 236.6683
+          }
+        ],
+        "net_peak_px": 236.9136,
+        "net_vector": [
+          236.66830000000004,
+          10.77879999999999
+        ],
+        "world_move": 1.6764,
+        "rotation_deg": 44,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "13e6a61b584e660e271792d6531d0f04d2a689e6d4e2aee1e8c8327d78d4c896"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "8574cd07678c2fa16df62f2be431c79e002c92145d9fb9c09ca2c5ab6eb06b8e"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/preview.png",
+      "sha256": "2fd47d43926a8326b133e83dd6625403e29aaa629204711eff91fd1fd332f342"
+    },
+    "wall_seconds": 5.860687483102083,
+    "finished_at": "2026-12-07T16:46:00.268424+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:47:23.197845+00:00",
+    "inventory_sha256": "d08c083bf5a99eb73fb927fae63daeddcaea76fd0d94f5f73e29870085ef729c",
+    "plan_sha256": "7dd0d04d27372e9a1c880acda441b3d483fdc275341b2037d3962e2980a6e182",
+    "lower_seconds": 0.004378307610750198,
+    "compile": {
+      "ok": true,
+      "seconds": 4.677899997711181,
+      "meshes": 10,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.026182323694229126,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.01039999771118164,
+    "projection_seconds": 2.497400001525879,
+    "extended_seconds": 0.03389999771118164,
+    "safe_margin": 0.9588,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [
+      {
+        "code": "primitive_local_spin",
+        "id": "ball"
+      }
+    ],
+    "observed_event_onsets": {
+      "roll_left": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "spin",
+          "resolved_event": "spin",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 1
+        }
+      },
+      "spin": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "dash_right": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "ball",
+        "f": 123,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          229.48934145809466,
+          187.09585192087073,
+          297.3449868805343
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "puppy",
+        "f": 123,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          761.2247061402852,
+          258.06335961867194,
+          844.8,
+          326.9634338478291
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "ball",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "ball"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 49.5974,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 8,
+        "safe_margin": 0.8709
+      },
+      {
+        "id": "puppy",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "puppy"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 53.1178,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 10,
+        "safe_margin": 0.9231
+      }
+    ],
+    "events": [
+      {
+        "id": "roll_left",
+        "type": "motion",
+        "targets": [
+          "ball"
+        ],
+        "unit_targets": [
+          "ball"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "spin",
+        "type": "motion",
+        "targets": [
+          "ball"
+        ],
+        "unit_targets": [
+          "ball"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "dash_right",
+        "type": "motion",
+        "targets": [
+          "puppy"
+        ],
+        "unit_targets": [
+          "puppy"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.7715342148021316,
+          1.532720488471031,
+          8.442133810137765
+        ],
+        "target": [
+          0.023332201808073494,
+          0.28283905195580317,
+          -0.015962282085941276
+        ],
+        "span": 4.315048981613918
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.9490306568901774,
+          -1.3877787807814457e-17,
+          -0.2319245671521148
+        ],
+        "max": [
+          2.9956950605063244,
+          0.5656781039116063,
+          0.20000000298023224
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "ball",
+        "puppy"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "roll_left",
+        "kind": "motion",
+        "targets": [
+          "ball"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 297.3472,
+        "raw_signed_px": 297.3472,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "ball",
+            "end_frame": 123,
+            "net_px": 297.3472,
+            "raw_px": 297.3472
+          }
+        ],
+        "net_peak_px": 297.8781,
+        "net_vector": [
+          -297.34720000000004,
+          -17.776900000000012
+        ],
+        "world_move": 2.4794,
+        "rotation_deg": 978.875,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "spin",
+          "resolved_event": "spin",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 1
+        }
+      },
+      {
+        "id": "dash_right",
+        "kind": "motion",
+        "targets": [
+          "puppy"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 261.785,
+        "raw_signed_px": 261.785,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "puppy",
+            "end_frame": 123,
+            "net_px": 261.785,
+            "raw_px": 261.785
+          }
+        ],
+        "net_peak_px": 262.0605,
+        "net_vector": [
+          261.78499999999997,
+          12.013999999999953
+        ],
+        "world_move": 2.1817,
+        "rotation_deg": 44,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/lowered_ir.json",
+      "sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/rgb_qa.json",
+      "sha256": "4fde6ad2be5789899a0be41b40d75c90a0130a6bb92e2185e06688f42fe4f36a"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/preview.png",
+      "sha256": "f0f3f8d9d0e620882ce7b3b98fc8c17f9f5749bd6f8c25f24c65cd4b8c2e5152"
+    },
+    "wall_seconds": 10.097763240337372,
+    "finished_at": "2026-12-07T16:47:33.295616+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:45:54.407732+00:00",
+    "inventory_sha256": "d08c083bf5a99eb73fb927fae63daeddcaea76fd0d94f5f73e29870085ef729c",
+    "plan_sha256": "ff691de407f674138338ae5613b0d6804f1c9d376f7a1f17994a3cefad7b9a79",
+    "lower_seconds": 0.0024587251245975494,
+    "compile": {
+      "ok": true,
+      "seconds": 0.29789999771118164,
+      "meshes": 10,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05328616872429848,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.02660000228881836,
+    "projection_seconds": 2.421099998474121,
+    "extended_seconds": 0.03289999771118164,
+    "safe_margin": 0.9954,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [
+      {
+        "code": "primitive_local_spin",
+        "id": "ball"
+      }
+    ],
+    "observed_event_onsets": {
+      "roll_left": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "spin",
+          "resolved_event": "spin",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 1
+        }
+      },
+      "spin": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "dash_right": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "ball",
+        "f": 96,
+        "border_margin": 0.1200000000000001,
+        "bbox_px": [
+          115.2000000000001,
+          210.80659243409298,
+          213.3191061091208,
+          305.34228653073353
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "puppy",
+        "f": 72,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          746.4729675031222,
+          252.5279557307426,
+          844.8,
+          333.75320733131537
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "ball",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "ball"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 58.4583,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 11,
+        "safe_margin": 0.9788
+      },
+      {
+        "id": "puppy",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "puppy"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 62.5004,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 14,
+        "safe_margin": 0.9984
+      }
+    ],
+    "events": [
+      {
+        "id": "roll_left",
+        "type": "motion",
+        "targets": [
+          "ball"
+        ],
+        "unit_targets": [
+          "ball"
+        ],
+        "declared_frames": 72,
+        "valid_frames": 72,
+        "longest_valid_frames": 72,
+        "latent_cells_any": 18,
+        "latent_cells_full": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "spin",
+        "type": "motion",
+        "targets": [
+          "ball"
+        ],
+        "unit_targets": [
+          "ball"
+        ],
+        "declared_frames": 72,
+        "valid_frames": 72,
+        "longest_valid_frames": 72,
+        "latent_cells_any": 18,
+        "latent_cells_full": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "dash_right",
+        "type": "motion",
+        "targets": [
+          "puppy"
+        ],
+        "unit_targets": [
+          "puppy"
+        ],
+        "declared_frames": 72,
+        "valid_frames": 72,
+        "longest_valid_frames": 72,
+        "latent_cells_any": 18,
+        "latent_cells_full": 18,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.330759198179245,
+          1.3437316577211376,
+          7.163223951858478
+        ],
+        "target": [
+          -0.0018998121534381518,
+          0.28283905195580317,
+          -0.015962282085941276
+        ],
+        "span": 3.6676738583450845
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.5177996383735723,
+          -1.3877787807814457e-17,
+          -0.2319245671521148
+        ],
+        "max": [
+          2.514000014066696,
+          0.5656781039116063,
+          0.20000000298023224
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "ball",
+        "puppy"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "roll_left",
+        "kind": "motion",
+        "targets": [
+          "ball"
+        ],
+        "declared_frames": 72,
+        "old_visible_evidence": 72,
+        "signed_px": 278.4262,
+        "raw_signed_px": 278.4262,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "ball",
+            "end_frame": 71,
+            "net_px": 278.4262,
+            "raw_px": 278.4262
+          }
+        ],
+        "net_peak_px": 279.3072,
+        "net_vector": [
+          -278.4262,
+          -22.166600000000017
+        ],
+        "world_move": 1.9733,
+        "rotation_deg": 565.0417,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "spin",
+          "resolved_event": "spin",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 1
+        }
+      },
+      {
+        "id": "dash_right",
+        "kind": "motion",
+        "targets": [
+          "puppy"
+        ],
+        "declared_frames": 72,
+        "old_visible_evidence": 72,
+        "signed_px": 236.6683,
+        "raw_signed_px": 236.6683,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "puppy",
+            "end_frame": 71,
+            "net_px": 236.6683,
+            "raw_px": 236.6683
+          }
+        ],
+        "net_peak_px": 236.9136,
+        "net_vector": [
+          236.66830000000004,
+          10.77879999999999
+        ],
+        "world_move": 1.6764,
+        "rotation_deg": 44,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "13e6a61b584e660e271792d6531d0f04d2a689e6d4e2aee1e8c8327d78d4c896"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "8574cd07678c2fa16df62f2be431c79e002c92145d9fb9c09ca2c5ab6eb06b8e"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/candidates/sample_03/validation_0/preview.png",
+      "sha256": "2fd47d43926a8326b133e83dd6625403e29aaa629204711eff91fd1fd332f342"
+    },
+    "wall_seconds": 5.860687483102083,
+    "finished_at": "2026-12-07T16:46:00.268424+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T16:46:00.341496+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": true,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Action absent: The puppy (green actor) is completely static across all four frames, failing to execute the requested 'dashes right' motion."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T16:47:23.197845+00:00",
+      "inventory_sha256": "d08c083bf5a99eb73fb927fae63daeddcaea76fd0d94f5f73e29870085ef729c",
+      "plan_sha256": "7dd0d04d27372e9a1c880acda441b3d483fdc275341b2037d3962e2980a6e182",
+      "lower_seconds": 0.004378307610750198,
+      "compile": {
+        "ok": true,
+        "seconds": 4.677899997711181,
+        "meshes": 10,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.026182323694229126,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.01039999771118164,
+      "projection_seconds": 2.497400001525879,
+      "extended_seconds": 0.03389999771118164,
+      "safe_margin": 0.9588,
+      "requirement_coverage": 1,
+      "contract_audit": [],
+      "inventory_warnings": [
+        {
+          "code": "primitive_local_spin",
+          "id": "ball"
+        }
+      ],
+      "observed_event_onsets": {
+        "roll_left": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "spin",
+            "resolved_event": "spin",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 1
+          }
+        },
+        "spin": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "dash_right": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "ball",
+          "f": 123,
+          "border_margin": 0.12000000000000016,
+          "bbox_px": [
+            115.20000000000016,
+            229.48934145809466,
+            187.09585192087073,
+            297.3449868805343
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "puppy",
+          "f": 123,
+          "border_margin": 0.12000000000000005,
+          "bbox_px": [
+            761.2247061402852,
+            258.06335961867194,
+            844.8,
+            326.9634338478291
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "ball",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "ball"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 49.5974,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 8,
+          "safe_margin": 0.8709
+        },
+        {
+          "id": "puppy",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "puppy"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 53.1178,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 10,
+          "safe_margin": 0.9231
+        }
+      ],
+      "events": [
+        {
+          "id": "roll_left",
+          "type": "motion",
+          "targets": [
+            "ball"
+          ],
+          "unit_targets": [
+            "ball"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        },
+        {
+          "id": "spin",
+          "type": "motion",
+          "targets": [
+            "ball"
+          ],
+          "unit_targets": [
+            "ball"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        },
+        {
+          "id": "dash_right",
+          "type": "motion",
+          "targets": [
+            "puppy"
+          ],
+          "unit_targets": [
+            "puppy"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            2.7715342148021316,
+            1.532720488471031,
+            8.442133810137765
+          ],
+          "target": [
+            0.023332201808073494,
+            0.28283905195580317,
+            -0.015962282085941276
+          ],
+          "span": 4.315048981613918
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -2.9490306568901774,
+            -1.3877787807814457e-17,
+            -0.2319245671521148
+          ],
+          "max": [
+            2.9956950605063244,
+            0.5656781039116063,
+            0.20000000298023224
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "ball",
+          "puppy"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "roll_left",
+          "kind": "motion",
+          "targets": [
+            "ball"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 297.3472,
+          "raw_signed_px": 297.3472,
+          "direction": "left",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "ball",
+              "end_frame": 123,
+              "net_px": 297.3472,
+              "raw_px": 297.3472
+            }
+          ],
+          "net_peak_px": 297.8781,
+          "net_vector": [
+            -297.34720000000004,
+            -17.776900000000012
+          ],
+          "world_move": 2.4794,
+          "rotation_deg": 978.875,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "PASS",
+            "after": "spin",
+            "resolved_event": "spin",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 1
+          }
+        },
+        {
+          "id": "dash_right",
+          "kind": "motion",
+          "targets": [
+            "puppy"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 261.785,
+          "raw_signed_px": 261.785,
+          "direction": "right",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "puppy",
+              "end_frame": 123,
+              "net_px": 261.785,
+              "raw_px": 261.785
+            }
+          ],
+          "net_peak_px": 262.0605,
+          "net_vector": [
+            261.78499999999997,
+            12.013999999999953
+          ],
+          "world_move": 2.1817,
+          "rotation_deg": 44,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion"
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/lowered_ir.json",
+        "sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/rgb_qa.json",
+        "sha256": "4fde6ad2be5789899a0be41b40d75c90a0130a6bb92e2185e06688f42fe4f36a"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/preview.png",
+        "sha256": "f0f3f8d9d0e620882ce7b3b98fc8c17f9f5749bd6f8c25f24c65cd4b8c2e5152"
+      },
+      "wall_seconds": 10.097763240337372,
+      "finished_at": "2026-12-07T16:47:33.295616+00:00"
+    },
+    "nonregression_pass": true,
+    "rejection_reasons": [],
+    "state": {
+      "inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/inventory.json",
+      "plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/plan.json",
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:47:23.197845+00:00",
+        "inventory_sha256": "d08c083bf5a99eb73fb927fae63daeddcaea76fd0d94f5f73e29870085ef729c",
+        "plan_sha256": "7dd0d04d27372e9a1c880acda441b3d483fdc275341b2037d3962e2980a6e182",
+        "lower_seconds": 0.004378307610750198,
+        "compile": {
+          "ok": true,
+          "seconds": 4.677899997711181,
+          "meshes": 10,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.026182323694229126,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.01039999771118164,
+        "projection_seconds": 2.497400001525879,
+        "extended_seconds": 0.03389999771118164,
+        "safe_margin": 0.9588,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [
+          {
+            "code": "primitive_local_spin",
+            "id": "ball"
+          }
+        ],
+        "observed_event_onsets": {
+          "roll_left": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "spin",
+              "resolved_event": "spin",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          },
+          "spin": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "dash_right": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "ball",
+            "f": 123,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              229.48934145809466,
+              187.09585192087073,
+              297.3449868805343
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "puppy",
+            "f": 123,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              761.2247061402852,
+              258.06335961867194,
+              844.8,
+              326.9634338478291
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "ball",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "ball"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.5974,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 8,
+            "safe_margin": 0.8709
+          },
+          {
+            "id": "puppy",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "puppy"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 53.1178,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 10,
+            "safe_margin": 0.9231
+          }
+        ],
+        "events": [
+          {
+            "id": "roll_left",
+            "type": "motion",
+            "targets": [
+              "ball"
+            ],
+            "unit_targets": [
+              "ball"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "spin",
+            "type": "motion",
+            "targets": [
+              "ball"
+            ],
+            "unit_targets": [
+              "ball"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "dash_right",
+            "type": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "unit_targets": [
+              "puppy"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.7715342148021316,
+              1.532720488471031,
+              8.442133810137765
+            ],
+            "target": [
+              0.023332201808073494,
+              0.28283905195580317,
+              -0.015962282085941276
+            ],
+            "span": 4.315048981613918
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.9490306568901774,
+              -1.3877787807814457e-17,
+              -0.2319245671521148
+            ],
+            "max": [
+              2.9956950605063244,
+              0.5656781039116063,
+              0.20000000298023224
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "ball",
+            "puppy"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll_left",
+            "kind": "motion",
+            "targets": [
+              "ball"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 297.3472,
+            "raw_signed_px": 297.3472,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "ball",
+                "end_frame": 123,
+                "net_px": 297.3472,
+                "raw_px": 297.3472
+              }
+            ],
+            "net_peak_px": 297.8781,
+            "net_vector": [
+              -297.34720000000004,
+              -17.776900000000012
+            ],
+            "world_move": 2.4794,
+            "rotation_deg": 978.875,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "spin",
+              "resolved_event": "spin",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 1
+            }
+          },
+          {
+            "id": "dash_right",
+            "kind": "motion",
+            "targets": [
+              "puppy"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 261.785,
+            "raw_signed_px": 261.785,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "puppy",
+                "end_frame": 123,
+                "net_px": 261.785,
+                "raw_px": 261.785
+              }
+            ],
+            "net_peak_px": 262.0605,
+            "net_vector": [
+              261.78499999999997,
+              12.013999999999953
+            ],
+            "world_move": 2.1817,
+            "rotation_deg": 44,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/lowered_ir.json",
+          "sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/rgb_qa.json",
+          "sha256": "4fde6ad2be5789899a0be41b40d75c90a0130a6bb92e2185e06688f42fe4f36a"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/preview.png",
+          "sha256": "f0f3f8d9d0e620882ce7b3b98fc8c17f9f5749bd6f8c25f24c65cd4b8c2e5152"
+        },
+        "wall_seconds": 10.097763240337372,
+        "finished_at": "2026-12-07T16:47:33.295616+00:00"
+      }
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T16:47:33.386969+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 62368,
+    "sha256": "400d026745fc11a15e3638e155e5c75ca85b2e4d076e5a63f9cbbb2e3d804547"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/render_prompt.txt",
+    "sha256": "1468ae47a072bb12a784091546ff356beba0081df0230597547fbb9e63279195"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/lowered_ir.json",
+    "sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/semantic/validation/preview.png",
+    "sha256": "f0f3f8d9d0e620882ce7b3b98fc8c17f9f5749bd6f8c25f24c65cd4b8c2e5152"
+  },
+  "render_seconds": 5.183715898543596,
+  "proxy_cpu_wall_s": 8.521873202174902,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 11415,
+    "cached_input_tokens": 0,
+    "output_tokens": 12282,
+    "reasoning_tokens": 8458,
+    "total_tokens": 23697,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 578.5438232496381,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 11415,
+    "cached_input_tokens": 0,
+    "output_tokens": 12282,
+    "reasoning_tokens": 8458,
+    "total_tokens": 23697,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 578.5438232496381,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 11415,
+    "cached_input_tokens": 0,
+    "output_tokens": 12282,
+    "reasoning_tokens": 8458,
+    "total_tokens": 23697,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 578.5438232496381,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 319.22531509399414,
+    "cpu_union_s": 37.452401876449585,
+    "llm_cpu_union_s": 343.7055621147156,
+    "overlap_s": 12.97215485572815,
+    "llm_calls_sum_s": 578.5470387935638,
+    "cpu_calls_sum_s": 37.452401876449585
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 344.48146299272776,
+  "finished_at": "2026-12-07T16:47:53.829083+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a",
+      "started_at": "2026-12-07T16:47:42.296738+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f000.png",
+          "sha256": "aa95c3ce5d42847aa507240f9b22e847f81fb35f211856ba1280f96f67fe00af"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f018.png",
+          "sha256": "6d03765e9e48be267069e291c3e0053d94b4fa5d575aa4e6b13e047272477d21"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f035.png",
+          "sha256": "53abc4a21b31b1d6de855148d2c32a5ea5dbda023305102d7fd563823e41a1bd"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f053.png",
+          "sha256": "ae39d3b2924f1bed7e06836ce84a175ee2fdf9dfe35f2ae7bcf7b5279635fc27"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f070.png",
+          "sha256": "c83f38adee5801638f4fa71d2fbfb38f23678c239d54d218cdacf6c5d1c4b471"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f088.png",
+          "sha256": "eac9d7a4da0a3a5afb9a8f61e3602223b9d680e94111c934742bbab443a75e68"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f105.png",
+          "sha256": "b7aab3558e798bdbcdf0529c56cbd78867c5bad8414016ebaa35c88bb1f73233"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0007/blind/f123.png",
+          "sha256": "a954387f4865cb5e134a4a2acc2cbb8c1426b364a5bbf8454411d5a37b1a35a2"
+        }
+      ],
+      "fitted_ir_sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a",
+      "deterministic_seek": true,
+      "wall_seconds": 7.003096755594015,
+      "finished_at": "2026-12-07T16:47:49.299745+00:00"
+    },
+    "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+    "fitted_ir_sha256": "636d6ccaf14e811de470d1ebe119ccda2ddb50089524c9bf17535b919d50ff2a",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 4,
+      "layout": 4,
+      "action": 4,
+      "reason": "The video clearly shows a red ball and a green puppy-like figure. The ball moves consistently from right to left, while the puppy moves from left to right, perfectly matching the prompt's description of their actions and directions.",
+      "score": 1.0,
+      "strict_pass": true
+    },
+    "cost": {
+      "input_tokens": 4200,
+      "cached_input_tokens": 0,
+      "output_tokens": 78,
+      "reasoning_tokens": 0,
+      "total_tokens": 4278,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 4.454399086534977,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

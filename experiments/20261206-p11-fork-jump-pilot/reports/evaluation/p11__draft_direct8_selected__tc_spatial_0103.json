@@ -1,0 +1,48 @@
+{
+  "job": "p11__draft_direct8_selected__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5ca02e9eb90ddb47a8c7da2007f7fa7ecd3f6210eb4b312556ff77bb73aa90d5",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "5dac3f114cbc10247e3b8468f69f6c10012040fc3aff17e7478679829f629383",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "5dac3f114cbc10247e3b8468f69f6c10012040fc3aff17e7478679829f629383",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 120,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.5821826457977295,
+      "finished_at": "2026-12-07T06:24:38.806007+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T06:24:32.223707+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a hot air balloon floating under a sheep. In every frame, the red sheep is positioned above the black hot air balloon, not under it. The spatial relationship is reversed from the explicit requirement. While the subjects (balloon and sheep) are present and visually stable, the core compositional instruction is contradicted.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 6.582948178052902,
+  "wall_seconds": 6.757557190954685,
+  "finished_at": "2026-12-07T06:24:38.806688+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/draft_direct8_selected.mp4"
+}

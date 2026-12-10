@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9131fa6aa6201db6372c28c1924445cff9ec36299d7000b10c5566c20e922a92",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "d9b16adc9b3072060b992365b16e4df4498f1526694718a6b267dd6789a81ad4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d9b16adc9b3072060b992365b16e4df4498f1526694718a6b267dd6789a81ad4",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.71543549373746,
+      "finished_at": "2026-12-08T01:02:56.231592+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:45.516071+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a blue 'Care' vending machine in a forest setting. The spatial relationship (gorilla left, machine right) is maintained throughout. The gorilla exhibits subtle, natural movements (head turns, arm shifts) consistent with a sitting posture. The visual quality is stable with no flickering or morphing artifacts.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 10.716401252895594,
+  "wall_seconds": 11.063313629478216,
+  "finished_at": "2026-12-08T01:02:56.232495+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_spatial_0011/candidate.mp4"
+}

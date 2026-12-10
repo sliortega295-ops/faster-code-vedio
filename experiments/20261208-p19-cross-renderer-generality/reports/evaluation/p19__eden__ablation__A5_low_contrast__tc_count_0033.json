@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a6b1a32fba9549de4804afd8096a2ad60f41d58b2de82b5ccb9e14a34c450334",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "89cb984afc1a1a48e0af40004b574e1f292713be57603c81e65b417d8e1e41bd",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "89cb984afc1a1a48e0af40004b574e1f292713be57603c81e65b417d8e1e41bd",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 106,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.811225857585669,
+      "finished_at": "2026-12-08T21:26:18.209473+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:26:11.398124+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows two abstract, blocky white shapes on a flat gray plane. They do not resemble motorcycles, there is no highway, and the motion is a slow, unnatural drift rather than gliding. The core subjects and setting from the prompt are absent.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 6.812548812478781,
+  "wall_seconds": 7.05012459307909,
+  "finished_at": "2026-12-08T21:26:18.210704+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_count_0033/candidate.mp4"
+}

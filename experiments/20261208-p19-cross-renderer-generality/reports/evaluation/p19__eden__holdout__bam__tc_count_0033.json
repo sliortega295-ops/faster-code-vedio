@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4c7c15736ed42980f8cc2ec152e9fc988ce650bbc6c8e3b8374774c3a881713d",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "52ee8e34f4b86b18c682597ce5f8a145a2e574153cef9e51ae5df7d750da53dd",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "52ee8e34f4b86b18c682597ce5f8a145a2e574153cef9e51ae5df7d750da53dd",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 133,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.233772363513708,
+      "finished_at": "2026-12-08T21:22:35.176279+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:26.942382+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "Two dark blocky objects resembling motorcycles are present and move consistently leftward across a flat, road-like surface, satisfying the count and basic motion. However, the setting is a minimal gray grid with no highway context, and the objects are abstract blocks rather than clearly recognizable motorcycles, so content and layout only partly satisfy the prompt. Motion is smooth and temporally stable, supporting a higher coherence score.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.235095664858818,
+  "wall_seconds": 8.514257989823818,
+  "finished_at": "2026-12-08T21:22:35.177508+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_count_0033/candidate.mp4"
+}

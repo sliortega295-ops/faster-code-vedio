@@ -1,0 +1,113 @@
+{
+  "inventory_ids": [
+    "dog",
+    "toddler"
+  ],
+  "requirements": [
+    {
+      "id": "right_of",
+      "kind": "split",
+      "subjects": [
+        "toddler",
+        "dog"
+      ],
+      "description": "toddler is to the right of dog"
+    },
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "toddler"
+      ],
+      "description": "toddler walks forward",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "walk"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "right_of"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "right_of",
+      "description": "toddler is to the right of dog"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "right_of",
+      "subjects": [
+        "toddler",
+        "dog"
+      ],
+      "requirement": "right_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "toddler"
+      ],
+      "requirement": "walk",
+      "start": 0,
+      "end": 5,
+      "direction": "toward",
+      "frame_exit": false,
+      "evidence": [
+        "toddler"
+      ],
+      "actors": [
+        "toddler"
+      ]
+    }
+  ],
+  "palette": {
+    "dog": "red",
+    "toddler": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "dog",
+    "toddler"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

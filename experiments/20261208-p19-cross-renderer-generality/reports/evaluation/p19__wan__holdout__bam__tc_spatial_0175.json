@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "590db58bab165f64c9486d543185091e6c7cf25d0f2f79b8635140cfec6464f8",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "7977a3a61f8533097d42d72b4c48b9d444252612b7b21450cb86809c87b8a13f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7977a3a61f8533097d42d72b4c48b9d444252612b7b21450cb86809c87b8a13f",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.48932895809412,
+      "finished_at": "2026-12-08T21:20:31.456414+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:21.966975+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a tractor plowing a field on the right side of a white farmhouse, matching the prompt. The tractor moves from right to left, kicking up dust, which is consistent with plowing. The spatial relationship (tractor to the right of the house) is maintained throughout. Minor visual artifacts (dust cloud obscuring details, slight jitter) prevent a perfect score on coherence, but all core requirements are met.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 9.49069544300437,
+  "wall_seconds": 9.802406072616577,
+  "finished_at": "2026-12-08T21:20:31.457697+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_spatial_0175/candidate.mp4"
+}

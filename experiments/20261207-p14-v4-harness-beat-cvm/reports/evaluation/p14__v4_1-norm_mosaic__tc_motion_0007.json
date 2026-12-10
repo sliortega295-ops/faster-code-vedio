@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "31c865503670456987f99b0b7428e6820661cb7802731086cc67d98d04592988",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "8b28a129e98e7a390b7a7876c5a450a6ac7ab234a7362ed419accac48ed579da",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8b28a129e98e7a390b7a7876c5a450a6ac7ab234a7362ed419accac48ed579da",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 5.994192983955145,
+      "finished_at": "2026-12-07T15:18:59.468510+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:53.474205+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a black ball starting on the right and moving left, and a red puppy starting on the left and moving right, matching the prompt. Subjects, counts, and attributes are consistent; spatial composition and identity remain stable; motion order and interaction (passing) are clear; visuals are natural and temporally stable.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 5.995230738073587,
+  "wall_seconds": 6.195034570991993,
+  "finished_at": "2026-12-07T15:18:59.469482+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_motion_0007/candidate.mp4"
+}

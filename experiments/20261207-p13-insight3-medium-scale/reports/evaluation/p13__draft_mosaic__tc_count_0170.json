@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9ae580385231681e06977e4e886e327b7eb8659e32e8dbeceae729d107906580",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "481a51d16db82e52f9b51f7a94c6c6b79b3afed253086eb5d8b536937e2ee15b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "481a51d16db82e52f9b51f7a94c6c6b79b3afed253086eb5d8b536937e2ee15b",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 165,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.36913738772273,
+      "finished_at": "2026-12-07T11:57:42.894317+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:57:31.525089+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows three people roasting marshmallows around a campfire, but there are five chairs present (green, purple, blue, yellow, and an extra purple), not two. The action of roasting marshmallows is clearly depicted with sticks and marshmallows visible in later frames. The spatial layout is consistent with people seated around a central fire pit, and the camera angle shifts slightly but maintains a coherent overhead perspective. The main issue is the incorrect number of chairs, which contradicts the prompt's explicit requirement of 'two chairs'.",
+    "score": 0.6875,
+    "pass": false
+  },
+  "api_wall_seconds": 11.370278276503086,
+  "wall_seconds": 11.66341583058238,
+  "finished_at": "2026-12-07T11:57:42.895390+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_count_0170/draft_mosaic.mp4"
+}

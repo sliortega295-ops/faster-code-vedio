@@ -1,0 +1,177 @@
+{
+  "entities": [
+    {
+      "id": "photographer",
+      "label": "photographer",
+      "shape": "biped",
+      "size": [
+        0.5,
+        1.8,
+        0.4
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "tripod",
+      "label": "tripod",
+      "shape": "custom",
+      "size": [
+        1.066805729237957,
+        1.2990761767713148,
+        0.9134028646189783
+      ],
+      "parts": [
+        {
+          "id": "leg1",
+          "shape": "cylinder",
+          "size": [
+            0.06,
+            1.2,
+            0.06
+          ],
+          "pos": [
+            -0.3,
+            0.55,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            20
+          ],
+          "color": "black"
+        },
+        {
+          "id": "leg2",
+          "shape": "cylinder",
+          "size": [
+            0.06,
+            1.2,
+            0.06
+          ],
+          "pos": [
+            0.3,
+            0.55,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            -20
+          ],
+          "color": "black"
+        },
+        {
+          "id": "leg3",
+          "shape": "cylinder",
+          "size": [
+            0.06,
+            1.2,
+            0.06
+          ],
+          "pos": [
+            0,
+            0.55,
+            -0.35
+          ],
+          "rotation": [
+            -20,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "head",
+          "shape": "box",
+          "size": [
+            0.25,
+            0.15,
+            0.2
+          ],
+          "pos": [
+            0,
+            1.2,
+            0
+          ],
+          "color": "black"
+        }
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "tree",
+      "label": "tree",
+      "shape": "custom",
+      "size": [
+        1.2,
+        2.9000000000000004,
+        1.2
+      ],
+      "parts": [
+        {
+          "id": "trunk",
+          "shape": "cylinder",
+          "size": [
+            0.35,
+            1.8,
+            0.35
+          ],
+          "pos": [
+            0,
+            0.9,
+            0
+          ],
+          "color": "brown"
+        },
+        {
+          "id": "foliage",
+          "shape": "sphere",
+          "size": [
+            1.2,
+            1.4,
+            1.2
+          ],
+          "pos": [
+            0,
+            2.2,
+            0
+          ],
+          "color": "green"
+        }
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "position_left",
+      "kind": "split",
+      "subjects": [
+        "photographer",
+        "tripod",
+        "tree"
+      ],
+      "description": "photographer and tripod on the left of the tree",
+      "direction": "left"
+    },
+    {
+      "id": "setup",
+      "kind": "motion",
+      "subjects": [
+        "photographer"
+      ],
+      "description": "photographer reaches toward tripod to set it up",
+      "signal": "rotate"
+    },
+    {
+      "id": "stationary",
+      "kind": "hold",
+      "subjects": [
+        "tree",
+        "tripod"
+      ],
+      "description": "tree and tripod remain in place"
+    }
+  ]
+}

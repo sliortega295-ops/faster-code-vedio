@@ -1,0 +1,646 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "fixture": "motion",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 32.65930902212858,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "stay": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "templates",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 35.46989804506302,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "flatten": {
+          "frame": 38,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "still": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "contact",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 32.98363534361124,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "moveA": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "hit": {
+          "frame": 47,
+          "basis": "realized contact trigger",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "moveB": {
+          "frame": 49,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "hit",
+            "resolved_event": "hit",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 47,
+            "successor_onset_frame": 49
+          }
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "camera_only",
+      "expected_gate": false,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "world": false,
+      "projection": true,
+      "extended": false,
+      "seconds": 34.11014245450497,
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_effect:slide",
+            "margin": -1,
+            "event": "slide",
+            "type": "motion",
+            "subjects": [
+              "peg"
+            ]
+          },
+          {
+            "code": "event_signal:slide",
+            "id": "slide",
+            "kind": "motion",
+            "declared_frames": 96,
+            "signed_px": -1.1717,
+            "net_peak_px": 1.5908,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null
+          }
+        ],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "stay": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "impossible",
+      "expected_gate": false,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "world": true,
+      "projection": false,
+      "extended": false,
+      "seconds": 27.050592001527548,
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "diameter:tiny",
+            "margin": -1,
+            "id": "tiny",
+            "role": "hero",
+            "group_id": null,
+            "member_count": 1,
+            "f": 0,
+            "d": 0,
+            "want": 32
+          },
+          {
+            "code": "event_bandwidth:hold",
+            "margin": -1,
+            "event": "hold",
+            "frames": 124,
+            "valid": 0,
+            "longest": 0,
+            "want": 8
+          },
+          {
+            "code": "subject_presence:tiny",
+            "margin": -1,
+            "id": "tiny",
+            "role": "hero",
+            "group_id": null,
+            "member_count": 1,
+            "visible_frames": 0,
+            "longest": 0,
+            "want": 8
+          },
+          {
+            "code": "occlusion:tiny",
+            "margin": -0.1111,
+            "id": "tiny",
+            "role": "hero",
+            "group_id": null,
+            "member_count": 1,
+            "f": 0,
+            "occ": 1,
+            "want": "<=.90"
+          },
+          {
+            "code": "framing48:tiny",
+            "id": "tiny",
+            "diameter": 0,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "event_signal:hold",
+            "id": "hold",
+            "kind": "hold",
+            "declared_frames": 124,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null
+          }
+        ],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "hold": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "group",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 31.086874537169933,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "hold": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "orbit",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 30.005387622863054,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "flatten": {
+          "frame": 39,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "still": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "static_contact",
+      "expected_gate": false,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "world": false,
+      "projection": true,
+      "extended": false,
+      "seconds": 21.00077574327588,
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_effect:moveA",
+            "margin": -1,
+            "event": "moveA",
+            "type": "motion",
+            "subjects": [
+              "a"
+            ]
+          },
+          {
+            "code": "event_effect:moveB",
+            "margin": -1,
+            "event": "moveB",
+            "type": "motion",
+            "subjects": [
+              "b"
+            ]
+          },
+          {
+            "code": "event_signal:moveA",
+            "id": "moveA",
+            "kind": "motion",
+            "declared_frames": 53,
+            "signed_px": 0,
+            "net_peak_px": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null
+          },
+          {
+            "code": "event_signal:hit",
+            "id": "hit",
+            "kind": "contact",
+            "declared_frames": 48,
+            "trigger_frame": 46,
+            "approach_gap": 0,
+            "near_gap": 0,
+            "contact_frames": 40,
+            "response_frames": 0,
+            "post_motion_px": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 46,
+            "onset_basis": "realized contact trigger"
+          },
+          {
+            "code": "event_signal:moveB",
+            "id": "moveB",
+            "kind": "motion",
+            "declared_frames": 53,
+            "signed_px": 0,
+            "net_peak_px": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null
+          },
+          {
+            "code": "event_order:moveB",
+            "id": "moveB",
+            "event": "moveB",
+            "reason": "unobserved event onset"
+          }
+        ],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "moveA": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "hit": {
+          "frame": 46,
+          "basis": "realized contact trigger",
+          "signal_pass": false,
+          "order_check": null
+        },
+        "moveB": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "hit",
+            "resolved_event": "hit",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 46,
+            "successor_onset_frame": null
+          }
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "after_static",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 25.53763098269701,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [
+        {
+          "code": "static_after_ignored",
+          "event": "slide",
+          "after": "rel"
+        }
+      ],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "rel"
+          }
+        },
+        "stay": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "after_requirement_alias",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 20.565406382083893,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "changed": {
+          "frame": 48,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "move",
+            "resolved_event": "slide",
+            "resolution": "requirement_alias",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 48
+          }
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "after_actual_inverted",
+      "expected_gate": false,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "world": true,
+      "projection": true,
+      "extended": false,
+      "seconds": 38.004783380776644,
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_order:changed",
+            "id": "changed",
+            "event": "changed",
+            "reason": "observed successor begins before predecessor",
+            "status": "FAIL",
+            "after": "move",
+            "resolved_event": "slide",
+            "resolution": "requirement_alias",
+            "predecessor_onset_frame": 58,
+            "successor_onset_frame": 24
+          }
+        ],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": 58,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "changed": {
+          "frame": 24,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "move",
+            "resolved_event": "slide",
+            "resolution": "requirement_alias",
+            "predecessor_onset_frame": 58,
+            "successor_onset_frame": 24
+          }
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "unmatched_requirement_audit",
+      "expected_gate": true,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "world": true,
+      "projection": true,
+      "extended": true,
+      "seconds": 30.050307147204876,
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "move",
+          "description": "peg glides left"
+        }
+      ],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "stay": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    },
+    {
+      "fixture": "unknown_temporal_dependency",
+      "expected_gate": false,
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "world": true,
+      "projection": true,
+      "extended": false,
+      "seconds": 30.49384956806898,
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_order:slide",
+            "id": "slide",
+            "event": "slide",
+            "reason": "unknown temporal event ID",
+            "status": "FAIL",
+            "after": "no_such_event",
+            "resolved_event": null,
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        ],
+        "omitted": 0
+      },
+      "contract_audit": [],
+      "observed_event_onsets": {
+        "slide": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "no_such_event",
+            "resolved_event": null,
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "stay": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "specific_regression_assertion": true,
+      "match": true
+    }
+  ],
+  "at": "2026-12-02T07:39:30.808508+00:00",
+  "gpu_visible": ""
+}

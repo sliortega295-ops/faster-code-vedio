@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s1024__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d09b74c91f6d6e6d1f486353a3cc3ea478d4ff24699cd7f288952549f782c2d1",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "e5589c525dbe268a0d755b459d8da8da62eea3addacbc43ddd1a5c13bfe48639",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e5589c525dbe268a0d755b459d8da8da62eea3addacbc43ddd1a5c13bfe48639",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 107,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.576113093644381,
+      "finished_at": "2026-12-08T09:55:49.674774+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:43.098572+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a red toy car starting at the left and moving steadily rightward, passing a gray building, a tan building, and three stylized trees. Subject counts, attributes, spatial order, and motion direction all match the prompt with stable, coherent rendering.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 6.578034739941359,
+  "wall_seconds": 6.727882757782936,
+  "finished_at": "2026-12-08T09:55:49.676634+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s1024__tc_motion_0085/candidate.mp4"
+}

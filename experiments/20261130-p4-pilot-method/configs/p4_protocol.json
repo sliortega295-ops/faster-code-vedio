@@ -1,0 +1,198 @@
+{
+  "stage": "P4-Pilot",
+  "frozen_at": "2026-12-01T01:55:26.258569+00:00",
+  "method": "BAM-4D v1",
+  "pilot_manifest_sha256": "84016e6ad92aaea4152b9e4f82074cd6e71b48668fe459a6998365293b422a89",
+  "p3_finalization_sha256": "4e77d026c58eb5b10d388c208d4bf225714692b1dcdb5552809d4cf553d3c0e7",
+  "p2_summary_sha256": "7ddd1f7d1e72af669d46d7dd843f618ef674ee2335b6c179d238a17ba95804a8",
+  "p3_evaluation_script_sha256": "e77787a342466aa85243c7f2701155985f6160e8c809b10e9d5dd1ed48e35ab0",
+  "evaluation_adapter_sha256": "566290dfcb6af67cf1d2469f0cce05db1cbeec3f7a261b120dcfdf948162d061",
+  "p3_baselines": {
+    "pure": "experiments/20261130-p3-baselines-e0/reports/p3_pass_rate_20.json",
+    "e0": "experiments/20261130-p3-baselines-e0/reports/p3_e0_cost_accounting.json",
+    "pure_sha256": "e2b9e3a3620ec7cda10db8c862e12f52bef7711ab259b186937dc4b6d17bb449",
+    "e0_sha256": "5d764998a44e3651d6ad09ff6c1d1a8fe88517e91801dd9530a0acb03eba59a0"
+  },
+  "compiler": {
+    "source_lines": 588,
+    "only_primitives": true,
+    "no_assets": true,
+    "time": "seconds; 124 frames @24fps",
+    "renderer": "Three.js CPU SwiftShader, MeshBasicMaterial, no shadow/PBR/texture",
+    "world_assertions": "finite transforms, support/broad-phase AABB nonpenetration, contact trigger, event realization, frustum and camera collision; approximate symbolic not rigid-body solver",
+    "projection_assertions": "all 124 native frame times; 480x272 offscreen Color-ID masks (source area x4), visible equal-area diameter, solo depth-free target silhouette for visibility, latent 60x34 grid with 16x16 source pixels and 4-frame temporal bins; continuous valid evidence run"
+  },
+  "thresholds": {
+    "spatial_tested_min_px": 32,
+    "safe_px": 48,
+    "temporal_tested_min_frames": 8,
+    "safe_frames": 12,
+    "occlusion_max_exclusive": 0.85,
+    "p2_h3_brackets": {
+      "spatial": {
+        "model": "h3",
+        "sweep": "spatial",
+        "bins": [
+          16,
+          32,
+          64,
+          96,
+          160
+        ],
+        "rule_pass": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "unit": "px",
+        "minimum_tested_pass": 32,
+        "monotone_observed": true,
+        "status": "BRACKETED",
+        "statement": "(16, 32] px（最小通过 32）",
+        "bracket": {
+          "lower_exclusive": 16,
+          "upper_inclusive": 32
+        },
+        "nominal_source_vae_latent_cells_diameter_at_first_pass": 2.0,
+        "nominal_source_dit_patch_cells_at_first_pass": 1.0
+      },
+      "temporal": {
+        "model": "h3",
+        "sweep": "temporal",
+        "bins": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "rule_pass": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "unit": "frames",
+        "minimum_tested_pass": 8,
+        "monotone_observed": true,
+        "status": "BRACKETED",
+        "statement": "(4, 8] frames（最小通过 8）",
+        "bracket": {
+          "lower_exclusive": 4,
+          "upper_inclusive": 8
+        },
+        "minimum_tested_pass_seconds": 0.3333333333333333
+      }
+    },
+    "p2_quality_l1_delta": 1.75,
+    "p2_quality_l3_delta": 4.75
+  },
+  "experiment_matrix": {
+    "coding": 48,
+    "h3": 48,
+    "edenlive": 8,
+    "full_qwen": 20,
+    "full_closed": 20,
+    "no_ruler2": 4,
+    "history": 4,
+    "e0_ids": [
+      "vg_sample_0166",
+      "vg_sample_0082",
+      "phy_028",
+      "phy_131"
+    ],
+    "dedup_track1_track3": true,
+    "eden_both_backbones": true
+  },
+  "coding_policy": {
+    "initial": 1,
+    "max_repairs": 3,
+    "visual_call": "at most one four-frame coarse visual check upon first symbolic pass with remaining repair budget; may trigger next bounded repair; never recheck visual",
+    "early_stop": "first gate pass with no unrepaired visual warning, otherwise stop at budget and render chronological last compile-valid IR as explicitly unaccepted diagnostic fallback; no executable IR is FAIL",
+    "stateless": "fixed system schema plus {prompt,current_ir,diagnostics}; no accumulated history",
+    "history_ablation": "same initial, append all prior assistant responses and user repair payloads",
+    "no_ruler2_ablation": "same initial and prompt, no projection gate during repair; posthoc projection measured but excluded from method cost",
+    "ablation_initial": "exact Full Qwen initial response reused; count its actual usage once in standalone per-variant cost, mark reuse; no extra API call",
+    "diagnostics": "actual Qwen tokenizer <300 tokens for symbolic errors",
+    "symbolic_pass": "world AND projection; separate gate acceptance, executable delivery, benchmark pass",
+    "correlation": "Kendall tau-b and Spearman rho on realized H3 Full outputs, joint=(world grouped margin score+projection safe-margin score)/2, report per-backbone and dataset plus pooled; pass-constant groups undefined; ablations exploratory"
+  },
+  "qwen_coding": {
+    "model": "qwen/qwen3.8-27b",
+    "seed": 42,
+    "reasoning_effort": "medium",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 8192,
+    "response_format": "json_object",
+    "transport": "exact incomplete length retries may use low reasoning, no valid resampling; visual nonthinking max512"
+  },
+  "closed": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "transport": "P3 direct isolated local codex exec --json, new runtime each call, native tools/web/memory disabled, no project mounts; no credential gateway"
+  },
+  "h3": {
+    "checkpoint": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va",
+    "seed": 42,
+    "updates": 20,
+    "keep": 5,
+    "video_only": true,
+    "prompt": "original plus deterministic semantic color legend; no reference image",
+    "no_video_first": true
+  },
+  "edenlive": {
+    "checkpoint": "/path/to/BAM4D_WORKSPACE/models/EdenLive",
+    "config": "wan22_5b_720p_few_step.yaml",
+    "seed": 42,
+    "steps": 4,
+    "cover": "decoded first frame of same proxy; native architecture requires first-frame input, no outside reference",
+    "prompt": "same augmentation; original benchmark questions only for final judge"
+  },
+  "gpu_policy": "single-card only, fresh nvidia-smi idle check per launch, two identical local Qwen replicas for concurrent coding/judge, remaining cards all available to ready render jobs; expand judge replicas when rendering queue drained; stop only own processes",
+  "repos": {
+    "CodeVideoModel": {
+      "commit": "404e03d67c2977b441622ce94411470bb84984a8",
+      "clean": true
+    },
+    "EdenLive": {
+      "commit": "2ea01626e6eaa32592a3b466d99d9739ceca35b0",
+      "clean": true
+    },
+    "MiniMax-H3": {
+      "commit": "199b7d0e1fd95e7b3eafa8c15eca692534142427",
+      "clean": true
+    },
+    "Coda": {
+      "commit": "757ccb0fb1afbff7fb73d8199f8b84b68d5885d9",
+      "clean": true
+    }
+  },
+  "sources": {
+    "scripts/bam4d.js": "76ad8f421484bcb34164b55145e927d73083bf8eb8de9ea921747ab3e2f969bf",
+    "scripts/bam_runner.py": "2c64615b83843376d2769eff506055d7cc3c205b184db2d590a0b5561730e714",
+    "scripts/coding_driver.py": "2ef158a8c733e6a57c02951f04256aad7bc47ababa53018bcabbb9a0f9cb5a06",
+    "scripts/coding_model.py": "a97c9c599f6f1c48ece3333d99240c1c14382c012de15108704ae79b202f30cf",
+    "scripts/common.py": "6e6ce3c521341e67a59d643bd6a82e1adcdcc9d19de6c9a010abd274b4041026",
+    "scripts/controller.py": "81bba2614d7eba89ba6973fdd6211d5408fc2295b92e42bdd520191b3e719ff9",
+    "scripts/eden_worker.py": "a855799bde58da8148dd15055e83b4a312489f2d859576cf0cd7ee9ec10b89ac",
+    "scripts/evaluate_p3.py": "e77787a342466aa85243c7f2701155985f6160e8c809b10e9d5dd1ed48e35ab0",
+    "scripts/freeze_p4.py": "ea302f4905f15bf01caeecc1037eb59d3a6229849346b46ae4872ef1114e2f45",
+    "scripts/gpu_helpers.py": "e100021591fd8c913e0bf78f8ff8cfa13b20fcf56eb06ad9883748be23f94464",
+    "scripts/p4_env.sh": "72759958fea6cc74ac8ea38bc8e378e8cb25593639d0080ac648d9a2118a43ff",
+    "scripts/qwen_api.py": "cdf75d379deb7850d4b710a33ab52be5b09b116976bef78ecf95e0780cb63a0a",
+    "scripts/qwen_router.py": "6209a2ee77aae5cb52a7ad25f2a9ae7980170e478f8b56b094741a70e776c4ac",
+    "scripts/qwen_service.py": "c4018b619b76f60a026ebf8f552c995e11c8316de8ae1a4e86dbd37ec6007e4c",
+    "scripts/ref_worker.py": "db29fd67cfc9c97c378edfee3c3ad6b504ac80cc6c3b959654b40e51385b3a25",
+    "scripts/test_bam.py": "20cf3fc74e642695b6998ef1b368d7cef642048780be3dd1205cb746974850d5",
+    "scripts/vllm_cli.py": "4d2fb48064524207c97a6987c90cd3373c72ad4ec9c0f0d5641e8af84d6ccd67",
+    "configs/bam_visual_prompt.txt": "6918882e242cc2de82209b683e5b57f6353a4425a5f1139d6ec550fa3cf0bec5",
+    "configs/bam_schema_prompt.txt": "ea8a997d4512bb6cefcb6ae40852c29c1d4b2cf10e67c8df8271bd5ab5b58a5e",
+    "artifacts/vendor/three.module.js": "39e62f76ce2c8fcb943b6e271679bd64e04edda17baa7c7cc3d217c799f45513"
+  },
+  "jobs_sha256": "585cab6e6ea8228ebf0c81ba2b6397cef6169555aff7ea80911f823865fb3103",
+  "render_jobs_sha256": "ab1c3d0c7eb9aa81cceeed64bbd2803645419ea1d57ae5086b30bb230e4ecf4e",
+  "smoke_sha256": "4c4fff607a0a34980447fea86d4f74e32c1e5e3c1a5d4503c067be3be263a5fe"
+}

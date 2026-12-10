@@ -1,0 +1,48 @@
+{
+  "job": "p18__cvm__s1024__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "57e015bacf23f893c804073ac559906e44bdd0ee628461f1e7cb1470ebb4ba19",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "a77ac8e07c209397bd143e84028fa9296edb38eecd867b2c26a24a4ecceaa314",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a77ac8e07c209397bd143e84028fa9296edb38eecd867b2c26a24a4ecceaa314",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 155,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.258696421980858,
+      "finished_at": "2026-12-08T09:55:39.372582+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:28.113785+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a vending machine within a forest setting, matching all explicit prompt requirements. The spatial layout (gorilla left, machine right, forest background) is stable across all frames. The action is minimal (sitting), which is correctly depicted. A minor visual coherence issue is the abrupt disappearance of the vending machine's product display and lights around the 1.3s mark, which is a temporal inconsistency but does not contradict the core prompt.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 11.259888537228107,
+  "wall_seconds": 11.419025093317032,
+  "finished_at": "2026-12-08T09:55:39.373699+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 155,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__s1024__tc_spatial_0011/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "f2e1a508aa57c01b4ec4c741e12b3139f79e9b81fdf06e06f7819b234d8f7e0e",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "acf5467fd602c568d700b923daf66d4ef32cb4ab5eba9399a3ae66cb7583dcde",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "acf5467fd602c568d700b923daf66d4ef32cb4ab5eba9399a3ae66cb7583dcde",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.635682713240385,
+      "finished_at": "2026-12-08T21:23:34.607061+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:23.971268+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The scene contains a red figure, a tripod, and a tree, but the figure is static and never interacts with the tripod, so the core action 'setting up a tripod' is absent. The tripod is positioned to the right of the figure, not clearly 'on the left of a tree' as a setup action. Layout is stable and consistent, but the essential action requirement is unverified.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 10.636946007609367,
+  "wall_seconds": 10.89542480558157,
+  "finished_at": "2026-12-08T21:23:34.608242+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_spatial_0006/candidate.mp4"
+}

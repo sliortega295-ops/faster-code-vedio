@@ -1,0 +1,311 @@
+{
+  "job": "p13__draft_mosaic__vg_sample_0085",
+  "pilot": "vg_sample_0085",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/vg_sample_0085/draft_mosaic.mp4",
+  "video_sha256": "6f1343f980f1e8320995fe1ee4aeb5610ec9203be77876182972a5317d6dc3f4",
+  "started_at": "2026-12-07T11:54:40.654452+00:00",
+  "benchmark": "VGIF",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "VGIF",
+    "objective": 0.6666666666666666,
+    "raw_correct": 11,
+    "dependency_correct": 10,
+    "question_count": 15,
+    "dependency_blocked_official_count": 1,
+    "blocked_total": 4,
+    "nodes": [
+      {
+        "id": "q1",
+        "question": "Is there a bowling ball visible in the scene?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Black bowling ball with finger holes visible on ramp from first frame."
+      },
+      {
+        "id": "q2",
+        "question": "Is the bowling ball glossy and black?",
+        "type": "attribute",
+        "dependency": "q1",
+        "dependency_ids": [
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Black ball shows bright specular highlights, indicating a glossy surface."
+      },
+      {
+        "id": "q3",
+        "question": "Is there a short rubber ramp that the ball can roll off?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Short blue-edged ribbed rubber ramp present; ball rolls off it."
+      },
+      {
+        "id": "q4",
+        "question": "Is the action set in a gym hallway?",
+        "type": "location",
+        "dependency": "q1 AND q3",
+        "dependency_ids": [
+          "q1",
+          "q3"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Long wood-floored corridor with gym equipment and ceiling lights visible."
+      },
+      {
+        "id": "q5",
+        "question": "Does the bowling ball roll off the ramp?",
+        "type": "action",
+        "dependency": "q1 AND q3 AND q4",
+        "dependency_ids": [
+          "q1",
+          "q3",
+          "q4"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Ball starts on blue ramp, then appears on floor beside dumbbell in later frames."
+      },
+      {
+        "id": "q6",
+        "question": "Is a metal dumbbell visible?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Dumbbell with silver metal bar and pink plates lies on floor."
+      },
+      {
+        "id": "q7",
+        "question": "Does the rolling bowling ball clip/hit the dumbbell?",
+        "type": "action",
+        "dependency": "q5 AND q6",
+        "dependency_ids": [
+          "q5",
+          "q6"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Ball rolls off ramp into dumbbell; clear contact/overlap visible at 0.8s frame."
+      },
+      {
+        "id": "q8",
+        "question": "Is there a row of upright water bottles visible?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Row of upright colored water bottles visible behind the ball."
+      },
+      {
+        "id": "q9",
+        "question": "Are the water bottles positioned by a mirrored wall?",
+        "type": "location",
+        "dependency": "q8",
+        "dependency_ids": [
+          "q8"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Bottles line a reflective wall showing mirrored gym equipment and lights."
+      },
+      {
+        "id": "q10",
+        "question": "After being hit, does the dumbbell skid into the row of water bottles?",
+        "type": "action",
+        "dependency": "q7 AND q8",
+        "dependency_ids": [
+          "q7",
+          "q8"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": false,
+        "reason": "Dumbbell stays in foreground, never reaching the background row of bottles."
+      },
+      {
+        "id": "q11",
+        "question": "Do the water bottles topple one-by-one as a chain reaction?",
+        "type": "state",
+        "dependency": "q10 AND q9",
+        "dependency_ids": [
+          "q10",
+          "q9"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q10"
+        ],
+        "correct": false,
+        "reason": "Background row stays upright; only two foreground bottles fall, not a one-by-one chain."
+      },
+      {
+        "id": "q12",
+        "question": "Is there a phone resting on a bench in the scene?",
+        "type": "entity",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Green-cased phone rests on yellow padded bench in later frames."
+      },
+      {
+        "id": "q13",
+        "question": "Does the last falling bottle knock the phone on the bench?",
+        "type": "action",
+        "dependency": "q11 AND q12",
+        "dependency_ids": [
+          "q11",
+          "q12"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q11"
+        ],
+        "correct": false,
+        "reason": "White bottle leans against bench; phone stays upright and undisturbed."
+      },
+      {
+        "id": "q14",
+        "question": "Does the phone slide along the bench and then come to a stop?",
+        "type": "state",
+        "dependency": "q13",
+        "dependency_ids": [
+          "q13"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q13"
+        ],
+        "correct": false,
+        "reason": "Phone rests stationary on yellow bench; no sliding motion visible across frames."
+      },
+      {
+        "id": "q15",
+        "question": "After the phone stops sliding, does its screen light up?",
+        "type": "causal",
+        "dependency": "q14",
+        "dependency_ids": [
+          "q14"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q14"
+        ],
+        "correct": false,
+        "reason": "Phone screen changes from black at 3.8s to colorful wallpaper by 4.2s."
+      }
+    ],
+    "qa_rounds": 9,
+    "rubric": {
+      "scores": {
+        "Cin": {
+          "score": 4,
+          "reason": "Low tracking camera, polished lighting, clear mirror; chain readable, but dumbbell-to-bottle impact and phone slide are not clearly staged."
+        },
+        "Pur": {
+          "score": 4,
+          "reason": "All specified items present; only blurred incidental gym equipment in background; no people, overlays, or extra props."
+        },
+        "Mot": {
+          "score": 4,
+          "reason": "Smooth roll, impacts, sequential bottle falls, and screen light-up; camera tracking stable with no visible jitter or pops."
+        },
+        "Phy": {
+          "score": 3,
+          "reason": "Plausible rolling and toppling, but ball (not dumbbell) knocks bottles and phone does not visibly slide before screen lights."
+        }
+      },
+      "summary": "A polished low-angle ad-style shot executes most of the chain reaction smoothly, with minor deviations in the dumbbell's role and the phone's slide."
+    },
+    "mean_raw_rubric": 3.75,
+    "subjective_code": 0.7500000000000001,
+    "subjective_paper": 0.6875,
+    "score": 0.7083333333333334,
+    "score_paper": 0.6770833333333333,
+    "causal_correct": 0,
+    "causal_count": 1,
+    "pass": false,
+    "failure_tags": {
+      "physical_causal": 1
+    },
+    "blocked_ids": [
+      "q11",
+      "q13",
+      "q14",
+      "q15"
+    ],
+    "direct_failure_ids": [
+      "q10"
+    ],
+    "video_sample_fps": 6
+  },
+  "finished_at": "2026-12-07T12:14:13.322006+00:00"
+}

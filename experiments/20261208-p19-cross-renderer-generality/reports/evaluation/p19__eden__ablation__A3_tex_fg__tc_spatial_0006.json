@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a705bfd41c4839b30d7d2334e861d9efa0d5017dde2851a3ffa8763b0e6d7f78",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "bbfe66b924ff953493512e73e3bb08e29dfd2ccbbc3cfa2ef1c6321c928f1a3f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "bbfe66b924ff953493512e73e3bb08e29dfd2ccbbc3cfa2ef1c6321c928f1a3f",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 160,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.43671490252018,
+      "finished_at": "2026-12-08T21:23:39.447418+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:28.010594+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The scene contains a red figure, a tripod, and a tree, but the figure is on the far left, the tripod is in the center, and the tree is on the right. The prompt requires the tripod to be on the left of the tree, which is not the case. Furthermore, the figure is completely static throughout the entire video, performing no action of 'setting up' the tripod. The tripod itself is also static and appears to be in a disassembled or collapsed state, not being actively set up.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 11.438646584749222,
+  "wall_seconds": 11.674586545675993,
+  "finished_at": "2026-12-08T21:23:39.449271+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 160,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_spatial_0006/candidate.mp4"
+}

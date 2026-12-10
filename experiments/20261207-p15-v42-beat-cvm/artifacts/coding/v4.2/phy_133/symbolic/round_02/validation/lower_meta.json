@@ -1,0 +1,135 @@
+{
+  "inventory_ids": [
+    "bottle",
+    "rock"
+  ],
+  "requirements": [
+    {
+      "id": "hurl",
+      "kind": "motion",
+      "subjects": [
+        "bottle"
+      ],
+      "description": "bottle hurled with significant force toward rock",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "collide",
+      "kind": "contact",
+      "subjects": [
+        "bottle",
+        "rock"
+      ],
+      "description": "bottle collides with rock surface on impact"
+    }
+  ],
+  "covered_requirements": [
+    "collide",
+    "hurl"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "hurl"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "bottle",
+        "rock"
+      ],
+      "requirement": "hurl"
+    }
+  ],
+  "events": [
+    {
+      "id": "hurl",
+      "kind": "motion",
+      "subjects": [
+        "bottle"
+      ],
+      "actors": [
+        "bottle"
+      ],
+      "requirement": "hurl",
+      "start": 0,
+      "end": 1.0,
+      "direction": "right",
+      "after": "collide",
+      "evidence": [
+        "bottle"
+      ]
+    },
+    {
+      "id": "collide",
+      "kind": "contact",
+      "subjects": [
+        "bottle",
+        "rock"
+      ],
+      "actors": [
+        "bottle"
+      ],
+      "requirement": "collide",
+      "start": 1.0,
+      "end": 2.0,
+      "direction": "right",
+      "after": "hurl",
+      "evidence": [
+        "bottle",
+        "rock"
+      ]
+    }
+  ],
+  "palette": {
+    "bottle": "red",
+    "rock": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "bottle",
+    "rock"
+  ],
+  "directional_events": [
+    "hurl"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

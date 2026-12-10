@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "79da75b5ef49ae28603c297877fdfcf384adcfdb2d365d13ec3c2b29fe0be50d",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "f2c73c01f8552d4f438c47ecdaf8ad684dfd01c1648a3eb18465a0dbc8d12b54",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "f2c73c01f8552d4f438c47ecdaf8ad684dfd01c1648a3eb18465a0dbc8d12b54",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.996011100709438,
+      "finished_at": "2026-12-08T04:26:52.178951+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:45.182849+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a girl (green figure) walking on the left side of a red elephant. The spatial relationship is maintained throughout the sequence, and the walking action is continuous. The visual style is a simple 3D render, which is consistent but lacks high-fidelity detail, hence a minor deduction in visual coherence.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 6.997272033244371,
+  "wall_seconds": 7.1524139530956745,
+  "finished_at": "2026-12-08T04:26:52.180145+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_spatial_0088/candidate.mp4"
+}

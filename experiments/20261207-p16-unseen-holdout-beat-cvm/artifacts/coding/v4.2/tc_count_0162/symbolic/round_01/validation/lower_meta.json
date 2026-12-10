@@ -1,0 +1,126 @@
+{
+  "inventory_ids": [
+    "cat",
+    "bird1",
+    "bird2"
+  ],
+  "requirements": [
+    {
+      "id": "lounge",
+      "kind": "hold",
+      "subjects": [
+        "cat"
+      ],
+      "description": "cat lounges low in garden"
+    },
+    {
+      "id": "swoop",
+      "kind": "motion",
+      "subjects": [
+        "bird1",
+        "bird2"
+      ],
+      "description": "two birds swoop overhead",
+      "direction": "down",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "lounge",
+    "swoop"
+  ],
+  "contract_issues": [
+    {
+      "code": "ignored_unsubstantiated_frame_exit",
+      "event": "swoop",
+      "exemption_granted": false
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "lounge",
+      "kind": "hold",
+      "subjects": [
+        "cat"
+      ],
+      "requirement": "lounge",
+      "start": 0,
+      "end": 5.168,
+      "evidence": [
+        "cat"
+      ]
+    },
+    {
+      "id": "swoop",
+      "kind": "motion",
+      "subjects": [
+        "bird1",
+        "bird2"
+      ],
+      "actors": [
+        "bird1",
+        "bird2"
+      ],
+      "requirement": "swoop",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "after": "lounge",
+      "evidence": [
+        "bird1",
+        "bird2"
+      ]
+    }
+  ],
+  "palette": {
+    "bird1": "red",
+    "bird2": "green",
+    "cat": "black"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "cat",
+    "bird1",
+    "bird2"
+  ],
+  "directional_events": [
+    "swoop"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

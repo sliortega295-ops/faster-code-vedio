@@ -1,0 +1,1307 @@
+{
+  "stage": "P18",
+  "frozen_at": "2026-12-07T19:16:48.556253+00:00",
+  "selection": {
+    "hard": "fixed Dev8",
+    "holdout": "frozen P16 manifest",
+    "new_coding": "Hard only"
+  },
+  "sources": {
+    "CVB": {
+      "commit": "5463a61533ffe04c2fbaac99010e176a7fff0995",
+      "prompt_only": true
+    },
+    "VGIF": {
+      "commit": "86a76525eeb2087097f4dd829edff114e69456ce",
+      "data_sha256": "94abd05923cf8fcd3d57160567f46313bb49be4f1298a1a68c5e951aa0069d08"
+    },
+    "PhyGen": {
+      "commit": "f8642cb796f3bcb01f0b7c1b2ec53b75d357c739",
+      "files": {
+        "prompts.json": "f09559115cf436392b8d1e039b3cff1af949017ad5de5c88e0cc897998005f0c",
+        "single_question.json": "e3f3668dc04c647f025d65734a87d692bae7fb4a07f61d9a8891b1701267edfa",
+        "multi_question.json": "7715550641df0b666b82feb0cb1692e2ba81367af282feb73bc61adc47029e66",
+        "video_question.json": "61d7e0d635771eaa24617a32c961f588e105af78d0dc5fa704d7d76ba31eb8b5",
+        "explicit_prompts.json": "23e8a0b64cb0f82bceb0345fdade79ad4236364d82f4a23b7a612967aaf72234"
+      }
+    },
+    "T2V-CompBench": {
+      "commit": "dd5eff7b93af0550b9efa2bdabbb21b3b017ceda",
+      "branch": "V2",
+      "url": "https://github.com/KaiyueSun98/T2V-CompBench",
+      "arxiv": "https://arxiv.org/abs/2407.14505"
+    }
+  },
+  "generation": {
+    "seed": 42,
+    "updates": 20,
+    "scheduler_input_steps": 21,
+    "width": 960,
+    "height": 544,
+    "fps": 24,
+    "frames": 124,
+    "pure": "native t2va, prompt alone",
+    "direct_spec": "video-only ref2va, keep=5, original text + unchanged BAM-4D color legend, no image; failure diff only coding",
+    "core_source_hashes": {
+      "scripts/bam4d.js": "5a7d1b87de5043bad148dc7e87f28bb6a08a387b9d9ea31f39272f20ced37c89",
+      "scripts/bam_schema.py": "a4a0498ec886bc42c1c12fce28f76220c340d3b31d6abe5707a10193af985bc7",
+      "scripts/bam_runner.py": "8460071dc83d48274a75245f6309e8050ce26603b97d8c8ca5f7c6f00c97f786",
+      "scripts/coding_driver.py": "2b87099baae798b26824f529b92c9c7493692fa3c5a508a66cbb94ec873a05d5",
+      "scripts/coding_model.py": "bd28c0952668c9cc3d87eab54a78a630dcf1c03a0263fb9d213054653b2deac9",
+      "configs/bam_schema_prompt.txt": "921e84b466b309934954dfa265f23cce0ee1f014fd84f452b6277326810d8ee2",
+      "configs/bam_visual_prompt.txt": "6918882e242cc2de82209b683e5b57f6353a4425a5f1139d6ec550fa3cf0bec5",
+      "artifacts/vendor/three.module.js": "39e62f76ce2c8fcb943b6e271679bd64e04edda17baa7c7cc3d217c799f45513"
+    },
+    "p45_finalization_sha256": "c2491ea0257aa59923b5b6f61629d478f76084c168994e308378b0525c3e7b04"
+  },
+  "objective_policy": {
+    "implementation": "P5 adapted CompBench V2, not leaderboard-compatible: same DINO-tiny family HF conversion; SAM ViT-B first-frame masks + official bundled CoTracker3 scaled_offline sparse tracks in place of full DOT; 16 equally time-spaced frames; official-style spatial 2D and count formulas; foreground-background relative motion",
+    "detector": "IDEA-Research/grounding-dino-tiny@a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sam": "facebook/sam-vit-base@70c1a07f894ebb5b307fd9eaa97b9dfc16068f",
+    "tracker": "facebook/cotracker3@bf55ea50d4390e1820a267f131cd6587240fb2c5",
+    "detector_box_threshold_spatial_motion": 0.35,
+    "detector_box_threshold_count": 0.4,
+    "text_threshold": 0.25,
+    "nms_iou": 0.9,
+    "spatial_count_strict": "all specified relations/counts correct in >=12 of 16 frames",
+    "motion_strict": "every target correct background-compensated axis direction, displacement >=3% frame axis, visible at first+last for >=8 sampled foreground tracks; background >=8 tracks; otherwise fail",
+    "motion_score": "mean clipped abs(target-direction net displacement)/frame dimension, zero for absent, wrong-direction targets; report direction pass separately (not official leaderboard scaling)",
+    "gate": "Medium strict objective; no hidden QA labels; object labels/directions/counts all literal prompt facts",
+    "independence": "same detector for gate and final Medium primary pass; additionally independent prompt-only VLM score and pass"
+  },
+  "evaluation": {
+    "gate": "Easy/Hard: prompt-only lightweight Qwen nonthinking, 16 chronological frames, conservative all critical prompt requirements met; no reference/official QA; failure evidence only <=200 Qwen tokens; technical failure fail closed with explicit marker",
+    "final_easy_medium": "independent prompt-only Qwen rubric content/layout/action-time/visual coherence each integer 0..4; normalized mean; VLM strict all >=3 and no critical mismatch; Medium strict primary objective. No official CVB reference used.",
+    "final_hard": "exact P4.5/P3 evaluate_p3.py adapted VGIF-Score + PhyGenEval, thresholds unchanged; isolated from coding and gates",
+    "missing": "all denominators fixed; missing output not passed, score null; complete-case mean and lower-bound zero imputation separate",
+    "video_first": "reuse same Pure seed42 video and gate for both backbones; passed -> no coding and no second H3; failed -> one new independent full BAM v2 coding call sequence with observed failure text; no official QA"
+  },
+  "matrix": {
+    "tasks": 12,
+    "stage": "P16"
+  },
+  "rows": [
+    {
+      "id": "vg_sample_0141",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Foreground Midground Background Coordination (前中后景协同调度)"
+      },
+      "prompt": "Create a boutique product video in a minimalist studio. Foreground: a pair of matte white sneakers on a rotating pedestal. Midground: a stylist in a navy shirt pulls a thin satin ribbon through the laces. Background: a large circular softbox and a gray seamless wall. When the ribbon tightens, the sneaker tongue settles flat; as a result, the pedestal rotation speeds up slightly and the softbox catchlight becomes a crisp ring on the shoe leather.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0141/prompt.txt",
+      "prompt_sha256": "831efae37140d15723277b8a7389de8e331820a4d1c35a043bd36b77afca03f2",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0141/entry.json",
+      "entry_sha256": "b1eb193722e0f398c6b8d866dab1d43b4e4dee656fa280cc59a09d3f19c94c55",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0141/full20_mosaic_42.png",
+        "sha256": "9fb5d29d42000a49b9734182e6b13118c98f0c15a11bbc77a21dd039785854be",
+        "source": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0141/style_only.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__vg_sample_0141.json",
+        "sha256": "6ac9257c2428054754fb0e37613a07d60d9621d2eba0d38bf138f76cc589d6f5"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/vg_sample_0141.json",
+        "sha256": "b1eb193722e0f398c6b8d866dab1d43b4e4dee656fa280cc59a09d3f19c94c55"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "vg_sample_0167",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "prompt": "Create a cinematic coffee commercial in a narrow morning alley. The camera starts behind dangling laundry lines, then glides forward between steaming street carts and a chalk menu board into a tiny café. A barista in a tan apron grinds beans, then pours latte art into a glossy red cup. When the cup lands on a saucer, the foam rosette settles, and a nearby wind chime begins to ring from the vibration.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0167/prompt.txt",
+      "prompt_sha256": "f42fdcf6217d0e743bec9b1744c7ace877e0cac6d99a2e20cfc064e05e442ae0",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0167/entry.json",
+      "entry_sha256": "24c02e7d2e2ada927459d09d0d16e1492c82681e8375363a80f5cf58f66335be",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0167/full20_mosaic_42.png",
+        "sha256": "fe13ae736041b99d5a062676daca327e962c46ccd4348f93f536551f73050339",
+        "source": "experiments/20261204-p8-v32-main20/artifacts/style_ref/vg_sample_0167/reference.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__vg_sample_0167.json",
+        "sha256": "205d1b2c7d9d4585583ad23342b6ead58f1f8c9101379f199749bf8294f59735"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/vg_sample_0167.json",
+        "sha256": "24c02e7d2e2ada927459d09d0d16e1492c82681e8375363a80f5cf58f66335be"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "vg_sample_0161",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Mirror Reflection and Framing Composition (镜像与框中框构图)"
+      },
+      "prompt": "Create a smartphone ad in an elevator lobby. The camera films a tall mirrored pillar; in its reflection, a delivery courier in a neon vest approaches, framed by the open elevator doors. A woman with a suitcase stands outside the reflection. The courier raises the phone to scan a QR code on the pillar; the scan unlocks the elevator panel, making the doors slide shut behind his reflected figure and the floor indicator glow.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0161/prompt.txt",
+      "prompt_sha256": "40a000b161d061e132b1b0c34af208abc56fd7f4cc827527e02ecc5eed38aa44",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0161/entry.json",
+      "entry_sha256": "bc1d98f2577cea284860ebe9d013c6bd08a6a848edc62c873c3cc6fe5a4d0787",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0161/full20_mosaic_42.png",
+        "sha256": "4a8a6cf485fb5fe9998f9cdef5d33810a1d952b47e75dc027413f937a6a501fd",
+        "source": "experiments/20261204-p8-v32-main20/artifacts/style_ref/vg_sample_0161/reference.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__vg_sample_0161.json",
+        "sha256": "9bdbe38531c98ededd03298b3e94422e805eacefc3460f6f16f7c5b61591a19b"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/vg_sample_0161.json",
+        "sha256": "bc1d98f2577cea284860ebe9d013c6bd08a6a848edc62c873c3cc6fe5a4d0787"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "vg_sample_0085",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "prompt": "Create a sleek ad-style shot in a gym hallway: a glossy black bowling ball rolls off a short rubber ramp, clips a metal dumbbell, and the dumbbell skids into a row of upright water bottles by a mirrored wall. Bottles topple one-by-one, and the last bottle knocks a phone on a bench so it slides and stops with the screen lighting up. Keep the camera low and tracking the chain reaction.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0085/prompt.txt",
+      "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0085/entry.json",
+      "entry_sha256": "5b23aebca24e5cff3fc6eb5d28d4256a7cbd962dcff25477c0c600f6d9dea49b",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/vg_sample_0085/full20_mosaic_42.png",
+        "sha256": "e7b55cc4cd2a35ecd4cc855e6941dffd0b6b94f0af6232d1c49cc9b5a67d2b11",
+        "source": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0085/style_only.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__vg_sample_0085.json",
+        "sha256": "61168ea8369828838152e8a985c4f20ef124285f0b724a3939d5dbd7ef25401d"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/vg_sample_0085.json",
+        "sha256": "5b23aebca24e5cff3fc6eb5d28d4256a7cbd962dcff25477c0c600f6d9dea49b"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "phy_004",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "PhyGen",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Gravity",
+        "physical_laws": "Lack of gravity"
+      },
+      "prompt": "A squeeze of honey is slowly released in the space station, spreading the liquid into the surrounding area",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_004/prompt.txt",
+      "prompt_sha256": "b58406c1c524f1353b88e85c75938d8f9859a4673b87a2109298a246f4befb82",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_004/entry.json",
+      "entry_sha256": "a436c4f84af25845c14baf43f09a9b1639b55bf639c90063de80bb7cb7423144",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_004/full20_mosaic_42.png",
+        "sha256": "83122928cb282f03cad092bb1518def193608e454b774970231ac8e09c9f40b8",
+        "source": "experiments/20261204-p8-v32-main20/artifacts/style_ref/phy_004/reference.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__phy_004.json",
+        "sha256": "66cecc8c5f8f42070b724b2f8b3419c06afa6e0d21665f0a1ea17b1dc1b7b2f6"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/phy_004.json",
+        "sha256": "a436c4f84af25845c14baf43f09a9b1639b55bf639c90063de80bb7cb7423144"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "phy_026",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "PhyGen",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic rubber ball will bounce up"
+      },
+      "prompt": "A vibrant, elastic rubber ball is thrown forcefully towards the ground, capturing its dynamic interaction with the surface upon impact.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_026/prompt.txt",
+      "prompt_sha256": "21a0274ec707cc086e93e7ab20783b15b0a76b4736beebd7f1aaab19947c74bd",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_026/entry.json",
+      "entry_sha256": "a5538f5e33a17d57e5afd9a0517f92a0ba7d89ae055892246e3783977014d074",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_026/full20_mosaic_42.png",
+        "sha256": "48c30c1d039d74412d84214c8164732ceb248cd8f7ed12ad6d1eb8958c1b690e",
+        "source": "experiments/20261204-p8-v32-main20/artifacts/style_ref/phy_026/reference.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__phy_026.json",
+        "sha256": "82240255504a5a63b92b6e97538099b7a19d8feb0cf4a1587ec4454691f54cbc"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/phy_026.json",
+        "sha256": "a5538f5e33a17d57e5afd9a0517f92a0ba7d89ae055892246e3783977014d074"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "phy_133",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "PhyGen",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the glass bottle is low, so the bottle will shatter when it hits the stone"
+      },
+      "prompt": "A delicate, fragile glass bottle is hurled with significant force towards a rugged, solid rock surface, where it collides upon impact",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_133/prompt.txt",
+      "prompt_sha256": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_133/entry.json",
+      "entry_sha256": "434b3ed5a584f942f69288ce6c746cc28373ad53c5c18e36bb277b3cbb9017f4",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_133/full20_mosaic_42.png",
+        "sha256": "e3387299a1d27686ed44c1cb7027de87260e922ec783260e9f84dcfb1ed459da",
+        "source": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_133/style_only.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__phy_133.json",
+        "sha256": "0e663507fa10b410d8789f1b5f55b54a8c81ddb718627a11a64cc5a13069b8fb"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/phy_133.json",
+        "sha256": "434b3ed5a584f942f69288ce6c746cc28373ad53c5c18e36bb277b3cbb9017f4"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "phy_008",
+      "cohort": "Hard",
+      "difficulty": "Hard",
+      "benchmark": "PhyGen",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Buoyancy",
+        "physical_laws": "Due to buoyancy and density of objects, the wood block will float on the water"
+      },
+      "prompt": "A tennis ball is gently placed on the surface of a bucket filled with water.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_008/prompt.txt",
+      "prompt_sha256": "be68971ab92d2d2c28f5e49f6a7d9fa06ca75e5dca2b1db72104b6421fa37884",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_008/entry.json",
+      "entry_sha256": "aa14a4de3fa2168c8e4b6f1c6f1a2e76b0b20ed0d1dcd46d597e371b7aaf35ac",
+      "style_ref": {
+        "path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/phy_008/full20_mosaic_42.png",
+        "sha256": "cb81de67f25b2d6a0b3f420974a8f52f7da8fa5549a398c18b74c865a94940c1",
+        "source": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_008/style_only.png"
+      },
+      "historical_full_job": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/reports/runs/p15__v42_full__phy_008.json",
+        "sha256": "04225c0a4ba4374512a810e0da864ab290c3dc3ce6040b0651eeedf46d1c1cef"
+      },
+      "frozen_hard_evaluation_entry": {
+        "path": "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/phy_008.json",
+        "sha256": "aa14a4de3fa2168c8e4b6f1c6f1a2e76b0b20ed0d1dcd46d597e371b7aaf35ac"
+      },
+      "legacy_p9_admission_difficulty": "Medium",
+      "actual_difficulty": "Hard"
+    },
+    {
+      "id": "tc_spatial_0175",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt": "A tractor plowing on the right of a farmhouse",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0175/prompt.txt",
+      "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0175/entry.json",
+      "entry_sha256": "8b0191f8a0016f0277fade3b1df43782d4012360cc52bf9efc4d1bde2fb3102c",
+      "stratum": "spatial_right",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_spatial_0175/full20/style_only.png",
+        "sha256": "81e5f19bd929e74cd0a3cdd20a51ae3f47772c53b25ec24bd5795b80ca326cbc"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_spatial_0175.json",
+        "sha256": "8f3cdb5be18b346cc03312f4cde2e2e020619deeab21ae4bb82f28899afaa8bb"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_spatial_0175.json",
+            "sha256": "6800ef65f080360d594ffaabd3fb969c605546723197f8a0bae953dcb3d659b3"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_spatial_0175/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 133109,
+            "sha256": "2293011fb1d752327678842a76da685fa343e78a52851f4c92ca711ed9cf90c5"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0175.txt",
+            "sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_spatial_0175.json",
+            "sha256": "b2b68de75cfec7516f5d06b0d0c0bc85b5d912fc4d31ba7ba7b8432ef582c987"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_spatial_0175.json",
+            "sha256": "a145854971fb14543834220a17c8fa6fb9d70312955b3059bbdd4bd877fbf515"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 80459,
+            "sha256": "b9b8716aa0ecd8beb09ad4a3391c26f15de25b99a0434680e810407bb34b546a"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/render_prompt.txt",
+            "sha256": "c2a793eef21cd06cbda6686bc4f7f4b80ab5f9d963a2383a8e3fd20ea94ddec5"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_spatial_0175.json",
+            "sha256": "0fa8e5d38dfaa8be53bbd77f5e21759f84556484d8e6a3de0fde1d0da83c50a7"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_spatial_0186",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt": "A penguin waddling on the right of a box.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0186/prompt.txt",
+      "prompt_sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0186/entry.json",
+      "entry_sha256": "08d43a00b2b3436b174d178de6c5e80b0a2c52956dcc4272d22f4c246ecbc196",
+      "stratum": "spatial_right",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_spatial_0186/full20/style_only.png",
+        "sha256": "f9bdddaf7174b700a8cffb28543b6a007748d786469c0443fd2654246c53e9ce"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_spatial_0186.json",
+        "sha256": "8abca71aee991348dde0ffc8f39392feb9cc84b4a1b1374f73a3017d032cc06b"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_spatial_0186.json",
+            "sha256": "e1e0dc092a71e3d0ec364b3c2292fbc1bebc20c09cbe0582f7ef08611aad8030"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_spatial_0186/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 135357,
+            "sha256": "a483b3c7e2e894b795df326a29a1e99791cb7d78d652ced30dfba94d26ebec51"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0186.txt",
+            "sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_spatial_0186.json",
+            "sha256": "6dca3fb5d9cc7698eb764856d9da3944d87ade58865a1141ffaa45ce92978e2a"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_spatial_0186.json",
+            "sha256": "2a387ae30a6816c3e6dda1e466ecc25714dd6c4efe99c11265733feffe87d987"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0186/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 52380,
+            "sha256": "581c2398b84cf0e90a9c4462dc9f049600bb9d5d21e8406a98da927f34b07539"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0186/render_prompt.txt",
+            "sha256": "3eadaf576bff5254577a8ba2bbd9c318cfaf2dd5308a811a192bacb112428e7a"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_spatial_0186.json",
+            "sha256": "d284b478e33816edbb5441c6579dc52e046af783e52a4787d4bf3859897b4962"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_spatial_0011",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt": "A gorilla sitting on the left side of a vending machine in a forest",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0011/prompt.txt",
+      "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0011/entry.json",
+      "entry_sha256": "d9e8563f86f806dc7145a5bad78f29adb48af2aaaf149953179f5e0381918fa5",
+      "stratum": "spatial_left",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_spatial_0011/full20/style_only.png",
+        "sha256": "e7facdfca0b146d6855afcba55161d66afd4280e0ad71c9c393b9a78e204e80e"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_spatial_0011.json",
+        "sha256": "ac652367450512048ca1eef5fa6d1b291d2d886a598f23631ae2fc68b715df1a"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_spatial_0011.json",
+            "sha256": "c43edca2ae1778fcb98f416afb65d97aea2aad131c02f2bfdd2db6c40a2f7fc7"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_spatial_0011/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 249238,
+            "sha256": "67d4133ce34228d090412dac517ba222b8ee47d189076b084c6188192665650c"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0011.txt",
+            "sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_spatial_0011.json",
+            "sha256": "0944d1206fb26526861d1fedddd5962ccb454450c1709b117139a9fdf1b92e82"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_spatial_0011.json",
+            "sha256": "2382605ba6f846bf30a9eb1194ad34c1bfa328acb4287051b64d0607231bfb30"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 31139,
+            "sha256": "8c21357941eea414acb9e41580db57288876073af6e5f35c794f27e73c32121e"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/render_prompt.txt",
+            "sha256": "7a54008b6169c1198db43498e1768b274026eaf82aecd0ac074071a09066b054"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_spatial_0011.json",
+            "sha256": "170b5ba18612fdd618aef6fa02c582c3b10d82c5915cbcaca7d1c376f77c9194"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_spatial_0088",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt": "A girl walking on the left of an elephant",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0088/prompt.txt",
+      "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_spatial_0088/entry.json",
+      "entry_sha256": "f9ee2711988a80a1a4ea6808cbc91097ab90547aefa15a6367c6868e322aade8",
+      "stratum": "spatial_left",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_spatial_0088/full20/style_only.png",
+        "sha256": "f92c0dcda463989d6837169abd4e8e59d997a090150e28f0f5d45ce824cc3907"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_spatial_0088.json",
+        "sha256": "8269c0298cc7d6c2462dd81ca1948f98f38a2d1d9482157d1613d3e10baac06a"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_spatial_0088.json",
+            "sha256": "5cd20b203fa9c743dde462b619edf319caeef7642a27fa80a50f8a63268d341e"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_spatial_0088/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 277494,
+            "sha256": "90f454d51657a4f35591230313e2928921a1a9c36a6004e4ec277b4248a4bbd1"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0088.txt",
+            "sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_spatial_0088.json",
+            "sha256": "06ae57f005327453c34a33ee52efe2c2d5e4a97a5f6b8db54e78b4878189446c"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_spatial_0088.json",
+            "sha256": "4e79b3565483b578d705cd5c1d11bc9e39311f01f93809632fa6d3ab8b51d4b5"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 67026,
+            "sha256": "5a47b50f74eb21e2a29df7f8402a58b01d7c02c435c6f642dd22b501f3f75229"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/render_prompt.txt",
+            "sha256": "21c4d9915ae8d1e5da6e68c3308087efe6de679656a74cf294a81bc3879fb39c"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_spatial_0088.json",
+            "sha256": "cd27c6b0fd2dd4fb5aa127fbb66b209f67749dc98977c0cfd9b926015f650401"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_motion_0067",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "prompt": "An egg rolling from the left to right on the table",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0067/prompt.txt",
+      "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0067/entry.json",
+      "entry_sha256": "7f1b4884abad24b396d00706e0ac6e3058e756eee7ad51a192e14a8e5475ab46",
+      "stratum": "motion_single_horizontal",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_motion_0067/full20/style_only.png",
+        "sha256": "93ce05c853cf93a88690185cec67da1ad6223265d796d24a19c940c2c8221987"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_motion_0067.json",
+        "sha256": "7bc7df192380446d120a61b856390e0365681360eedec9ea27e0643668b0abda"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_motion_0067.json",
+            "sha256": "2faa817ea77d8abbd2e88242a9e94123beb232159ccbd861a61308369d1e4328"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_motion_0067/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 72121,
+            "sha256": "4da989828bd599a7752bd45f815cac394843f1dec3371727d646c7379fcbe7f1"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0067.txt",
+            "sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_motion_0067.json",
+            "sha256": "802b2d12f2e1d326c15612d3fc46f11dfa06240c53a0867d1be8eead31c7f5b2"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_motion_0067.json",
+            "sha256": "3a1e8aadedeb42fabfffe3a92e8ec173bc26d03f4a150d05eb2746760cf8a845"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 67575,
+            "sha256": "5acf6c70b1889f8f301ba4d18a5f3e29470584da8adc6a093315dccc892e2f0c"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/render_prompt.txt",
+            "sha256": "dca9b58d1bccda9769dd3ab7432f9947a33ef2d79ff7d6332a86174b579fa605"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_motion_0067.json",
+            "sha256": "001a541a274a1c1fb209306299018d131ce079380f3d3b363be9da659a403a71"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_motion_0115",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "prompt": "A tractor moves left across the field, its large tires leaving deep defined tracks in the soil.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0115/prompt.txt",
+      "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0115/entry.json",
+      "entry_sha256": "ed10d6993e5580e83b98cf86ed4091b02eab7d4a5c343d606415f7068cc1704c",
+      "stratum": "motion_single_horizontal",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_motion_0115/full20/style_only.png",
+        "sha256": "fe094caa8c38e462100517dc5b9f35bf945c7b2ff0423fad4c342bde35a964a2"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_motion_0115.json",
+        "sha256": "2b15e4999bb453f54ba51a14c447f6ec9041b97703afa09d93381aedf681b7bf"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_motion_0115.json",
+            "sha256": "7754a193c70f2fd53d4c72ea5036331a4d63685a597c08c5aee4720c015cedcf"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_motion_0115/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 194916,
+            "sha256": "04ae81a135f0f01cfb7572722601ed65dee17d1949141b3916ba7eec7e9b397a"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0115.txt",
+            "sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_motion_0115.json",
+            "sha256": "b3096e0975481f958b9bcc44a65f3d8b07b4fc2f2d5496b45c684aa03932cd1a"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_motion_0115.json",
+            "sha256": "59ff82ec120466cf76875182a7c4efebbdc52982bd492ca57f32a5431ab55d9a"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 81938,
+            "sha256": "2cf95c0643fa24b97be1c7cbde2a565e380ce0a4c09df2d768ffae8cb7006439"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/render_prompt.txt",
+            "sha256": "88e5bc234797759b5bdc1abb7b1bb3a0910f84fc7bd123b5930bd16a6999b8cb"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_motion_0115.json",
+            "sha256": "d2c135c4760c2c88b1d9bb6d0514e1712f3efeb5a730931840693271d3beceaa"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_motion_0085",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "prompt": "A toy car drives from left to right, passing miniature buildings and trees",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0085/prompt.txt",
+      "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0085/entry.json",
+      "entry_sha256": "96845490186034f59f9e1c3fd87cb881c3d5c293b313b1cbb5a62ca0c2e1d17b",
+      "stratum": "motion_single_horizontal",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_motion_0085/full20/style_only.png",
+        "sha256": "5ae47e7c81c005263d1b9d91e02e51761ea64916414b62a939f08d5d32394abd"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_motion_0085.json",
+        "sha256": "496844f8dc0c2ddcf0dc9f82d5e89d3b09a050c75d14b3baff94dd67c4e47fb6"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_motion_0085.json",
+            "sha256": "be7f33a6fd8b6ed11453c6700872896b1037a128be132d33a35ec4340ddd2181"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_motion_0085/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 323847,
+            "sha256": "86b6a1acef0f3dc1bf2fa75b0104c1d4466653c5ed59aeda60480d02b5972856"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0085.txt",
+            "sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_motion_0085.json",
+            "sha256": "43109c46bae5871001d343033c6fba404bed8e3519a60c82a061afbf5c1f1b8c"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_motion_0085.json",
+            "sha256": "1ee6297b9a1ae7ed68a0e6f36c8fb6416eda3341a9030d83384c727996c3b971"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 67375,
+            "sha256": "af317b318f0aefbc72e3849f38aecd8aab3694baa936c0f0bf56a5c2dabb317e"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/render_prompt.txt",
+            "sha256": "e43a3270bfd858650520561a54b2ed6995f9570aa42d7deb39988905c6be9610"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_motion_0085.json",
+            "sha256": "904c01fbe96d2bd1c2bd40164b0dd28fce2f8e0e4c5ddc6bec48a923ef3fbdaa"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_motion_0173",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "prompt": "A balloon descends downward from the mid-air, leaving it to rest on the sandy beach.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0173/prompt.txt",
+      "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_motion_0173/entry.json",
+      "entry_sha256": "0cc7484c9dbe76392f4ae5f9c5ce6ebe6dc67ab9530f1a4771505f25b2774b2d",
+      "stratum": "motion_single_vertical",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_motion_0173/full20/style_only.png",
+        "sha256": "f2dad7e4e92c18ab9d9bf9a02dd3fe5562ccc1d7dd220f8d8ad05f51ab4613af"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_motion_0173.json",
+        "sha256": "c089b850b127c57c40d315132306364508fc9547d3beba51ce707d68be23dee5"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_motion_0173.json",
+            "sha256": "0f039fdb40e86254df2d2a84a4135d73ea6823db3cc44da79dcbddcc8943440b"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_motion_0173/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 114019,
+            "sha256": "333ae602d6a71eb4c99863882dadea63392ee7cc58783c5649ff9c91bd254a48"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0173.txt",
+            "sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_motion_0173.json",
+            "sha256": "ed01d83658110337d8fb97becfef4aa008b341793c9fbf41d108bb6630d04ce2"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_motion_0173.json",
+            "sha256": "044b2e7a69fcb3e509e1a65a024d6dc91d42366fdcddf48d8cd292399e7bf101"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 24280,
+            "sha256": "0920782e16a207fb783b3003bd78e8ddc6c4f9783000486ce312b686fdf32ed6"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0173/render_prompt.txt",
+            "sha256": "28be399203aad4a719414c626658fb90b76e0d097d206c0819cbdf393491545c"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_motion_0173.json",
+            "sha256": "07a31217c1a1b88337f7ccf7d3dd8a02512504ff55bfecb779e14839535078c8"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_count_0033",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt": "Two motorcycles glide down the highway.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0033/prompt.txt",
+      "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0033/entry.json",
+      "entry_sha256": "8061a0b2bd7847e975967b802387d2c629e9acd564d030f1c6d0d95608d5270b",
+      "stratum": "count_single_2_3",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_count_0033/full20/style_only.png",
+        "sha256": "c553e98113e4b62efd3d4be65b1f8852b3e58597cd2df62bdcb5b3e185ec7d19"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_count_0033.json",
+        "sha256": "b084ba21ae14463500218c22c53f611e85b4f7d0ca9d524cdf76767ddec7ffef"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "FAIL",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_count_0033.json",
+            "sha256": "0b5c56fb729492c9324b983cbbc422857f67f7204f59bc82a91c5fa4f3a97841"
+          },
+          "proxy": null,
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0033.txt",
+            "sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_count_0033.json",
+            "sha256": "840f060bd3329b5170381fc0e6434b9844613ebb5cdc9e9465c1474271c174f1"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_count_0033.json",
+            "sha256": "611c0ef9cb624d50722ac279bcd9032ae2bc79c3085b883f154c58bc5a33dcee"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0033/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 96525,
+            "sha256": "51c5f9c7fc520831bcd1ddb10d0ce1edbf718d1aef0e3f0b82c0c5d20142efff"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0033/render_prompt.txt",
+            "sha256": "40a268b5027bea41409c35437628e9f1a2a7dbf92bd5c043730901e4262a3935"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_count_0033.json",
+            "sha256": "f31fd62c9767f1484fd970defa130985f340f06e6d2acd4a8209982c5d2afeca"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_count_0162",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt": "One cat lounges in the garden, and two birds swoop overhead.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0162/prompt.txt",
+      "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0162/entry.json",
+      "entry_sha256": "0cdc621eba2c3ae06281fb16eb586ac3fd9f7ab024746cde07eadc716deaa010",
+      "stratum": "count_dual_low",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_count_0162/full20/style_only.png",
+        "sha256": "e7ee9c6567fef89958a3c3f7116c7fb80571bda566f2f8ae351e38da500754ac"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_count_0162.json",
+        "sha256": "4141d7df01a60f324eed51fa2f15c0694dffa58bfbb5037413a1578acb9be804"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_count_0162.json",
+            "sha256": "170e0aba9566b9dfa058ba3ce2be9daa82e61d5946d275d9687fff318bd462f2"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/p16__cvm__qwen__tc_count_0162/workspace/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 130406,
+            "sha256": "e34d9b1872d43c223ac426cc1a7c6f5a6edf47f29b3dce47de94f8928cb7f7ab"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0162.txt",
+            "sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_count_0162.json",
+            "sha256": "8f6644517ba1e0ca3a847a74ff142a3e675e4a5810bcd65921b38454be8e3e90"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_count_0162.json",
+            "sha256": "1f48614892e921cd251daf3f1f9b52d9323699c33e6d554f3babc1c4e7e0dd29"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 70366,
+            "sha256": "f76c4552952640e6ed4fb163126abc480a7036ecc1c08c5cd5293d4a8babbd67"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/render_prompt.txt",
+            "sha256": "928202c0e50e2aa0c883b8c0518e8622547d4ef58051232b88353d7c8ad16626"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_count_0162.json",
+            "sha256": "bbcda1cbb5ad384a62df29713a374561058d1a24914feca13d0289ff91b7044f"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_count_0070",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt": "Three pandas munch bamboo in the garden.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0070/prompt.txt",
+      "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0070/entry.json",
+      "entry_sha256": "ce8bb7030bbf5b5514bb6bb4023025a892789e4d718eaba8b0a395c155f57ccb",
+      "stratum": "count_single_2_3",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_count_0070/full20/style_only.png",
+        "sha256": "2aa9168372aac9294a6df1e432156cc05b8e33a48703c1e81ec9e77360e0a58c"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_count_0070.json",
+        "sha256": "c1f56145bf8fd000f2c54f917470e3650f2af03cc2dd06ad5fc0051d17e81a19"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "FAIL",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_count_0070.json",
+            "sha256": "de3aafab856ec95994b6708acc9f379f7894302b7ba75b1afb6e397721287e09"
+          },
+          "proxy": null,
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0070.txt",
+            "sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_count_0070.json",
+            "sha256": "40818b0a063481b98ab20930e2bd45920260092129a565549c0250d1743340b1"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_count_0070.json",
+            "sha256": "7f0d7e918102da204ed7b973c5976fca4f7bcb5ad8e32c770882fce9f75d10c8"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0070/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 158787,
+            "sha256": "a4648bfed4ffd93398a91418accc1c8c69e1fdf5d4ea2409949ae83de68ddd4e"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0070/render_prompt.txt",
+            "sha256": "77de21d72091f0ca6e420739cc29b62d7e38d32cddf7c23f8fbceff76a328942"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_count_0070.json",
+            "sha256": "8a6bf488b018b37a95fa3087a81d44cb1bf4646eef8820707d8e6e51370a6b92"
+          },
+          "coding_seed": 42
+        }
+      }
+    },
+    {
+      "id": "tc_count_0066",
+      "cohort": "Holdout",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt": "Three apples rolling over the grass.",
+      "prompt_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0066/prompt.txt",
+      "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+      "entry_path": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/inputs/tc_count_0066/entry.json",
+      "entry_sha256": "3c5c11262cc95819ecbabb62c1e367912cc5fc9ab8ff9fc0e45de86690781f4f",
+      "stratum": "count_single_2_3",
+      "seed42_reference": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/style_refs/tc_count_0066/full20/style_only.png",
+        "sha256": "bb284508eaaa4641f0ef55685b727ba6d3000d3ac775f76b9b5a4f5f7b860ae9"
+      },
+      "seed42_pure_run": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__pure__tc_count_0066.json",
+        "sha256": "0dde8bf724ce0f286bd7f825058d319b34ed2025b39e69190cb8ef65479a0142"
+      },
+      "frozen_coding": {
+        "cvm": {
+          "status": "FAIL",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_delivery/p16__cvm__qwen__tc_count_0066.json",
+            "sha256": "03bbf84cb9f6c8f00ee111e6d4f2e820f863be74f0e0312eafde6da317b23d8a"
+          },
+          "proxy": null,
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0066.txt",
+            "sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__cvm__qwen__tc_count_0066.json",
+            "sha256": "221ec19d32e80938eece160764ced9d3b048aa93fe6c1d7ccc9a582d0b2636e9"
+          },
+          "coding_seed": 42
+        },
+        "bam": {
+          "status": "PASS",
+          "receipt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/coding/v4.2/tc_count_0066.json",
+            "sha256": "8dcb9acaaaef6a853a6f236298bce9bbc0567c0346cb14962349a5ef18c94ad6"
+          },
+          "proxy": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0066/final_render/proxy.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 0,
+            "audio_codecs": [],
+            "bytes": 100805,
+            "sha256": "ec80ed0cb15a9158fac762b3d6382b76d08de877c93e0c3ea9c04e2b76c634d2"
+          },
+          "render_prompt": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0066/render_prompt.txt",
+            "sha256": "ee7def9aaeef91e6f2aeecb68c36108ac78e051e3ef0de4fc1e38df37855a5e7"
+          },
+          "seed42_run": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/runs/p16__bam_full__tc_count_0066.json",
+            "sha256": "68cea1a01cbd865579a5f27ece7a6bde773b3f917ca15ed26d7a25e5f9197a17"
+          },
+          "coding_seed": 42
+        }
+      }
+    }
+  ]
+}

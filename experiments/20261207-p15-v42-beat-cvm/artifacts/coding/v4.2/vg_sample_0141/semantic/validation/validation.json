@@ -1,0 +1,603 @@
+{
+  "status": "PASS",
+  "compile_ok": true,
+  "gate_pass": false,
+  "started_at": "2026-12-07T17:17:22.502735+00:00",
+  "inventory_sha256": "59b3a816e7f11a4ec1cb287424e15f2900e67b90dde4b94fb296b7a439c746a7",
+  "plan_sha256": "33db3393097d8a38c95e00bb678f45c7da2296a403632719c348aa569273b07e",
+  "lower_seconds": 0.0036227479577064514,
+  "compile": {
+    "ok": true,
+    "seconds": 1.2830999984741212,
+    "meshes": 17,
+    "subjects": 5,
+    "bandwidth_units": 5
+  },
+  "camera_seconds": 0.042252130806446075,
+  "world_pass": false,
+  "projection_pass": false,
+  "dual_pass": false,
+  "extended_pass": false,
+  "rgb_contrast_pass": true,
+  "world_failed": 3,
+  "projection_failed": 6,
+  "extended_failed": 8,
+  "rgb_failed": 0,
+  "world_seconds": 0.022599998474121093,
+  "projection_seconds": 3.1902999992370606,
+  "extended_seconds": 0.030900001525878906,
+  "safe_margin": 0.6597,
+  "requirement_coverage": 0.6666666666666666,
+  "contract_audit": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "spin",
+      "event": "spin"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "speedup",
+      "event": "speedup"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "speedup",
+      "description": "pedestal rotation speeds up slightly as result"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "spin",
+      "description": "pedestal rotates continuously"
+    }
+  ],
+  "inventory_warnings": [
+    {
+      "code": "ambient_to_thin_prop",
+      "id": "wall",
+      "from": "box",
+      "kind": "backdrop"
+    },
+    {
+      "code": "motion_actor_subject_union",
+      "event": "spin",
+      "added_existing_ids": [
+        "sneakers"
+      ]
+    },
+    {
+      "code": "motion_actor_subject_union",
+      "event": "speedup",
+      "added_existing_ids": [
+        "sneakers"
+      ]
+    }
+  ],
+  "observed_event_onsets": {
+    "spin": {
+      "frame": 1,
+      "basis": "observed pose and screen motion",
+      "signal_pass": true,
+      "order_check": null
+    },
+    "pull": {
+      "frame": 13,
+      "basis": "observed pose and screen motion",
+      "signal_pass": true,
+      "order_check": {
+        "status": "PASS",
+        "after": "spin",
+        "resolved_event": "spin",
+        "resolution": "event_id",
+        "predecessor_onset_frame": 1,
+        "successor_onset_frame": 13
+      }
+    },
+    "draw": {
+      "frame": 13,
+      "basis": "observed pose and screen motion",
+      "signal_pass": false,
+      "order_check": {
+        "status": "PASS",
+        "after": "pull",
+        "resolved_event": "pull",
+        "resolution": "event_id",
+        "predecessor_onset_frame": 13,
+        "successor_onset_frame": 13
+      }
+    },
+    "tighten": {
+      "frame": null,
+      "basis": null,
+      "signal_pass": false,
+      "order_check": {
+        "status": "FAIL",
+        "after": "draw",
+        "resolved_event": "draw",
+        "resolution": "event_id",
+        "predecessor_onset_frame": 13,
+        "successor_onset_frame": null
+      }
+    },
+    "settle": {
+      "frame": null,
+      "basis": null,
+      "signal_pass": false,
+      "order_check": {
+        "status": "FAIL",
+        "after": "tighten",
+        "resolved_event": "tighten",
+        "resolution": "event_id",
+        "predecessor_onset_frame": null,
+        "successor_onset_frame": null
+      }
+    },
+    "speedup": {
+      "frame": 60,
+      "basis": "observed pose and screen motion",
+      "signal_pass": true,
+      "order_check": {
+        "status": "FAIL",
+        "after": "tighten",
+        "resolved_event": "tighten",
+        "resolution": "event_id",
+        "predecessor_onset_frame": null,
+        "successor_onset_frame": 60
+      }
+    }
+  },
+  "border_margins": [
+    {
+      "id": "softbox",
+      "f": 0,
+      "border_margin": 0.1199999999999999,
+      "bbox_px": [
+        292.4817051342644,
+        65.27999999999994,
+        747.4870170721925,
+        164.36251318945784
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "stylist",
+      "f": 0,
+      "border_margin": 0.18833337426644411,
+      "bbox_px": [
+        489.49670864987445,
+        235.51993607347353,
+        553.3614336068027,
+        441.5466443990544
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "pedestal",
+      "f": 36,
+      "border_margin": 0.1424676291643656,
+      "bbox_px": [
+        343.9508206162277,
+        350.2468922202958,
+        494.0949107813201,
+        466.4976097345851
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "sneakers",
+      "f": 44,
+      "border_margin": 0.30879985369908924,
+      "bbox_px": [
+        360.16537090205907,
+        330.70822149591686,
+        430.31078385927043,
+        376.01287958769547
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "ribbon",
+      "f": 60,
+      "border_margin": 0.2855308123408643,
+      "bbox_px": [
+        274.1095798472297,
+        344.13581489111465,
+        304.7144486827162,
+        354.666938921945
+      ],
+      "want": 0.08
+    }
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "spatial": [
+    {
+      "id": "softbox",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "softbox"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 184.8477,
+      "max_occlusion": 0,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 120,
+      "safe_margin": 1
+    },
+    {
+      "id": "stylist",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "stylist"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 55.463,
+      "max_occlusion": 0.4376,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 12,
+      "safe_margin": 0.9514
+    },
+    {
+      "id": "pedestal",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "pedestal"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 99.1177,
+      "max_occlusion": 0.1036,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 37,
+      "safe_margin": 1
+    },
+    {
+      "id": "sneakers",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "sneakers"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 118,
+      "longest_clear_frames": 79,
+      "min_diam_px": 30.3616,
+      "max_occlusion": 0.0732,
+      "safe_fraction": 0.5403,
+      "min_grid_cells_25pct": 4,
+      "safe_margin": 0.4616
+    },
+    {
+      "id": "ribbon",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "ribbon"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 0,
+      "longest_clear_frames": 0,
+      "min_diam_px": 3.9088,
+      "max_occlusion": 0.9552,
+      "safe_fraction": 0,
+      "min_grid_cells_25pct": 0,
+      "safe_margin": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "spin",
+      "type": "motion",
+      "targets": [
+        "pedestal",
+        "sneakers"
+      ],
+      "unit_targets": [
+        "pedestal",
+        "sneakers"
+      ],
+      "declared_frames": 124,
+      "valid_frames": 118,
+      "longest_valid_frames": 79,
+      "latent_cells_any": 30,
+      "latent_cells_full": 28,
+      "safe_margin": 1
+    },
+    {
+      "id": "pull",
+      "type": "motion",
+      "targets": [
+        "stylist"
+      ],
+      "unit_targets": [
+        "stylist"
+      ],
+      "declared_frames": 48,
+      "valid_frames": 48,
+      "longest_valid_frames": 48,
+      "latent_cells_any": 12,
+      "latent_cells_full": 12,
+      "safe_margin": 1
+    },
+    {
+      "id": "draw",
+      "type": "motion",
+      "targets": [
+        "ribbon"
+      ],
+      "unit_targets": [
+        "ribbon"
+      ],
+      "declared_frames": 48,
+      "valid_frames": 0,
+      "longest_valid_frames": 0,
+      "latent_cells_any": 0,
+      "latent_cells_full": 0,
+      "safe_margin": 0
+    },
+    {
+      "id": "tighten",
+      "type": "deform",
+      "targets": [
+        "ribbon"
+      ],
+      "unit_targets": [
+        "ribbon"
+      ],
+      "declared_frames": 12,
+      "valid_frames": 0,
+      "longest_valid_frames": 0,
+      "latent_cells_any": 0,
+      "latent_cells_full": 0,
+      "safe_margin": 0
+    },
+    {
+      "id": "settle",
+      "type": "deform",
+      "targets": [
+        "sneakers"
+      ],
+      "unit_targets": [
+        "sneakers"
+      ],
+      "declared_frames": 12,
+      "valid_frames": 12,
+      "longest_valid_frames": 12,
+      "latent_cells_any": 3,
+      "latent_cells_full": 3,
+      "safe_margin": 0.8438
+    },
+    {
+      "id": "speedup",
+      "type": "motion",
+      "targets": [
+        "pedestal",
+        "sneakers"
+      ],
+      "unit_targets": [
+        "pedestal",
+        "sneakers"
+      ],
+      "declared_frames": 64,
+      "valid_frames": 58,
+      "longest_valid_frames": 39,
+      "latent_cells_any": 15,
+      "latent_cells_full": 13,
+      "safe_margin": 1
+    }
+  ],
+  "camera_fit": {
+    "camera": {
+      "mode": "orthographic",
+      "pos": [
+        2.993992191526447,
+        2.686666737655076,
+        7.289560484252671
+      ],
+      "target": [
+        0,
+        1.3250000029802322,
+        -1.9249999940395355
+      ],
+      "span": 4.5195955200060265
+    },
+    "fit_frames": 1,
+    "world_bounds": {
+      "min": [
+        -1.5,
+        0,
+        -4.5
+      ],
+      "max": [
+        1.5,
+        2.6500000059604645,
+        0.6500000119209289
+      ]
+    },
+    "intent": "fixed",
+    "requested_view": "three_quarter",
+    "geometry_rescaled": false,
+    "foreground_only": true,
+    "framed_ids": [
+      "softbox",
+      "stylist",
+      "pedestal",
+      "sneakers",
+      "ribbon"
+    ],
+    "motion_preserving": true
+  },
+  "directional_measures": [
+    {
+      "id": "pull",
+      "kind": "motion",
+      "targets": [
+        "stylist"
+      ],
+      "declared_frames": 48,
+      "old_visible_evidence": 48,
+      "signed_px": 147.9074,
+      "raw_signed_px": 147.9074,
+      "direction": "left",
+      "direction_min_px": 144,
+      "by_actor": [
+        {
+          "id": "stylist",
+          "end_frame": 59,
+          "net_px": 147.9074,
+          "raw_px": 147.9074
+        }
+      ],
+      "net_peak_px": 148.9239,
+      "net_vector": [
+        -147.90739999999994,
+        -17.3707
+      ],
+      "world_move": 1.2729,
+      "rotation_deg": 0,
+      "signal_pass": true,
+      "pass": true,
+      "observed_onset_frame": 13,
+      "onset_basis": "observed pose and screen motion",
+      "order_check": {
+        "status": "PASS",
+        "after": "spin",
+        "resolved_event": "spin",
+        "resolution": "event_id",
+        "predecessor_onset_frame": 1,
+        "successor_onset_frame": 13
+      }
+    },
+    {
+      "id": "draw",
+      "kind": "motion",
+      "targets": [
+        "ribbon"
+      ],
+      "declared_frames": 48,
+      "old_visible_evidence": 0,
+      "signed_px": 150.4566,
+      "raw_signed_px": 150.4566,
+      "direction": "left",
+      "direction_min_px": 144,
+      "by_actor": [
+        {
+          "id": "ribbon",
+          "end_frame": 59,
+          "net_px": 150.4566,
+          "raw_px": 150.4566
+        }
+      ],
+      "net_peak_px": 150.5944,
+      "net_vector": [
+        -150.45659999999998,
+        -6.441000000000031
+      ],
+      "world_move": 1.3083,
+      "rotation_deg": 0,
+      "signal_pass": false,
+      "pass": false,
+      "observed_onset_frame": 13,
+      "onset_basis": "observed pose and screen motion",
+      "order_check": {
+        "status": "PASS",
+        "after": "pull",
+        "resolved_event": "pull",
+        "resolution": "event_id",
+        "predecessor_onset_frame": 13,
+        "successor_onset_frame": 13
+      }
+    }
+  ],
+  "fitted_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0141/semantic/validation/lowered_ir.json",
+    "sha256": "b22cb5ae1aa9436111b35868ed302c3226c31c952bfc521319238fd2033fe868"
+  },
+  "rgb_qa": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0141/semantic/validation/rgb_qa.json",
+    "sha256": "305720a540016c88d0885d1a213c4650767513ef6634c2d20007962d412f274a"
+  },
+  "diagnostics": {
+    "errors": [
+      {
+        "code": "event_signal:draw",
+        "id": "draw",
+        "signed_px": 150.4566,
+        "raw_signed_px": 150.4566,
+        "direction": "left"
+      },
+      {
+        "code": "event_signal:tighten",
+        "id": "tighten",
+        "readable_change_frames": 0
+      },
+      {
+        "code": "event_signal:settle",
+        "id": "settle",
+        "readable_change_frames": 0
+      },
+      {
+        "code": "event_effect:settle",
+        "event": "settle",
+        "subjects": [
+          "sneakers"
+        ]
+      },
+      {
+        "code": "event_bandwidth:draw",
+        "event": "draw",
+        "want": 8
+      },
+      {
+        "code": "event_bandwidth:tighten",
+        "event": "tighten",
+        "want": 8
+      },
+      {
+        "code": "diameter:ribbon",
+        "id": "ribbon",
+        "f": 51,
+        "d": 3.9088,
+        "want": 32
+      },
+      {
+        "code": "occlusion:ribbon",
+        "id": "ribbon",
+        "f": 51,
+        "occ": 0.9552,
+        "want": "<=.90"
+      }
+    ],
+    "omitted": 9
+  },
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0141/semantic/validation/preview.png",
+    "sha256": "c5ca8977d6f9bff89dc3b9f8700d660f9776714c351b2f1d98cf97600d309805"
+  },
+  "wall_seconds": 7.662257596850395,
+  "finished_at": "2026-12-07T17:17:30.164999+00:00"
+}

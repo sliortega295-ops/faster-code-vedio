@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "cd3b0f1cb04fbd7aeebb5d57325eb886ccfc2eeb1e56072ae0238c51604b110c",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "60f842b1609920a186b6dfe622e754f09a38b6dbb3382254316d2ce311110cb9",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "60f842b1609920a186b6dfe622e754f09a38b6dbb3382254316d2ce311110cb9",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 127,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.47986015304923,
+      "finished_at": "2026-12-08T04:26:11.122127+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:00.642178+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows a red ball and a green animal moving in the correct directions (ball left, animal right). However, the animal is clearly a dinosaur (T-rex) with a long tail and distinct head shape, not a puppy. This is a critical mismatch of a core subject attribute. The motion, layout, and visual quality are otherwise consistent and smooth.",
+    "score": 0.6875,
+    "pass": false
+  },
+  "api_wall_seconds": 10.480701182037592,
+  "wall_seconds": 10.628010213375092,
+  "finished_at": "2026-12-08T04:26:11.122900+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_motion_0007/candidate.mp4"
+}

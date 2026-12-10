@@ -1,0 +1,130 @@
+{
+  "status": "FROZEN",
+  "at": "2026-12-08T01:33:23.680141+00:00",
+  "seed": 20261208,
+  "rule": "one Python random.Random(20261208) stream; sorted ID buckets in Dev then Holdout, Spatial/Motion/Count order; shuffle each bucket and take first 2; no score, proxy quality, or rendering outcome used",
+  "buckets": [
+    {
+      "cohort": "Dev",
+      "category": "spatial_relationships",
+      "sorted_ids": [
+        "tc_spatial_0006",
+        "tc_spatial_0018",
+        "tc_spatial_0032",
+        "tc_spatial_0103"
+      ],
+      "shuffled_ids": [
+        "tc_spatial_0103",
+        "tc_spatial_0006",
+        "tc_spatial_0032",
+        "tc_spatial_0018"
+      ],
+      "selected_ids": [
+        "tc_spatial_0103",
+        "tc_spatial_0006"
+      ]
+    },
+    {
+      "cohort": "Dev",
+      "category": "motion_binding",
+      "sorted_ids": [
+        "tc_motion_0007",
+        "tc_motion_0113",
+        "tc_motion_0163",
+        "tc_motion_0194"
+      ],
+      "shuffled_ids": [
+        "tc_motion_0194",
+        "tc_motion_0007",
+        "tc_motion_0113",
+        "tc_motion_0163"
+      ],
+      "selected_ids": [
+        "tc_motion_0194",
+        "tc_motion_0007"
+      ]
+    },
+    {
+      "cohort": "Dev",
+      "category": "generative_numeracy",
+      "sorted_ids": [
+        "tc_count_0074",
+        "tc_count_0109",
+        "tc_count_0170",
+        "tc_count_0190"
+      ],
+      "shuffled_ids": [
+        "tc_count_0170",
+        "tc_count_0109",
+        "tc_count_0074",
+        "tc_count_0190"
+      ],
+      "selected_ids": [
+        "tc_count_0170",
+        "tc_count_0109"
+      ]
+    },
+    {
+      "cohort": "Holdout",
+      "category": "spatial_relationships",
+      "sorted_ids": [
+        "tc_spatial_0011",
+        "tc_spatial_0088",
+        "tc_spatial_0175",
+        "tc_spatial_0186"
+      ],
+      "shuffled_ids": [
+        "tc_spatial_0011",
+        "tc_spatial_0088",
+        "tc_spatial_0175",
+        "tc_spatial_0186"
+      ],
+      "selected_ids": [
+        "tc_spatial_0011",
+        "tc_spatial_0088"
+      ]
+    },
+    {
+      "cohort": "Holdout",
+      "category": "motion_binding",
+      "sorted_ids": [
+        "tc_motion_0067",
+        "tc_motion_0085",
+        "tc_motion_0115",
+        "tc_motion_0173"
+      ],
+      "shuffled_ids": [
+        "tc_motion_0085",
+        "tc_motion_0173",
+        "tc_motion_0067",
+        "tc_motion_0115"
+      ],
+      "selected_ids": [
+        "tc_motion_0085",
+        "tc_motion_0173"
+      ]
+    },
+    {
+      "cohort": "Holdout",
+      "category": "generative_numeracy",
+      "sorted_ids": [
+        "tc_count_0033",
+        "tc_count_0066",
+        "tc_count_0070",
+        "tc_count_0162"
+      ],
+      "shuffled_ids": [
+        "tc_count_0070",
+        "tc_count_0033",
+        "tc_count_0162",
+        "tc_count_0066"
+      ],
+      "selected_ids": [
+        "tc_count_0070",
+        "tc_count_0033"
+      ]
+    }
+  ],
+  "no_replacements": true,
+  "score_files_not_read_for_sampling": true
+}

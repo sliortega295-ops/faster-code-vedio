@@ -1,0 +1,103 @@
+{
+  "product_cinematography_01": {
+    "case": "product_cinematography_01",
+    "label": "sports_car",
+    "official_proxy": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/code_video.mp4",
+      "width": 960,
+      "height": 540,
+      "frames": 124,
+      "fps": 24.0,
+      "fps_rational": "24/1",
+      "duration_seconds": 5.166667,
+      "video_codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_streams": 0,
+      "audio_codecs": [],
+      "bytes": 398436,
+      "sha256": "4cbd56999a40ea0ce7d97239c92db3593b8353f077f75fd5f0f5f46795f14611"
+    },
+    "official_check_video": "FAIL",
+    "reference": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/reference.png",
+      "sha256": "b08f5053eb229a4c75201f3b598c93e6b4dfa00e2131b122147f8ca825da5dd4",
+      "size": [
+        1536,
+        864
+      ]
+    },
+    "prompt": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/prompt.txt",
+      "text": "A photorealistic premium automotive commercial shot of a glossy black sports car in a dark studio, with carefully controlled highlights, dark wheels and visible red brake accents. Begin with the complete car in a moderately wide three-quarter hero composition. After a brief establishing beat, accelerate smoothly into a fast, broad curved orbit around the car, combining a substantial forward dolly, lateral travel and a descent toward body height. Let the changing reflections and parallax reveal the body shape as the view sweeps toward the side. During the final portion, move into a tight low view of the wheel, brake detail and lower side bodywork. Preserve the supplied video's product identity, light-sweep timing and continuous camera motion. Do not reverse the progression into a final wide reveal, drive the car or introduce a cut.",
+      "sha256": "caccd0ca96193528685c70954369aa45defed64afa0a2468d8256a6b2cf71963"
+    },
+    "official_check_error": "Expected 960x544, 124 frames at 24 FPS: /path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/code_video.mp4",
+    "h3_adaptation": "Two black rows above and below (no resize/trim/drop), lossless H.264 re-encode; identical file for keep=0 and keep=5",
+    "h3_proxy": {
+      "path": "experiments/20261130-p1-baseline/artifacts/h3/inputs/product_cinematography_01/code_video_padded.mp4",
+      "width": 960,
+      "height": 544,
+      "frames": 124,
+      "fps": 24.0,
+      "fps_rational": "24/1",
+      "duration_seconds": 5.166667,
+      "video_codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_streams": 0,
+      "audio_codecs": [],
+      "bytes": 4480061,
+      "sha256": "310ba761c183b1a5833ec08292d62f49c097a0bbbffe3ea203d2ed5dc2a9e57d"
+    },
+    "h3_check_video": "PASS"
+  },
+  "scene_world_editing_01_a": {
+    "case": "scene_world_editing_01_a",
+    "label": "chair_placement",
+    "official_proxy": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/code_video.mp4",
+      "width": 960,
+      "height": 544,
+      "frames": 124,
+      "fps": 24.0,
+      "fps_rational": "24/1",
+      "duration_seconds": 5.166667,
+      "video_codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_streams": 0,
+      "audio_codecs": [],
+      "bytes": 4052432,
+      "sha256": "b55791697f7ed6af778cfc1b540f638b53d631cbf70108c2934f0ba340999bc0"
+    },
+    "official_check_video": "PASS",
+    "reference": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/reference.png",
+      "sha256": "2874cea21a57081735358c82c7a77106eaf3b4941c96e1979b0e7b1cc1b28ff4",
+      "size": [
+        1536,
+        864
+      ]
+    },
+    "prompt": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/prompt.txt",
+      "text": "A sunlit home office contains a desk, bookcase, window and one wooden chair. The same chair stays beside the window, away from the desk throughout. Keep the other furniture and objects fixed; do not animate a furniture relocation. Start from a higher oblique room view, sweep across the desk and descend into a closer view of the chair and furniture details. The move combines a curved approach, forward travel and a gradual framing change.",
+      "sha256": "2b05240996c7b3c9ba3a40668e724bb0ff6dee8f14100034d50467ef05c7bfcc"
+    },
+    "h3_adaptation": "none",
+    "h3_proxy": {
+      "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/code_video.mp4",
+      "width": 960,
+      "height": 544,
+      "frames": 124,
+      "fps": 24.0,
+      "fps_rational": "24/1",
+      "duration_seconds": 5.166667,
+      "video_codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_streams": 0,
+      "audio_codecs": [],
+      "bytes": 4052432,
+      "sha256": "b55791697f7ed6af778cfc1b540f638b53d631cbf70108c2934f0ba340999bc0"
+    },
+    "h3_check_video": "PASS"
+  }
+}

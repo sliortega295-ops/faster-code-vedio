@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5cd1485033a6267ef55050e4ac549fda8c8df12ea7d5d3ce1c38ab49b635e01c",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "ca969a64e47089b52021c15945bcb8e8f350efea505bc0e28e170bebc42475c0",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ca969a64e47089b52021c15945bcb8e8f350efea505bc0e28e170bebc42475c0",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.249207343906164,
+      "finished_at": "2026-12-08T21:22:14.286029+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:06.036719+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a yellow balloon floating in the air over a beach. It drifts slightly to the right and appears to get smaller (moving away), but it never descends to the ground. The final frame at 5.000s still shows the balloon well above the water and sand, failing the core requirement of the prompt.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.250545490533113,
+  "wall_seconds": 8.446908459067345,
+  "finished_at": "2026-12-08T21:22:14.287290+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_motion_0173/candidate.mp4"
+}

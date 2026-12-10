@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "91338c48f0f3a5839616e074d86940a00270d19573d300ed65a5c18123be1665",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "e9057fc83d1d857315e16d6aad525b5d619a72e0ba2a4e4d8f9c251577bc93e2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e9057fc83d1d857315e16d6aad525b5d619a72e0ba2a4e4d8f9c251577bc93e2",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.246100708842278,
+      "finished_at": "2026-12-08T21:25:01.303626+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:53.057442+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows a static, low-contrast 3D placeholder scene with a blocky figure and a tall box. There is no gorilla, no vending machine, and no forest environment. The only element partially satisfied is the spatial layout of a figure to the left of a tall object, but the subjects and setting are entirely absent.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.247350443154573,
+  "wall_seconds": 8.453434009104967,
+  "finished_at": "2026-12-08T21:25:01.304815+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_spatial_0011/candidate.mp4"
+}

@@ -1,0 +1,112 @@
+{
+  "placements": [
+    {
+      "id": "farmhouse",
+      "pos": [
+        -2.5,
+        0,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "tractor",
+      "pos": [
+        2.5,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "tractor",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            3.0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            -1.0,
+            0,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "rear_wheel",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 90
+          }
+        },
+        {
+          "id": "rear_wheel2",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 90
+          }
+        },
+        {
+          "id": "front_wheel",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 160
+          }
+        },
+        {
+          "id": "front_wheel2",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 160
+          }
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "right_of",
+      "subjects": [
+        "tractor",
+        "farmhouse"
+      ],
+      "requirement": "right_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "plow",
+      "kind": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "actors": [
+        "tractor"
+      ],
+      "requirement": "plow",
+      "start": 0,
+      "end": 5.16,
+      "direction": "left",
+      "after": "right_of",
+      "frame_exit": false
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

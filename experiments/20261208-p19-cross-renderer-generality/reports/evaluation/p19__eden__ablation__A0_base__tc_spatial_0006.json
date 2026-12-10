@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "48b9cb5539465b9c228163409503753ac59bfc9fef24cbbd79e2bfb43a0919e6",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "6ed6f77a496e25e021cb40a4b75eabbc357042dbbdc13b7a977a98db8110da4a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6ed6f77a496e25e021cb40a4b75eabbc357042dbbdc13b7a977a98db8110da4a",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.685579400509596,
+      "finished_at": "2026-12-08T21:23:29.554477+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:19.868807+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The scene contains a red figure, a tripod, and a tree, but the figure is a static, generic humanoid standing to the left of the tripod, not a photographer setting up the tripod. No interaction, movement, or setup action occurs across all frames. The spatial layout (figure left, tripod center, tree right) is consistent, but the core action and role are absent.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 9.687030721455812,
+  "wall_seconds": 9.913453999906778,
+  "finished_at": "2026-12-08T21:23:29.555862+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_spatial_0006/candidate.mp4"
+}

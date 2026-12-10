@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_integrated__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a17b6d1f81f6c4ade0605b8004f2eec115a3e34ba74965951db7639181a7a0a2",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "9a3dd117c523c44cf5a901313a48e2b8ac8222a13e10a636d4a9660a75495769",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "9a3dd117c523c44cf5a901313a48e2b8ac8222a13e10a636d4a9660a75495769",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.502419758588076,
+      "finished_at": "2026-12-07T18:32:08.971118+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:32:02.468599+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows four girls painting, but they are working on separate small canvases and palettes, not a single large canvas together. The 'large canvas' is a red board that is later lifted and is not the surface being painted on by the group. The core requirement of painting one large canvas together is not met.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 6.503327455371618,
+  "wall_seconds": 6.800870440900326,
+  "finished_at": "2026-12-07T18:32:08.971949+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__tc_count_0109/candidate.mp4"
+}

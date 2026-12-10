@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "6d6d2c6a70df59b3e01291886f7794cc3eecd1811269cc1deef6958395bf557f",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "25c445fcb18edd3b6c8069af9cdb3428f7344c48fcbda4311dcdb43aa2893f33",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "25c445fcb18edd3b6c8069af9cdb3428f7344c48fcbda4311dcdb43aa2893f33",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.910629991441965,
+      "finished_at": "2026-12-08T04:26:31.258874+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:19.348127+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows only two people and two chairs around a campfire, not the three people and two chairs specified. One person is seated on the right chair roasting a marshmallow; a second person appears, walks to the left chair, and sits down roasting a marshmallow. No third person ever appears. The campfire, marshmallow-roasting action, and two-chair layout are present and stable, but the explicit count of three people is unmet.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 11.91181693971157,
+  "wall_seconds": 12.088428236544132,
+  "finished_at": "2026-12-08T04:26:31.259970+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_count_0170/candidate.mp4"
+}

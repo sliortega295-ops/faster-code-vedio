@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4f882b5deb1272f571dbb24e5f984499b159b358353c2fa6083e33b937ed149b",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "dd2228de0ecb1e47dbbf397b520afdac682b849ffcc27484b574e1b5655541ba",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "dd2228de0ecb1e47dbbf397b520afdac682b849ffcc27484b574e1b5655541ba",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.362040124833584,
+      "finished_at": "2026-12-08T01:02:56.667765+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:46.305628+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a vending machine within a forest setting. The spatial arrangement (gorilla left, machine right) is maintained throughout. The gorilla remains in a seated posture, and the vending machine's contents appear around the 2.3s mark, which is a minor temporal detail but does not contradict the core prompt. All elements are stable and coherent.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 10.363153364509344,
+  "wall_seconds": 10.582996916025877,
+  "finished_at": "2026-12-08T01:02:56.668808+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_spatial_0011/candidate.mp4"
+}

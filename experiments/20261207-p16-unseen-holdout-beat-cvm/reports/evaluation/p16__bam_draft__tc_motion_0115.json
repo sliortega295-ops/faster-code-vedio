@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_draft__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "094c2e54b0bbf28d94b5acda6024cf6a3fedbf90fdafd4d568d678ed6523d3bb",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "bf1222b0ba45945c045fd97aa49d78f407f26aac78661fe413ab37fc920c9e22",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "bf1222b0ba45945c045fd97aa49d78f407f26aac78661fe413ab37fc920c9e22",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 127,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.676100309938192,
+      "finished_at": "2026-12-08T01:03:19.358923+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:09.682726+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A green tractor is present and its large tires leave deep, defined tracks, but it moves rightward across the field (background trees/road shift leftward and the red-soil region is entered from the left), directly contradicting the explicit 'moves left' requirement. The tractor's identity and the track detail are consistent, but the direction of travel is reversed.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 9.6772925183177,
+  "wall_seconds": 10.008900094777346,
+  "finished_at": "2026-12-08T01:03:19.360042+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_draft__tc_motion_0115/candidate.mp4"
+}

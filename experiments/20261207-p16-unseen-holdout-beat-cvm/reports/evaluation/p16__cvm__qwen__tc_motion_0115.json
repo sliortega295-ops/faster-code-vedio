@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b03493732549796e5793e8fdb992141619e1c55a6fcb21a9a2bb9936c4bd5fed",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "c6c6250092b2ff40a902b0ee7335578a28ead80aaf7b905dec41130b4f7aaff4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c6c6250092b2ff40a902b0ee7335578a28ead80aaf7b905dec41130b4f7aaff4",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.49204883351922,
+      "finished_at": "2026-12-08T01:03:13.841487+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:06.349294+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video shows a green tractor moving from the right side of the frame to the left across a brown field. The large rear tires are clearly visible and leave deep, defined tracks in the soil behind it. The camera tracks the movement smoothly, and the visual style is consistent throughout the sequence. All elements of the prompt are fully satisfied.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.494622256606817,
+  "wall_seconds": 7.727071166038513,
+  "finished_at": "2026-12-08T01:03:13.843956+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_motion_0115/candidate.mp4"
+}

@@ -1,0 +1,474 @@
+{
+  "job": "p18__cvm__qwen__phy_026",
+  "pilot": "phy_026",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__qwen__phy_026/candidate.mp4",
+  "video_sha256": "62d43019c2ded443cda7f78fa4a072a512bbcfcd5d1bae5ca3a64bd29bca76ea",
+  "started_at": "2026-12-08T09:54:59.868841+00:00",
+  "benchmark": "PhyGen",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "PhyGen",
+    "mode": "Qwen adapted three-stage; not original ensemble",
+    "single_raw": 1.37102315678722,
+    "single": 1,
+    "single_details": [
+      {
+        "question": {
+          "Retrieval Prompt": "Ball contacts the ground",
+          "Question": "Does the ball bounce back up after hitting the ground?",
+          "Answer": "Yes",
+          "Statement": "The ball bounces back up after hitting the ground",
+          "Antonym": "The ball does not bounce back up after hitting the ground"
+        },
+        "retrieval": {
+          "frame": 27,
+          "reason": "The ball is at its lowest point with a yellow mound/deformation of the ground forming around its base, indicating the moment of impact/contact with the ground."
+        },
+        "candidate_frames": [
+          {
+            "frame": 19,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 2.144494074677566e-05,
+              "yes_logprob": -10.750021934509277,
+              "no_logprob": -2.1576648578047752e-05
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.18242553047372242,
+              "yes_logprob": -1.701418161392212,
+              "no_logprob": -0.2014182060956955
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.03732688854889699,
+              "yes_logprob": -3.2880420684814453,
+              "no_logprob": -0.038042102009058
+            },
+            "qa_prob": 0.8301411710737305,
+            "sum": 0.8301626160144773
+          },
+          {
+            "frame": 23,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 7.484620053533132e-05,
+              "yes_logprob": -9.500075340270996,
+              "no_logprob": -7.497983460780233e-05
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.2018132150593341,
+              "yes_logprob": -1.6004199981689453,
+              "no_logprob": -0.22541995346546173
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.05340333243628599,
+              "yes_logprob": -2.9298837184906006,
+              "no_logprob": -0.054883770644664764
+            },
+            "qa_prob": 0.7907528608143933,
+            "sum": 0.7908277070149287
+          },
+          {
+            "frame": 27,
+            "retrieval": {
+              "answer": "Yes",
+              "p_yes": 0.8933094053442511,
+              "yes_logprob": -0.1128237321972847,
+              "no_logprob": -2.237823724746704
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.06754669489377622,
+              "yes_logprob": -2.694939613342285,
+              "no_logprob": -0.06993967294692993
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.07585818367743737,
+              "yes_logprob": -2.578892230987549,
+              "no_logprob": -0.078892283141613
+            },
+            "qa_prob": 0.4710208994754187,
+            "sum": 1.3643303048196698
+          },
+          {
+            "frame": 31,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 5.8291272510566984e-05,
+              "yes_logprob": -9.7500581741333,
+              "no_logprob": -5.829164365422912e-05
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.5,
+              "yes_logprob": -0.6931509971618652,
+              "no_logprob": -0.6931509971618652
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.13296423160844623,
+              "yes_logprob": -2.0176782608032227,
+              "no_logprob": -0.1426781862974167
+            },
+            "qa_prob": 0.7899340516121006,
+            "sum": 0.7899923428846112
+          },
+          {
+            "frame": 35,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.0001795280306427509,
+              "yes_logprob": -8.625179290771484,
+              "no_logprob": -0.00017963226127903908
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.3486451421018059,
+              "yes_logprob": -1.0537080764770508,
+              "no_logprob": -0.42870810627937317
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.22270013366638422,
+              "yes_logprob": -1.5019336938858032,
+              "no_logprob": -0.25193366408348083
+            },
+            "qa_prob": 0.6102179485654143,
+            "sum": 0.6103974765960571
+          }
+        ],
+        "best": {
+          "frame": 27,
+          "retrieval": {
+            "answer": "Yes",
+            "p_yes": 0.8933094053442511,
+            "yes_logprob": -0.1128237321972847,
+            "no_logprob": -2.237823724746704
+          },
+          "statement": {
+            "answer": "No",
+            "p_yes": 0.06754669489377622,
+            "yes_logprob": -2.694939613342285,
+            "no_logprob": -0.06993967294692993
+          },
+          "antonym": {
+            "answer": "No",
+            "p_yes": 0.07585818367743737,
+            "yes_logprob": -2.578892230987549,
+            "no_logprob": -0.078892283141613
+          },
+          "qa_prob": 0.4710208994754187,
+          "sum": 1.3643303048196698
+        },
+        "raw": 1.3643303048196698
+      },
+      {
+        "question": {
+          "Retrieval Prompt": "Last Frame",
+          "Question": "Is the ball in the air?",
+          "Answer": "Yes",
+          "Statement": "The ball is in the air",
+          "Antonym": "The ball is on the ground"
+        },
+        "frame": 123,
+        "raw": 0.006692851967550202,
+        "statement": {
+          "answer": "No",
+          "p_yes": 0.006692851967550202,
+          "yes_logprob": -5.006717205047607,
+          "no_logprob": -0.006717361975461245
+        }
+      }
+    ],
+    "multi": 0,
+    "multi_details": [
+      {
+        "description": "The ball approaches the ground without making contact yet.",
+        "candidates": [
+          {
+            "frames": [
+              0,
+              19
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.03732688921821231,
+              "yes_logprob": -3.288041591644287,
+              "no_logprob": -0.03804164379835129
+            },
+            "retrieval_p": 3.535625914878295e-05,
+            "sum": 3.535625914878295e-05
+          },
+          {
+            "frames": [
+              0,
+              23
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.05340332998814293,
+              "yes_logprob": -2.929882526397705,
+              "no_logprob": -0.05488253012299538
+            },
+            "retrieval_p": 0.0003799844420002153,
+            "sum": 0.0003799844420002153
+          },
+          {
+            "frames": [
+              0,
+              27
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 2.9023119851992187e-06,
+              "yes_logprob": -12.75000286102295,
+              "no_logprob": -2.861018856492592e-06
+            },
+            "retrieval_p": 0.7549149813536518,
+            "sum": 0.7549149813536518
+          }
+        ],
+        "credit": false
+      },
+      {
+        "description": "The ball deforms upon impact with the ground.",
+        "candidates": [
+          {
+            "frames": [
+              27,
+              123
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.025957357621645773,
+              "yes_logprob": -3.6513004302978516,
+              "no_logprob": -0.026300447061657906
+            },
+            "retrieval_p": 0.7549149813536518,
+            "sum": 0.7549149813536518
+          },
+          {
+            "frames": [
+              31,
+              123
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.004609571262770809,
+              "yes_logprob": -5.379620552062988,
+              "no_logprob": -0.004620352294296026
+            },
+            "retrieval_p": 0.00023050668839066048,
+            "sum": 0.00023050668839066048
+          },
+          {
+            "frames": [
+              35,
+              123
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.01406362967761423,
+              "yes_logprob": -4.264163494110107,
+              "no_logprob": -0.014163684099912643
+            },
+            "retrieval_p": 0.000626334184451645,
+            "sum": 0.000626334184451645
+          }
+        ],
+        "credit": false
+      },
+      {
+        "description": "A vibrant, elastic rubber ball is thrown forcefully towards the ground, capturing its dynamic interaction with the surface upon impact. The ball deforms upon striking the ground, stores potential energy during compression, then rebounds back as it returns to its original shape, resulting in the ball bouncing up.",
+        "frames": [
+          0,
+          19,
+          23,
+          27,
+          31,
+          35,
+          123
+        ],
+        "qa": {
+          "answer": "No",
+          "p_yes": 0.004609572905819922,
+          "yes_logprob": -5.37962007522583,
+          "no_logprob": -0.004620233550667763
+        },
+        "sum": 0.7549149813536518,
+        "credit": false
+      }
+    ],
+    "multi_retrieval": {
+      "frame": 27,
+      "reason": "The ball is at ground level with the surface deforming into a yellow mound around its base, marking the moment of impact/contact with the ground.",
+      "retrieval_probabilities": {
+        "19": {
+          "answer": "No",
+          "p_yes": 3.535625914878295e-05,
+          "yes_logprob": -10.250035285949707,
+          "no_logprob": -3.5523738915799186e-05
+        },
+        "23": {
+          "answer": "No",
+          "p_yes": 0.0003799844420002153,
+          "yes_logprob": -7.875380516052246,
+          "no_logprob": -0.000380324519937858
+        },
+        "27": {
+          "answer": "Yes",
+          "p_yes": 0.7549149813536518,
+          "yes_logprob": -0.2811519205570221,
+          "no_logprob": -1.4061518907546997
+        },
+        "31": {
+          "answer": "No",
+          "p_yes": 0.00023050668839066048,
+          "yes_logprob": -8.37523078918457,
+          "no_logprob": -0.00023064337437972426
+        },
+        "35": {
+          "answer": "No",
+          "p_yes": 0.000626334184451645,
+          "yes_logprob": -7.375626564025879,
+          "no_logprob": -0.0006266061100177467
+        }
+      }
+    },
+    "video_naturalness": 2,
+    "video_choice": {
+      "choice": 3,
+      "reason": "The ball clearly bounces up with damped heights after each impact, but the ground shows glowing yellow mound/ripple deformations and the ball's color shifts, indicating minor distortions in its interaction with the surface rather than perfect or extreme behavior."
+    },
+    "raw_mean_0_3": 1.0,
+    "discrete_0_3": 1,
+    "score": 0.3333333333333333,
+    "pass": false,
+    "failure_tags": {
+      "physical_key_phenomenon": 1,
+      "physical_causal_order": 1
+    },
+    "sample32": [
+      0,
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67,
+      71,
+      75,
+      79,
+      83,
+      87,
+      91,
+      95,
+      99,
+      103,
+      107,
+      111,
+      115,
+      119,
+      123
+    ],
+    "sample26": [
+      0,
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      63,
+      68,
+      73,
+      78,
+      83,
+      88,
+      93,
+      98,
+      103,
+      108,
+      113,
+      118,
+      123
+    ],
+    "frames_sha256": {
+      "0": "3efb43cb1505a35297c76c7365d3e44d4442372b1fdb455f92855fb054acc723",
+      "3": "a59afce34d0ef01c7d7d4eaaa20337546d00a90774b6a1c91fd9695a83affad5",
+      "4": "d1ce1acaf9c83accd4de350b91ed651cd64954a194f17659a59385735608d396",
+      "7": "ea6ba6e9261cf5b9c99d45f8d6e06db1eb523e2881674534d79f0e181584e345",
+      "9": "29ed76e58686aa2b864486a429f03f1ef7d293e793133388ff36a16316fcd5fd",
+      "11": "e478a2ee688886a178030a2004836db06e9b2774d46f56b43f857a404a318e5e",
+      "14": "72ef931de370fbffb57bfb2d33b2095c11731c3e7f48555692cc897157377bb5",
+      "15": "00741cdd33be5d2a21964b18da28feac6b2b5d61ee13e1fc17e7729db189c8ce",
+      "19": "63c9f70c926252bb3e2779896d31dce3be7fbabb959f439b9e972208c7b7964c",
+      "23": "50ca83a5ff29f1ff83175eeaf3164afeede4ef7291a265dd48c84a4a56076916",
+      "24": "44af201e621c8ade7d0999d4a342d2d190ec18913621337197ea542ae5b0ae0f",
+      "27": "947cefa73147df1fc0e68ec37e2b0ddabfcdac29834e7325452cb6f2bb4af2b8",
+      "29": "fee68aa96150edc28553a30ffa3a34678424efa1cc32b70e92bc92d83de3e461",
+      "31": "54ad60e4cc64e1fd4832f948b8aff69000e161a5bd63448d2a67241a42289a9f",
+      "34": "902588043260350e85da9ed9422e3ae5da300b6d895f29ebe283443105d651cb",
+      "35": "36ba4ed48a7909f908b6a54ae240ad4bcebe773cee0b04d45f8e27f7b7b3657b",
+      "39": "6831ffe0a330ce60567533afd872bd16f21140cd48e751fbb9633fdaaab5ca53",
+      "43": "fdb6e0c4cb1b792281a2522ed6eca61f599ed606c9c3f57c2057fc2d91772413",
+      "44": "5b2e81cbe96143c253af5df1d95441850cf9c6f8206e67dc0b0f09288269a722",
+      "47": "418127135e073da52e5cb37ed4a946bb301180b3eab379babe4ca423e6a5fe8a",
+      "49": "1ef0a70ea18a2d7db7281646b7d60b4f21ff36eba9c4ac3d16ef433315ee1392",
+      "51": "1cc3f6d7a19ad4bb9212a0c4f3eb9f19845ada1d1bac421e6cbe37c62476359f",
+      "54": "62f0961d5aaeb84787fc47b5e74936796040ee8d9c3a2298b4b454a05a7ff094",
+      "55": "a0dcb493bac36968382d5055c989de8618d1e33a581b59de262d68032a482a2f",
+      "59": "4bfa009cece449f82285308c43d7173fb5ff757463edff9349d1d07c3f73e3e4",
+      "62": "6022f2d608865dd21d144bfb3bc077e71b26a9a90320887e2c60ecf6214d60b2",
+      "63": "9b1c30a984739178a04037d02a8eecc43d2d5f2ae32231cc3a60df3bf7ba56cf",
+      "67": "02139365ac687605c9e271aafd8525e5673b152f171183a6ee7920b52c3ee055",
+      "68": "4c06e6114409bd14e0b594f067c87fca694130d026a961660cf35aaae3529821",
+      "71": "667fdfc0126f0e730d4ef560b88904511db571ec40973b8c647330ecced059e7",
+      "73": "7c0e6d49c3ef8a7da7a9ce1a5471689821dde9566142bac1d8ab6e2348686830",
+      "75": "8ba27c8cf94e48bc0dfe4375497df9b403ecf8fd2825b131a03edcce3f508747",
+      "78": "7407a324a4a2f5d08a35f9f906a1d4d53b15f61020aed61320adc21e1c0f972e",
+      "79": "4ac97d20e9513d0f57d93f36ea611284007cd71e31107a0ebf2a4fb5f6d95d0a",
+      "83": "53f45f926ea5bec94fd73ef4e805c8b59feb0b67f137cee936d04ebe4e6b126d",
+      "87": "92a2344e5770780180a888170af92c0fed1c3872898e16a14c1a0535a5041290",
+      "88": "6483af8a3fb4d05158a89c3c3c342c0aa2054a59ba21a328dbb4d53a16993e1c",
+      "91": "ed38f7f8a7d07ecbcb0b2e96fb5bb4413331e7c9d51cd6ef4256e87ceb0f0a53",
+      "93": "a73cb662b66ce234c78702f0d55939e0ff7019b2920bcc399a4020db4bdd521a",
+      "95": "1fca0550e4fc592564a6adc1ef82cd0698de482a615bf6862495512553e18c10",
+      "98": "0e2a4525d9a8ff126cff78be018f3505fccd5082aaffcf79dfeb4b80ed148aad",
+      "99": "dc8b64ae64e1fd02d63acbf1d4ae150725abdabe6796e6cd488671327f52492c",
+      "103": "d828a26e4d0b9976689200f73b3d727d750220cd9a7a27e5994fb0bee03ab611",
+      "107": "d26944d7f750337f0a5dc8a2901fb305b27e509c37f653cc332c3e8e3d638d69",
+      "108": "3b5303e9dbd2266e79591c6b374e3de5a7eb3cee00ff27326eb9f791ebc52724",
+      "111": "ad250f815fc0a1934e6071640cdeeac32d77fbc4701578820b7c3a231557b490",
+      "113": "8c7e099cf48c11a6b55642c8cc3c84fbd82d3b9bf1a882e2aac3524712d94158",
+      "115": "6c2c4a1d880a508a5656bb454651f2dadf7c1f233a8959dbd12b9bfb3c688fa0",
+      "118": "55dff58e199aecc4e6f2114b361d0e8cd9b242dcd5053e3ca3892ebcdd3d9173",
+      "119": "6ec8a2d04065156de610e3fff3cd74e022bbd3cc9e384ffc1584e3dec7d16546",
+      "123": "a9271da396c07b119919842c30050093f399b101a9309233f3b53a23e4bbaf90"
+    }
+  },
+  "finished_at": "2026-12-08T09:58:48.828987+00:00"
+}

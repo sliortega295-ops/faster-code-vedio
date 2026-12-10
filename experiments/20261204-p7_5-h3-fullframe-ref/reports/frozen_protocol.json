@@ -1,0 +1,1107 @@
+{
+  "status": "PASS",
+  "at": "2026-12-04T07:38:51.684859+00:00",
+  "method": "h3_fullframe_ref",
+  "planned_new": 8,
+  "old_arms_readonly": 24,
+  "cases": [
+    "tc_spatial_0103",
+    "tc_motion_0007",
+    "tc_count_0190",
+    "tc_count_0109",
+    "vg_sample_0141",
+    "vg_sample_0085",
+    "phy_133",
+    "phy_008"
+  ],
+  "gpu_visible": "",
+  "excluded_cards": [
+    6
+  ],
+  "source_hashes": {
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/phase2_override_finished.json": "3a87834731575b45d71805768719507f2352939c716754ba599f42eaf0edc992",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/phase2_verification.json": "bb839884833708caf6ea8ab8a210ce7017359674a969e6d27de23f3aadce6dcf",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/p6_5_summary.json": "dfef1fd8009678067c66b6568e89e5bc774f91e95f2c20ad21c40955a2dd57cc",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/p6_5_report.md": "1eed6fbc62005b9644fd8957ea6e92d40facaf92bd7acac02eeb6fa7eed3e29e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/frozen_protocol.json": "8b439e47b7b964737526dd879accd1ec8e40827ae02aa2cbff083aea94ec5a62",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/p6_manifest.json": "a1b3bcfea8644edb534822a8ae74077e45f7760bac2696ccacdec23b130a6d31",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/render_jobs.json": "10f3c569d50e889fe64990ce649f0af521270ebea77ab890208db76d360d1fbc",
+    "experiments/20261201-p5-video-first-holdout/reports/p5_summary.json": "fabe44bd2256743fee262b0a0f7cbb91395d904a6005588e63a415198b9dc9d9",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/common.py": "6e6ce3c521341e67a59d643bd6a82e1adcdcc9d19de6c9a010abd274b4041026",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/resident_h3.py": "4cd2d5615fdef6eec29e52367539fd3c9dd2496014488d55252fa8e7e0e9b6f0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/h3_conditioning.py": "8f841490e78d46c255a973a453bdc993701c3884e3404dca48027932ffc63685",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/p4_env.sh": "72759958fea6cc74ac8ea38bc8e378e8cb25593639d0080ac648d9a2118a43ff",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/p5_eval_common.py": "2e66fb084be4b68ec74c1cad1966b79ec894860bfee6efc8fa17a6fc5aa7e90f",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/p6_vlm_eval.py": "bdb594a8a537411939cc8542d1031e4816b95fcd1f4f2dd4eb9fc2e99377e40a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/p6_model.py": "f8ffee9befa9214632ee4642842764263b5a74191eff32b9314f9f0e10f3e7da",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/coding_model.py": "bd28c0952668c9cc3d87eab54a78a630dcf1c03a0263fb9d213054653b2deac9",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/qwen_api.py": "600482ccaf114cd9f77107ca78adff3799599d712d85f5d4c28d161b23a52b49",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/vlm_follow.py": "d0a855e2cb146d29dcd0fdcd366d62288ac07369c7a65b3e12619a54e5165937",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/evaluate_p3.py": "e77787a342466aa85243c7f2701155985f6160e8c809b10e9d5dd1ed48e35ab0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/objective_worker.py": "dc710d2f86ad8c59f3d4f97616eeb5afb17627c80356f5439db05ecb4f880c1f",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/p6_objective_eval.py": "d41986569fb9206b6a23575db7a0c9eee2439a1059fc7483991de8430ff938d7",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/calibrated_matching.py": "d415fad1475c04f19157a9fbdc33f25bca67d9b4802c431350bd18c1a20e73d5",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/vllm_cli.py": "4d2fb48064524207c97a6987c90cd3373c72ad4ec9c0f0d5641e8af84d6ccd67",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/p5_manifest.json": "cc5d38795f8f1a1ebccd859eedc0edcb8350166ea6e3814ce739174a3b125c74",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/pilot_20_manifest.json": "cc5d38795f8f1a1ebccd859eedc0edcb8350166ea6e3814ce739174a3b125c74",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/evaluation_adapter.json": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+    "experiments/20261201-p5-video-first-holdout/configs/objective_weights.sha256": "9272dff32516225c60516135c244f5456f65df694fe96c516fb4c8c9cfce1af4",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/phase2_style_pairs.json": "636703a1f703c99a474eeda1d68843cde3e8ad7ccb30f8f0926b44238f1c4a7a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_spatial_0103.txt": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/tc_spatial_0103.json": "17501750d8b0a11c98d18e06cc5778037741e390e10862beb08f8c284dc6c935",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_spatial_0103.json": "134b581019658448675faed6fc19f3ac4376f93b3d48a5895fd370f72c4b8895",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/render_0/proxy.mp4": "b371a45d3000c25bd02f2b974eb2d0d5183ab14576965d28cc574432dbdb6eee",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/validation_0/lowered_ir.json": "004c8972e8baff0851f2726f3672eedde65a12fd06ed8f492132e7830b0847a6",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_spatial_0103/render_prompt.txt": "1da3b2301c68471ddc465a0060b955d38634a69b91e3d70768fc9568937d9be0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_spatial_0103/style_only.png": "44ad344df99d9e9c05427e513c63a3ce9e42f1791dd51a212cfa76b6999e285a",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0103.mp4": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_spatial_0103.json": "4262ff1ff33f87335a7b68e5230c34ef3a18dc722564aacad37a056c9562f5b4",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_spatial_0103.json": "505a4631defb0ca12802c13d0e9048e88d729403df7f625d64bdb2a1e0390674",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_spatial_0103.json": "aa09cb0b08dc3e4dba714397c4b46b4a4e72d7e068c895d63f9b06bc0bc7ed4c",
+    "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_spatial_0103.json": "f7db9af40d8468512fdae872cc4d6d1804065c4a561ca52c2a5eb2b01b5306c0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_spatial_0103.json": "77acf5ad519d2ecdc95f68c9e8014e7a13f68cc988e0049058f3f8d51a0dd866",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_spatial_0103/candidate.mp4": "9759a41666c57a38b0ac15a7c6c1f5020508765815ed8412d2bf5b5d8f73c130",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__tc_spatial_0103.json": "ccb6ba767cb1a9ba3185d226f4bd600b18fb2c0a4b2e95c62666a0b172a09f72",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__tc_spatial_0103.json": "1c5d03e6dd2eac0693f2864e0f6f8ca4d4dc79c6906244147db20b1fd306fbad",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__tc_spatial_0103.json": "b3c5fe459ce79ccfb2dbfb306acc14942a5c20923cc524cf8de4b6c2f9fdaa0d",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3__qwen__tc_spatial_0103.json": "089a2c1de3d8ebcb2bef8af99b06618e8b6dd77529b3b51fc6e32d007bc0c3e3",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3__qwen__tc_spatial_0103.json": "3e0ad331a309bff89de9bc814693dda0f08ff69dc93d6e131cdcd6efd5fad3dd",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_spatial_0103/candidate.mp4": "f77209518d3581fc6c8fadea1714778898397459f5270b34a0cb27cd8ffa6a74",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_spatial_0103.json": "5077d74b8d16582d7a13cc8d2dbb4b1348f35bdaab9b9c6bc915d1dbf366b22e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__tc_spatial_0103.json": "3b862c0420b8312aef9331653095b3dfbac06370b1793c2043043d68598ee1e4",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__tc_spatial_0103.json": "9fc3438fb391c6049174e68f519e53f5aca27f7eda766254e0d3ba43fab96f0e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3_style__qwen__tc_spatial_0103.json": "33291d2a963073616c8d811edd0aa8a8d29be9a803da30b9549ef251e4ca1a41",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3_style__qwen__tc_spatial_0103.json": "4a3b0bbb63af33f4800e9071ebc3201d3b109408d547542aba6422f8c957f48a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_motion_0007.txt": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/tc_motion_0007.json": "4909c7eec4d992322687e6c3e1325f07017d02e2f45aa003a9f4fe7b4e233bb0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_motion_0007.json": "43f037ac883843da54d6b566266651eb9a1ef3fc79572fc5a5da7a44b0f532cb",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/render_0/proxy.mp4": "1d7d20334ab12771261deea4a45b592de76596d7563472acec3100a2b8548e05",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/validation_0/lowered_ir.json": "018f7d5c5013e1eb83b6c695241db1e322745f8364734be4d90dab87e8880b2d",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_motion_0007/render_prompt.txt": "ca65553a48142fb948b7515778b7314b5be51b2a0f2ba5e480ac7ce487d43866",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_motion_0007/style_only.png": "412be4615c0ee2ef5f6b21b222a0ea4efe462a3ee8a6950a436f390dba9141e4",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_motion_0007.mp4": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_motion_0007.json": "10f3ac2ae5830e085ded6164bead4a349940ab43b6d5004805cd5aaf2bd91f7f",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_motion_0007.json": "30464eab7d1b963644b5360c20342e41ec6843187574f6e3a8ad44618f4c2db1",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_motion_0007.json": "c7a043ebd9407deaf5a09ac0dc03bd4086806a655dba1e8d7b1eed052804d7e3",
+    "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_motion_0007.json": "d42dc4008d0a6727990747f1d9eaa874f63f36a3abaff2f4b1d9bd0bb44c1d90",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_motion_0007.json": "97653bbb85879310dff7dd07b716ad44abce0aba4910c7a18d98abbcbdc7b6e2",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_motion_0007/candidate.mp4": "fcfddfb84d14197391900e1c284b8101e5518a8b7557184df51a800c4c24fa7b",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__tc_motion_0007.json": "7435e217847e7954d49a9b53a6d859b8ad875dbc0969976b3098162ae148907d",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__tc_motion_0007.json": "35a8bd76f6b57840bbbcec5b2f09484119710136d759ba33ea63ca41bbcb6ce0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__tc_motion_0007.json": "a78c615a8f3b8e049b195bc826c88653f37551e2e4884a497ce28e8565f36094",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3__qwen__tc_motion_0007.json": "0b16120ba7dd9978d2499b21f12187099c76bf4ce2ef90fd93ce662d73c026c5",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3__qwen__tc_motion_0007.json": "6bc5e3e4e65003d0ecfabef56131cbbc5ff4a9513486b19a4e8bc1a73b0c1cf1",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_motion_0007/candidate.mp4": "4e3e80182c2a4f34001531e05c5ec2545b1ee3eb77d7fa289938003d1b0d72fd",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_motion_0007.json": "e3a8d74e199763247781a2b690521bbf446e312cb7240a5b0e619a0011c9a2f8",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__tc_motion_0007.json": "d5cecc0aceb7ffeadd7c4f305f998fd92a578052cd4d9ca70d447e5fe4998d4f",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__tc_motion_0007.json": "b6f644bace6e61bb3cbd2b24b2ddde1e11a2de819670ef0e16a1fd8a0f65a3b7",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3_style__qwen__tc_motion_0007.json": "9af18ecff11a00db98300926941beb7e1e207d51dc995e13db4ab9e0916ba5be",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3_style__qwen__tc_motion_0007.json": "0cf42f00cd9980e0416793722d0a765aef371d34d21c8811e7ab7eb285a91a30",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_count_0190.txt": "5123fe34bceaa4e66d77efd495baee4e11487990609f6e064b2567f93cce8a10",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/tc_count_0190.json": "c1119eecedff6cec8c61de16b5ffe11ed3dcc28d981195f5a3e31f95ef2a3116",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0190.json": "38dc6db0607c1d78c01204f5b37cedd817d512fcb2ee6d4e0a619c0b196ad755",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_01/render_0/proxy.mp4": "a154962dc61778ba15be5634a23caa3104f291a43069921f5ec664008eae726a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_01/validation_0/lowered_ir.json": "2513d59d8989bd47c5bf9d2ecaa9fe9131f68c3d1f20f06bf3f08de463a53696",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_count_0190/render_prompt.txt": "2b80c3f35c9ad4981f6033759f4cbb94f736057bab32e3f1e0694c946a774e75",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0190/style_only.png": "c3dab3be5fb4316c376eab694c8b8b6c5984d967fbce340799cd118ff7472bcd",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0190.mp4": "74367cc063fd33baea3642aa3cc9cc2a1f2070f6b8f89b25e1274104ff0ce90e",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_count_0190.json": "c861163c01e3f5304509f6a411d2c90017953f6555e201f65d3c606e6ebf246d",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_count_0190.json": "f2b3ad76a85450ef26121b49120bfa7d5c97f22fe57f01dc6285b1caf902e088",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_count_0190.json": "0f16dfa061c14f06f6870c84ad403db9d2c731f71061aa0d74a127433732e649",
+    "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_count_0190.json": "f186bb42b31218681b377478e0264fc044f025b5d4071ca7c3b3d4ee694d7111",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_count_0190.json": "a40f0bfeeeeb68fd65acbe81a4ba097355cb67b308806c2a2502672eb39a8218",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_count_0190/candidate.mp4": "bbd132a834d63e293ef7ded17529cc0904fcd232e0074dc01de1d89512505e72",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__tc_count_0190.json": "11ddba20c374276d8ebd4e22ea2999f029efc9708c4efd145d24c5518b4ade4a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__tc_count_0190.json": "7c9331d872e18386a7412d7597587b41beebb62c342eab7e3490175210a6a120",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__tc_count_0190.json": "3e8e2f1592fff82b351c15f106e86f9e25ae197c97bce49a83ceb00098b9dfe7",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3__qwen__tc_count_0190.json": "4674cde8b0595cf48f6491892fde47d5df0bd8a06de90248c25efd2fe54158d2",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3__qwen__tc_count_0190.json": "6440dde77a385c5385d7ea9f2a22de270e67fcb18c826ec47454caf8e0fa5226",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0190/candidate.mp4": "5afd55dbbac17d3c102bf60e74f8261f56dbc7351e6e812d6421b5609c017c37",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_count_0190.json": "bc7686619f990b39ae6c3b918252e82599fdcdd100e6f522b713f520734e8c5c",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__tc_count_0190.json": "ec492b57fe38201f735639fdc4bf7354541250dd22eb30655ff2215783e0f190",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__tc_count_0190.json": "8c379a9eb68ac56c59639faf8b53570d13fa95b48001370b22976f02d32d92e0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3_style__qwen__tc_count_0190.json": "603298221de362ab0ea50f02d8a0bf04d0d212f19e6509842acbe141b52372be",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3_style__qwen__tc_count_0190.json": "9bb7898dbd87574ef43bb1cc174289d0b033435bdd9a1adf3bffb68cda6d53d5",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_count_0109.txt": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/tc_count_0109.json": "7a9de4c56695a08afe219ef4f6bedc12019497654b5bbfad4a6e2d1389fb492d",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0109.json": "5a263861f8e5c4baf514e67388bc1737244d65579915adee218a6ce19c2f52c9",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/render_0/proxy.mp4": "f2d1a70e91e4a089e03a906d848959fe4f6ce1f127c1c62b4a558f1a30fbd2b2",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/validation_0/lowered_ir.json": "469a5e75eb97d05cf88895041774f3653416dcd0d087765d7b9a51075dbfa7f8",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_count_0109/render_prompt.txt": "ad944e7ff1f497920df13e23e61e9ed49956509693861a821215dcfabe216609",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0109/style_only.png": "ea9d2a80d8c0e08ea18143e1c7fbd7295fb083337afdc1812f51707067e5d62e",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0109.mp4": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_count_0109.json": "387f9f68920059c0f6d8a7f5701f8c67a30860acf3901948cc56bd2a2aea9fad",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_count_0109.json": "3c42f93eff8e41798ab03475273eb2660ac78f3c5aa19042bd8598328334a9d0",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_count_0109.json": "7910bb9a124d34d6a7c52789f8b129d02c18671865f7c2e82b8b4df1ef161a4d",
+    "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_count_0109.json": "7f549c359ed230d9c65dea01d53e46caef0f7754ed293fe330f56fa9ff13e2e9",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_count_0109.json": "093c9d52f98c1b963afbc0e519950816badd528e464ad9bb9b1146f68dd09ad3",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_count_0109/candidate.mp4": "568822711162b77eff4311f3900f07edf37ebb30a2b2b792f8e520c272a11b77",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__tc_count_0109.json": "eade231109165bf4024573c405a4a3affd1bf25797941d739dd107e567e20446",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__tc_count_0109.json": "b558f8bb4aa53ec4c7744facf23fe92028d0cb4dc18bac1717936b206590a041",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__tc_count_0109.json": "931621a67fb643d849c5991469c44193efabb6b32dfde900628051373cc1097a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3__qwen__tc_count_0109.json": "4a200f59deebb8aa0bc462786eabeb96e818de24d16f8e1ce8456fd709206745",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3__qwen__tc_count_0109.json": "b0da7e758bdfa02f17726b720078e0bca5e5b93e50d99c1ddc9e02d0f3be21ae",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0109/candidate.mp4": "708ff976d12bbaa614db8ac443bd970da064d64e133473e5cb0bd9b43ca5aa76",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_count_0109.json": "4762f26be2635da46630e221ba3ed05613c768abca1553651ff7fe5093b7140e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__tc_count_0109.json": "7aa8d50c720e7f94dc5481afe2551cf80cb245637c9e77ddf7c846a75b94bb3e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__tc_count_0109.json": "a089ed00eb2c2b395ee844b6beb0b0f289cda9471d05ee8422d1c8548a290bff",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective/p6__v3_style__qwen__tc_count_0109.json": "524bcf8142a3e3400b1f0c78b8c55f89a78dfcc64906f1796c00a5c32ba6e440",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p6__v3_style__qwen__tc_count_0109.json": "5533e3dd60d65013db6d44a21683880134697a67a1fa96d7567fc504a1db9fd5",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/vg_sample_0141.txt": "831efae37140d15723277b8a7389de8e331820a4d1c35a043bd36b77afca03f2",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/vg_sample_0141.json": "b1eb193722e0f398c6b8d866dab1d43b4e4dee656fa280cc59a09d3f19c94c55",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0141.json": "d6379867bdafba00c987ceff5ce712a05b758ae8af7ba40af43fa9a23f147b69",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_03/render_0/proxy.mp4": "e9f50942db45a9e378af41bdacea6d14e8d8d5bad5c37162b39690250735a626",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_03/validation_0/lowered_ir.json": "978188056f30dd842bc56d3a875090fed04a9f9f443c359b12f40973637bd052",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__vg_sample_0141/render_prompt.txt": "91bb5af9bf19eed8407a6a1ddeed3c9a4cdb639beef01366619afadd187a4954",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0141/style_only.png": "9fb5d29d42000a49b9734182e6b13118c98f0c15a11bbc77a21dd039785854be",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0141.mp4": "0a44d515f7723f702f982bc96057dc3eb4f20875963cdfd290e7d2800badc2a9",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__vg_sample_0141.json": "d9eb205ac81524b3f2c3716ab48ceca2a4dcea36cbe3a15fff40d9333577ffac",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__vg_sample_0141.json": "dbf20ef5409b255218a538aed4d916a0760834923cf0fec3ae3ecec0f5571f30",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__vg_sample_0141.json": "b32d116a0c434bd3c795284199d742e1c6e619beb456f66f9e820ea9c4650321",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__vg_sample_0141/candidate.mp4": "c7a2a97ea1a5c906b76bba5936df49158b5dda9dacbb06e8b1f6190946ec73ee",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__vg_sample_0141.json": "5c0ade706ecf3470e24da0bd0fbde8a06cb855c0bdfefb2e5f2986be39710e65",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__vg_sample_0141.json": "6a0ee8185c89f42a626160a46ab92fb0fe3c71dea1a2e24946a33e003603a617",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__vg_sample_0141.json": "1cf40a242b4f349978369823b0ee58ac427232aff0a5678cba5231153f7d2667",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0141/candidate.mp4": "e8183df6522c5d0205c24f2c49d8ed152709d08dcdc1f0a903b745d03d13afdf",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__vg_sample_0141.json": "511f7fd8cb54be5e85fe2ad69302a4c763f0315f9acdcf78293708fa73275f9e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__vg_sample_0141.json": "9ba413127c43f2ce1e5ec64ade8e5d4ab453efc1af74503713a7a87ee19d7d8c",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__vg_sample_0141.json": "d3c1699ed0e1b2011d327fa26a932bcea56a4c21c6aef5be23a2eecf46305169",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/vg_sample_0085.txt": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/vg_sample_0085.json": "5b23aebca24e5cff3fc6eb5d28d4256a7cbd962dcff25477c0c600f6d9dea49b",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0085.json": "6290d086967f58f58d342200cf937893a6f1f7ac69cdcef9cb47f0d03eef4563",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/render_0/proxy.mp4": "99f3c988ab6ccbabca1c2f98989a5dfa6df3b866d5f40ae2dde2f85b23c5dd18",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/validation_0/lowered_ir.json": "8b0e0932fa7ea5bf7ea199a7b12bc4781013115c04cbb511b6771a0edb06e31a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__vg_sample_0085/render_prompt.txt": "cd4e030f30412d91be473fcbb2fe24f18fb7a72502e3a31bb0b009a6063ec1a7",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0085/style_only.png": "e7b55cc4cd2a35ecd4cc855e6941dffd0b6b94f0af6232d1c49cc9b5a67d2b11",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0085.mp4": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__vg_sample_0085.json": "c56840130bbe2d964b6210652b43f89d495491eb676321c8e7bdcc0759ed0b00",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__vg_sample_0085.json": "ebe4a23b1445226cec6ec0c594beef8b7cbf9b8e01d641ab93867409557c0e28",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__vg_sample_0085.json": "e5ed90460b7e5213c87e4d4cd884b2894626cb42b45ad0ca95f86be07b6d9984",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__vg_sample_0085/candidate.mp4": "e8f06740fc3556b2bfc0e559cb7a1633a665be0e4a37888e30ab2b3b4c8b2d65",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__vg_sample_0085.json": "b178412a972f26af4afe2891b20c5facb734e85e5f01611f3aac30b6ef72d05e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__vg_sample_0085.json": "656adc6421547712679902f6e79f50c86e192c40fc8893476114f31b4acafc07",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__vg_sample_0085.json": "711669338d785f68b5b45f22b5fc9f32e2f373566e7a3818093a288abd39a3e9",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0085/candidate.mp4": "5dbc25ed47f4553e937617c40279a68f97645cb6ae9a80338aa325a35887e96c",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__vg_sample_0085.json": "0aa23eb435d9a9e71f9faa1f474fdb6cf9f5da19fb160a2629312c21d0188163",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__vg_sample_0085.json": "306dc7c9ebac82e72e081fcac3fa9f1cc19cdc580ee72715b207a45fdee41a78",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__vg_sample_0085.json": "2878a654e1598c22389b0437bfbf1ec8a03caf98d695569b18a73866ae02da83",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/phy_133.txt": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/phy_133.json": "434b3ed5a584f942f69288ce6c746cc28373ad53c5c18e36bb277b3cbb9017f4",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_133.json": "8ca5f019b9b0348b9d729230eee2eac169e040185cc3f31b0a7b5826773ecb1e",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_133/sample_03/render_0/proxy.mp4": "fee0a1cd2e8bb76bcee775f024f0eba324b12ecee85bbf1d357851eb215b45eb",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_133/sample_03/validation_0/lowered_ir.json": "eab38b2236bb39b0140f8dd62086ab889f7087270601744a46c8fbea801a8029",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__phy_133/render_prompt.txt": "5a2f84b3cf8ca23b705bc5fc95552212c8d5a284cef7956732903bcc6782d189",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_133/style_only.png": "e3387299a1d27686ed44c1cb7027de87260e922ec783260e9f84dcfb1ed459da",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_133.mp4": "7193f5c00a24472a3113102f9eb5da1bb5148a46a56fd8398a7c7ddadb5cceba",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__phy_133.json": "4d07a97bc4e9a2d3e4522823a31a1b810418f4f3a89bc19568913b69783df636",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__phy_133.json": "cff6ddc9e5141634d1c54ceb224de27610333a28b915af5c745f3091c9976b5d",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__phy_133.json": "5751fa2335d226068ff8b36f660747c6447cf87ef57648756f8ad65442efb501",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__phy_133/candidate.mp4": "17b4e53b70a0d24ba36445724983273f4522f4c64aa801ae318360865037f0dc",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__phy_133.json": "2a1fe3d67b1e1999b1ac4de5e15298071f3244eade276dde058a6f48b3c46911",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__phy_133.json": "68ce081f296f8f191a2a4ec81c2192454d04319b3b7620174a10795cbad277c4",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__phy_133.json": "57e4ba8678d0529ae52f762bbe081a3eaff4a24ce94962464b25c2def3374274",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_133/candidate.mp4": "c773a99e626ebc1c1f995c86a1276ecf092f70958862c7e5d003e1d41f7fe05c",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__phy_133.json": "798a25dc6a272b0da791382acd823acb16fd48e5c4b31accfd60fe246a71c285",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__phy_133.json": "0cdb5fed7ddb95ad1dcbbae72f05d0bcd0136b305bfb3e7b1e2b0af4f74ce39b",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__phy_133.json": "f4a96aa320811b2c0efee9f17372bed2aef14f2df746baf5b162387bf68e8b6a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/phy_008.txt": "be68971ab92d2d2c28f5e49f6a7d9fa06ca75e5dca2b1db72104b6421fa37884",
+    "experiments/20261201-p5-video-first-holdout/configs/pilot_entries/phy_008.json": "aa14a4de3fa2168c8e4b6f1c6f1a2e76b0b20ed0d1dcd46d597e371b7aaf35ac",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_008.json": "0e5af7c2a110f49bf38f401d97af5e43c10cac2d868b8a87807b3ae69c161825",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_008/sample_02/render_0/proxy.mp4": "0ced0801da34f4369733f81e8354bb5f7db8e6ec4cfb2202026cb0f1dc78cd74",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__phy_008/sample_02/validation_0/lowered_ir.json": "00362a9dcb9eeef9a82b137c1e217d0eb24793d7fd1f0f0b82ce0ee443325382",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__phy_008/render_prompt.txt": "4fee7f7a4a423b73cca3b70df87e018b5843128e767a6f039a39ebc27c62e4c6",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_008/style_only.png": "cb81de67f25b2d6a0b3f420974a8f52f7da8fa5549a398c18b74c865a94940c1",
+    "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_008.mp4": "33e1af8c040a2b7b30430d676585c4366b6ecd498c231e3418d58c89a881adf9",
+    "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__phy_008.json": "5f40da15ecab36809bcc479b622164f72f954feb4a26bbfeaddc021dd94f9774",
+    "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__phy_008.json": "fa4b2e6a0d1fce15955eae1355ce9c660f2ac6db822f70306fc8a1d117e789cf",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__phy_008.json": "f6dc859451f7ab4ed329787bb51b01e29f6c3ab1b0a7f91512b7b5bc87ff75b6",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__phy_008/candidate.mp4": "8e616566cdacb1c8142f00510b14fd4cc0b46a56560c0a98f5fbf3642649fb47",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3__qwen__phy_008.json": "cd666a34c3451be962354958dca74570d12b699dc18160294db017e34ad045cf",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3__qwen__phy_008.json": "26ddb2baf9f89b584490dc53084ea7e22d4987385894f46897c8f945138d21c3",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3__qwen__phy_008.json": "3cf6e18551f6bec476ebe0421a137b8abbf5804727023c9bc475245499f3209c",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_008/candidate.mp4": "31c03ce4642f0924240a2e1c2bd9314e16e6fd02369b16d9ecf7c1ebda9d4efb",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__phy_008.json": "56dec8244194b32e805f33a68f1cf36548dd8b03987dae049f05884d56547232",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/evaluation/p6__v3_style__qwen__phy_008.json": "9abf8a5e2cdf573c93e4a8743d2eb36c592201de2f08474d6dfd6c222dd2208b",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p6__v3_style__qwen__phy_008.json": "3c792b4666f05ba62f7db54aecf2ec0c054807114f7fa3f170d7de343c9eacae",
+    "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/modular_model_index.json": "70644f9aa93a8331df22fc222ed1ffaed0583134aa9f598fc8c459260b1f3bb8",
+    "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "/path/to/BAM4D_WORKSPACE/repos/CodeVideoModel/cvm/video.py": "7c3e840601b0bb03381e1cbae370fd2cd2688769635e53e29e935d86fb2215df",
+    "/path/to/BAM4D_WORKSPACE/repos/CodeVideoModel/cvm/__init__.py": "c0e0803a35e35a7cd252235775b9e031d2d663f778ed535c1c8f6e6e93dbc8f8",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/cotracker3/scaled_offline.pth": "2670d4562ed69326dda775a26e54883925cd11b6fc9b24cb7aa9f8078bce7834",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/sam-vit-base/config.json": "5ebd0d8643b486f3a716bf17c2a15531eb818b2b96ff0c6c5dcc88fa015161af",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/sam-vit-base/model.safetensors": "892c410e496344e527255ccdcb2cb7244a609acb5389c7c4fdba1288f861c579",
+    "/path/to/BAM4D_WORKSPACE/models/compbench-p5/sam-vit-base/preprocessor_config.json": "225545a743c654e3c495ec6f545a0eaba57c8ba3fbbd8483b3cb1c0fc58db517",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/sensitivity.py": "154af14e5a90db6a8aefcd10904e1cdcafdf6b5d7c9fcf88532ec8534cbe6e0b"
+  },
+  "local_hashes": {
+    "scripts/common.py": "6e6ce3c521341e67a59d643bd6a82e1adcdcc9d19de6c9a010abd274b4041026",
+    "scripts/resident_h3.py": "4cd2d5615fdef6eec29e52367539fd3c9dd2496014488d55252fa8e7e0e9b6f0",
+    "scripts/h3_conditioning.py": "8f841490e78d46c255a973a453bdc993701c3884e3404dca48027932ffc63685",
+    "scripts/p4_env.sh": "72759958fea6cc74ac8ea38bc8e378e8cb25593639d0080ac648d9a2118a43ff",
+    "scripts/p5_eval_common.py": "2e66fb084be4b68ec74c1cad1966b79ec894860bfee6efc8fa17a6fc5aa7e90f",
+    "scripts/p6_vlm_eval.py": "bdb594a8a537411939cc8542d1031e4816b95fcd1f4f2dd4eb9fc2e99377e40a",
+    "scripts/p6_model.py": "f8ffee9befa9214632ee4642842764263b5a74191eff32b9314f9f0e10f3e7da",
+    "scripts/coding_model.py": "bd28c0952668c9cc3d87eab54a78a630dcf1c03a0263fb9d213054653b2deac9",
+    "scripts/qwen_api.py": "600482ccaf114cd9f77107ca78adff3799599d712d85f5d4c28d161b23a52b49",
+    "scripts/vlm_follow.py": "d0a855e2cb146d29dcd0fdcd366d62288ac07369c7a65b3e12619a54e5165937",
+    "scripts/evaluate_p3.py": "e77787a342466aa85243c7f2701155985f6160e8c809b10e9d5dd1ed48e35ab0",
+    "scripts/objective_worker.py": "dc710d2f86ad8c59f3d4f97616eeb5afb17627c80356f5439db05ecb4f880c1f",
+    "scripts/p6_objective_eval.py": "d41986569fb9206b6a23575db7a0c9eee2439a1059fc7483991de8430ff938d7",
+    "scripts/calibrated_matching.py": "d415fad1475c04f19157a9fbdc33f25bca67d9b4802c431350bd18c1a20e73d5",
+    "scripts/vllm_cli.py": "4d2fb48064524207c97a6987c90cd3373c72ad4ec9c0f0d5641e8af84d6ccd67",
+    "configs/p5_manifest.json": "cc5d38795f8f1a1ebccd859eedc0edcb8350166ea6e3814ce739174a3b125c74",
+    "configs/pilot_20_manifest.json": "cc5d38795f8f1a1ebccd859eedc0edcb8350166ea6e3814ce739174a3b125c74",
+    "configs/evaluation_adapter.json": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+    "configs/objective_weights.sha256": "9272dff32516225c60516135c244f5456f65df694fe96c516fb4c8c9cfce1af4",
+    "configs/frozen_pairs.json": "636703a1f703c99a474eeda1d68843cde3e8ad7ccb30f8f0926b44238f1c4a7a",
+    "artifacts/fullframe_ref/tc_spatial_0103/reference.png": "e67ccb75a29c266579031e9b2abbe2da28f67ea360d44ee0e481f5057a809f00",
+    "artifacts/fullframe_ref/tc_motion_0007/reference.png": "bf30ba4516d76b241efc66c8fca21a53bc7f23fd255fe66affd0871af2463687",
+    "artifacts/fullframe_ref/tc_count_0190/reference.png": "6979545df901896e2c98fdda9fc21a45764856f49b6437a5681bcb39e37f2dfe",
+    "artifacts/fullframe_ref/tc_count_0109/reference.png": "494f1c9ecf6e8bfc75b13b66593a1112cd4f33efe328abf64c55cfb83da49d3e",
+    "artifacts/fullframe_ref/vg_sample_0141/reference.png": "c2b990d61cd665fc7b735933ee369ab51007b06847dcada88c3ab45b7147d1c8",
+    "artifacts/fullframe_ref/vg_sample_0085/reference.png": "dd01b02ab259cd9a8367b5c6a8140a0d75f0c1ab91d19db97f9686df9fe36a3d",
+    "artifacts/fullframe_ref/phy_133/reference.png": "23581a699b91dbaf8e18248126e28ad5785c8063acae89f0941aa2ef1e2ac00c",
+    "artifacts/fullframe_ref/phy_008/reference.png": "1d251c86f3c8ab58f50bc895ccfffabeb4116becbb8994149700d74c797c8625",
+    "configs/render_jobs.json": "2e5cb87ed7b24cf4d7975555dc3aa4bcb315e6a51ba5ea2597426182fbc8fbe5",
+    "reports/fullframe_manifest.json": "7a3b7b26a4feb82ab7040b10a9f7a98122d6865830b773b4eae05ee48a754791",
+    "scripts/sensitivity.py": "154af14e5a90db6a8aefcd10904e1cdcafdf6b5d7c9fcf88532ec8534cbe6e0b"
+  },
+  "frames": [
+    {
+      "pilot": "tc_spatial_0103",
+      "difficulty": "Medium",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0103.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 547449,
+        "sha256": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "01a1e650efd1611953e44320b31201054201a119b66026060c5d2c133f4947c4",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_spatial_0103/reference.png",
+        "sha256": "e67ccb75a29c266579031e9b2abbe2da28f67ea360d44ee0e481f5057a809f00"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "difficulty": "Medium",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_motion_0007.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 1104932,
+        "sha256": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "0287a87cf1b979199ed13673252ea2daa4f04cf4661bd2b4827aca48681cd6af",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_motion_0007/reference.png",
+        "sha256": "bf30ba4516d76b241efc66c8fca21a53bc7f23fd255fe66affd0871af2463687"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "tc_count_0190",
+      "difficulty": "Medium",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0190.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 398628,
+        "sha256": "74367cc063fd33baea3642aa3cc9cc2a1f2070f6b8f89b25e1274104ff0ce90e"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "e6b47acdfa3edb92f2b2473c915c94cead7fd84a1d3fb2c7193a032d32320ce0",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_count_0190/reference.png",
+        "sha256": "6979545df901896e2c98fdda9fc21a45764856f49b6437a5681bcb39e37f2dfe"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "tc_count_0109",
+      "difficulty": "Medium",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0109.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 766920,
+        "sha256": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "4a0b5508275d0d0b96745a1f23803b7d2cf098180d8e83c4d23f73430598698c",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_count_0109/reference.png",
+        "sha256": "494f1c9ecf6e8bfc75b13b66593a1112cd4f33efe328abf64c55cfb83da49d3e"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "difficulty": "Hard",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0141.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 405891,
+        "sha256": "0a44d515f7723f702f982bc96057dc3eb4f20875963cdfd290e7d2800badc2a9"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "96e0fb38e89cf6a57ed28efb0261013cbe12d0d542d3cb51a3aa6c724c00e3a3",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/vg_sample_0141/reference.png",
+        "sha256": "c2b990d61cd665fc7b735933ee369ab51007b06847dcada88c3ab45b7147d1c8"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "difficulty": "Hard",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0085.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 921615,
+        "sha256": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "1cb5e51b36dc841e2fd3fe2b4b098df108d3744ee32e0664c4f82d4b91233f82",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/vg_sample_0085/reference.png",
+        "sha256": "dd01b02ab259cd9a8367b5c6a8140a0d75f0c1ab91d19db97f9686df9fe36a3d"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "phy_133",
+      "difficulty": "Hard",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_133.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 1815712,
+        "sha256": "7193f5c00a24472a3113102f9eb5da1bb5148a46a56fd8398a7c7ddadb5cceba"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "b25741786dbb55d9289946521cfb4c4554c4a147ed7f8caa1d831db1580ddf84",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/phy_133/reference.png",
+        "sha256": "23581a699b91dbaf8e18248126e28ad5785c8063acae89f0941aa2ef1e2ac00c"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    },
+    {
+      "pilot": "phy_008",
+      "difficulty": "Hard",
+      "source_video": {
+        "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_008.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 491603,
+        "sha256": "33e1af8c040a2b7b30430d676585c4366b6ecd498c231e3418d58c89a881adf9"
+      },
+      "frame_index": 62,
+      "timestamp_sec": 2.5833333333333335,
+      "width": 960,
+      "height": 544,
+      "mode": "RGB",
+      "rgb_sha256": "527a8df91488c6103a87ed2c985c841f7cd1523dc375e918647a9fb2d38c9c4f",
+      "reference": {
+        "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/phy_008/reference.png",
+        "sha256": "1d251c86f3c8ab58f50bc895ccfffabeb4116becbb8994149700d74c797c8625"
+      },
+      "transforms": [],
+      "pixel_exact": true
+    }
+  ],
+  "job_equivalence": [
+    {
+      "pilot": "tc_spatial_0103",
+      "old_job": {
+        "id": "p6__v3_style__qwen__tc_spatial_0103",
+        "pilot": "tc_spatial_0103",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_spatial_0103.txt",
+        "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_spatial_0103.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_spatial_0103/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_spatial_0103.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_spatial_0103/style_only.png",
+          "sha256": "44ad344df99d9e9c05427e513c63a3ce9e42f1791dd51a212cfa76b6999e285a"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__tc_spatial_0103",
+        "pilot": "tc_spatial_0103",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_spatial_0103.txt",
+        "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_spatial_0103.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_spatial_0103/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__tc_spatial_0103.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_spatial_0103/reference.png",
+          "sha256": "e67ccb75a29c266579031e9b2abbe2da28f67ea360d44ee0e481f5057a809f00"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__tc_spatial_0103",
+          "video_sha256": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef",
+          "receipt_sha256": "4262ff1ff33f87335a7b68e5230c34ef3a18dc722564aacad37a056c9562f5b4",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_spatial_0103",
+          "video_sha256": "9759a41666c57a38b0ac15a7c6c1f5020508765815ed8412d2bf5b5d8f73c130",
+          "receipt_sha256": "ccb6ba767cb1a9ba3185d226f4bd600b18fb2c0a4b2e95c62666a0b172a09f72",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_spatial_0103",
+          "video_sha256": "f77209518d3581fc6c8fadea1714778898397459f5270b34a0cb27cd8ffa6a74",
+          "receipt_sha256": "5077d74b8d16582d7a13cc8d2dbb4b1348f35bdaab9b9c6bc915d1dbf366b22e",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "b371a45d3000c25bd02f2b974eb2d0d5183ab14576965d28cc574432dbdb6eee",
+      "same_render_prompt_sha256": "1da3b2301c68471ddc465a0060b955d38634a69b91e3d70768fc9568937d9be0",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "old_job": {
+        "id": "p6__v3_style__qwen__tc_motion_0007",
+        "pilot": "tc_motion_0007",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_motion_0007.txt",
+        "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_motion_0007.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_motion_0007/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_motion_0007.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_motion_0007/style_only.png",
+          "sha256": "412be4615c0ee2ef5f6b21b222a0ea4efe462a3ee8a6950a436f390dba9141e4"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__tc_motion_0007",
+        "pilot": "tc_motion_0007",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_motion_0007.txt",
+        "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_motion_0007.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_motion_0007/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__tc_motion_0007.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_motion_0007/reference.png",
+          "sha256": "bf30ba4516d76b241efc66c8fca21a53bc7f23fd255fe66affd0871af2463687"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__tc_motion_0007",
+          "video_sha256": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47",
+          "receipt_sha256": "10f3ac2ae5830e085ded6164bead4a349940ab43b6d5004805cd5aaf2bd91f7f",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_motion_0007",
+          "video_sha256": "fcfddfb84d14197391900e1c284b8101e5518a8b7557184df51a800c4c24fa7b",
+          "receipt_sha256": "7435e217847e7954d49a9b53a6d859b8ad875dbc0969976b3098162ae148907d",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_motion_0007",
+          "video_sha256": "4e3e80182c2a4f34001531e05c5ec2545b1ee3eb77d7fa289938003d1b0d72fd",
+          "receipt_sha256": "e3a8d74e199763247781a2b690521bbf446e312cb7240a5b0e619a0011c9a2f8",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "1d7d20334ab12771261deea4a45b592de76596d7563472acec3100a2b8548e05",
+      "same_render_prompt_sha256": "ca65553a48142fb948b7515778b7314b5be51b2a0f2ba5e480ac7ce487d43866",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "tc_count_0190",
+      "old_job": {
+        "id": "p6__v3_style__qwen__tc_count_0190",
+        "pilot": "tc_count_0190",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_count_0190.txt",
+        "prompt_sha256": "5123fe34bceaa4e66d77efd495baee4e11487990609f6e064b2567f93cce8a10",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0190.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0190/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_count_0190.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0190/style_only.png",
+          "sha256": "c3dab3be5fb4316c376eab694c8b8b6c5984d967fbce340799cd118ff7472bcd"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__tc_count_0190",
+        "pilot": "tc_count_0190",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_count_0190.txt",
+        "prompt_sha256": "5123fe34bceaa4e66d77efd495baee4e11487990609f6e064b2567f93cce8a10",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0190.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_count_0190/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__tc_count_0190.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_count_0190/reference.png",
+          "sha256": "6979545df901896e2c98fdda9fc21a45764856f49b6437a5681bcb39e37f2dfe"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__tc_count_0190",
+          "video_sha256": "74367cc063fd33baea3642aa3cc9cc2a1f2070f6b8f89b25e1274104ff0ce90e",
+          "receipt_sha256": "c861163c01e3f5304509f6a411d2c90017953f6555e201f65d3c606e6ebf246d",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_count_0190",
+          "video_sha256": "bbd132a834d63e293ef7ded17529cc0904fcd232e0074dc01de1d89512505e72",
+          "receipt_sha256": "11ddba20c374276d8ebd4e22ea2999f029efc9708c4efd145d24c5518b4ade4a",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_count_0190",
+          "video_sha256": "5afd55dbbac17d3c102bf60e74f8261f56dbc7351e6e812d6421b5609c017c37",
+          "receipt_sha256": "bc7686619f990b39ae6c3b918252e82599fdcdd100e6f522b713f520734e8c5c",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "a154962dc61778ba15be5634a23caa3104f291a43069921f5ec664008eae726a",
+      "same_render_prompt_sha256": "2b80c3f35c9ad4981f6033759f4cbb94f736057bab32e3f1e0694c946a774e75",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "tc_count_0109",
+      "old_job": {
+        "id": "p6__v3_style__qwen__tc_count_0109",
+        "pilot": "tc_count_0109",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_count_0109.txt",
+        "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0109.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0109/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_count_0109.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0109/style_only.png",
+          "sha256": "ea9d2a80d8c0e08ea18143e1c7fbd7295fb083337afdc1812f51707067e5d62e"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__tc_count_0109",
+        "pilot": "tc_count_0109",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Medium",
+        "benchmark": "T2V-CompBench",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/tc_count_0109.txt",
+        "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0109.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_count_0109/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__tc_count_0109.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/tc_count_0109/reference.png",
+          "sha256": "494f1c9ecf6e8bfc75b13b66593a1112cd4f33efe328abf64c55cfb83da49d3e"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__tc_count_0109",
+          "video_sha256": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d",
+          "receipt_sha256": "387f9f68920059c0f6d8a7f5701f8c67a30860acf3901948cc56bd2a2aea9fad",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_count_0109",
+          "video_sha256": "568822711162b77eff4311f3900f07edf37ebb30a2b2b792f8e520c272a11b77",
+          "receipt_sha256": "eade231109165bf4024573c405a4a3affd1bf25797941d739dd107e567e20446",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_count_0109",
+          "video_sha256": "708ff976d12bbaa614db8ac443bd970da064d64e133473e5cb0bd9b43ca5aa76",
+          "receipt_sha256": "4762f26be2635da46630e221ba3ed05613c768abca1553651ff7fe5093b7140e",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "f2d1a70e91e4a089e03a906d848959fe4f6ce1f127c1c62b4a558f1a30fbd2b2",
+      "same_render_prompt_sha256": "ad944e7ff1f497920df13e23e61e9ed49956509693861a821215dcfabe216609",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "old_job": {
+        "id": "p6__v3_style__qwen__vg_sample_0141",
+        "pilot": "vg_sample_0141",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "VGIF",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/vg_sample_0141.txt",
+        "prompt_sha256": "831efae37140d15723277b8a7389de8e331820a4d1c35a043bd36b77afca03f2",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0141.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0141/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__vg_sample_0141.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0141/style_only.png",
+          "sha256": "9fb5d29d42000a49b9734182e6b13118c98f0c15a11bbc77a21dd039785854be"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__vg_sample_0141",
+        "pilot": "vg_sample_0141",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "VGIF",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/vg_sample_0141.txt",
+        "prompt_sha256": "831efae37140d15723277b8a7389de8e331820a4d1c35a043bd36b77afca03f2",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0141.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__vg_sample_0141/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__vg_sample_0141.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/vg_sample_0141/reference.png",
+          "sha256": "c2b990d61cd665fc7b735933ee369ab51007b06847dcada88c3ab45b7147d1c8"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__vg_sample_0141",
+          "video_sha256": "0a44d515f7723f702f982bc96057dc3eb4f20875963cdfd290e7d2800badc2a9",
+          "receipt_sha256": "d9eb205ac81524b3f2c3716ab48ceca2a4dcea36cbe3a15fff40d9333577ffac",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__vg_sample_0141",
+          "video_sha256": "c7a2a97ea1a5c906b76bba5936df49158b5dda9dacbb06e8b1f6190946ec73ee",
+          "receipt_sha256": "5c0ade706ecf3470e24da0bd0fbde8a06cb855c0bdfefb2e5f2986be39710e65",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__vg_sample_0141",
+          "video_sha256": "e8183df6522c5d0205c24f2c49d8ed152709d08dcdc1f0a903b745d03d13afdf",
+          "receipt_sha256": "511f7fd8cb54be5e85fe2ad69302a4c763f0315f9acdcf78293708fa73275f9e",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "e9f50942db45a9e378af41bdacea6d14e8d8d5bad5c37162b39690250735a626",
+      "same_render_prompt_sha256": "91bb5af9bf19eed8407a6a1ddeed3c9a4cdb639beef01366619afadd187a4954",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "old_job": {
+        "id": "p6__v3_style__qwen__vg_sample_0085",
+        "pilot": "vg_sample_0085",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "VGIF",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/vg_sample_0085.txt",
+        "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0085.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0085/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__vg_sample_0085.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0085/style_only.png",
+          "sha256": "e7b55cc4cd2a35ecd4cc855e6941dffd0b6b94f0af6232d1c49cc9b5a67d2b11"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__vg_sample_0085",
+        "pilot": "vg_sample_0085",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "VGIF",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/vg_sample_0085.txt",
+        "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0085.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__vg_sample_0085/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__vg_sample_0085.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/vg_sample_0085/reference.png",
+          "sha256": "dd01b02ab259cd9a8367b5c6a8140a0d75f0c1ab91d19db97f9686df9fe36a3d"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__vg_sample_0085",
+          "video_sha256": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e",
+          "receipt_sha256": "c56840130bbe2d964b6210652b43f89d495491eb676321c8e7bdcc0759ed0b00",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__vg_sample_0085",
+          "video_sha256": "e8f06740fc3556b2bfc0e559cb7a1633a665be0e4a37888e30ab2b3b4c8b2d65",
+          "receipt_sha256": "b178412a972f26af4afe2891b20c5facb734e85e5f01611f3aac30b6ef72d05e",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__vg_sample_0085",
+          "video_sha256": "5dbc25ed47f4553e937617c40279a68f97645cb6ae9a80338aa325a35887e96c",
+          "receipt_sha256": "0aa23eb435d9a9e71f9faa1f474fdb6cf9f5da19fb160a2629312c21d0188163",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "99f3c988ab6ccbabca1c2f98989a5dfa6df3b866d5f40ae2dde2f85b23c5dd18",
+      "same_render_prompt_sha256": "cd4e030f30412d91be473fcbb2fe24f18fb7a72502e3a31bb0b009a6063ec1a7",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "phy_133",
+      "old_job": {
+        "id": "p6__v3_style__qwen__phy_133",
+        "pilot": "phy_133",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "PhyGen",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/phy_133.txt",
+        "prompt_sha256": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_133.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_133/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__phy_133.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_133/style_only.png",
+          "sha256": "e3387299a1d27686ed44c1cb7027de87260e922ec783260e9f84dcfb1ed459da"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__phy_133",
+        "pilot": "phy_133",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "PhyGen",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/phy_133.txt",
+        "prompt_sha256": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_133.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__phy_133/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__phy_133.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/phy_133/reference.png",
+          "sha256": "23581a699b91dbaf8e18248126e28ad5785c8063acae89f0941aa2ef1e2ac00c"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__phy_133",
+          "video_sha256": "7193f5c00a24472a3113102f9eb5da1bb5148a46a56fd8398a7c7ddadb5cceba",
+          "receipt_sha256": "4d07a97bc4e9a2d3e4522823a31a1b810418f4f3a89bc19568913b69783df636",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__phy_133",
+          "video_sha256": "17b4e53b70a0d24ba36445724983273f4522f4c64aa801ae318360865037f0dc",
+          "receipt_sha256": "2a1fe3d67b1e1999b1ac4de5e15298071f3244eade276dde058a6f48b3c46911",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__phy_133",
+          "video_sha256": "c773a99e626ebc1c1f995c86a1276ecf092f70958862c7e5d003e1d41f7fe05c",
+          "receipt_sha256": "798a25dc6a272b0da791382acd823acb16fd48e5c4b31accfd60fe246a71c285",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "fee0a1cd2e8bb76bcee775f024f0eba324b12ecee85bbf1d357851eb215b45eb",
+      "same_render_prompt_sha256": "5a2f84b3cf8ca23b705bc5fc95552212c8d5a284cef7956732903bcc6782d189",
+      "middle_frame": 62
+    },
+    {
+      "pilot": "phy_008",
+      "old_job": {
+        "id": "p6__v3_style__qwen__phy_008",
+        "pilot": "phy_008",
+        "type": "ref",
+        "method": "v3_style",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "PhyGen",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/phy_008.txt",
+        "prompt_sha256": "be68971ab92d2d2c28f5e49f6a7d9fa06ca75e5dca2b1db72104b6421fa37884",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_008.json",
+        "output": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_008/candidate.mp4",
+        "receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__phy_008.json",
+        "style_ref": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/phy_008/style_only.png",
+          "sha256": "cb81de67f25b2d6a0b3f420974a8f52f7da8fa5549a398c18b74c865a94940c1"
+        }
+      },
+      "new_job": {
+        "id": "p75__h3_fullframe_ref__phy_008",
+        "pilot": "phy_008",
+        "type": "ref",
+        "method": "h3_fullframe_ref",
+        "backbone": "qwen",
+        "difficulty": "Hard",
+        "benchmark": "PhyGen",
+        "prompt_path": "experiments/20261202-p6_5-qwen-ir-v3_1/configs/prompts/phy_008.txt",
+        "prompt_sha256": "be68971ab92d2d2c28f5e49f6a7d9fa06ca75e5dca2b1db72104b6421fa37884",
+        "seed": 42,
+        "steps": 20,
+        "keep": 5,
+        "coding_receipt": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__phy_008.json",
+        "output": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__phy_008/candidate.mp4",
+        "receipt": "experiments/20261204-p7_5-h3-fullframe-ref/reports/runs/p75__h3_fullframe_ref__phy_008.json",
+        "style_ref": {
+          "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/fullframe_ref/phy_008/reference.png",
+          "sha256": "1d251c86f3c8ab58f50bc895ccfffabeb4116becbb8994149700d74c797c8625"
+        }
+      },
+      "old_runs": {
+        "pure": {
+          "id": "p5__pure__none__phy_008",
+          "video_sha256": "33e1af8c040a2b7b30430d676585c4366b6ecd498c231e3418d58c89a881adf9",
+          "receipt_sha256": "5f40da15ecab36809bcc479b622164f72f954feb4a26bbfeaddc021dd94f9774",
+          "scores_verified": true
+        },
+        "v3": {
+          "id": "p6__v3__qwen__phy_008",
+          "video_sha256": "8e616566cdacb1c8142f00510b14fd4cc0b46a56560c0a98f5fbf3642649fb47",
+          "receipt_sha256": "cd666a34c3451be962354958dca74570d12b699dc18160294db017e34ad045cf",
+          "scores_verified": true
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__phy_008",
+          "video_sha256": "31c03ce4642f0924240a2e1c2bd9314e16e6fd02369b16d9ecf7c1ebda9d4efb",
+          "receipt_sha256": "56dec8244194b32e805f33a68f1cf36548dd8b03987dae049f05884d56547232",
+          "scores_verified": true
+        }
+      },
+      "same_coding_proxy_sha256": "0ced0801da34f4369733f81e8354bb5f7db8e6ec4cfb2202026cb0f1dc78cd74",
+      "same_render_prompt_sha256": "4fee7f7a4a423b73cca3b70df87e018b5843128e767a6f039a39ebc27c62e4c6",
+      "middle_frame": 62
+    }
+  ],
+  "cvm_commit": "404e03d67c2977b441622ce94411470bb84984a8",
+  "style_reference_schedule": {
+    "steps_1_5": [
+      "image",
+      "video"
+    ],
+    "steps_6_20": [
+      "image"
+    ],
+    "keep": 5
+  },
+  "evaluation": "Exact P6.5 scripts, same local Qwen/CompBench/Hard adapter, valid receipts only; no old-arm reevaluation.",
+  "dependency_amendment": {
+    "at": "2026-12-04T07:50:08.525371+00:00",
+    "reason": "CPU import test identified the exact frozen calibrated_matching -> sensitivity.iou dependency; no inputs, jobs, or scores changed",
+    "prior_manifest_sha256": "e8bb49058f8cfacf083061615f3e05cd027e27b4e02e5b351f87ab157c2c0018"
+  }
+}

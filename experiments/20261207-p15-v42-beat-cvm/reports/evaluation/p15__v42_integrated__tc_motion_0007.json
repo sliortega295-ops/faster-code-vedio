@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_integrated__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a296c3b2f46786fd08780332e69de740414d57e8476ae56a20d1f80092f27a44",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "2ee516591fc38b50ae5bd7c661cbaa153eea51cfd0306061928d76ffa407026b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2ee516591fc38b50ae5bd7c661cbaa153eea51cfd0306061928d76ffa407026b",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 5.742395684123039,
+      "finished_at": "2026-12-07T18:32:19.801670+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:32:14.059199+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a red ball moving left and a green puppy moving right across a consistent white surface. Subjects, counts, colors, and directional motion match the prompt. Spatial composition and identity remain stable, and the temporal sequence is smooth and natural.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 5.743552498519421,
+  "wall_seconds": 5.909733261913061,
+  "finished_at": "2026-12-07T18:32:19.802778+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__tc_motion_0007/candidate.mp4"
+}

@@ -1,0 +1,3631 @@
+{
+  "status": "PASS",
+  "pilot": "tc_motion_0085",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 3,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:24:35.421978+00:00",
+        "inventory_sha256": "b0549faaba68c3b167ead2c6305f31607d34b85e5b8fcedd58e59cbf85d78255",
+        "plan_sha256": "c68771f102a39854d24414f80ce3b48e93553d8335139987e125f349b14d8036",
+        "lower_seconds": 0.0026928484439849854,
+        "compile": {
+          "ok": true,
+          "seconds": 4.651,
+          "meshes": 16,
+          "subjects": 8,
+          "bandwidth_units": 8
+        },
+        "camera_seconds": 0.049519747495651245,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 9,
+        "projection_failed": 11,
+        "extended_failed": 13,
+        "rgb_failed": 1,
+        "world_seconds": 0.0385,
+        "projection_seconds": 1.9432000007629395,
+        "extended_seconds": 0.043100002288818356,
+        "safe_margin": 0.4282,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "drive": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "pass_bldg",
+              "resolved_event": "pass_bldg",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "pass_bldg": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "pass_tree": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "still_b": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "still_t": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "car",
+            "f": 1,
+            "border_margin": 0.16938457042033228,
+            "bbox_px": [
+              162.609187603519,
+              237.94544780473757,
+              234.0481553684766,
+              276.8880499301095
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "ambient_ground",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              311.67540500385405,
+              276.6362155770039,
+              844.8,
+              329.288562560417
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b1",
+            "f": 0,
+            "border_margin": 0.2685476744888446,
+            "bbox_px": [
+              257.80576750929083,
+              226.32443242384636,
+              286.94556325486883,
+              269.81468739055754
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b2",
+            "f": 0,
+            "border_margin": 0.3185099263365664,
+            "bbox_px": [
+              305.76952928310374,
+              228.49335764930927,
+              334.9093250286816,
+              271.9836126160204
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b3",
+            "f": 0,
+            "border_margin": 0.37334897169133663,
+            "bbox_px": [
+              358.4150128236832,
+              230.87399071550465,
+              387.5548085692612,
+              274.3642456822158
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t1",
+            "f": 0,
+            "border_margin": 0.4184232499649455,
+            "bbox_px": [
+              467.7668102524319,
+              227.62224798093035,
+              498.1483888363635,
+              279.6031665498122
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t2",
+            "f": 0,
+            "border_margin": 0.42223551600454523,
+            "bbox_px": [
+              513.6285744983088,
+              229.6961207064726,
+              544.0101530822403,
+              281.67703927535445
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t3",
+            "f": 0,
+            "border_margin": 0.38555008611654457,
+            "bbox_px": [
+              559.4903387441856,
+              231.76999343201484,
+              589.8719173281172,
+              283.75091200089673
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "car",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "car"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 40.8716,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 6,
+            "safe_margin": 0.7026
+          },
+          {
+            "id": "ambient_ground",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "ambient_ground"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 135.2738,
+            "max_occlusion": 0.11,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 74,
+            "safe_margin": 1
+          },
+          {
+            "id": "b1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 101,
+            "longest_clear_frames": 81,
+            "min_diam_px": 27.2685,
+            "max_occlusion": 0.5101,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 2,
+            "safe_margin": 0.3899
+          },
+          {
+            "id": "b2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 102,
+            "longest_clear_frames": 62,
+            "min_diam_px": 27.2685,
+            "max_occlusion": 0.5133,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0.3899
+          },
+          {
+            "id": "b3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 104,
+            "longest_clear_frames": 62,
+            "min_diam_px": 27.7315,
+            "max_occlusion": 0.5191,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0.4006
+          },
+          {
+            "id": "t1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 18.334,
+            "max_occlusion": 0.4454,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 1,
+            "safe_margin": 0
+          },
+          {
+            "id": "t2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 21.1703,
+            "max_occlusion": 0.2727,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 3,
+            "safe_margin": 0
+          },
+          {
+            "id": "t3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 24.8243,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "drive",
+            "type": "motion",
+            "targets": [
+              "car"
+            ],
+            "unit_targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "pass_bldg",
+            "type": "split",
+            "targets": [
+              "car",
+              "b1",
+              "b2",
+              "b3"
+            ],
+            "unit_targets": [
+              "car",
+              "b1",
+              "b2",
+              "b3"
+            ],
+            "declared_frames": 62,
+            "valid_frames": 10,
+            "longest_valid_frames": 10,
+            "latent_cells_any": 3,
+            "latent_cells_full": 2,
+            "safe_margin": 0.6836
+          },
+          {
+            "id": "pass_tree",
+            "type": "split",
+            "targets": [
+              "car",
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "unit_targets": [
+              "car",
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "declared_frames": 47,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "still_b",
+            "type": "hold",
+            "targets": [
+              "b1",
+              "b2",
+              "b3"
+            ],
+            "unit_targets": [
+              "b1",
+              "b2",
+              "b3"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 62,
+            "longest_valid_frames": 42,
+            "latent_cells_any": 16,
+            "latent_cells_full": 15,
+            "safe_margin": 1
+          },
+          {
+            "id": "still_t",
+            "type": "hold",
+            "targets": [
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "unit_targets": [
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.53473010145579,
+              2.260979369988748,
+              14.287888584474027
+            ],
+            "target": [
+              1.2229871643309076,
+              0.299999998509884,
+              1.017708330353101
+            ],
+            "span": 6.768707048740422
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.1352756713381846,
+              0,
+              -0.7070833392937979
+            ],
+            "max": [
+              5.58125,
+              0.599999997019768,
+              2.7424999999999997
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "car",
+            "ambient_ground",
+            "b1",
+            "b2",
+            "b3",
+            "t1",
+            "t2",
+            "t3"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "drive",
+            "kind": "motion",
+            "targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 303.355,
+            "raw_signed_px": 303.355,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "car",
+                "end_frame": 123,
+                "net_px": 303.355,
+                "raw_px": 303.355
+              }
+            ],
+            "net_peak_px": 303.6553,
+            "net_vector": [
+              303.355,
+              13.501799999999974
+            ],
+            "world_move": 3.9667,
+            "rotation_deg": 2152.5,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "pass_bldg",
+              "resolved_event": "pass_bldg",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "765c71ed28c7d93520068107cb979344f87cfac0585f6f8a66814cd86d1284b9"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "cf701302d40d7b70f6c87e5264b81f66239674507f9ac702a78bccc5c8b56b2e"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:pass_bldg",
+              "id": "pass_bldg",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_signal:pass_tree",
+              "id": "pass_tree",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_signal:still_t",
+              "id": "still_t"
+            },
+            {
+              "code": "event_effect:pass_bldg",
+              "event": "pass_bldg",
+              "subjects": [
+                "car",
+                "b1",
+                "b2",
+                "b3"
+              ]
+            },
+            {
+              "code": "event_effect:pass_tree",
+              "event": "pass_tree",
+              "subjects": [
+                "car",
+                "t1",
+                "t2",
+                "t3"
+              ]
+            },
+            {
+              "code": "event_bandwidth:pass_tree",
+              "event": "pass_tree",
+              "want": 8
+            },
+            {
+              "code": "event_bandwidth:still_t",
+              "event": "still_t",
+              "want": 8
+            },
+            {
+              "code": "diameter:t1",
+              "id": "t1",
+              "f": 114,
+              "d": 18.334,
+              "want": 32
+            }
+          ],
+          "omitted": 26
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_00/validation_0/preview.png",
+          "sha256": "c0456bdb2d484ec7a3d2c5051ddfd1b10b32b188d4dd6d5924e3da2d8ac2091e"
+        },
+        "wall_seconds": 9.929201908409595,
+        "finished_at": "2026-12-07T20:24:45.351187+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_01",
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 87, in initial\n    raw=initial_call(row,version,i,\"inventory\",inventory_messages(row[\"prompt\"]),inventory_schema(),base,reuse)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 80, in initial_call\n    return request(messages,base/(kind+\"_call\"),schema=schema,seed=42+i,temperature=.75,max_tokens=12000)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      }
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:25:29.952518+00:00",
+        "inventory_sha256": "a1c69846025105f65435bdfdcba0b139750c67232eae1f39ae0e242596005380",
+        "plan_sha256": "0e6263b90bb92d1454e55285c0c4a1b517985736680d651125dff9565429d8bb",
+        "lower_seconds": 0.0026856735348701477,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5557000007629395,
+          "meshes": 18,
+          "subjects": 7,
+          "bandwidth_units": 7
+        },
+        "camera_seconds": 0.044543150812387466,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.02119999694824219,
+        "projection_seconds": 2.070900001525879,
+        "extended_seconds": 0.03969999694824219,
+        "safe_margin": 0.9623,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "pass"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "drive": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "pass": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "still": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "car",
+            "f": 1,
+            "border_margin": 0.12000000000000033,
+            "bbox_px": [
+              115.20000000000032,
+              261.17742441720026,
+              234.19239482366737,
+              334.1321251423077
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b1",
+            "f": 0,
+            "border_margin": 0.2461799730695901,
+            "bbox_px": [
+              236.3327741468065,
+              187.80698383241455,
+              318.8430673496498,
+              309.52378458589027
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b2",
+            "f": 0,
+            "border_margin": 0.36076345510609875,
+            "bbox_px": [
+              423.1598525152748,
+              196.25531957771773,
+              505.67014571811814,
+              317.97212033119354
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b3",
+            "f": 0,
+            "border_margin": 0.27864872490980586,
+            "bbox_px": [
+              609.9869308837432,
+              204.70365532302094,
+              692.4972240865864,
+              326.4204560764967
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t1",
+            "f": 0,
+            "border_margin": 0.354229270013499,
+            "bbox_px": [
+              340.0600992129591,
+              214.54062094854743,
+              401.9428206519655,
+              312.3125508947172
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t2",
+            "f": 0,
+            "border_margin": 0.3866980218537149,
+            "bbox_px": [
+              526.8871775814274,
+              222.98895669385058,
+              588.7698990204337,
+              320.7608866400204
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t3",
+            "f": 0,
+            "border_margin": 0.19208648188656016,
+            "bbox_px": [
+              713.7142559498957,
+              231.4372924391538,
+              775.5969773889022,
+              329.2092223853236
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "car",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "car"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 74.8822,
+            "max_occlusion": 0.0009,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 20,
+            "safe_margin": 1
+          },
+          {
+            "id": "b1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 86.496,
+            "max_occlusion": 0.3335,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 26,
+            "safe_margin": 1
+          },
+          {
+            "id": "b2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 86.8486,
+            "max_occlusion": 0.329,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 32,
+            "safe_margin": 1
+          },
+          {
+            "id": "b3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 87.1413,
+            "max_occlusion": 0.3238,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 27,
+            "safe_margin": 1
+          },
+          {
+            "id": "t1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.9555,
+            "max_occlusion": 0.1954,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 10,
+            "safe_margin": 0.8767
+          },
+          {
+            "id": "t2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.546,
+            "max_occlusion": 0.1817,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 10,
+            "safe_margin": 0.87
+          },
+          {
+            "id": "t3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.9555,
+            "max_occlusion": 0.2007,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 10,
+            "safe_margin": 0.8767
+          }
+        ],
+        "events": [
+          {
+            "id": "drive",
+            "type": "motion",
+            "targets": [
+              "car"
+            ],
+            "unit_targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "pass",
+            "type": "split",
+            "targets": [
+              "car",
+              "b1",
+              "b2",
+              "b3",
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "unit_targets": [
+              "car",
+              "b1",
+              "b2",
+              "b3",
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "b1",
+              "b2",
+              "b3",
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "unit_targets": [
+              "b1",
+              "b2",
+              "b3",
+              "t1",
+              "t2",
+              "t3"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.0643143427614765,
+              1.2822806672720748,
+              5.768525150069925
+            ],
+            "target": [
+              -0.007544272011047459,
+              0.3400000017881393,
+              -0.6079999999701977
+            ],
+            "span": 3.3231247807291084
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.093337164344845,
+              -1.3877787807814457e-17,
+              -1.4000000029802322
+            ],
+            "max": [
+              2.07824862032275,
+              0.6800000035762787,
+              0.18400000303983688
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "car",
+            "b1",
+            "b2",
+            "b3",
+            "t1",
+            "t2",
+            "t3"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "drive",
+            "kind": "motion",
+            "targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 555.2813,
+            "raw_signed_px": 555.2813,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "car",
+                "end_frame": 123,
+                "net_px": 555.2813,
+                "raw_px": 555.2813
+              }
+            ],
+            "net_peak_px": 555.8367,
+            "net_vector": [
+              555.2813000000001,
+              24.842700000000036
+            ],
+            "world_move": 3.57,
+            "rotation_deg": 3075,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "c11a9396a3faec7dd9fb0b91c099df79a578b67c5f725f5ea695ce242e86a0d9"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "09b982683225976ea91efebd37ab4eb95494ef8010538613ee1b258ee314dc7c"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:pass",
+              "id": "pass",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_effect:pass",
+              "event": "pass",
+              "subjects": [
+                "car",
+                "b1",
+                "b2",
+                "b3",
+                "t1",
+                "t2",
+                "t3"
+              ]
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_02/validation_0/preview.png",
+          "sha256": "8af5d9926d840cde5a30de48a205dd168920cf1d70e0f270e9d4e5363b49fb7a"
+        },
+        "wall_seconds": 6.022776078432798,
+        "finished_at": "2026-12-07T20:25:35.975296+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:23:45.130289+00:00",
+        "inventory_sha256": "abe76687be81249b3666a74e79d31b048c9a690e269f2e141e00ed7cacd59ad0",
+        "plan_sha256": "31c68c1d6414e54a037d3f912afb6b974d1eeb49524c4569488604c33abc0448",
+        "lower_seconds": 0.002429485321044922,
+        "compile": {
+          "ok": true,
+          "seconds": 1.229,
+          "meshes": 12,
+          "subjects": 5,
+          "bandwidth_units": 5
+        },
+        "camera_seconds": 0.04184733331203461,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.019299999237060547,
+        "projection_seconds": 2.011,
+        "extended_seconds": 0.03379999923706055,
+        "safe_margin": 0.9927,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "drive": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "pass": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "car",
+            "f": 0,
+            "border_margin": 0.1200000000000001,
+            "bbox_px": [
+              115.2000000000001,
+              258.49887748986026,
+              219.20837178573078,
+              323.400149737239
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b1",
+            "f": 0,
+            "border_margin": 0.27059907387898907,
+            "bbox_px": [
+              259.7751109238295,
+              210.41627204803135,
+              342.5862549727448,
+              303.2910049774698
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b2",
+            "f": 0,
+            "border_margin": 0.35829599317096383,
+            "bbox_px": [
+              533.2247025069594,
+              222.78168491689854,
+              616.0358465558747,
+              315.65641784633704
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t1",
+            "f": 0,
+            "border_margin": 0.37822370811489936,
+            "bbox_px": [
+              397.7691816384081,
+              205.75369721450525,
+              470.2289303674924,
+              308.57674476367174
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t2",
+            "f": 0,
+            "border_margin": 0.22533487296810176,
+            "bbox_px": [
+              671.218773221538,
+              218.11911008337245,
+              743.6785219506223,
+              320.9421576325389
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "car",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "car"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 68.6366,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 16,
+            "safe_margin": 1
+          },
+          {
+            "id": "b1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 81.6498,
+            "max_occlusion": 0.2808,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 26,
+            "safe_margin": 1
+          },
+          {
+            "id": "b2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 80.9293,
+            "max_occlusion": 0.293,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 25,
+            "safe_margin": 1
+          },
+          {
+            "id": "t1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 57.8453,
+            "max_occlusion": 0.1205,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 12,
+            "safe_margin": 0.974
+          },
+          {
+            "id": "t2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 57.9332,
+            "max_occlusion": 0.1374,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 13,
+            "safe_margin": 0.9747
+          }
+        ],
+        "events": [
+          {
+            "id": "drive",
+            "type": "motion",
+            "targets": [
+              "car"
+            ],
+            "unit_targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "pass",
+            "type": "split",
+            "targets": [
+              "car",
+              "b1",
+              "b2",
+              "t1",
+              "t2"
+            ],
+            "unit_targets": [
+              "car",
+              "b1",
+              "b2",
+              "t1",
+              "t2"
+            ],
+            "declared_frames": 89,
+            "valid_frames": 89,
+            "longest_valid_frames": 89,
+            "latent_cells_any": 23,
+            "latent_cells_full": 21,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.07228025883932,
+              1.2198486557879726,
+              5.7567318674062555
+            ],
+            "target": [
+              0.016762921979397216,
+              0.2849999985098839,
+              -0.5695000006258488
+            ],
+            "span": 3.3110519502741282
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.0805000008940695,
+              -1.3877787807814457e-17,
+              -1.3000000029802323
+            ],
+            "max": [
+              2.114025844852864,
+              0.5699999970197678,
+              0.16100000172853468
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "car",
+            "b1",
+            "b2",
+            "t1",
+            "t2"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "drive",
+            "kind": "motion",
+            "targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 557.142,
+            "raw_signed_px": 557.142,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "car",
+                "end_frame": 123,
+                "net_px": 557.142,
+                "raw_px": 557.142
+              }
+            ],
+            "net_peak_px": 557.818,
+            "net_vector": [
+              557.142,
+              27.453900000000033
+            ],
+            "world_move": 3.5701,
+            "rotation_deg": 1127.5,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "205a0489a454f1be9f511fbd8de4b8522284aa55383c79f322c3777146a3b78c"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "01e902c61930ca33c7ea9e97b3cd9aa529a14cc8bf114a221f22d1e18500687c"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:pass",
+              "id": "pass",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_effect:pass",
+              "event": "pass",
+              "subjects": [
+                "car",
+                "b1",
+                "b2",
+                "t1",
+                "t2"
+              ]
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03/validation_0/preview.png",
+          "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+        },
+        "wall_seconds": 6.380259986966848,
+        "finished_at": "2026-12-07T20:23:51.510556+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:23:45.130289+00:00",
+    "inventory_sha256": "abe76687be81249b3666a74e79d31b048c9a690e269f2e141e00ed7cacd59ad0",
+    "plan_sha256": "31c68c1d6414e54a037d3f912afb6b974d1eeb49524c4569488604c33abc0448",
+    "lower_seconds": 0.002429485321044922,
+    "compile": {
+      "ok": true,
+      "seconds": 1.229,
+      "meshes": 12,
+      "subjects": 5,
+      "bandwidth_units": 5
+    },
+    "camera_seconds": 0.04184733331203461,
+    "world_pass": false,
+    "projection_pass": true,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 1,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 0,
+    "world_seconds": 0.019299999237060547,
+    "projection_seconds": 2.011,
+    "extended_seconds": 0.03379999923706055,
+    "safe_margin": 0.9927,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "drive": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "pass": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "car",
+        "f": 0,
+        "border_margin": 0.1200000000000001,
+        "bbox_px": [
+          115.2000000000001,
+          258.49887748986026,
+          219.20837178573078,
+          323.400149737239
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "b1",
+        "f": 0,
+        "border_margin": 0.27059907387898907,
+        "bbox_px": [
+          259.7751109238295,
+          210.41627204803135,
+          342.5862549727448,
+          303.2910049774698
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "b2",
+        "f": 0,
+        "border_margin": 0.35829599317096383,
+        "bbox_px": [
+          533.2247025069594,
+          222.78168491689854,
+          616.0358465558747,
+          315.65641784633704
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "t1",
+        "f": 0,
+        "border_margin": 0.37822370811489936,
+        "bbox_px": [
+          397.7691816384081,
+          205.75369721450525,
+          470.2289303674924,
+          308.57674476367174
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "t2",
+        "f": 0,
+        "border_margin": 0.22533487296810176,
+        "bbox_px": [
+          671.218773221538,
+          218.11911008337245,
+          743.6785219506223,
+          320.9421576325389
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "car",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "car"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 68.6366,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 16,
+        "safe_margin": 1
+      },
+      {
+        "id": "b1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "b1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 81.6498,
+        "max_occlusion": 0.2808,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 26,
+        "safe_margin": 1
+      },
+      {
+        "id": "b2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "b2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 80.9293,
+        "max_occlusion": 0.293,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      },
+      {
+        "id": "t1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "t1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 57.8453,
+        "max_occlusion": 0.1205,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 12,
+        "safe_margin": 0.974
+      },
+      {
+        "id": "t2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "t2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 57.9332,
+        "max_occlusion": 0.1374,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 13,
+        "safe_margin": 0.9747
+      }
+    ],
+    "events": [
+      {
+        "id": "drive",
+        "type": "motion",
+        "targets": [
+          "car"
+        ],
+        "unit_targets": [
+          "car"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "pass",
+        "type": "split",
+        "targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "unit_targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "declared_frames": 89,
+        "valid_frames": 89,
+        "longest_valid_frames": 89,
+        "latent_cells_any": 23,
+        "latent_cells_full": 21,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.07228025883932,
+          1.2198486557879726,
+          5.7567318674062555
+        ],
+        "target": [
+          0.016762921979397216,
+          0.2849999985098839,
+          -0.5695000006258488
+        ],
+        "span": 3.3110519502741282
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.0805000008940695,
+          -1.3877787807814457e-17,
+          -1.3000000029802323
+        ],
+        "max": [
+          2.114025844852864,
+          0.5699999970197678,
+          0.16100000172853468
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "drive",
+        "kind": "motion",
+        "targets": [
+          "car"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 557.142,
+        "raw_signed_px": 557.142,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "car",
+            "end_frame": 123,
+            "net_px": 557.142,
+            "raw_px": 557.142
+          }
+        ],
+        "net_peak_px": 557.818,
+        "net_vector": [
+          557.142,
+          27.453900000000033
+        ],
+        "world_move": 3.5701,
+        "rotation_deg": 1127.5,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "205a0489a454f1be9f511fbd8de4b8522284aa55383c79f322c3777146a3b78c"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "01e902c61930ca33c7ea9e97b3cd9aa529a14cc8bf114a221f22d1e18500687c"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:pass",
+          "id": "pass",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "event_effect:pass",
+          "event": "pass",
+          "subjects": [
+            "car",
+            "b1",
+            "b2",
+            "t1",
+            "t2"
+          ]
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/candidates/sample_03/validation_0/preview.png",
+      "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+    },
+    "wall_seconds": 6.380259986966848,
+    "finished_at": "2026-12-07T20:23:51.510556+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:29:27.795410+00:00",
+    "inventory_sha256": "abe76687be81249b3666a74e79d31b048c9a690e269f2e141e00ed7cacd59ad0",
+    "plan_sha256": "15cea16854e34cf944b2c427afd8ae146c7a8cacce13d94a9809b6bab37abc09",
+    "lower_seconds": 0.0024409815669059753,
+    "compile": {
+      "ok": true,
+      "seconds": 0.43379999923706053,
+      "meshes": 12,
+      "subjects": 5,
+      "bandwidth_units": 5
+    },
+    "camera_seconds": 0.06259086728096008,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.035799999237060544,
+    "projection_seconds": 1.9882000007629395,
+    "extended_seconds": 0.023700000762939454,
+    "safe_margin": 0.9927,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "pass",
+        "event": "pass"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "pass",
+        "description": "car passes buildings and trees"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "drive": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "pass": {
+        "frame": 18,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "car",
+        "f": 0,
+        "border_margin": 0.1200000000000001,
+        "bbox_px": [
+          115.2000000000001,
+          258.49887748986026,
+          219.20837178573078,
+          323.400149737239
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "b1",
+        "f": 0,
+        "border_margin": 0.27059907387898907,
+        "bbox_px": [
+          259.7751109238295,
+          210.41627204803135,
+          342.5862549727448,
+          303.2910049774698
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "b2",
+        "f": 0,
+        "border_margin": 0.35829599317096383,
+        "bbox_px": [
+          533.2247025069594,
+          222.78168491689854,
+          616.0358465558747,
+          315.65641784633704
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "t1",
+        "f": 0,
+        "border_margin": 0.37822370811489936,
+        "bbox_px": [
+          397.7691816384081,
+          205.75369721450525,
+          470.2289303674924,
+          308.57674476367174
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "t2",
+        "f": 0,
+        "border_margin": 0.22533487296810176,
+        "bbox_px": [
+          671.218773221538,
+          218.11911008337245,
+          743.6785219506223,
+          320.9421576325389
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "car",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "car"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 68.6366,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 16,
+        "safe_margin": 1
+      },
+      {
+        "id": "b1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "b1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 81.6498,
+        "max_occlusion": 0.2808,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 26,
+        "safe_margin": 1
+      },
+      {
+        "id": "b2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "b2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 80.9293,
+        "max_occlusion": 0.293,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      },
+      {
+        "id": "t1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "t1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 57.8453,
+        "max_occlusion": 0.1205,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 12,
+        "safe_margin": 0.974
+      },
+      {
+        "id": "t2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "t2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 57.9332,
+        "max_occlusion": 0.1374,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 13,
+        "safe_margin": 0.9747
+      }
+    ],
+    "events": [
+      {
+        "id": "drive",
+        "type": "motion",
+        "targets": [
+          "car"
+        ],
+        "unit_targets": [
+          "car"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "pass",
+        "type": "motion",
+        "targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "unit_targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "declared_frames": 89,
+        "valid_frames": 89,
+        "longest_valid_frames": 89,
+        "latent_cells_any": 23,
+        "latent_cells_full": 21,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.07228025883932,
+          1.2198486557879726,
+          5.7567318674062555
+        ],
+        "target": [
+          0.016762921979397216,
+          0.2849999985098839,
+          -0.5695000006258488
+        ],
+        "span": 3.3110519502741282
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.0805000008940695,
+          -1.3877787807814457e-17,
+          -1.3000000029802323
+        ],
+        "max": [
+          2.114025844852864,
+          0.5699999970197678,
+          0.16100000172853468
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "drive",
+        "kind": "motion",
+        "targets": [
+          "car"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 557.142,
+        "raw_signed_px": 557.142,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "car",
+            "end_frame": 123,
+            "net_px": 557.142,
+            "raw_px": 557.142
+          }
+        ],
+        "net_peak_px": 557.818,
+        "net_vector": [
+          557.142,
+          27.453900000000033
+        ],
+        "world_move": 3.5701,
+        "rotation_deg": 1127.5,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      },
+      {
+        "id": "pass",
+        "kind": "motion",
+        "targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "declared_frames": 89,
+        "old_visible_evidence": 89,
+        "signed_px": 399.0528,
+        "raw_signed_px": 399.0528,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "car",
+            "end_frame": 106,
+            "net_px": 399.0528,
+            "raw_px": 399.0528
+          }
+        ],
+        "net_peak_px": 399.8576,
+        "net_vector": [
+          399.05279999999993,
+          25.35639999999995
+        ],
+        "world_move": 2.5546,
+        "rotation_deg": 806.6667,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 18,
+        "onset_basis": "observed pose and screen motion"
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/lowered_ir.json",
+      "sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/rgb_qa.json",
+      "sha256": "01e902c61930ca33c7ea9e97b3cd9aa529a14cc8bf114a221f22d1e18500687c"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/preview.png",
+      "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+    },
+    "wall_seconds": 5.581437546759844,
+    "finished_at": "2026-12-07T20:29:33.376855+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:29:27.795410+00:00",
+    "inventory_sha256": "abe76687be81249b3666a74e79d31b048c9a690e269f2e141e00ed7cacd59ad0",
+    "plan_sha256": "15cea16854e34cf944b2c427afd8ae146c7a8cacce13d94a9809b6bab37abc09",
+    "lower_seconds": 0.0024409815669059753,
+    "compile": {
+      "ok": true,
+      "seconds": 0.43379999923706053,
+      "meshes": 12,
+      "subjects": 5,
+      "bandwidth_units": 5
+    },
+    "camera_seconds": 0.06259086728096008,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.035799999237060544,
+    "projection_seconds": 1.9882000007629395,
+    "extended_seconds": 0.023700000762939454,
+    "safe_margin": 0.9927,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "pass",
+        "event": "pass"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "pass",
+        "description": "car passes buildings and trees"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "drive": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "pass": {
+        "frame": 18,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "car",
+        "f": 0,
+        "border_margin": 0.1200000000000001,
+        "bbox_px": [
+          115.2000000000001,
+          258.49887748986026,
+          219.20837178573078,
+          323.400149737239
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "b1",
+        "f": 0,
+        "border_margin": 0.27059907387898907,
+        "bbox_px": [
+          259.7751109238295,
+          210.41627204803135,
+          342.5862549727448,
+          303.2910049774698
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "b2",
+        "f": 0,
+        "border_margin": 0.35829599317096383,
+        "bbox_px": [
+          533.2247025069594,
+          222.78168491689854,
+          616.0358465558747,
+          315.65641784633704
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "t1",
+        "f": 0,
+        "border_margin": 0.37822370811489936,
+        "bbox_px": [
+          397.7691816384081,
+          205.75369721450525,
+          470.2289303674924,
+          308.57674476367174
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "t2",
+        "f": 0,
+        "border_margin": 0.22533487296810176,
+        "bbox_px": [
+          671.218773221538,
+          218.11911008337245,
+          743.6785219506223,
+          320.9421576325389
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "car",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "car"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 68.6366,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 16,
+        "safe_margin": 1
+      },
+      {
+        "id": "b1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "b1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 81.6498,
+        "max_occlusion": 0.2808,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 26,
+        "safe_margin": 1
+      },
+      {
+        "id": "b2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "b2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 80.9293,
+        "max_occlusion": 0.293,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      },
+      {
+        "id": "t1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "t1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 57.8453,
+        "max_occlusion": 0.1205,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 12,
+        "safe_margin": 0.974
+      },
+      {
+        "id": "t2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "t2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 57.9332,
+        "max_occlusion": 0.1374,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 13,
+        "safe_margin": 0.9747
+      }
+    ],
+    "events": [
+      {
+        "id": "drive",
+        "type": "motion",
+        "targets": [
+          "car"
+        ],
+        "unit_targets": [
+          "car"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "pass",
+        "type": "motion",
+        "targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "unit_targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "declared_frames": 89,
+        "valid_frames": 89,
+        "longest_valid_frames": 89,
+        "latent_cells_any": 23,
+        "latent_cells_full": 21,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.07228025883932,
+          1.2198486557879726,
+          5.7567318674062555
+        ],
+        "target": [
+          0.016762921979397216,
+          0.2849999985098839,
+          -0.5695000006258488
+        ],
+        "span": 3.3110519502741282
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.0805000008940695,
+          -1.3877787807814457e-17,
+          -1.3000000029802323
+        ],
+        "max": [
+          2.114025844852864,
+          0.5699999970197678,
+          0.16100000172853468
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "drive",
+        "kind": "motion",
+        "targets": [
+          "car"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 557.142,
+        "raw_signed_px": 557.142,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "car",
+            "end_frame": 123,
+            "net_px": 557.142,
+            "raw_px": 557.142
+          }
+        ],
+        "net_peak_px": 557.818,
+        "net_vector": [
+          557.142,
+          27.453900000000033
+        ],
+        "world_move": 3.5701,
+        "rotation_deg": 1127.5,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      },
+      {
+        "id": "pass",
+        "kind": "motion",
+        "targets": [
+          "car",
+          "b1",
+          "b2",
+          "t1",
+          "t2"
+        ],
+        "declared_frames": 89,
+        "old_visible_evidence": 89,
+        "signed_px": 399.0528,
+        "raw_signed_px": 399.0528,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "car",
+            "end_frame": 106,
+            "net_px": 399.0528,
+            "raw_px": 399.0528
+          }
+        ],
+        "net_peak_px": 399.8576,
+        "net_vector": [
+          399.05279999999993,
+          25.35639999999995
+        ],
+        "world_move": 2.5546,
+        "rotation_deg": 806.6667,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 18,
+        "onset_basis": "observed pose and screen motion"
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/lowered_ir.json",
+      "sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/rgb_qa.json",
+      "sha256": "01e902c61930ca33c7ea9e97b3cd9aa529a14cc8bf114a221f22d1e18500687c"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/preview.png",
+      "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+    },
+    "wall_seconds": 5.581437546759844,
+    "finished_at": "2026-12-07T20:29:33.376855+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": true,
+      "started_at": "2026-12-07T20:27:38.380887+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        -2,
+        1.0,
+        0.9927
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:29:27.795410+00:00",
+        "inventory_sha256": "abe76687be81249b3666a74e79d31b048c9a690e269f2e141e00ed7cacd59ad0",
+        "plan_sha256": "15cea16854e34cf944b2c427afd8ae146c7a8cacce13d94a9809b6bab37abc09",
+        "lower_seconds": 0.0024409815669059753,
+        "compile": {
+          "ok": true,
+          "seconds": 0.43379999923706053,
+          "meshes": 12,
+          "subjects": 5,
+          "bandwidth_units": 5
+        },
+        "camera_seconds": 0.06259086728096008,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.035799999237060544,
+        "projection_seconds": 1.9882000007629395,
+        "extended_seconds": 0.023700000762939454,
+        "safe_margin": 0.9927,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "pass",
+            "event": "pass"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "pass",
+            "description": "car passes buildings and trees"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "drive": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "pass": {
+            "frame": 18,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "car",
+            "f": 0,
+            "border_margin": 0.1200000000000001,
+            "bbox_px": [
+              115.2000000000001,
+              258.49887748986026,
+              219.20837178573078,
+              323.400149737239
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b1",
+            "f": 0,
+            "border_margin": 0.27059907387898907,
+            "bbox_px": [
+              259.7751109238295,
+              210.41627204803135,
+              342.5862549727448,
+              303.2910049774698
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "b2",
+            "f": 0,
+            "border_margin": 0.35829599317096383,
+            "bbox_px": [
+              533.2247025069594,
+              222.78168491689854,
+              616.0358465558747,
+              315.65641784633704
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t1",
+            "f": 0,
+            "border_margin": 0.37822370811489936,
+            "bbox_px": [
+              397.7691816384081,
+              205.75369721450525,
+              470.2289303674924,
+              308.57674476367174
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "t2",
+            "f": 0,
+            "border_margin": 0.22533487296810176,
+            "bbox_px": [
+              671.218773221538,
+              218.11911008337245,
+              743.6785219506223,
+              320.9421576325389
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "car",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "car"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 68.6366,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 16,
+            "safe_margin": 1
+          },
+          {
+            "id": "b1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 81.6498,
+            "max_occlusion": 0.2808,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 26,
+            "safe_margin": 1
+          },
+          {
+            "id": "b2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "b2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 80.9293,
+            "max_occlusion": 0.293,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 25,
+            "safe_margin": 1
+          },
+          {
+            "id": "t1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 57.8453,
+            "max_occlusion": 0.1205,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 12,
+            "safe_margin": 0.974
+          },
+          {
+            "id": "t2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "t2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 57.9332,
+            "max_occlusion": 0.1374,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 13,
+            "safe_margin": 0.9747
+          }
+        ],
+        "events": [
+          {
+            "id": "drive",
+            "type": "motion",
+            "targets": [
+              "car"
+            ],
+            "unit_targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "pass",
+            "type": "motion",
+            "targets": [
+              "car",
+              "b1",
+              "b2",
+              "t1",
+              "t2"
+            ],
+            "unit_targets": [
+              "car",
+              "b1",
+              "b2",
+              "t1",
+              "t2"
+            ],
+            "declared_frames": 89,
+            "valid_frames": 89,
+            "longest_valid_frames": 89,
+            "latent_cells_any": 23,
+            "latent_cells_full": 21,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.07228025883932,
+              1.2198486557879726,
+              5.7567318674062555
+            ],
+            "target": [
+              0.016762921979397216,
+              0.2849999985098839,
+              -0.5695000006258488
+            ],
+            "span": 3.3110519502741282
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.0805000008940695,
+              -1.3877787807814457e-17,
+              -1.3000000029802323
+            ],
+            "max": [
+              2.114025844852864,
+              0.5699999970197678,
+              0.16100000172853468
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "car",
+            "b1",
+            "b2",
+            "t1",
+            "t2"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "drive",
+            "kind": "motion",
+            "targets": [
+              "car"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 557.142,
+            "raw_signed_px": 557.142,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "car",
+                "end_frame": 123,
+                "net_px": 557.142,
+                "raw_px": 557.142
+              }
+            ],
+            "net_peak_px": 557.818,
+            "net_vector": [
+              557.142,
+              27.453900000000033
+            ],
+            "world_move": 3.5701,
+            "rotation_deg": 1127.5,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          },
+          {
+            "id": "pass",
+            "kind": "motion",
+            "targets": [
+              "car",
+              "b1",
+              "b2",
+              "t1",
+              "t2"
+            ],
+            "declared_frames": 89,
+            "old_visible_evidence": 89,
+            "signed_px": 399.0528,
+            "raw_signed_px": 399.0528,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "car",
+                "end_frame": 106,
+                "net_px": 399.0528,
+                "raw_px": 399.0528
+              }
+            ],
+            "net_peak_px": 399.8576,
+            "net_vector": [
+              399.05279999999993,
+              25.35639999999995
+            ],
+            "world_move": 2.5546,
+            "rotation_deg": 806.6667,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 18,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "01e902c61930ca33c7ea9e97b3cd9aa529a14cc8bf114a221f22d1e18500687c"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/preview.png",
+          "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+        },
+        "wall_seconds": 5.581437546759844,
+        "finished_at": "2026-12-07T20:29:33.376855+00:00"
+      },
+      "repair_kind": "patch",
+      "state": {
+        "inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/inventory.json",
+        "plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/plan.json",
+        "validation": {
+          "status": "PASS",
+          "compile_ok": true,
+          "gate_pass": true,
+          "started_at": "2026-12-07T20:29:27.795410+00:00",
+          "inventory_sha256": "abe76687be81249b3666a74e79d31b048c9a690e269f2e141e00ed7cacd59ad0",
+          "plan_sha256": "15cea16854e34cf944b2c427afd8ae146c7a8cacce13d94a9809b6bab37abc09",
+          "lower_seconds": 0.0024409815669059753,
+          "compile": {
+            "ok": true,
+            "seconds": 0.43379999923706053,
+            "meshes": 12,
+            "subjects": 5,
+            "bandwidth_units": 5
+          },
+          "camera_seconds": 0.06259086728096008,
+          "world_pass": true,
+          "projection_pass": true,
+          "dual_pass": true,
+          "extended_pass": true,
+          "rgb_contrast_pass": true,
+          "world_failed": 0,
+          "projection_failed": 0,
+          "extended_failed": 0,
+          "rgb_failed": 0,
+          "world_seconds": 0.035799999237060544,
+          "projection_seconds": 1.9882000007629395,
+          "extended_seconds": 0.023700000762939454,
+          "safe_margin": 0.9927,
+          "requirement_coverage": 0.5,
+          "contract_audit": [
+            {
+              "code": "requirement_mismatch",
+              "requirement": "pass",
+              "event": "pass"
+            },
+            {
+              "code": "missing_requirement",
+              "requirement": "pass",
+              "description": "car passes buildings and trees"
+            }
+          ],
+          "inventory_warnings": [],
+          "observed_event_onsets": {
+            "drive": {
+              "frame": 1,
+              "basis": "observed pose and screen motion",
+              "signal_pass": true,
+              "order_check": null
+            },
+            "pass": {
+              "frame": 18,
+              "basis": "observed pose and screen motion",
+              "signal_pass": true,
+              "order_check": null
+            }
+          },
+          "border_margins": [
+            {
+              "id": "car",
+              "f": 0,
+              "border_margin": 0.1200000000000001,
+              "bbox_px": [
+                115.2000000000001,
+                258.49887748986026,
+                219.20837178573078,
+                323.400149737239
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "b1",
+              "f": 0,
+              "border_margin": 0.27059907387898907,
+              "bbox_px": [
+                259.7751109238295,
+                210.41627204803135,
+                342.5862549727448,
+                303.2910049774698
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "b2",
+              "f": 0,
+              "border_margin": 0.35829599317096383,
+              "bbox_px": [
+                533.2247025069594,
+                222.78168491689854,
+                616.0358465558747,
+                315.65641784633704
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "t1",
+              "f": 0,
+              "border_margin": 0.37822370811489936,
+              "bbox_px": [
+                397.7691816384081,
+                205.75369721450525,
+                470.2289303674924,
+                308.57674476367174
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "t2",
+              "f": 0,
+              "border_margin": 0.22533487296810176,
+              "bbox_px": [
+                671.218773221538,
+                218.11911008337245,
+                743.6785219506223,
+                320.9421576325389
+              ],
+              "want": 0.08
+            }
+          ],
+          "environment_audit": {
+            "all_foreground_free": false,
+            "ground_required": true,
+            "grounded_foreground": true,
+            "explicit_surface": false,
+            "ballistic_ground": false,
+            "requested": {},
+            "resolved": {
+              "ground": true,
+              "background": "neutral_sky",
+              "ground_color": "neutral_ground",
+              "ground_y": 0
+            }
+          },
+          "spatial": [
+            {
+              "id": "car",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "car"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 68.6366,
+              "max_occlusion": 0.001,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 16,
+              "safe_margin": 1
+            },
+            {
+              "id": "b1",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "b1"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 81.6498,
+              "max_occlusion": 0.2808,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 26,
+              "safe_margin": 1
+            },
+            {
+              "id": "b2",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "b2"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 80.9293,
+              "max_occlusion": 0.293,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 25,
+              "safe_margin": 1
+            },
+            {
+              "id": "t1",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "t1"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 57.8453,
+              "max_occlusion": 0.1205,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 12,
+              "safe_margin": 0.974
+            },
+            {
+              "id": "t2",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "t2"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 57.9332,
+              "max_occlusion": 0.1374,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 13,
+              "safe_margin": 0.9747
+            }
+          ],
+          "events": [
+            {
+              "id": "drive",
+              "type": "motion",
+              "targets": [
+                "car"
+              ],
+              "unit_targets": [
+                "car"
+              ],
+              "declared_frames": 124,
+              "valid_frames": 124,
+              "longest_valid_frames": 124,
+              "latent_cells_any": 31,
+              "latent_cells_full": 31,
+              "safe_margin": 1
+            },
+            {
+              "id": "pass",
+              "type": "motion",
+              "targets": [
+                "car",
+                "b1",
+                "b2",
+                "t1",
+                "t2"
+              ],
+              "unit_targets": [
+                "car",
+                "b1",
+                "b2",
+                "t1",
+                "t2"
+              ],
+              "declared_frames": 89,
+              "valid_frames": 89,
+              "longest_valid_frames": 89,
+              "latent_cells_any": 23,
+              "latent_cells_full": 21,
+              "safe_margin": 1
+            }
+          ],
+          "camera_fit": {
+            "camera": {
+              "mode": "orthographic",
+              "pos": [
+                2.07228025883932,
+                1.2198486557879726,
+                5.7567318674062555
+              ],
+              "target": [
+                0.016762921979397216,
+                0.2849999985098839,
+                -0.5695000006258488
+              ],
+              "span": 3.3110519502741282
+            },
+            "fit_frames": 1,
+            "world_bounds": {
+              "min": [
+                -2.0805000008940695,
+                -1.3877787807814457e-17,
+                -1.3000000029802323
+              ],
+              "max": [
+                2.114025844852864,
+                0.5699999970197678,
+                0.16100000172853468
+              ]
+            },
+            "intent": "fixed",
+            "requested_view": "three_quarter",
+            "geometry_rescaled": false,
+            "foreground_only": true,
+            "framed_ids": [
+              "car",
+              "b1",
+              "b2",
+              "t1",
+              "t2"
+            ],
+            "motion_preserving": true
+          },
+          "directional_measures": [
+            {
+              "id": "drive",
+              "kind": "motion",
+              "targets": [
+                "car"
+              ],
+              "declared_frames": 124,
+              "old_visible_evidence": 124,
+              "signed_px": 557.142,
+              "raw_signed_px": 557.142,
+              "direction": "right",
+              "direction_min_px": 144,
+              "by_actor": [
+                {
+                  "id": "car",
+                  "end_frame": 123,
+                  "net_px": 557.142,
+                  "raw_px": 557.142
+                }
+              ],
+              "net_peak_px": 557.818,
+              "net_vector": [
+                557.142,
+                27.453900000000033
+              ],
+              "world_move": 3.5701,
+              "rotation_deg": 1127.5,
+              "signal_pass": true,
+              "pass": true,
+              "observed_onset_frame": 1,
+              "onset_basis": "observed pose and screen motion"
+            },
+            {
+              "id": "pass",
+              "kind": "motion",
+              "targets": [
+                "car",
+                "b1",
+                "b2",
+                "t1",
+                "t2"
+              ],
+              "declared_frames": 89,
+              "old_visible_evidence": 89,
+              "signed_px": 399.0528,
+              "raw_signed_px": 399.0528,
+              "direction": "right",
+              "direction_min_px": 144,
+              "by_actor": [
+                {
+                  "id": "car",
+                  "end_frame": 106,
+                  "net_px": 399.0528,
+                  "raw_px": 399.0528
+                }
+              ],
+              "net_peak_px": 399.8576,
+              "net_vector": [
+                399.05279999999993,
+                25.35639999999995
+              ],
+              "world_move": 2.5546,
+              "rotation_deg": 806.6667,
+              "signal_pass": true,
+              "pass": true,
+              "observed_onset_frame": 18,
+              "onset_basis": "observed pose and screen motion"
+            }
+          ],
+          "fitted_ir": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/lowered_ir.json",
+            "sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2"
+          },
+          "rgb_qa": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/rgb_qa.json",
+            "sha256": "01e902c61930ca33c7ea9e97b3cd9aa529a14cc8bf114a221f22d1e18500687c"
+          },
+          "diagnostics": {
+            "errors": [],
+            "omitted": 0
+          },
+          "preview": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/preview.png",
+            "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+          },
+          "wall_seconds": 5.581437546759844,
+          "finished_at": "2026-12-07T20:29:33.376855+00:00"
+        }
+      },
+      "finished_at": "2026-12-07T20:29:33.451723+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T20:29:33.454635+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 0,
+    "accepted": false,
+    "audit": {
+      "pass": true,
+      "critical_issue": "None"
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T20:29:35.275768+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 67375,
+    "sha256": "af317b318f0aefbc72e3849f38aecd8aab3694baa936c0f0bf56a5c2dabb317e"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/render_prompt.txt",
+    "sha256": "e43a3270bfd858650520561a54b2ed6995f9570aa42d7deb39988905c6be9610"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/lowered_ir.json",
+    "sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/symbolic/round_01/validation/preview.png",
+    "sha256": "f71127f90ebe0864fabe3d1997475010464c98a214237ee43f8f8390acfa6cb1"
+  },
+  "render_seconds": 5.47719182819128,
+  "proxy_cpu_wall_s": 8.490872297435999,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 12921,
+    "cached_input_tokens": 0,
+    "output_tokens": 38129,
+    "reasoning_tokens": 21955,
+    "total_tokens": 51050,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 8,
+    "images_sent_total": 1,
+    "model_seconds_sum": 1744.7863815315068,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 12921,
+    "cached_input_tokens": 0,
+    "output_tokens": 38129,
+    "reasoning_tokens": 21955,
+    "total_tokens": 51050,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 8,
+    "images_sent_total": 1,
+    "model_seconds_sum": 1744.7863815315068,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 12921,
+    "cached_input_tokens": 0,
+    "output_tokens": 38129,
+    "reasoning_tokens": 21955,
+    "total_tokens": 51050,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 8,
+    "images_sent_total": 1,
+    "model_seconds_sum": 1744.7863815315068,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 655.7556600570679,
+    "cpu_union_s": 36.404494762420654,
+    "llm_cpu_union_s": 669.8279008865356,
+    "overlap_s": 22.33225393295288,
+    "llm_calls_sum_s": 1744.7950582504272,
+    "cpu_calls_sum_s": 36.404494762420654
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 670.3400509990752,
+  "finished_at": "2026-12-07T20:29:54.099153+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2",
+      "started_at": "2026-12-07T20:29:44.164334+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f000.png",
+          "sha256": "fc8a4ae4e463c442c33042aa3ad3bc903063b09e0d15176f1d76e58b25022bc8"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f018.png",
+          "sha256": "318d0ee1060b8621fc9e902d8ac2333e4d82461abe82632b03c94f908b455545"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f035.png",
+          "sha256": "904183fc31b8ad369e55d24f5d192c1a3842aceffcb38e434444a856869c508c"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f053.png",
+          "sha256": "90c4271d96dc6a619a01eda8b6632f74a76e7a488beb87d02d48094976e68f5c"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f070.png",
+          "sha256": "9243b0217596829024abd0048a2f06be857826ec4361ea892fae26aaee77ceeb"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f088.png",
+          "sha256": "ec1bb82be05eb1930770a556b85b622cb5415339c1f810e552d184d8a2d81bb9"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f105.png",
+          "sha256": "2223f98d22697ed8fd4300871b3d95e85c5c7836aa6b1e498a5077cb816a55ed"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0085/blind/f123.png",
+          "sha256": "5fbfeccc8812d20b85829cd134bb2778c854c223d07bce3d8a43190f33f732a7"
+        }
+      ],
+      "fitted_ir_sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2",
+      "deterministic_seek": true,
+      "wall_seconds": 3.5064861215651035,
+      "finished_at": "2026-12-07T20:29:47.670727+00:00"
+    },
+    "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+    "fitted_ir_sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 4,
+      "layout": 4,
+      "action": 4,
+      "reason": "The sketch clearly includes the requested entities: a red toy car, two miniature buildings (gray and brown boxes), and two trees (green spheres on brown trunks). The layout is consistent across frames with a side-view camera showing the objects arranged in a line on a flat surface. The action is fully depicted: the car moves from left to right, passing each building and tree in sequence, with clear positional changes across the frames.",
+      "score": 1.0,
+      "strict_pass": true
+    },
+    "cost": {
+      "input_tokens": 4205,
+      "cached_input_tokens": 0,
+      "output_tokens": 120,
+      "reasoning_tokens": 0,
+      "total_tokens": 4325,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 6.342900354415178,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

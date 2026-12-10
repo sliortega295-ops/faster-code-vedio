@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s2027__tc_count_0162",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2b2098b875f546314750adc453dfe830535db47c2cef1257d6bfd088f06fa93e",
+  "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+  "request_sha256": "088603949a97684eaeac02e58f910d0e718de97ab9e2814fb856fed3e4cf4c01",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "088603949a97684eaeac02e58f910d0e718de97ab9e2814fb856fed3e4cf4c01",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 153,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.329531021416187,
+      "finished_at": "2026-12-08T09:54:24.628126+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:54:14.298508+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A single cat is present and lounging in a garden, but the required 'two birds swoop overhead' is not satisfied: only one bird is visible (frames 57-65), and it is not clearly 'swooping overhead' (it appears to fly past at mid-height). The second bird is absent. The cat's identity and position are stable, and the scene is visually coherent, but the core multi-subject action requirement is unverified/contradicted.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 10.330422651022673,
+  "wall_seconds": 10.534362889826298,
+  "finished_at": "2026-12-08T09:54:24.628953+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0162",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s2027__tc_count_0162/candidate.mp4"
+}

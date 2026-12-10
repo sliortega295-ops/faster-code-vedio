@@ -1,0 +1,191 @@
+{
+  "entities": [
+    {
+      "id": "tractor",
+      "label": "tractor",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            1.1,
+            0.6,
+            0.5
+          ],
+          "pos": [
+            0,
+            0.55,
+            0
+          ],
+          "color": "green"
+        },
+        {
+          "id": "rear_wheel",
+          "shape": "cylinder",
+          "size": [
+            0.7,
+            0.2,
+            0.7
+          ],
+          "pos": [
+            -0.3,
+            0.35,
+            0.3
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "rear_wheel2",
+          "shape": "cylinder",
+          "size": [
+            0.7,
+            0.2,
+            0.7
+          ],
+          "pos": [
+            -0.3,
+            0.35,
+            -0.3
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "front_wheel",
+          "shape": "cylinder",
+          "size": [
+            0.4,
+            0.15,
+            0.4
+          ],
+          "pos": [
+            0.45,
+            0.2,
+            0.25
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "front_wheel2",
+          "shape": "cylinder",
+          "size": [
+            0.4,
+            0.15,
+            0.4
+          ],
+          "pos": [
+            0.45,
+            0.2,
+            -0.25
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "exhaust",
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.4,
+            0.08
+          ],
+          "pos": [
+            0.3,
+            1.05,
+            0
+          ],
+          "color": "gray"
+        }
+      ],
+      "size": [
+        1.2999999999999998,
+        1.25,
+        0.8
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "farmhouse",
+      "label": "farmhouse",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "walls",
+          "shape": "box",
+          "size": [
+            2.0,
+            1.4,
+            1.5
+          ],
+          "pos": [
+            0,
+            0.7,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "roof",
+          "shape": "cone",
+          "size": [
+            1.6,
+            1.0,
+            1.6
+          ],
+          "pos": [
+            0,
+            1.9,
+            0
+          ],
+          "color": "red"
+        }
+      ],
+      "size": [
+        2.0,
+        2.4,
+        1.6
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "right_of",
+      "kind": "split",
+      "subjects": [
+        "tractor",
+        "farmhouse"
+      ],
+      "description": "tractor is on the right of the farmhouse"
+    },
+    {
+      "id": "plow",
+      "kind": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "description": "tractor plows forward",
+      "direction": "left",
+      "signal": "translate"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "at": "2026-12-07T15:54:32.965756+00:00",
+  "leased_cards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "phases": {
+    "eval": {
+      "status": "PASS",
+      "sha256": "994ae8fbad9603cdc547e3cc41e55591238062f993921b9b15a945fe4db7c8a2",
+      "leased": [
+        2,
+        4,
+        5
+      ]
+    },
+    "phase1": {
+      "status": "PASS",
+      "sha256": "959dd5b6ed48e243c3a3eabe5bdd76eac09dc756ceeef2d06cd2cc7556d2448a",
+      "leased": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "phase1_norm": {
+      "status": "PASS",
+      "sha256": "09200a63cec8185ea7393bbc22c3320fcdd54a7e128fc97e4e1de22daa14e6c0",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    "phase1_v41": {
+      "status": "PASS",
+      "sha256": "1aabfae45cfdc9763a80e55dd2db1410eccfddd253cbbb2fb35f56e0410e3ca6",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "phase1_v41_dynamic": {
+      "status": "PASS",
+      "sha256": "57812d5ca920c19cb84ae218c432b446a0b36c03a8f1a8f70ed17371cf8a28d9",
+      "leased": [
+        1,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "phase1_v41_resume": {
+      "status": "PASS",
+      "sha256": "1af4b4695427990a8dab18724a1621f1554b8e575e3e03ccef894a55fb4dc929",
+      "leased": [
+        5,
+        7
+      ]
+    },
+    "phase2": {
+      "status": "PASS",
+      "sha256": "42886ff7a463bd84ff7820b94fa007545933af1641c376870de2785d846bffa2",
+      "leased": [
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    "phase2_recovery": {
+      "status": "PASS",
+      "sha256": "564f90c296aece3e2087fa52d8f863c2191b06273f56ac4cc439685d85710b39",
+      "leased": [
+        2,
+        4,
+        5
+      ]
+    }
+  },
+  "all_own_processes_gone": true,
+  "live_own": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "owned_compute_apps": [],
+  "foreign_processes_never_signaled": true,
+  "foreign_compute_apps_observed": {
+    "redacted_operational_metadata": true,
+    "original_count": 1
+  },
+  "physical_zero_by_card": {
+    "1": true,
+    "2": true,
+    "3": false,
+    "4": true,
+    "5": true,
+    "7": true
+  },
+  "strict_all_leased_zero": false,
+  "smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 6
+  },
+  "unreadable": {},
+  "recorded_identity_count": 1602,
+  "permanent_excluded": [
+    0,
+    6
+  ],
+  "note": "PASS means all P14 identities/context gone and zero MiB/0% on leased cards without external compute applications. Occupancy by others after release is not disturbed."
+}

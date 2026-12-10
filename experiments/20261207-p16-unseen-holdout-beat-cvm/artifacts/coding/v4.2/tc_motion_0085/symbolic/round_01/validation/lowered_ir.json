@@ -1,0 +1,343 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "car",
+      "label": "toy car",
+      "pos": [
+        -1.8,
+        0.15,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.516,
+            0.135,
+            0.308
+          ],
+          "pos": [
+            0.0,
+            0.018,
+            0.0
+          ],
+          "id": "body"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.36,
+            0.075,
+            0.1575
+          ],
+          "pos": [
+            0.0,
+            0.108,
+            0.0
+          ],
+          "id": "upper"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.192,
+            0.045,
+            0.11199999999999999
+          ],
+          "pos": [
+            -0.258,
+            -0.09,
+            -0.105
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wheel_0_0",
+          "color_id": "black",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": 220
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.192,
+            0.045,
+            0.11199999999999999
+          ],
+          "pos": [
+            -0.258,
+            -0.09,
+            0.105
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wheel_0_1",
+          "color_id": "black",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": 220
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.192,
+            0.045,
+            0.11199999999999999
+          ],
+          "pos": [
+            0.258,
+            -0.09,
+            -0.105
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wheel_1_0",
+          "color_id": "black",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": 220
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.192,
+            0.045,
+            0.11199999999999999
+          ],
+          "pos": [
+            0.258,
+            -0.09,
+            0.105
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wheel_1_1",
+          "color_id": "black",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": 220
+          }
+        }
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -1.8,
+            0.15,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.168,
+          "pos": [
+            1.8,
+            0.15,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "building 1",
+      "pos": [
+        -1.3,
+        0.25,
+        -1.1
+      ],
+      "color_id": "gray",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.4
+      ],
+      "grounded": true
+    },
+    {
+      "id": "b2",
+      "label": "building 2",
+      "pos": [
+        0.45,
+        0.25,
+        -1.1
+      ],
+      "color_id": "tan",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.4
+      ],
+      "grounded": true
+    },
+    {
+      "id": "t1",
+      "label": "tree 1",
+      "pos": [
+        -0.45,
+        0.28500000000000003,
+        -1.1
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "cylinder",
+          "size": [
+            0.08,
+            0.25,
+            0.08
+          ],
+          "pos": [
+            0,
+            -0.15,
+            0
+          ],
+          "id": "trunk",
+          "color_id": "brown"
+        },
+        {
+          "type": "sphere",
+          "size": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "pos": [
+            0,
+            0.12,
+            0
+          ],
+          "id": "canopy",
+          "color_id": "green"
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "id": "t2",
+      "label": "tree 2",
+      "pos": [
+        1.3,
+        0.28500000000000003,
+        -1.1
+      ],
+      "color_id": "cyan",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "cylinder",
+          "size": [
+            0.08,
+            0.25,
+            0.08
+          ],
+          "pos": [
+            0,
+            -0.15,
+            0
+          ],
+          "id": "trunk",
+          "color_id": "brown"
+        },
+        {
+          "type": "sphere",
+          "size": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "pos": [
+            0,
+            0.12,
+            0
+          ],
+          "id": "canopy",
+          "color_id": "green"
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.07228025883932,
+      1.2198486557879726,
+      5.7567318674062555
+    ],
+    "target": [
+      0.016762921979397216,
+      0.2849999985098839,
+      -0.5695000006258488
+    ],
+    "span": 3.3110519502741282
+  },
+  "events": [
+    {
+      "id": "drive",
+      "type": "motion",
+      "subjects": [
+        "car"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.168,
+      "evidence": [
+        "car"
+      ]
+    },
+    {
+      "id": "pass",
+      "type": "motion",
+      "subjects": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "start_sec": 0.72,
+      "end_sec": 4.45,
+      "evidence": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ]
+    }
+  ]
+}

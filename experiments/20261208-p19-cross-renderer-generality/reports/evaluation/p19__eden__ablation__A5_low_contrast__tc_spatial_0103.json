@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "3fa5e70868ddab1cf6cdfdf54c783ffe8e753da9f68f892ade6f80459e29711f",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "c52b35676d3af026a562340d3439204cb8c4c79de706945fac5ef1fa08575948",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c52b35676d3af026a562340d3439204cb8c4c79de706945fac5ef1fa08575948",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.416659403592348,
+      "finished_at": "2026-12-08T21:23:23.706424+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:15.289547+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 0,
+    "critical_mismatch": true,
+    "reason": "The video consists of a static, low-contrast placeholder image with no visible subjects. The required 'hot air balloon' and 'sheep' are absent, and there is no 'floating' action or spatial relationship between the two. The scene is entirely empty of the requested content.",
+    "score": 0.0,
+    "pass": false
+  },
+  "api_wall_seconds": 8.417489301413298,
+  "wall_seconds": 8.6691156886518,
+  "finished_at": "2026-12-08T21:23:23.707078+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_spatial_0103/candidate.mp4"
+}

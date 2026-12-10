@@ -1,0 +1,399 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "fire",
+      "label": "campfire",
+      "pos": [
+        -0.24210913032293335,
+        0.47,
+        0.0
+      ],
+      "color_id": "green",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "cone",
+          "size": [
+            0.4,
+            0.7,
+            0.4
+          ],
+          "pos": [
+            0,
+            0.5,
+            0
+          ],
+          "id": "flame",
+          "color_id": "orange"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.55,
+            0.18,
+            0.55
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "logs",
+          "color_id": "brown"
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "id": "chairs",
+      "label": "chairs",
+      "pos": [
+        -1.5171091303229334,
+        0.4,
+        0.5
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.516,
+            0.10400000000000001,
+            0.41
+          ],
+          "pos": [
+            0.0,
+            -0.04000000000000001,
+            0.0
+          ],
+          "id": "seat"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.516,
+            0.392,
+            0.06
+          ],
+          "pos": [
+            0.0,
+            0.2,
+            -0.175
+          ],
+          "id": "back"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.06,
+            0.35200000000000004,
+            0.05
+          ],
+          "pos": [
+            -0.216,
+            -0.24,
+            -0.16
+          ],
+          "id": "leg_0_0"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.06,
+            0.35200000000000004,
+            0.05
+          ],
+          "pos": [
+            -0.216,
+            -0.24,
+            0.16
+          ],
+          "id": "leg_0_1"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.06,
+            0.35200000000000004,
+            0.05
+          ],
+          "pos": [
+            0.216,
+            -0.24,
+            -0.16
+          ],
+          "id": "leg_1_0"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.06,
+            0.35200000000000004,
+            0.05
+          ],
+          "pos": [
+            0.216,
+            -0.24,
+            0.16
+          ],
+          "id": "leg_1_1"
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "id": "people",
+      "label": "people",
+      "pos": [
+        1.2125,
+        0.8,
+        -0.3
+      ],
+      "color_id": "cyan",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.135,
+            0.336,
+            0.12
+          ],
+          "pos": [
+            0.0,
+            0.6240000000000001,
+            0.0
+          ],
+          "id": "head"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.195,
+            0.6240000000000001,
+            0.15200000000000002
+          ],
+          "pos": [
+            0.0,
+            0.144,
+            0.0
+          ],
+          "id": "torso"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.065,
+            0.592,
+            0.05600000000000001
+          ],
+          "pos": [
+            -0.1425,
+            0.12,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -16
+          ],
+          "id": "arm_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.065,
+            0.592,
+            0.05600000000000001
+          ],
+          "pos": [
+            0.1425,
+            0.12,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            16
+          ],
+          "id": "arm_r"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.075,
+            0.592,
+            0.068
+          ],
+          "pos": [
+            -0.06,
+            -0.48,
+            0.0
+          ],
+          "id": "leg_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.075,
+            0.592,
+            0.068
+          ],
+          "pos": [
+            0.06,
+            -0.48,
+            0.0
+          ],
+          "id": "leg_r"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.12,
+            0.10400000000000001
+          ],
+          "pos": [
+            -0.06,
+            -0.7392000000000001,
+            0.024
+          ],
+          "id": "foot_l"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.12,
+            0.10400000000000001
+          ],
+          "pos": [
+            0.06,
+            -0.7392000000000001,
+            0.024
+          ],
+          "id": "foot_r"
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "id": "marsh1",
+      "label": "marshmallow",
+      "pos": [
+        0.54625,
+        0.9,
+        -0.3
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "support": "free"
+    },
+    {
+      "id": "marsh2",
+      "label": "marshmallow",
+      "pos": [
+        0.537578125,
+        0.9,
+        0.0
+      ],
+      "color_id": "blue",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "support": "free"
+    },
+    {
+      "id": "marsh3",
+      "label": "marshmallow",
+      "pos": [
+        0.5628901356458663,
+        0.9,
+        0.3
+      ],
+      "color_id": "yellow",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "support": "free"
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.613326895767763,
+      1.9718738214618226,
+      4.955026773816781
+    ],
+    "target": [
+      -0.15363972719384367,
+      0.7955999981969596,
+      0.1625
+    ],
+    "span": 2.4985282975787504
+  },
+  "events": [
+    {
+      "id": "around_fire",
+      "type": "hold",
+      "subjects": [
+        "chairs",
+        "people",
+        "fire"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "chairs",
+        "people",
+        "fire"
+      ]
+    },
+    {
+      "id": "roast",
+      "type": "hold",
+      "subjects": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ]
+    }
+  ]
+}

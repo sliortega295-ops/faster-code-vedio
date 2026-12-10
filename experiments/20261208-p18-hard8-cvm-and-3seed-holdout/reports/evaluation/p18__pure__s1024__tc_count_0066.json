@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "67d23af27d243a146a04b0af7d6373629e265f45e77401aea85f5ef4695c9c7d",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "9aa8f88fd5eb8bda6c84dde3deae99bafb8951ecb107437fa706a6afdf92b7a0",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "9aa8f88fd5eb8bda6c84dde3deae99bafb8951ecb107437fa706a6afdf92b7a0",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 154,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.05141455680132,
+      "finished_at": "2026-12-08T09:53:52.348897+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:43.297384+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt explicitly requires 'Three apples', but every provided frame shows only a single apple on the grass. The count is fundamentally wrong. The apple does not roll; it remains in a nearly fixed position with minor jitter and color/shape flicker (e.g., turning yellow at 2.042s), so the requested rolling action is not present. The scene (grass field, hills, sky) is consistent, but the essential subject count and motion are absent/contradicted.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 9.052301093935966,
+  "wall_seconds": 9.433633502572775,
+  "finished_at": "2026-12-08T09:53:52.349711+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 154,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_count_0066/candidate.mp4"
+}

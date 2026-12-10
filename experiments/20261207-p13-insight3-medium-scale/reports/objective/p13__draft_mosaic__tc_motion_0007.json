@@ -1,0 +1,106 @@
+{
+  "job": "p13__draft_mosaic__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "8e64c6b042a5be76271bb64143638e932be849f52a683b1b9635bf060b342f29",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.13421687901577103,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.5,
+    "first_frame_boxes": {
+      "ball": [
+        {
+          "box": [
+            295.8982849121094,
+            187.9219512939453,
+            421.0186462402344,
+            310.87921142578125
+          ],
+          "confidence": 0.6336234211921692
+        }
+      ],
+      "puppy": [
+        {
+          "box": [
+            460.137939453125,
+            229.0442657470703,
+            578.2618408203125,
+            310.9024353027344
+          ],
+          "confidence": 0.4865950644016266
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 198,
+      "delta": [
+        -0.137603759765625,
+        0.560150146484375
+      ]
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -229.779296875,
+          -0.509185791015625
+        ],
+        "signed_fraction": 0.26843375803154207,
+        "strict_correct": true,
+        "score": 0.26843375803154207,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            -229.91690063476562,
+            0.05096435546875
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": false,
+        "net_xy_px": null,
+        "signed_fraction": 0.0,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 0,
+          "delta": null
+        }
+      }
+    ],
+    "failure_diff": "puppy: insufficient visible foreground/background tracks for the requested right motion.",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.7577671445906162
+}

@@ -1,0 +1,401 @@
+{
+  "placements": [
+    {
+      "id": "wall",
+      "pos": [
+        0,
+        3,
+        -4
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "softbox",
+      "pos": [
+        0,
+        2.5,
+        -3
+      ],
+      "support": "free"
+    },
+    {
+      "id": "stylist",
+      "pos": [
+        0.5,
+        0.85,
+        -1.5
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "pedestal",
+      "pos": [
+        0,
+        0.4,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "sneakers",
+      "pos": [
+        0,
+        0.9,
+        0
+      ],
+      "support": "pedestal"
+    },
+    {
+      "id": "ribbon",
+      "pos": [
+        0.3,
+        0.9,
+        0.1
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "pedestal",
+      "keys": [
+        {
+          "t": 0,
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 2.5,
+          "rotation": [
+            0,
+            75,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "rotation": [
+            0,
+            168,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sneakers",
+      "keys": [
+        {
+          "t": 0,
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 2.5,
+          "rotation": [
+            0,
+            75,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "rotation": [
+            0,
+            168,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "tongueL",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.5,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.0,
+              "rotation": [
+                -45,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.168,
+              "rotation": [
+                -45,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tongueR",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.5,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.0,
+              "rotation": [
+                -45,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.168,
+              "rotation": [
+                -45,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stylist",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            0.85,
+            -1.5
+          ]
+        },
+        {
+          "t": 0.5,
+          "pos": [
+            0.5,
+            0.85,
+            -1.5
+          ]
+        },
+        {
+          "t": 2.5,
+          "pos": [
+            -0.8,
+            0.85,
+            -1.5
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -0.8,
+            0.85,
+            -1.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            0.3,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "pos": [
+            0.3,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 2.0,
+          "pos": [
+            0.0,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 2.5,
+          "pos": [
+            -1.1,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            0.4
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -1.1,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            0.4
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "pedestal"
+      ],
+      "actors": [
+        "pedestal",
+        "sneakers"
+      ],
+      "requirement": "spin",
+      "start": 0,
+      "end": 5.168,
+      "signal": "rotate"
+    },
+    {
+      "id": "pull",
+      "kind": "motion",
+      "subjects": [
+        "stylist"
+      ],
+      "actors": [
+        "stylist"
+      ],
+      "requirement": "pull",
+      "start": 0.5,
+      "end": 2.5,
+      "direction": "left",
+      "after": "spin",
+      "frame_exit": false
+    },
+    {
+      "id": "draw",
+      "kind": "motion",
+      "subjects": [
+        "ribbon"
+      ],
+      "actors": [
+        "ribbon"
+      ],
+      "requirement": "draw",
+      "start": 0.5,
+      "end": 2.5,
+      "direction": "left",
+      "after": "pull",
+      "frame_exit": false
+    },
+    {
+      "id": "tighten",
+      "kind": "deform",
+      "subjects": [
+        "ribbon"
+      ],
+      "actors": [
+        "ribbon"
+      ],
+      "requirement": "tighten",
+      "start": 2.0,
+      "end": 2.5,
+      "signal": "scale",
+      "after": "draw"
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "sneakers"
+      ],
+      "actors": [
+        "sneakers"
+      ],
+      "requirement": "settle",
+      "start": 2.5,
+      "end": 3.0,
+      "signal": "scale",
+      "after": "tighten"
+    },
+    {
+      "id": "speedup",
+      "kind": "motion",
+      "subjects": [
+        "pedestal"
+      ],
+      "actors": [
+        "pedestal",
+        "sneakers"
+      ],
+      "requirement": "speedup",
+      "start": 2.5,
+      "end": 5.168,
+      "signal": "rotate",
+      "after": "tighten"
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "front"
+  }
+}

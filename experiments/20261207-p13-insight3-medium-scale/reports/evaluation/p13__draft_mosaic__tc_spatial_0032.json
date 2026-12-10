@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_spatial_0032",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "40e150cee12200db1b4c530c76f2656054a74077576a9e1287add88fef09d279",
+  "prompt_sha256": "966fa7151334b1938e7f8d83ad50e254e89221059d1fc576307e375cd54d1acf",
+  "request_sha256": "d1ab3dc6e85d295553b2d89687b5a5571af71e402f44cfd9b95e622f95e72934",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d1ab3dc6e85d295553b2d89687b5a5571af71e402f44cfd9b95e622f95e72934",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.092354692518711,
+      "finished_at": "2026-12-07T11:57:53.483030+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:57:46.390569+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows two hot air balloons (one black, one red) floating in a clear sky. The prompt explicitly requires a hot air balloon floating above a sheep. No sheep, ground, or any terrain is visible in any frame, so the essential subject 'sheep' and the spatial relationship 'above a sheep' are completely absent. The balloons do drift slowly, but the core content requirement is unmet.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 7.093390993773937,
+  "wall_seconds": 7.258111923933029,
+  "finished_at": "2026-12-07T11:57:53.483990+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0032",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_spatial_0032/draft_mosaic.mp4"
+}

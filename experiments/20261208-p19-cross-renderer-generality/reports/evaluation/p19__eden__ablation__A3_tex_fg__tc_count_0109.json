@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "01948c78562183a6195cb8fdd87f6d9766795b9647a905f90f8116ca66ead5b4",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "5446d803bae4a5aeb94d88d98cb3efd6dcceb719c946be8759cc66c0db517be2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "5446d803bae4a5aeb94d88d98cb3efd6dcceb719c946be8759cc66c0db517be2",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 106,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.065924771130085,
+      "finished_at": "2026-12-08T21:24:40.176675+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:32.110644+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "Four figures and a red canvas are present, but no painting action occurs. The figures stand motionless around the canvas for the entire clip; there are no brushes, no paint application, and no collaborative interaction. The essential 'paint together' action is absent.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.067104626446962,
+  "wall_seconds": 8.307637814432383,
+  "finished_at": "2026-12-08T21:24:40.177775+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_count_0109/candidate.mp4"
+}

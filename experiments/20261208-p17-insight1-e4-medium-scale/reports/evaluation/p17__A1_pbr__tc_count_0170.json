@@ -1,0 +1,48 @@
+{
+  "job": "p17__A1_pbr__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9d3966bbf38efc5f84218c5d14256bdd5bc86ef2b5e5ff1899045fd10ba14c86",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "648dcd45f3376190577f04fef276a3a2939b5883a9c8038b60e8a6e8d28c6b63",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "648dcd45f3376190577f04fef276a3a2939b5883a9c8038b60e8a6e8d28c6b63",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.097271166741848,
+      "finished_at": "2026-12-08T04:26:23.786248+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:13.688869+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a campfire and two people roasting marshmallows on two red chairs, but the prompt explicitly requires three people. The count of people is wrong (2 vs 3), which is an essential, explicit requirement. The campfire, two chairs, and marshmallow-roasting action are present and stable, but the missing third person is a clear contradiction.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 10.098369367420673,
+  "wall_seconds": 10.314340241253376,
+  "finished_at": "2026-12-08T04:26:23.787265+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A1_pbr__tc_count_0170/candidate.mp4"
+}

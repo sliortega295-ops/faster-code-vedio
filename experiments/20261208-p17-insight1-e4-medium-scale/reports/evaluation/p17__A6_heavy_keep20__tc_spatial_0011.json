@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "807642c2bae3bfa04352c79090fd74634ac856c0e2532f8ea920d3465f95b2c8",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "d48208a3d57adcecd2ea24ee49ecdcbdb82980998ee546319772542de0247984",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d48208a3d57adcecd2ea24ee49ecdcbdb82980998ee546319772542de0247984",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.078469779342413,
+      "finished_at": "2026-12-08T04:26:53.419705+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:44.341118+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a green vending machine within a forest setting, matching all explicit prompt requirements. The spatial composition (gorilla left, machine right, forest background) is stable across all frames. The action is a static sit, which is correctly depicted. Minor visual coherence issues include slight, unnatural morphing of the gorilla's facial features and body proportions between frames, but the core identity and scene remain stable.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 9.079417582601309,
+  "wall_seconds": 9.365293007344007,
+  "finished_at": "2026-12-08T04:26:53.420564+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_spatial_0011/candidate.mp4"
+}

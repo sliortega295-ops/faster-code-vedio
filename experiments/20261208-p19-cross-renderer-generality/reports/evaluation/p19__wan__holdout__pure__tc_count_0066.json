@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c147e913a12676065fbb3859f1f5d0bdbcc3056b76f50894086d4b2e3618580f",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "754751e07835ae54174f11e85584de0b64d1daa278d2ddef85769ce470f7170e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "754751e07835ae54174f11e85584de0b64d1daa278d2ddef85769ce470f7170e",
+      "usage": {
+        "input_tokens": 2348,
+        "cached_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.261941071599722,
+      "finished_at": "2026-12-08T21:23:00.111949+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:53.849938+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires three apples rolling over the grass. The video consistently shows only two apples, and they remain stationary in the same positions across all frames, with no rolling motion. The count and the action are both fundamentally incorrect.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 6.26279166713357,
+  "wall_seconds": 6.498346701264381,
+  "finished_at": "2026-12-08T21:23:00.112745+00:00",
+  "usage": {
+    "input_tokens": 2348,
+    "cached_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_count_0066/candidate.mp4"
+}

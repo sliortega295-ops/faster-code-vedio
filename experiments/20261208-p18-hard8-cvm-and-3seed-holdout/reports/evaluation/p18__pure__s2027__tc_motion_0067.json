@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s2027__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b516e58685bbfc0381f78f034a80e152429e2bf99d893229e3ebbb71ba096ca0",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "1dc77c77c2f3d6884092ee03dc71718101ba38873968fdce79a751a1f6af1c58",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1dc77c77c2f3d6884092ee03dc71718101ba38873968fdce79a751a1f6af1c58",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.7393067218363285,
+      "finished_at": "2026-12-08T09:54:07.285921+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:59.546508+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single egg entering from the left edge (0.0s), moving steadily rightward across the wooden table (0.33s-3.42s), and exiting the right edge (3.75s onward). The background (plant, candles) and table remain consistent, and the egg's identity and motion are stable and natural.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.740430675446987,
+  "wall_seconds": 7.920369990170002,
+  "finished_at": "2026-12-08T09:54:07.286967+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s2027__tc_motion_0067/candidate.mp4"
+}

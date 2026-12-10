@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s1024__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "8c84acbb32a283a1ec999bdd414437ea43e9199860d3ab40291941c493172882",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "f6a5ff85b258b2eaf6d5437218ea70dc5721c8d1dc50c233cb321a50cd190d32",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "f6a5ff85b258b2eaf6d5437218ea70dc5721c8d1dc50c233cb321a50cd190d32",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.405860137194395,
+      "finished_at": "2026-12-08T09:56:06.745585+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:58.339624+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires three apples rolling over the grass. The video shows a chaotic, non-physical sequence where the number of apples fluctuates (starting with 3, then 4, then 2, then 3 again) and the apples do not roll but rather teleport, morph, and change position without continuous motion. The count is inconsistent and the action is not rolling.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.40659649670124,
+  "wall_seconds": 8.669085908681154,
+  "finished_at": "2026-12-08T09:56:06.746242+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s1024__tc_count_0066/candidate.mp4"
+}

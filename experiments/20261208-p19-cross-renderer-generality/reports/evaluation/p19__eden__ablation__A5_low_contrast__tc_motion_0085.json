@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0c91174c99c1a49422319491658781ef3bdf6f7e554590befd160ca956968d30",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "833367e94a229a4e366f0b19a3491efcef6b666c0ac94fc04ef322c33f191d7b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "833367e94a229a4e366f0b19a3491efcef6b666c0ac94fc04ef322c33f191d7b",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.343526016920805,
+      "finished_at": "2026-12-08T21:25:33.476155+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:25.132525+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a toy car starting on the left and moving steadily to the right, passing a sequence of miniature buildings and trees. The spatial layout is consistent, the motion is smooth and correctly ordered, and the visual style is stable throughout the clip.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.344898004084826,
+  "wall_seconds": 8.567330569028854,
+  "finished_at": "2026-12-08T21:25:33.477451+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_motion_0085/candidate.mp4"
+}

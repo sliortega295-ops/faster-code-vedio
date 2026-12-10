@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0fc6e0aebb7fc655c213e43bbea79cddee75052201a943e8066baeec6f3c0678",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "f50737e3de298acb6795c4d644f13e4d39f36f5cdf8f60bd68bc930b751cba25",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "f50737e3de298acb6795c4d644f13e4d39f36f5cdf8f60bd68bc930b751cba25",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.230706214904785,
+      "finished_at": "2026-12-08T04:27:23.400726+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:16.169913+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red sphere descending and resting on a green mat, not a balloon on a sandy beach. The subject (balloon vs. sphere) and the resting surface (sandy beach vs. green mat) are both explicitly contradicted by the visible frames, while the downward-descent-then-rest action is correctly executed.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 7.232001788914204,
+  "wall_seconds": 7.406845681369305,
+  "finished_at": "2026-12-08T04:27:23.401944+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_motion_0173/candidate.mp4"
+}

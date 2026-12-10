@@ -1,0 +1,108 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "38298c9d23f4545b9214d3ba07744f9b59ad838675cf624252b18f4974986518",
+  "protocol": "frozen P6.5 NMS=.5 / exclusive identities / late detection",
+  "result": {
+    "score": 0.28446842799676914,
+    "strict_pass": true,
+    "tracking_valid": true,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "ball": {
+        "box": [
+          376.59136962890625,
+          224.701416015625,
+          422.607421875,
+          271.65093994140625
+        ],
+        "confidence": 0.5968680381774902
+      },
+      "puppy": {
+        "box": [
+          451.8146667480469,
+          223.9276580810547,
+          513.5972900390625,
+          275.2635192871094
+        ],
+        "confidence": 0.4840754270553589
+      }
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -260.2733154296875,
+          -16.086654663085938
+        ],
+        "signed_fraction": 0.3040576114832798,
+        "strict_correct": true,
+        "score": 0.3040576114832798,
+        "tracks": {
+          "sampled": 128,
+          "visible": 123,
+          "delta": [
+            -259.96234130859375,
+            -15.890518188476562
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": true,
+        "net_xy_px": [
+          226.73663330078125,
+          11.247749328613281
+        ],
+        "signed_fraction": 0.26487924451025846,
+        "strict_correct": true,
+        "score": 0.26487924451025846,
+        "tracks": {
+          "sampled": 128,
+          "visible": 126,
+          "delta": [
+            227.047607421875,
+            11.443885803222656
+          ]
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 279,
+      "delta": [
+        0.31097412109375,
+        0.196136474609375
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 2.870888862758875
+}

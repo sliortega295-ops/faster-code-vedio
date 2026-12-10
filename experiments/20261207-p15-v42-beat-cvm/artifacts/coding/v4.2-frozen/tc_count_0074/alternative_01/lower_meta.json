@@ -1,0 +1,126 @@
+{
+  "inventory_ids": [
+    "a",
+    "b",
+    "c"
+  ],
+  "requirements": [
+    {
+      "id": "fly",
+      "kind": "motion",
+      "subjects": [
+        "a",
+        "b",
+        "c"
+      ],
+      "description": "three airplanes fly across the sky",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "fly"
+  ],
+  "contract_issues": [
+    {
+      "code": "ignored_unsubstantiated_frame_exit",
+      "event": "fly",
+      "exemption_granted": false
+    }
+  ],
+  "inventory_warnings": [
+    {
+      "code": "absent_temporal_predecessor",
+      "event": "fly"
+    }
+  ],
+  "defaults": [],
+  "layout": {
+    "passes": 3,
+    "total_translation": 1.8,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "relations": [
+    {
+      "relation": "separated",
+      "subjects": [
+        "a",
+        "b",
+        "c"
+      ],
+      "gap": 1.2
+    }
+  ],
+  "events": [
+    {
+      "id": "fly",
+      "kind": "motion",
+      "subjects": [
+        "a",
+        "b",
+        "c"
+      ],
+      "actors": [
+        "a",
+        "b",
+        "c"
+      ],
+      "requirement": "fly",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "evidence": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  ],
+  "palette": {
+    "a": "red",
+    "b": "blue",
+    "c": "gray"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "a",
+    "b",
+    "c"
+  ],
+  "directional_events": [
+    "fly"
+  ],
+  "environment_audit": {
+    "all_foreground_free": true,
+    "ground_required": false,
+    "grounded_foreground": false,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": false,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "a": "red",
+    "b": "blue",
+    "c": "white"
+  }
+}

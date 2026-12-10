@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "885c8235ff11bc3bbc3da4ecfa9a0c50d600ba9d3626d2e01dfec82c5a4e614a",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "d0d5c9301d0f78417becf95c3c34e786cd55093cc934668262418327fdc2a502",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d0d5c9301d0f78417becf95c3c34e786cd55093cc934668262418327fdc2a502",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 108,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.275571946054697,
+      "finished_at": "2026-12-08T21:24:37.234571+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:28.958911+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "Four figures and a large red canvas are present, but no painting action occurs. The figures remain static with no brushes, no interaction with the canvas, and no change in the canvas across all frames. The core requested action 'paint a large canvas together' is absent.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.276377484202385,
+  "wall_seconds": 8.540623370558023,
+  "finished_at": "2026-12-08T21:24:37.235309+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_count_0109/candidate.mp4"
+}

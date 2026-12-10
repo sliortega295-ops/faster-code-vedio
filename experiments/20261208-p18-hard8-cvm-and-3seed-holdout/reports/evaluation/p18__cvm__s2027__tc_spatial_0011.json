@@ -1,0 +1,48 @@
+{
+  "job": "p18__cvm__s2027__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5def3b0b02dac5b111ab004b3c88e43f386a14b451ae794106ae12c11ce38fc0",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "83c1a3e86bfafa52b3dc58f10a497e100029105f74c13ff02b5c7df1c0cbd499",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "83c1a3e86bfafa52b3dc58f10a497e100029105f74c13ff02b5c7df1c0cbd499",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 115,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.837571050971746,
+      "finished_at": "2026-12-08T09:56:17.144228+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:56:08.306556+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a vending machine within a forest setting. The spatial arrangement (gorilla left, machine right) and the environment (trees, foliage) are stable and correct across all frames. There are no contradictions or missing elements relative to the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.838606677949429,
+  "wall_seconds": 9.047707144171,
+  "finished_at": "2026-12-08T09:56:17.145188+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 115,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__s2027__tc_spatial_0011/candidate.mp4"
+}

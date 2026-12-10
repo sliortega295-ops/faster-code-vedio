@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_motion_0163",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ba499037a9bc0711781b1170fdef05e41d13d577089972336863fb1fcc6578f9",
+  "prompt_sha256": "2df7cd72327ff9906aa0c8a6d9d3b781d0e8d41a8b1de1defeafc41706271b13",
+  "request_sha256": "68dc6cb6006d596a36c109118247063ed0cb6b740b966d280cfb4286f3ca619e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "68dc6cb6006d596a36c109118247063ed0cb6b740b966d280cfb4286f3ca619e",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 118,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.168967254459858,
+      "finished_at": "2026-12-07T18:31:32.117770+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:31:25.948691+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video shows a single yellow tennis ball starting high in the air (Frame 0) and moving downward to land on the reddish-brown clay court surface (Frame 32 onwards). The ball remains on the court for the rest of the sequence. The subjects, setting, and action fully match the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 6.170083481818438,
+  "wall_seconds": 6.405697997659445,
+  "finished_at": "2026-12-07T18:31:32.118804+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0163",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_motion_0163/candidate.mp4"
+}

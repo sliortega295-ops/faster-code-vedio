@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2f093be963541dcdd5cb696f63cfed07232e2cf7f0483de04dbf407519ec7c50",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "8956321802efb8053d0f42caec2dc7494ac7b3f8bca25e48cc3cbafdd80f7ff3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8956321802efb8053d0f42caec2dc7494ac7b3f8bca25e48cc3cbafdd80f7ff3",
+      "usage": {
+        "input_tokens": 2349,
+        "cached_input_tokens": 0,
+        "output_tokens": 118,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.853542968630791,
+      "finished_at": "2026-12-08T21:22:54.405204+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:46.551569+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows three red pandas, not giant pandas, and they are walking/foraging on the ground, not munching bamboo. The count (three) and garden setting are present, but the species and the eating action are wrong. The scene is visually stable and the animals maintain consistent identity and positions across frames.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 7.854358337819576,
+  "wall_seconds": 8.102784890681505,
+  "finished_at": "2026-12-08T21:22:54.405949+00:00",
+  "usage": {
+    "input_tokens": 2349,
+    "cached_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_count_0070/candidate.mp4"
+}

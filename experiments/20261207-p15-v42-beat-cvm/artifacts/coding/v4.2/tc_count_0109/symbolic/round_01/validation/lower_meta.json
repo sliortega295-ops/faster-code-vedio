@@ -1,0 +1,157 @@
+{
+  "inventory_ids": [
+    "canvas",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+  ],
+  "requirements": [
+    {
+      "id": "facing",
+      "kind": "split",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "description": "girls stand in a row facing the canvas"
+    },
+    {
+      "id": "paint",
+      "kind": "motion",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "description": "each girl raises arm and strokes toward canvas",
+      "signal": "rotate"
+    }
+  ],
+  "covered_requirements": [
+    "paint"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "facing"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "facing"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "facing",
+      "description": "girls stand in a row facing the canvas"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 12,
+    "total_translation": 11.475,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "row",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "gap": 0.3,
+      "requirement": "facing"
+    },
+    {
+      "relation": "front_of",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "requirement": "facing"
+    }
+  ],
+  "events": [
+    {
+      "id": "paint",
+      "kind": "motion",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "actors": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "requirement": "paint",
+      "start": 0,
+      "end": 5.16,
+      "signal": "rotate",
+      "evidence": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ]
+    }
+  ],
+  "palette": {
+    "canvas": "red",
+    "g1": "red",
+    "g2": "blue",
+    "g3": "green",
+    "g4": "yellow"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "canvas",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "g1": "red",
+    "g2": "blue",
+    "g3": "green",
+    "g4": "yellow"
+  }
+}

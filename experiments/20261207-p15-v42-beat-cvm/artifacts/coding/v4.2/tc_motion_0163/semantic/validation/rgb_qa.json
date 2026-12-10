@@ -1,0 +1,97 @@
+{
+  "all_pose_equal": true,
+  "all_id_mask_equal": true,
+  "frames": [
+    {
+      "f": 0,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "court",
+          "samples": 386,
+          "median_rgb_l2": 2.4495
+        },
+        {
+          "id": "ball",
+          "samples": 28,
+          "median_rgb_l2": 276.0235
+        }
+      ]
+    },
+    {
+      "f": 41,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "court",
+          "samples": 386,
+          "median_rgb_l2": 2.4495
+        },
+        {
+          "id": "ball",
+          "samples": 28,
+          "median_rgb_l2": 193.6543
+        }
+      ]
+    },
+    {
+      "f": 82,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "court",
+          "samples": 382,
+          "median_rgb_l2": 2.4495
+        },
+        {
+          "id": "ball",
+          "samples": 24,
+          "median_rgb_l2": 151.0331
+        }
+      ]
+    },
+    {
+      "f": 123,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "court",
+          "samples": 382,
+          "median_rgb_l2": 2.4495
+        },
+        {
+          "id": "ball",
+          "samples": 24,
+          "median_rgb_l2": 151.0331
+        }
+      ]
+    }
+  ],
+  "actual_rgb_contrast": [
+    {
+      "id": "court",
+      "median_rgb_l2": 2.4495,
+      "sampled_frames": 4
+    },
+    {
+      "id": "ball",
+      "median_rgb_l2": 172.3437,
+      "sampled_frames": 4
+    }
+  ],
+  "contrast_issues": [
+    {
+      "code": "rgb_contrast:court",
+      "id": "court",
+      "median_rgb_l2": 2.4495,
+      "sampled_frames": 4,
+      "want": 55,
+      "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+    }
+  ],
+  "mode": "unchanged Color-ID + neutral finite ground reference + foreground-only Lambert procedural texture/no shadows/PBR"
+}

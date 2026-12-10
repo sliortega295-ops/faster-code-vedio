@@ -1,0 +1,81 @@
+{
+  "job": "p19__wan__holdout__bam__tc_motion_0067",
+  "status": "PASS",
+  "video_sha256": "a183fb59b0dbca1e576078553acebb594f0dccd33053879a976300ccd2e6e41a",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.002278987492356345,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "egg": [
+        {
+          "box": [
+            179.2110595703125,
+            108.19781494140625,
+            733.625244140625,
+            282.19451904296875
+          ],
+          "confidence": 0.748565137386322
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 377,
+      "delta": [
+        2.2830429077148438,
+        0.089752197265625
+      ]
+    },
+    "objects": [
+      {
+        "object": "egg",
+        "required_direction": "right",
+        "tracking_valid": true,
+        "net_xy_px": [
+          1.9508132934570312,
+          0.4095001220703125
+        ],
+        "signed_fraction": 0.002278987492356345,
+        "strict_correct": false,
+        "score": 0.002278987492356345,
+        "tracks": {
+          "sampled": 128,
+          "visible": 47,
+          "delta": [
+            4.233856201171875,
+            0.4992523193359375
+          ]
+        }
+      }
+    ],
+    "failure_diff": "egg: requested right; background-corrected signed displacement 0.2% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 512,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      16,
+      21,
+      26,
+      32,
+      37,
+      42,
+      48,
+      53,
+      58,
+      64,
+      69,
+      74,
+      80
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.5116503052413464
+}

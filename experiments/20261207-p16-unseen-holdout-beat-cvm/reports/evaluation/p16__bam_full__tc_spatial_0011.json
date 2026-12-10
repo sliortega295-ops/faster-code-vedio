@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5a165505683408c2f6d0e245e655f6084a20e52825ccb735d0a8f05b56dc1e2b",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "142a18597f55d812aa0e5841561ba6e0da911c81807f3a595f5d1665a1655a81",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "142a18597f55d812aa0e5841561ba6e0da911c81807f3a595f5d1665a1655a81",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 118,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.084126982837915,
+      "finished_at": "2026-12-08T01:02:56.361957+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:48.277739+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames consistently show a single gorilla seated on the left side of a green vending machine within a forest setting. The spatial relationship (gorilla left, machine right) and subject identity remain stable across the sequence, with only minor camera/angle shifts. No essential prompt element is absent, reversed, or contradicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.08516126871109,
+  "wall_seconds": 8.389894995838404,
+  "finished_at": "2026-12-08T01:02:56.362924+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_spatial_0011/candidate.mp4"
+}

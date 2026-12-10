@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "093b0c2aa60734017a4920c7a22c1414736ccad29fbfd6dfc767c3f904ba5921",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "cd1a538066ca5a29e77160dd1a5c293a6532c74c31b32a7d10b0ddd2ae719a78",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "cd1a538066ca5a29e77160dd1a5c293a6532c74c31b32a7d10b0ddd2ae719a78",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.341387432068586,
+      "finished_at": "2026-12-08T09:53:30.522286+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:22.180819+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single white egg entering from the left edge (frame 16) and moving steadily to the right across a wooden table, passing a stationary glass and exiting the right edge (frame 106). The subject, count, setting, and left-to-right motion all match the prompt with consistent identity and stable background.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.342370316386223,
+  "wall_seconds": 8.500232383608818,
+  "finished_at": "2026-12-08T09:53:30.523215+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_motion_0067/candidate.mp4"
+}

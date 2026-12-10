@@ -1,0 +1,663 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "wall",
+      "label": "seamless wall",
+      "pos": [
+        0.0,
+        4.0,
+        -5.5
+      ],
+      "color_id": "neutral_sky",
+      "role": "prop_or_portal",
+      "type": "box",
+      "size": [
+        12.0,
+        8.0,
+        0.04
+      ],
+      "ambient_kind": "backdrop",
+      "ambient_rgb_hidden": true,
+      "support": "free"
+    },
+    {
+      "id": "softbox",
+      "label": "circular softbox",
+      "pos": [
+        0.0,
+        2.5,
+        -3.0
+      ],
+      "color_id": "gray",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "support": "free"
+    },
+    {
+      "id": "stylist",
+      "label": "stylist",
+      "pos": [
+        0.5,
+        0.85,
+        -1.5
+      ],
+      "color_id": "navy",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.135,
+            0.357,
+            0.09
+          ],
+          "pos": [
+            0.0,
+            0.663,
+            0.0
+          ],
+          "id": "head"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.195,
+            0.663,
+            0.11399999999999999
+          ],
+          "pos": [
+            0.0,
+            0.153,
+            0.0
+          ],
+          "id": "torso"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.065,
+            0.629,
+            0.042
+          ],
+          "pos": [
+            -0.1425,
+            0.1275,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -16
+          ],
+          "id": "arm_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.065,
+            0.629,
+            0.042
+          ],
+          "pos": [
+            0.1425,
+            0.1275,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            16
+          ],
+          "id": "arm_r"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.075,
+            0.629,
+            0.051000000000000004
+          ],
+          "pos": [
+            -0.06,
+            -0.51,
+            0.0
+          ],
+          "id": "leg_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.075,
+            0.629,
+            0.051000000000000004
+          ],
+          "pos": [
+            0.06,
+            -0.51,
+            0.0
+          ],
+          "id": "leg_r"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.1275,
+            0.078
+          ],
+          "pos": [
+            -0.06,
+            -0.7854,
+            0.018
+          ],
+          "id": "foot_l"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.1275,
+            0.078
+          ],
+          "pos": [
+            0.06,
+            -0.7854,
+            0.018
+          ],
+          "id": "foot_r"
+        }
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            0.5,
+            0.85,
+            -1.5
+          ]
+        },
+        {
+          "t_sec": 0.5,
+          "pos": [
+            0.5,
+            0.85,
+            -1.5
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "pos": [
+            -0.8,
+            0.85,
+            -1.5
+          ]
+        },
+        {
+          "t_sec": 5.168,
+          "pos": [
+            -0.8,
+            0.85,
+            -1.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedestal",
+      "label": "rotating pedestal",
+      "pos": [
+        0.0,
+        0.4,
+        -0.28559853985505484
+      ],
+      "color_id": "gray",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.7,
+        0.8,
+        0.7
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "rot": [
+            0,
+            75,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.168,
+          "rot": [
+            0,
+            168,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sneakers",
+      "label": "matte white sneakers",
+      "pos": [
+        -0.0874302592883244,
+        0.9,
+        0.28559853985505484
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.28,
+            0.14,
+            0.12
+          ],
+          "pos": [
+            -0.15,
+            0,
+            0.08
+          ],
+          "rot": [
+            0,
+            10,
+            0
+          ],
+          "id": "shoeL",
+          "color_id": "white"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.28,
+            0.14,
+            0.12
+          ],
+          "pos": [
+            0.15,
+            0,
+            0.08
+          ],
+          "rot": [
+            0,
+            -10,
+            0
+          ],
+          "id": "shoeR",
+          "color_id": "white"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.18,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            -0.15,
+            0.12,
+            0.1
+          ],
+          "rot": [
+            45,
+            0,
+            0
+          ],
+          "id": "tongueL",
+          "color_id": "white",
+          "keyframes": [
+            {
+              "t_sec": 0.0,
+              "rot": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t_sec": 2.5,
+              "rot": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t_sec": 3.0,
+              "rot": [
+                -45,
+                0,
+                0
+              ]
+            },
+            {
+              "t_sec": 5.168,
+              "rot": [
+                -45,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.18,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            0.15,
+            0.12,
+            0.1
+          ],
+          "rot": [
+            45,
+            0,
+            0
+          ],
+          "id": "tongueR",
+          "color_id": "white",
+          "keyframes": [
+            {
+              "t_sec": 0.0,
+              "rot": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t_sec": 2.5,
+              "rot": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t_sec": 3.0,
+              "rot": [
+                -45,
+                0,
+                0
+              ]
+            },
+            {
+              "t_sec": 5.168,
+              "rot": [
+                -45,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "rest_on": "pedestal",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "rot": [
+            0,
+            75,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.168,
+          "rot": [
+            0,
+            168,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon",
+      "label": "satin ribbon",
+      "pos": [
+        0.3874302592883244,
+        0.9,
+        0.1
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.02,
+            1.1
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "strip",
+          "color_id": "pink"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.02,
+            0.08
+          ],
+          "pos": [
+            0,
+            0,
+            -0.58
+          ],
+          "rot": [
+            0,
+            45,
+            0
+          ],
+          "id": "tip",
+          "color_id": "pink"
+        }
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            0.3874302592883244,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 0.5,
+          "pos": [
+            0.3874302592883244,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 2.0,
+          "pos": [
+            0.0874302592883244,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "pos": [
+            -1.0125697407116756,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            0.4
+          ]
+        },
+        {
+          "t_sec": 5.168,
+          "pos": [
+            -1.0125697407116756,
+            0.9,
+            0.1
+          ],
+          "scale": [
+            1,
+            1,
+            0.4
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.993992191526447,
+      2.686666737655076,
+      7.289560484252671
+    ],
+    "target": [
+      0,
+      1.3250000029802322,
+      -1.9249999940395355
+    ],
+    "span": 4.5195955200060265
+  },
+  "events": [
+    {
+      "id": "spin",
+      "type": "motion",
+      "subjects": [
+        "pedestal",
+        "sneakers"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.168,
+      "evidence": [
+        "pedestal",
+        "sneakers"
+      ]
+    },
+    {
+      "id": "pull",
+      "type": "motion",
+      "subjects": [
+        "stylist"
+      ],
+      "start_sec": 0.5,
+      "end_sec": 2.5,
+      "evidence": [
+        "stylist"
+      ]
+    },
+    {
+      "id": "draw",
+      "type": "motion",
+      "subjects": [
+        "ribbon"
+      ],
+      "start_sec": 0.5,
+      "end_sec": 2.5,
+      "evidence": [
+        "ribbon"
+      ]
+    },
+    {
+      "id": "tighten",
+      "type": "deform",
+      "subjects": [
+        "ribbon"
+      ],
+      "start_sec": 2.0,
+      "end_sec": 2.5,
+      "evidence": [
+        "ribbon"
+      ]
+    },
+    {
+      "id": "settle",
+      "type": "deform",
+      "subjects": [
+        "sneakers"
+      ],
+      "start_sec": 2.5,
+      "end_sec": 3.0,
+      "evidence": [
+        "sneakers"
+      ]
+    },
+    {
+      "id": "speedup",
+      "type": "motion",
+      "subjects": [
+        "pedestal",
+        "sneakers"
+      ],
+      "start_sec": 2.5,
+      "end_sec": 5.168,
+      "evidence": [
+        "pedestal",
+        "sneakers"
+      ]
+    }
+  ]
+}

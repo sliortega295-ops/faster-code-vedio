@@ -1,0 +1,127 @@
+{
+  "entities": [
+    {
+      "id": "fire",
+      "label": "campfire",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "flame",
+          "shape": "cone",
+          "size": [
+            0.4,
+            0.7,
+            0.4
+          ],
+          "pos": [
+            0,
+            0.5,
+            0
+          ],
+          "color": "orange"
+        },
+        {
+          "id": "logs",
+          "shape": "cylinder",
+          "size": [
+            0.55,
+            0.18,
+            0.55
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "color": "brown"
+        }
+      ],
+      "size": [
+        0.55,
+        0.94,
+        0.55
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "chairs",
+      "label": "chairs",
+      "shape": "chair_like",
+      "size": [
+        0.6,
+        0.8,
+        0.5
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "people",
+      "label": "people",
+      "shape": "biped",
+      "size": [
+        0.5,
+        1.6,
+        0.4
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "marsh1",
+      "label": "marshmallow",
+      "shape": "cylinder",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "marsh2",
+      "label": "marshmallow",
+      "shape": "cylinder",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "marsh3",
+      "label": "marshmallow",
+      "shape": "cylinder",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "around_fire",
+      "kind": "split",
+      "subjects": [
+        "chairs",
+        "people"
+      ],
+      "description": "chairs and people arranged around campfire",
+      "signal": "contact"
+    },
+    {
+      "id": "roast",
+      "kind": "contact",
+      "subjects": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ],
+      "description": "each person holds a marshmallow near the fire",
+      "signal": "contact"
+    }
+  ]
+}

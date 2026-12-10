@@ -1,0 +1,48 @@
+{
+  "job": "p17__A4_tex_full__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "33cb3ead54a4a634dd25baecdc596f6b8cb731e2515cd688492b66073fb66d63",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "8ee2bdbc437223fbc7e54e26e24e85fe859d71f2f2ff48bbdc0d99ea3198f9e9",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8ee2bdbc437223fbc7e54e26e24e85fe859d71f2f2ff48bbdc0d99ea3198f9e9",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.407287940382957,
+      "finished_at": "2026-12-08T04:25:42.361678+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:30.954011+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows two hot air balloons (one red, one grey) floating over a mountainous landscape. The prompt explicitly requires a 'sheep' to be present in the scene. No sheep are visible in any of the provided frames. The core subject of the prompt is missing, and the spatial relationship 'under a sheep' is impossible to satisfy without the sheep.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 11.408719964325428,
+  "wall_seconds": 11.712228938937187,
+  "finished_at": "2026-12-08T04:25:42.362751+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A4_tex_full__tc_spatial_0103/candidate.mp4"
+}

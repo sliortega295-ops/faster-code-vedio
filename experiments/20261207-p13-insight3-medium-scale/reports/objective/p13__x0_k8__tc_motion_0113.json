@@ -1,0 +1,90 @@
+{
+  "job": "p13__x0_k8__tc_motion_0113",
+  "status": "PASS",
+  "video_sha256": "75fb79b2ae3fb31238561738fae1d0a4dd1607f1dac1068cf8f749c2aa228ec9",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.004783643740359868,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "suitcase": [
+        {
+          "box": [
+            0.7119550704956055,
+            0.16930103302001953,
+            599.9093627929688,
+            319.71881103515625
+          ],
+          "confidence": 0.44750329852104187
+        },
+        {
+          "box": [
+            0.499220609664917,
+            0.16944408416748047,
+            463.73193359375,
+            319.47698974609375
+          ],
+          "confidence": 0.37104466557502747
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 83,
+      "delta": [
+        4.206451416015625,
+        -0.060577392578125
+      ]
+    },
+    "objects": [
+      {
+        "object": "suitcase",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -4.094799041748047,
+          -0.5490951538085938
+        ],
+        "signed_fraction": 0.004783643740359868,
+        "strict_correct": false,
+        "score": 0.004783643740359868,
+        "tracks": {
+          "sampled": 128,
+          "visible": 110,
+          "delta": [
+            0.11165237426757812,
+            -0.6096725463867188
+          ]
+        }
+      }
+    ],
+    "failure_diff": "suitcase: requested left; background-corrected signed displacement 0.5% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 512,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.7791617996990681
+}

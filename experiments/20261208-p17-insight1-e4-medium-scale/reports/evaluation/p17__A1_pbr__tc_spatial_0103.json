@@ -1,0 +1,48 @@
+{
+  "job": "p17__A1_pbr__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "3fc94197b7d617f677482a6606f59db038d0fb077326d3e0bf54ebc69bb835ad",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "749d809964bb6fb0c98371cffb84be5aa932795ba14d25fa38d2edc92e876916",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "749d809964bb6fb0c98371cffb84be5aa932795ba14d25fa38d2edc92e876916",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 14.93050841987133,
+      "finished_at": "2026-12-08T04:25:42.884421+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:27.953343+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video contains a hot air balloon and a sheep, but the sheep is a flat, neon-green cutout that drifts independently across the sky. It is never positioned 'under' the balloon as required by the prompt; instead, it starts above and moves to the side. The interaction is non-physical and the spatial relationship is fundamentally incorrect.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 14.932256743311882,
+  "wall_seconds": 15.175164688378572,
+  "finished_at": "2026-12-08T04:25:42.885623+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A1_pbr__tc_spatial_0103/candidate.mp4"
+}

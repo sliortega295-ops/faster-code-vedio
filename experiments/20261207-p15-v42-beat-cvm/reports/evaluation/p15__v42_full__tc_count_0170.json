@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "6ddf3c27b8e76666edc02e2d103d5956ba7c4b657d399b436e183746748cee57",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "edee76b5af624c6de1724db6343cd65cf0e5dd1bb8989dd0ff5d8df2620a5c3b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "edee76b5af624c6de1724db6343cd65cf0e5dd1bb8989dd0ff5d8df2620a5c3b",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 93,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 5.227580174803734,
+      "finished_at": "2026-12-07T18:30:59.642627+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:30:54.414967+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 2,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows only two people and two chairs around a campfire, not the three people required by the prompt. The roasting action is present, but the explicit count of people is wrong.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 5.228996440768242,
+  "wall_seconds": 5.434942070394754,
+  "finished_at": "2026-12-07T18:30:59.643987+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_count_0170/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9ea24529ee76b0cb09dbfc6d7cea5b7697811b5eacf7de74958f9b04d67d98a9",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "ca74e01a413a6fc73fc24d40da570e0336285a2d18e2749f591597590617553e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ca74e01a413a6fc73fc24d40da570e0336285a2d18e2749f591597590617553e",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 150,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.09244092926383,
+      "finished_at": "2026-12-07T15:19:16.037057+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:19:06.944537+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "A man and a camera on a tripod are present, but the tripod is already fully set up at 0.0s and remains static; no 'setting up' action occurs. The tree is a stylized red-sphere object on the right, and the tripod is to its left, but the scene is a low-quality 3D render with a blurry, non-natural background. The essential 'setting up' action is absent, and the tree representation is questionable.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 9.093465894460678,
+  "wall_seconds": 9.253161396831274,
+  "finished_at": "2026-12-07T15:19:16.038024+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 150,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_spatial_0006/candidate.mp4"
+}

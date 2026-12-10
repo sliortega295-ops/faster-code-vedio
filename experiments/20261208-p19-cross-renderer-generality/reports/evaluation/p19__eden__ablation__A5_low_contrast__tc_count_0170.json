@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0162fba789b56f781bb53f9bcfe1cb679258ed749b078f29f995af75afcaa363",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "b4f6c35934d2c06abc48bb4b86cf69abedb089eaf18a28d5b442ade29f8a1dc2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b4f6c35934d2c06abc48bb4b86cf69abedb089eaf18a28d5b442ade29f8a1dc2",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.834233298897743,
+      "finished_at": "2026-12-08T21:24:28.007560+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:20.173264+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows a static, low-contrast scene with one chair, one cone-shaped object, one standing figure, and three small blocks. It does not contain two chairs, a campfire, or three people roasting marshmallows. No actions or interactions occur across the frames.",
+    "score": 0.0625,
+    "pass": false
+  },
+  "api_wall_seconds": 7.8352973237633705,
+  "wall_seconds": 8.0351895801723,
+  "finished_at": "2026-12-08T21:24:28.008579+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_count_0170/candidate.mp4"
+}

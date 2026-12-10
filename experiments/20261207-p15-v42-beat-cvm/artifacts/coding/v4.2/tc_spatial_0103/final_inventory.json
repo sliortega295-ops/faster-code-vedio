@@ -1,0 +1,110 @@
+{
+  "entities": [
+    {
+      "id": "balloon",
+      "label": "hot air balloon",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "envelope",
+          "shape": "sphere",
+          "size": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "pos": [
+            0,
+            0.6,
+            0
+          ],
+          "color": "red"
+        },
+        {
+          "id": "basket",
+          "shape": "box",
+          "size": [
+            0.5,
+            0.4,
+            0.5
+          ],
+          "pos": [
+            0,
+            -0.4,
+            0
+          ],
+          "color": "brown"
+        },
+        {
+          "id": "rope_l",
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            0.5,
+            0.04
+          ],
+          "pos": [
+            -0.2,
+            0.1,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            15
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "rope_r",
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            0.5,
+            0.04
+          ],
+          "pos": [
+            0.2,
+            0.1,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -15
+          ],
+          "color": "gray"
+        }
+      ],
+      "size": [
+        1.5,
+        1.9500000000000002,
+        1.5
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "sheep",
+      "label": "sheep",
+      "shape": "quadruped",
+      "size": [
+        1.2,
+        0.8,
+        0.6
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "under",
+      "kind": "split",
+      "subjects": [
+        "balloon",
+        "sheep"
+      ],
+      "description": "balloon floats under sheep",
+      "signal": "translate"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p17__A4_tex_full__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d12af8399275f84175f899a58bde1e59bca8ad242b997a1d26e2570a3272268c",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "c28d2f150003d8552182ec6d9242a50f34b32e938d7fa78e60478fb813e95d05",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c28d2f150003d8552182ec6d9242a50f34b32e938d7fa78e60478fb813e95d05",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.41340770944953,
+      "finished_at": "2026-12-08T04:26:27.942968+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:18.529470+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows only two people and two chairs around a campfire, not the three people required by the prompt. The marshmallow-roasting action is present, but the explicit count of three people is unmet. The fire color also shifts from green to orange, which is a minor visual inconsistency.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 9.414294060319662,
+  "wall_seconds": 9.666052334010601,
+  "finished_at": "2026-12-08T04:26:27.943786+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A4_tex_full__tc_count_0170/candidate.mp4"
+}

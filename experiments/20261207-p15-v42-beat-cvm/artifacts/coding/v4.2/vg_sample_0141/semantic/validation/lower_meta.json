@@ -1,0 +1,297 @@
+{
+  "inventory_ids": [
+    "wall",
+    "softbox",
+    "stylist",
+    "pedestal",
+    "sneakers",
+    "ribbon"
+  ],
+  "requirements": [
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "pedestal"
+      ],
+      "description": "pedestal rotates continuously",
+      "signal": "rotate"
+    },
+    {
+      "id": "pull",
+      "kind": "motion",
+      "subjects": [
+        "stylist"
+      ],
+      "description": "stylist pulls ribbon through laces",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "draw",
+      "kind": "motion",
+      "subjects": [
+        "ribbon"
+      ],
+      "description": "ribbon is drawn through laces",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "tighten",
+      "kind": "deform",
+      "subjects": [
+        "ribbon"
+      ],
+      "description": "ribbon tightens",
+      "signal": "scale"
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "sneakers"
+      ],
+      "description": "sneaker tongue settles flat as result of tightening",
+      "signal": "scale"
+    },
+    {
+      "id": "speedup",
+      "kind": "motion",
+      "subjects": [
+        "pedestal"
+      ],
+      "description": "pedestal rotation speeds up slightly as result",
+      "signal": "rotate"
+    }
+  ],
+  "covered_requirements": [
+    "draw",
+    "pull",
+    "settle",
+    "tighten"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "spin",
+      "event": "spin"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "speedup",
+      "event": "speedup"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "speedup",
+      "description": "pedestal rotation speeds up slightly as result"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "spin",
+      "description": "pedestal rotates continuously"
+    }
+  ],
+  "inventory_warnings": [
+    {
+      "code": "ambient_to_thin_prop",
+      "id": "wall",
+      "from": "box",
+      "kind": "backdrop"
+    },
+    {
+      "code": "motion_actor_subject_union",
+      "event": "spin",
+      "added_existing_ids": [
+        "sneakers"
+      ]
+    },
+    {
+      "code": "motion_actor_subject_union",
+      "event": "speedup",
+      "added_existing_ids": [
+        "sneakers"
+      ]
+    }
+  ],
+  "defaults": [],
+  "layout": {
+    "passes": 2,
+    "total_translation": 0.373,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "pedestal",
+        "sneakers"
+      ],
+      "actors": [
+        "pedestal",
+        "sneakers"
+      ],
+      "requirement": "spin",
+      "start": 0,
+      "end": 5.168,
+      "signal": "rotate",
+      "evidence": [
+        "pedestal",
+        "sneakers"
+      ]
+    },
+    {
+      "id": "pull",
+      "kind": "motion",
+      "subjects": [
+        "stylist"
+      ],
+      "actors": [
+        "stylist"
+      ],
+      "requirement": "pull",
+      "start": 0.5,
+      "end": 2.5,
+      "direction": "left",
+      "after": "spin",
+      "frame_exit": false,
+      "evidence": [
+        "stylist"
+      ]
+    },
+    {
+      "id": "draw",
+      "kind": "motion",
+      "subjects": [
+        "ribbon"
+      ],
+      "actors": [
+        "ribbon"
+      ],
+      "requirement": "draw",
+      "start": 0.5,
+      "end": 2.5,
+      "direction": "left",
+      "after": "pull",
+      "frame_exit": false,
+      "evidence": [
+        "ribbon"
+      ]
+    },
+    {
+      "id": "tighten",
+      "kind": "deform",
+      "subjects": [
+        "ribbon"
+      ],
+      "actors": [
+        "ribbon"
+      ],
+      "requirement": "tighten",
+      "start": 2.0,
+      "end": 2.5,
+      "signal": "scale",
+      "after": "draw",
+      "evidence": [
+        "ribbon"
+      ]
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "sneakers"
+      ],
+      "actors": [
+        "sneakers"
+      ],
+      "requirement": "settle",
+      "start": 2.5,
+      "end": 3.0,
+      "signal": "scale",
+      "after": "tighten",
+      "evidence": [
+        "sneakers"
+      ]
+    },
+    {
+      "id": "speedup",
+      "kind": "motion",
+      "subjects": [
+        "pedestal",
+        "sneakers"
+      ],
+      "actors": [
+        "pedestal",
+        "sneakers"
+      ],
+      "requirement": "speedup",
+      "start": 2.5,
+      "end": 5.168,
+      "signal": "rotate",
+      "after": "tighten",
+      "evidence": [
+        "pedestal",
+        "sneakers"
+      ]
+    }
+  ],
+  "palette": {
+    "pedestal": "gray",
+    "ribbon": "red",
+    "sneakers": "black",
+    "softbox": "gray",
+    "stylist": "navy",
+    "wall": "neutral_sky"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [
+    "wall"
+  ],
+  "foreground_ids": [
+    "softbox",
+    "stylist",
+    "pedestal",
+    "sneakers",
+    "ribbon"
+  ],
+  "directional_events": [
+    "pull",
+    "draw"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "softbox": "white",
+    "stylist": "navy",
+    "pedestal": "white"
+  }
+}

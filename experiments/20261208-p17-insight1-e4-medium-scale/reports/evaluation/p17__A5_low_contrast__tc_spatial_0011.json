@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a618c174bafd0cbf24d25537cbcc18fd8cbe766e0e0233cd4a86c09beed11115",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "79fc661c6342d64be6178c2705de22d7229d475feabdb887eabd38c628d3ef0d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "79fc661c6342d64be6178c2705de22d7229d475feabdb887eabd38c628d3ef0d",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 135,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.638432633131742,
+      "finished_at": "2026-12-08T04:26:51.185321+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:42.546788+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a vending machine within a forest setting across all frames. The spatial relationship (gorilla left, machine right) and the environment remain stable. The gorilla's posture is consistent with 'sitting', and the camera movement is a slow, smooth pan that maintains the composition. No essential elements from the prompt are missing or contradicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.639372158795595,
+  "wall_seconds": 8.951234061270952,
+  "finished_at": "2026-12-08T04:26:51.186185+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_spatial_0011/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_spatial_0032",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "3284d2738d453a6177cc95f027a15884e2ab08c0fe4d3231ced8de6307ed6fc9",
+  "prompt_sha256": "966fa7151334b1938e7f8d83ad50e254e89221059d1fc576307e375cd54d1acf",
+  "request_sha256": "5f0ffa1dfe51b325474744ec973c451ea1c33822cbfae1d5354d44e880858a1f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "5f0ffa1dfe51b325474744ec973c451ea1c33822cbfae1d5354d44e880858a1f",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 149,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.947608184069395,
+      "finished_at": "2026-12-07T15:19:25.265835+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:19:16.318119+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a hot air balloon and a sheep, but the sheep is on the ground (a flat, water-like surface) and the balloon is not floating above it in a coherent way; the balloon appears to be a deflated/dark object with a separate red balloon and a small basket drifting, and the sheep remains stationary on the surface rather than being 'above' it. The core prompt requirement of a hot air balloon floating above a sheep is not properly realized.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 8.948565632104874,
+  "wall_seconds": 9.22599820047617,
+  "finished_at": "2026-12-07T15:19:25.266711+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 149,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0032",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_spatial_0032/candidate.mp4"
+}

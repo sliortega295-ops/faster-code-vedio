@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "07712c6a134f01f7754877f3efa47ed0100ea62ad59ee715081fd072242b8bf4",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "1872d92bc2a4d7933e2c6271654885f67c4cc86ec23b9f859e9698d35e72efa3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1872d92bc2a4d7933e2c6271654885f67c4cc86ec23b9f859e9698d35e72efa3",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.163482513278723,
+      "finished_at": "2026-12-08T21:24:59.991926+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:50.828300+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a static, low-poly 3D scene of a grey humanoid figure sitting next to a red vending machine on a plain grey floor. While the figure is on the left of the machine, it is not a gorilla, and the setting is not a forest. The scene is completely static with no action or camera movement.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 9.16479330509901,
+  "wall_seconds": 9.386294297873974,
+  "finished_at": "2026-12-08T21:24:59.993131+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_spatial_0011/candidate.mp4"
+}

@@ -1,0 +1,249 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "tractor",
+      "label": "tractor",
+      "pos": [
+        2.5,
+        0.625,
+        0.0
+      ],
+      "color_id": "green",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            1.1,
+            0.6,
+            0.5
+          ],
+          "pos": [
+            0,
+            0.55,
+            0
+          ],
+          "id": "body",
+          "color_id": "green"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.7,
+            0.2,
+            0.7
+          ],
+          "pos": [
+            -0.3,
+            0.35,
+            0.3
+          ],
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "id": "rear_wheel",
+          "color_id": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 90
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.7,
+            0.2,
+            0.7
+          ],
+          "pos": [
+            -0.3,
+            0.35,
+            -0.3
+          ],
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "id": "rear_wheel2",
+          "color_id": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 90
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.4,
+            0.15,
+            0.4
+          ],
+          "pos": [
+            0.45,
+            0.2,
+            0.25
+          ],
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "id": "front_wheel",
+          "color_id": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 160
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.4,
+            0.15,
+            0.4
+          ],
+          "pos": [
+            0.45,
+            0.2,
+            -0.25
+          ],
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "id": "front_wheel2",
+          "color_id": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 160
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.08,
+            0.4,
+            0.08
+          ],
+          "pos": [
+            0.3,
+            1.05,
+            0
+          ],
+          "id": "exhaust",
+          "color_id": "gray"
+        }
+      ],
+      "rot": [
+        0,
+        180,
+        0
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            3.0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            -1.0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farmhouse",
+      "label": "farmhouse",
+      "pos": [
+        -2.5,
+        1.2,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            2.0,
+            1.4,
+            1.5
+          ],
+          "pos": [
+            0,
+            0.7,
+            0
+          ],
+          "id": "walls",
+          "color_id": "white"
+        },
+        {
+          "type": "cone",
+          "size": [
+            1.6,
+            1.0,
+            1.6
+          ],
+          "pos": [
+            0,
+            1.9,
+            0
+          ],
+          "id": "roof",
+          "color_id": "red"
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      3.613954110433669,
+      2.8095152444181855,
+      10.89178081367261
+    ],
+    "target": [
+      0.07499999701976767,
+      1.1999999940395356,
+      0
+    ],
+    "span": 5.438867624190969
+  },
+  "events": [
+    {
+      "id": "plow",
+      "type": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "tractor"
+      ]
+    }
+  ]
+}

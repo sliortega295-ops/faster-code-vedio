@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ee79db9aa4780c4f724a7f17973ec376b041c1b8edbc39cdbcf4f9383b5c5462",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "0e726e7003ae2386e3159f98ac907108aadb1804013262d74e90897c693e174f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0e726e7003ae2386e3159f98ac907108aadb1804013262d74e90897c693e174f",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.296980429440737,
+      "finished_at": "2026-12-08T21:23:07.066024+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:58.768937+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows three red spheres on a flat, gridded, light-gray surface, not grass. The objects are not clearly identifiable as apples (no stems/leaves/texture), and they do not roll; they remain nearly stationary with only minor positional drift. The setting and action required by the prompt are absent.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.298344507813454,
+  "wall_seconds": 8.541004426777363,
+  "finished_at": "2026-12-08T21:23:07.067310+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_count_0066/candidate.mp4"
+}

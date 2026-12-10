@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2ae4ac70605e016248b1111dee8ed64561b3db839e7a87cfd80f920c9ec95394",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "059957c32c84041e448f880994fe1bd02549aa530a08660bbb50189080eade30",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "059957c32c84041e448f880994fe1bd02549aa530a08660bbb50189080eade30",
+      "usage": {
+        "input_tokens": 2348,
+        "cached_input_tokens": 0,
+        "output_tokens": 107,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.43666135892272,
+      "finished_at": "2026-12-08T21:22:30.984082+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:23.547313+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows two scooters/mopeds, not motorcycles, and they are stationary on a plain gray surface, not gliding down a highway. The riders appear as static, floating cutouts with no motion or interaction, contradicting the prompt's core requirements.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 7.437757607549429,
+  "wall_seconds": 7.649801757186651,
+  "finished_at": "2026-12-08T21:22:30.985095+00:00",
+  "usage": {
+    "input_tokens": 2348,
+    "cached_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_count_0033/candidate.mp4"
+}

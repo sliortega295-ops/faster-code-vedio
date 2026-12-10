@@ -1,0 +1,230 @@
+{
+  "placements": [
+    {
+      "id": "ball",
+      "pos": [
+        0,
+        3,
+        0
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ball",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.8,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1.0,
+          "pos": [
+            0,
+            0.15,
+            0
+          ],
+          "scale": [
+            1.8,
+            0.3,
+            1.8
+          ]
+        },
+        {
+          "t": 1.2,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1.3,
+            0.7,
+            1.3
+          ]
+        },
+        {
+          "t": 1.5,
+          "pos": [
+            0,
+            1.2,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 2.2,
+          "pos": [
+            0,
+            1.8,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 3.0,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 3.4,
+          "pos": [
+            0,
+            0.15,
+            0
+          ],
+          "scale": [
+            1.7,
+            0.3,
+            1.7
+          ]
+        },
+        {
+          "t": 3.6,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1.2,
+            0.75,
+            1.2
+          ]
+        },
+        {
+          "t": 4.0,
+          "pos": [
+            0,
+            0.8,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 4.8,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 5.1,
+          "pos": [
+            0,
+            0.15,
+            0
+          ],
+          "scale": [
+            1.5,
+            0.4,
+            1.5
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": [
+            1.3,
+            0.6,
+            1.3
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "throw",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "throw",
+      "start": 0,
+      "end": 0.9,
+      "direction": "down",
+      "after": "impact",
+      "frame_exit": false
+    },
+    {
+      "id": "impact",
+      "kind": "deform",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "impact",
+      "start": 0.9,
+      "end": 1.4,
+      "signal": "scale",
+      "after": "throw"
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "environment": {
+    "ground_required": true
+  }
+}

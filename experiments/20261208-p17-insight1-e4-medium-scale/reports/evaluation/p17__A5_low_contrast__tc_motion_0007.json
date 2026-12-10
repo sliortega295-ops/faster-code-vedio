@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e40a4754d32dc21c48f2ed9f27ff0152f472cd8c848ed0b2cdd9602ee17ed686",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "28b7b795993e93dc9f908e910c2d8a51af42c822cb6f7d051f36b30e41253f83",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "28b7b795993e93dc9f908e910c2d8a51af42c822cb6f7d051f36b30e41253f83",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.24914150312543,
+      "finished_at": "2026-12-08T04:26:18.266312+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:09.017042+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows a red ball rolling left and a green dinosaur (not a puppy) moving right. The subject 'puppy' is explicitly contradicted by the visible green T-rex-like figure. Ball motion and rightward movement of the animal are consistent with the prompt, but the wrong subject type is a critical failure.",
+    "score": 0.75,
+    "pass": false
+  },
+  "api_wall_seconds": 9.250990066677332,
+  "wall_seconds": 9.414371393620968,
+  "finished_at": "2026-12-08T04:26:18.268066+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_motion_0007/candidate.mp4"
+}

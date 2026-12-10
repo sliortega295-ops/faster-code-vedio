@@ -1,0 +1,48 @@
+{
+  "job": "p18__cvm__s1024__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "28003857ce041aed9b90944c56d7ab963b056b0d510e4a3251fca1b82f898792",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "09aef737685e9e0bf0b585150d23522fff2e7e5e833134688dcec3670868bc97",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "09aef737685e9e0bf0b585150d23522fff2e7e5e833134688dcec3670868bc97",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.233079515397549,
+      "finished_at": "2026-12-08T09:55:40.973739+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:33.740553+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a single white egg starting on the left side of a wooden table and rolling continuously to the right, eventually exiting the frame. The subject, setting, and direction of motion perfectly match the prompt. The camera remains static, and the lighting and object identity are consistent throughout the sequence.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.234338745474815,
+  "wall_seconds": 7.431621368974447,
+  "finished_at": "2026-12-08T09:55:40.974922+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__s1024__tc_motion_0067/candidate.mp4"
+}

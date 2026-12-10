@@ -1,0 +1,48 @@
+{
+  "job": "p17__A3_tex_fg__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d7336f0e006491c54db538d88ab46150becf89f2f164de85cf49cf19fd2ad81b",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "a4bf7604fe138e3b5b983af080da8c5e4e2dd22747b99c16701762db50ef70ee",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a4bf7604fe138e3b5b983af080da8c5e4e2dd22747b99c16701762db50ef70ee",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 135,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.987562134861946,
+      "finished_at": "2026-12-08T04:25:52.467936+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:44.480252+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The scene contains a person in red, a tripod, and a tree, with the tripod positioned to the left of the tree, matching the spatial layout. However, the core action of 'setting up' the tripod is absent; the tripod is fully assembled and stationary in every frame, and the person remains standing still without interacting with it. The camera slowly zooms in, but no setup activity occurs.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 7.9888105019927025,
+  "wall_seconds": 8.189417127519846,
+  "finished_at": "2026-12-08T04:25:52.469095+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A3_tex_fg__tc_spatial_0006/candidate.mp4"
+}

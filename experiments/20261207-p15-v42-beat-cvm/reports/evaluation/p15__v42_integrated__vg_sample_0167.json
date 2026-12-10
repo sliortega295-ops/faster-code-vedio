@@ -1,0 +1,379 @@
+{
+  "job": "p15__v42_integrated__vg_sample_0167",
+  "pilot": "vg_sample_0167",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__vg_sample_0167/candidate.mp4",
+  "video_sha256": "39c2b0643668e88774b2003cc28ed91afd2b0375bc5992ab2321f8ae83186afd",
+  "started_at": "2026-12-07T18:28:53.015167+00:00",
+  "benchmark": "VGIF",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "VGIF",
+    "objective": 0.23529411764705882,
+    "raw_correct": 14,
+    "dependency_correct": 4,
+    "question_count": 17,
+    "dependency_blocked_official_count": 10,
+    "blocked_total": 12,
+    "nodes": [
+      {
+        "id": "q1",
+        "question": "Is the scene set in a narrow morning alley before entering the café?",
+        "type": "location",
+        "dependency": "None",
+        "dependency_ids": [],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Narrow alley with laundry lines and carts leads to café; soft morning light."
+      },
+      {
+        "id": "q2",
+        "question": "Are there dangling laundry lines in the foreground at the start?",
+        "type": "entity",
+        "dependency": "q1",
+        "dependency_ids": [
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Large laundry cloths hang on lines across the foreground at the start."
+      },
+      {
+        "id": "q3",
+        "question": "Are there street carts emitting visible steam in the alley?",
+        "type": "entity",
+        "dependency": "q1",
+        "dependency_ids": [
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "Street carts in the alley show visible steam rising from their tops."
+      },
+      {
+        "id": "q4",
+        "question": "Is a chalk menu board visible along the alley path?",
+        "type": "entity",
+        "dependency": "q1",
+        "dependency_ids": [
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": true,
+        "reason": "A chalkboard menu with coffee text is visible at the café front."
+      },
+      {
+        "id": "q5",
+        "question": "Does the camera end up inside a tiny café interior after moving forward?",
+        "type": "location",
+        "dependency": "q1",
+        "dependency_ids": [
+          "q1"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": true,
+        "dependency_failed_ids": [],
+        "correct": false,
+        "reason": "Camera stops at the open counter close-up, not inside a café interior."
+      },
+      {
+        "id": "q6",
+        "question": "Does the camera start behind the laundry lines and glide forward through the alley layers into the café?",
+        "type": "action",
+        "dependency": "q2 AND q3 AND q4 AND q5",
+        "dependency_ids": [
+          "q2",
+          "q3",
+          "q4",
+          "q5"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q5"
+        ],
+        "correct": false,
+        "reason": "Camera begins behind hanging cloths, moves forward past carts to café counter."
+      },
+      {
+        "id": "q7",
+        "question": "Is a barista present inside the café?",
+        "type": "entity",
+        "dependency": "q5",
+        "dependency_ids": [
+          "q5"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q5"
+        ],
+        "correct": false,
+        "reason": "Barista in apron stands behind open counter pouring coffee."
+      },
+      {
+        "id": "q8",
+        "question": "Is the barista wearing a tan apron?",
+        "type": "attribute",
+        "dependency": "q7",
+        "dependency_ids": [
+          "q7"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q7"
+        ],
+        "correct": false,
+        "reason": "Barista wears a tan apron with brown leather straps over white shirt."
+      },
+      {
+        "id": "q9",
+        "question": "Does the barista grind coffee beans on camera?",
+        "type": "action",
+        "dependency": "q7",
+        "dependency_ids": [
+          "q7"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q7"
+        ],
+        "correct": false,
+        "reason": "No grinding action shown; barista only pours milk from a pitcher."
+      },
+      {
+        "id": "q10",
+        "question": "Is there a cup used for the drink in the café scene?",
+        "type": "entity",
+        "dependency": "q5",
+        "dependency_ids": [
+          "q5"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q5"
+        ],
+        "correct": false,
+        "reason": "Red cup on saucer receives poured latte."
+      },
+      {
+        "id": "q11",
+        "question": "Is the cup clearly glossy and red?",
+        "type": "attribute",
+        "dependency": "q10",
+        "dependency_ids": [
+          "q10"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q10"
+        ],
+        "correct": false,
+        "reason": "The red cup has visible glossy highlights and a smooth shiny surface."
+      },
+      {
+        "id": "q12",
+        "question": "Does the barista pour latte art into the red cup?",
+        "type": "action",
+        "dependency": "q7 AND q10",
+        "dependency_ids": [
+          "q7",
+          "q10"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q7",
+          "q10"
+        ],
+        "correct": false,
+        "reason": "Barista pours milk into red cup, forming a clear latte-art pattern."
+      },
+      {
+        "id": "q13",
+        "question": "After pouring, does the foam form a rosette pattern?",
+        "type": "state",
+        "dependency": "q12",
+        "dependency_ids": [
+          "q12"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q12"
+        ],
+        "correct": false,
+        "reason": "White foam shows a leaf-like rosette with stem and side leaves."
+      },
+      {
+        "id": "q14",
+        "question": "Does the barista set the cup down onto a saucer?",
+        "type": "action",
+        "dependency": "q7 AND q10",
+        "dependency_ids": [
+          "q7",
+          "q10"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q7",
+          "q10"
+        ],
+        "correct": false,
+        "reason": "Red cup is placed onto matching red saucer on the counter."
+      },
+      {
+        "id": "q15",
+        "question": "After the cup is set down, does the foam rosette visibly settle and become still?",
+        "type": "state",
+        "dependency": "q13 AND q14",
+        "dependency_ids": [
+          "q13",
+          "q14"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q13",
+          "q14"
+        ],
+        "correct": false,
+        "reason": "Final close-ups show the rosette stable and motionless on the red cup."
+      },
+      {
+        "id": "q16",
+        "question": "Is a wind chime visible nearby in the café?",
+        "type": "entity",
+        "dependency": "q5",
+        "dependency_ids": [
+          "q5"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "Yes",
+        "answer_match": true,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q5"
+        ],
+        "correct": false,
+        "reason": "Metal wind chime hangs to right of counter."
+      },
+      {
+        "id": "q17",
+        "question": "Does the wind chime begin ringing right after the cup lands, as if triggered by the vibration?",
+        "type": "causal",
+        "dependency": "q14 AND q16",
+        "dependency_ids": [
+          "q14",
+          "q16"
+        ],
+        "expected_answer": "Yes",
+        "predicted_answer": "No",
+        "answer_match": false,
+        "dependency_passed": false,
+        "dependency_failed_ids": [
+          "q14",
+          "q16"
+        ],
+        "correct": false,
+        "reason": "No visible wind chime motion or ringing after the cup lands."
+      }
+    ],
+    "qa_rounds": 6,
+    "rubric": {
+      "scores": {
+        "Cin": {
+          "score": 4,
+          "reason": "Smooth layered glide from laundry lines through steaming alley to counter, warm morning grade, strong hero framing on red cup; café interior never fully entered."
+        },
+        "Pur": {
+          "score": 3,
+          "reason": "Main elements match, but extra green cup, stacked cups, plants, and machines add noticeable items beyond the prompt scope."
+        },
+        "Mot": {
+          "score": 4,
+          "reason": "Camera glide, pour, and foam formation are fluid and stable; no visible jitter, though chime motion is not clearly animated."
+        },
+        "Phy": {
+          "score": 3,
+          "reason": "Pour, rosette, and steam are plausible, but cup never lands on saucer and wind chime shows no visible vibration-triggered ringing."
+        }
+      },
+      "summary": "A well-executed alley-to-counter glide with a glossy red cup hero shot, but extra props, a missing grind/landing beat, and an unconfirmed chime response cap the scores."
+    },
+    "mean_raw_rubric": 3.5,
+    "subjective_code": 0.7000000000000001,
+    "subjective_paper": 0.625,
+    "score": 0.4676470588235294,
+    "score_paper": 0.43014705882352944,
+    "causal_correct": 0,
+    "causal_count": 1,
+    "pass": false,
+    "failure_tags": {
+      "camera_view": 1
+    },
+    "blocked_ids": [
+      "q6",
+      "q7",
+      "q8",
+      "q9",
+      "q10",
+      "q11",
+      "q12",
+      "q13",
+      "q14",
+      "q15",
+      "q16",
+      "q17"
+    ],
+    "direct_failure_ids": [
+      "q5"
+    ],
+    "video_sample_fps": 6
+  },
+  "finished_at": "2026-12-07T18:32:55.741020+00:00"
+}

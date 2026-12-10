@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "f921a26810a3b05bd9586596770ce930b0caa257bffe69ccd87dde29bbdc8497",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "7584c59453e3bf7f57968afcf3d8078cbd3277f31543660c42e3f8ef9bbd7278",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7584c59453e3bf7f57968afcf3d8078cbd3277f31543660c42e3f8ef9bbd7278",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.790600705891848,
+      "finished_at": "2026-12-08T01:03:26.419188+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:18.628492+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A red balloon is present and it does descend from mid-air toward the ground, but the setting is a flat white/gray surface with a green patch, not a sandy beach, and the balloon does not clearly come to rest on the surface within the provided frames. The descent motion and balloon identity are consistent, but the 'sandy beach' and 'rest' requirements are not met.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 7.7918896079063416,
+  "wall_seconds": 7.979618310928345,
+  "finished_at": "2026-12-08T01:03:26.420410+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_motion_0173/candidate.mp4"
+}

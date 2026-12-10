@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "f9cd0eb670b97a577c9dff6c04b3de63c55192307f049b40e26965811a0b3d72",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "8d7df011baa936f84f20290ddf3f180581a84000d9fd5f75e95b2bcb22aee355",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8d7df011baa936f84f20290ddf3f180581a84000d9fd5f75e95b2bcb22aee355",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.348189573734999,
+      "finished_at": "2026-12-08T21:20:48.267602+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:39.919307+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a gorilla in a forest next to a vending machine, but the gorilla is on the right side of the machine, not the left as specified. The subjects (gorilla, vending machine, forest) are present and stable, and the gorilla exhibits subtle, natural movements (head turns, eye shifts). However, the core spatial requirement of the prompt is violated.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.349302172660828,
+  "wall_seconds": 8.683539252728224,
+  "finished_at": "2026-12-08T21:20:48.268635+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_spatial_0011/candidate.mp4"
+}

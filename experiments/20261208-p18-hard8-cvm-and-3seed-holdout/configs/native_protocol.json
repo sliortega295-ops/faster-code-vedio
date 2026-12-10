@@ -1,0 +1,815 @@
+{
+  "scheduler": {
+    "video": [
+      1.0,
+      0.9956331849098206,
+      0.9908256530761719,
+      0.9855073094367981,
+      0.9795918464660645,
+      0.9729729890823364,
+      0.9655172228813171,
+      0.9570552110671997,
+      0.9473683834075928,
+      0.936170220375061,
+      0.9230769276618958,
+      0.9075629711151123,
+      0.8888888955116272,
+      0.8659793734550476,
+      0.8372092843055725,
+      0.800000011920929,
+      0.75,
+      0.6792452931404114,
+      0.5714285969734192,
+      0.3870967924594879,
+      0.0
+    ],
+    "audio": [
+      1.0,
+      0.9827585816383362,
+      0.964285671710968,
+      0.944444477558136,
+      0.9230769872665405,
+      0.8999999761581421,
+      0.8749999403953552,
+      0.8478260636329651,
+      0.8181818127632141,
+      0.7857143878936768,
+      0.75,
+      0.7105262875556946,
+      0.6666666865348816,
+      0.6176469922065735,
+      0.5625,
+      0.5,
+      0.4285714626312256,
+      0.3461538851261139,
+      0.25,
+      0.13636364042758942,
+      0.0
+    ],
+    "video_shift": 12.0,
+    "audio_shift": 3.0
+  },
+  "expected_initial_noise": {
+    "video_sha256": "bf9473517a8cbfa02b550a8f09107de7cd72287c8005bcd33ddf402deec0ae51",
+    "audio_sha256": "78b4fa28dccd99e16e0166a8c87052743b144d2d7bf97f15873a9dcd174ffd0a",
+    "video_shape": [
+      18870,
+      96
+    ],
+    "audio_shape": [
+      414,
+      32
+    ]
+  },
+  "model": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va",
+  "model_file_stats": [
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/.cache/huggingface/.gitignore",
+      "size": 1,
+      "mtime_ns": 1796026080022636461
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/.cache/huggingface/CACHEDIR.TAG",
+      "size": 191,
+      "mtime_ns": 1796026080021636486
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/.cache/huggingface/download/LICENSE.lock",
+      "size": 0,
+      "mtime_ns": 1796026081050610908
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/.cache/huggingface/download/LICENSE.metadata",
+      "size": 101,
+      "mtime_ns": 1796026081050610908
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/.cache/huggingface/trees/42ed227ee7df40d41602854ae760620d6eb651fe.json",
+      "size": 60097,
+      "mtime_ns": 1796026080018636561
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/LICENSE",
+      "size": 17604,
+      "mtime_ns": 1796026081049610933
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/audio_scheduler/scheduler_config.json",
+      "size": 96,
+      "mtime_ns": 1796025966910458685
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/audio_vae/config.json",
+      "size": 2271,
+      "mtime_ns": 1796025966910458685
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/audio_vae/diffusion_pytorch_model.safetensors",
+      "size": 605429340,
+      "mtime_ns": 1787234078885118707
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/modular_model_index.json",
+      "size": 3224,
+      "mtime_ns": 1796026079521648916
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/chat_template.json",
+      "size": 5499,
+      "mtime_ns": 1796025966911458660
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/merges.txt",
+      "size": 1671839,
+      "mtime_ns": 1796025966915458559
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/preprocessor_config.json",
+      "size": 390,
+      "mtime_ns": 1796025966917458509
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/tokenizer.json",
+      "size": 7032403,
+      "mtime_ns": 1796025966938457983
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/tokenizer_config.json",
+      "size": 11003,
+      "mtime_ns": 1796025966942457883
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/video_preprocessor_config.json",
+      "size": 385,
+      "mtime_ns": 1796025966942457883
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/processor/vocab.json",
+      "size": 2776833,
+      "mtime_ns": 1796025966950457683
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/scheduler/scheduler_config.json",
+      "size": 97,
+      "mtime_ns": 1796025966952457633
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/chat_template.json",
+      "size": 5499,
+      "mtime_ns": 1796025966952457633
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/config.json",
+      "size": 1474,
+      "mtime_ns": 1796025966953457607
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/merges.txt",
+      "size": 1671839,
+      "mtime_ns": 1796025966958457482
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00001-of-00014.safetensors",
+      "size": 4932328944,
+      "mtime_ns": 1787241602539581527
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00002-of-00014.safetensors",
+      "size": 4875990528,
+      "mtime_ns": 1787241570004290554
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00003-of-00014.safetensors",
+      "size": 4875990552,
+      "mtime_ns": 1787244112494411978
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00004-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787241613444343744
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00005-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787241572351239431
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00006-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787241608069460954
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00007-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787241614200327257
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00008-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787243999445833699
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00009-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787246434031394131
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00010-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787245648052348889
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00011-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787245868526593369
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00012-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787245244567049902
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00013-of-00014.safetensors",
+      "size": 4875990584,
+      "mtime_ns": 1787245800130068703
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model-00014-of-00014.safetensors",
+      "size": 3270697008,
+      "mtime_ns": 1787243979095269222
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/model.safetensors.index.json",
+      "size": 97831,
+      "mtime_ns": 1796025966961457407
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/preprocessor_config.json",
+      "size": 390,
+      "mtime_ns": 1796025966962457382
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/tokenizer.json",
+      "size": 7032403,
+      "mtime_ns": 1796025966983456856
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/tokenizer_config.json",
+      "size": 11003,
+      "mtime_ns": 1796025966987456756
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/video_preprocessor_config.json",
+      "size": 385,
+      "mtime_ns": 1796025966987456756
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/text_encoder/vocab.json",
+      "size": 2776833,
+      "mtime_ns": 1796025966995456555
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/tokenizer/merges.txt",
+      "size": 1671839,
+      "mtime_ns": 1796025967002456380
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/tokenizer/tokenizer.json",
+      "size": 7032403,
+      "mtime_ns": 1796025967023455854
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/tokenizer/tokenizer_config.json",
+      "size": 11003,
+      "mtime_ns": 1796025967027455754
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/tokenizer/vocab.json",
+      "size": 2776833,
+      "mtime_ns": 1796025967035455553
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/config.json",
+      "size": 546,
+      "mtime_ns": 1796025967037455503
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00001-of-00014.safetensors",
+      "size": 4825958704,
+      "mtime_ns": 1787244716028439251
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00002-of-00014.safetensors",
+      "size": 4702158032,
+      "mtime_ns": 1787244743893839197
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00003-of-00014.safetensors",
+      "size": 4933368192,
+      "mtime_ns": 1787245181424411199
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00004-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1787245282700227730
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00005-of-00014.safetensors",
+      "size": 4702158080,
+      "mtime_ns": 1787245035567555195
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00006-of-00014.safetensors",
+      "size": 4933368232,
+      "mtime_ns": 1787245490097755508
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00007-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1787245441386805971
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00008-of-00014.safetensors",
+      "size": 4702158080,
+      "mtime_ns": 1787245627783786049
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00009-of-00014.safetensors",
+      "size": 4933368232,
+      "mtime_ns": 1787245608698197683
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00010-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1787246216586085113
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00011-of-00014.safetensors",
+      "size": 4702158080,
+      "mtime_ns": 1787246248888388262
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00012-of-00014.safetensors",
+      "size": 4933368232,
+      "mtime_ns": 1787247914017975841
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00013-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1787246504278878645
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model-00014-of-00014.safetensors",
+      "size": 4644161920,
+      "mtime_ns": 1787246473687538609
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer/diffusion_pytorch_model.safetensors.index.json",
+      "size": 64488,
+      "mtime_ns": 1796025967042455378
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/config.json",
+      "size": 546,
+      "mtime_ns": 1796026074047785016
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00001-of-00014.safetensors",
+      "size": 4825958704,
+      "mtime_ns": 1796026769087746459
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00002-of-00014.safetensors",
+      "size": 4702158032,
+      "mtime_ns": 1796026749574220489
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00003-of-00014.safetensors",
+      "size": 4933368192,
+      "mtime_ns": 1796026786539322646
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00004-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1796026732039646577
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00005-of-00014.safetensors",
+      "size": 4702158080,
+      "mtime_ns": 1796026750570196290
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00006-of-00014.safetensors",
+      "size": 4933368232,
+      "mtime_ns": 1796027449168972688
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00007-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1796027413402667118
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00008-of-00014.safetensors",
+      "size": 4702158080,
+      "mtime_ns": 1796027435788233326
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00009-of-00014.safetensors",
+      "size": 4933368232,
+      "mtime_ns": 1796027485474260686
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00010-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1796027451714922986
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00011-of-00014.safetensors",
+      "size": 4702158080,
+      "mtime_ns": 1796027898079795117
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00012-of-00014.safetensors",
+      "size": 4933368232,
+      "mtime_ns": 1796027930126116569
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00013-of-00014.safetensors",
+      "size": 4567069608,
+      "mtime_ns": 1796027908115582862
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model-00014-of-00014.safetensors",
+      "size": 4644161920,
+      "mtime_ns": 1796027915954416917
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/transformer_ref/diffusion_pytorch_model.safetensors.index.json",
+      "size": 64488,
+      "mtime_ns": 1796027495718058562
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/vae/config.json",
+      "size": 2011,
+      "mtime_ns": 1796025967043455353
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/vae/diffusion_pytorch_model-00001-of-00003.safetensors",
+      "size": 5061033024,
+      "mtime_ns": 1787246696854426337
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/vae/diffusion_pytorch_model-00002-of-00003.safetensors",
+      "size": 4955986528,
+      "mtime_ns": 1787246734285289183
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/vae/diffusion_pytorch_model-00003-of-00003.safetensors",
+      "size": 398539336,
+      "mtime_ns": 1787246518804565272
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va/vae/diffusion_pytorch_model.safetensors.index.json",
+      "size": 74228,
+      "mtime_ns": 1796025967045455303
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/.gitignore",
+      "size": 1,
+      "mtime_ns": 1796025266062784680
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/CACHEDIR.TAG",
+      "size": 191,
+      "mtime_ns": 1796025266061784707
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/.gitattributes.lock",
+      "size": 0,
+      "mtime_ns": 1796026073919788199
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/.gitattributes.metadata",
+      "size": 101,
+      "mtime_ns": 1796025379096678115
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/LICENSE.lock",
+      "size": 0,
+      "mtime_ns": 1796026073919788199
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/LICENSE.metadata",
+      "size": 100,
+      "mtime_ns": 1796025379515666752
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/README.md.lock",
+      "size": 0,
+      "mtime_ns": 1796026073920788174
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/README.md.metadata",
+      "size": 101,
+      "mtime_ns": 1796025379570665261
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/chat_template.jinja.lock",
+      "size": 0,
+      "mtime_ns": 1796026073922788125
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/chat_template.jinja.metadata",
+      "size": 101,
+      "mtime_ns": 1796025379543665993
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/config.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026073921788150
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/config.json.metadata",
+      "size": 101,
+      "mtime_ns": 1796025266866762273
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/crc32.txt.lock",
+      "size": 0,
+      "mtime_ns": 1796026073923788100
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/crc32.txt.metadata",
+      "size": 101,
+      "mtime_ns": 1796025379892656528
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/generation_config.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026073926788025
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/generation_config.json.metadata",
+      "size": 101,
+      "mtime_ns": 1796025382872575747
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/merges.txt.lock",
+      "size": 0,
+      "mtime_ns": 1796026073926788025
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/merges.txt.metadata",
+      "size": 100,
+      "mtime_ns": 1796025390471369991
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/model-00001-of-00018.safetensors.lock",
+      "size": 0,
+      "mtime_ns": 1796025379921655742
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/model-00002-of-00018.safetensors.lock",
+      "size": 0,
+      "mtime_ns": 1796025380170648990
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/model-00003-of-00018.safetensors.lock",
+      "size": 0,
+      "mtime_ns": 1796025383238565829
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/model-00004-of-00018.safetensors.lock",
+      "size": 0,
+      "mtime_ns": 1796025390881358899
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/model.safetensors.index.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026075629745678
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/model.safetensors.index.json.metadata",
+      "size": 101,
+      "mtime_ns": 1796026075629745678
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/preprocessor_config.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026075871739661
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/preprocessor_config.json.metadata",
+      "size": 101,
+      "mtime_ns": 1796026075872739636
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/tokenizer.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026076896714176
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/tokenizer.json.metadata",
+      "size": 125,
+      "mtime_ns": 1796026076896714176
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/tokenizer_config.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026076418726060
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/tokenizer_config.json.metadata",
+      "size": 100,
+      "mtime_ns": 1796026076418726060
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/video_preprocessor_config.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026077449700427
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/video_preprocessor_config.json.metadata",
+      "size": 101,
+      "mtime_ns": 1796026077449700427
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/vocab.json.lock",
+      "size": 0,
+      "mtime_ns": 1796026079515649065
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/download/vocab.json.metadata",
+      "size": 101,
+      "mtime_ns": 1796026079515649065
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.cache/huggingface/trees/37561816e66b5b9153b1b64c10968c18c1e6f4a0.json",
+      "size": 7448,
+      "mtime_ns": 1796025378301699679
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/.gitattributes",
+      "size": 1570,
+      "mtime_ns": 1796025379095678142
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/LICENSE",
+      "size": 11544,
+      "mtime_ns": 1796025379514666779
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/README.md",
+      "size": 65056,
+      "mtime_ns": 1796025379568665315
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/chat_template.jinja",
+      "size": 9004,
+      "mtime_ns": 1796025379543665993
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/config.json",
+      "size": 4312,
+      "mtime_ns": 1796025266864762329
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/crc32.txt",
+      "size": 238,
+      "mtime_ns": 1796025379891656556
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/generation_config.json",
+      "size": 202,
+      "mtime_ns": 1796025382870575801
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/merges.txt",
+      "size": 3353259,
+      "mtime_ns": 1796025390464370180
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00001-of-00018.safetensors",
+      "size": 3966730552,
+      "mtime_ns": 1796026572027541437
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00002-of-00018.safetensors",
+      "size": 3043080328,
+      "mtime_ns": 1796026457807330480
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00003-of-00018.safetensors",
+      "size": 2542796952,
+      "mtime_ns": 1796026354915850909
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00004-of-00018.safetensors",
+      "size": 3988973152,
+      "mtime_ns": 1796026569330607198
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00005-of-00018.safetensors",
+      "size": 2099339864,
+      "mtime_ns": 1796026374284375799
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00006-of-00018.safetensors",
+      "size": 3979553696,
+      "mtime_ns": 1796026930563038269
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00007-of-00018.safetensors",
+      "size": 2108759344,
+      "mtime_ns": 1796026682667847016
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00008-of-00018.safetensors",
+      "size": 3979553696,
+      "mtime_ns": 1796027033671454744
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00009-of-00018.safetensors",
+      "size": 2108759344,
+      "mtime_ns": 1796026878016785906
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00010-of-00018.safetensors",
+      "size": 3979553696,
+      "mtime_ns": 1796027147707552370
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00011-of-00018.safetensors",
+      "size": 2108759344,
+      "mtime_ns": 1796026989840145412
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00012-of-00018.safetensors",
+      "size": 3979553696,
+      "mtime_ns": 1796027453091896090
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00013-of-00018.safetensors",
+      "size": 2108759344,
+      "mtime_ns": 1796027237113970068
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00014-of-00018.safetensors",
+      "size": 3979553696,
+      "mtime_ns": 1796027559814782432
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00015-of-00018.safetensors",
+      "size": 2108759344,
+      "mtime_ns": 1796027341500040054
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00016-of-00018.safetensors",
+      "size": 3979564040,
+      "mtime_ns": 1796027689995137456
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00017-of-00018.safetensors",
+      "size": 2108759344,
+      "mtime_ns": 1796027543161115819
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model-00018-of-00018.safetensors",
+      "size": 3392197344,
+      "mtime_ns": 1796027754626801925
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/model.safetensors.index.json",
+      "size": 112216,
+      "mtime_ns": 1796026075627745728
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/preprocessor_config.json",
+      "size": 390,
+      "mtime_ns": 1796026075870739686
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/tokenizer.json",
+      "size": 12809320,
+      "mtime_ns": 1796026076891714300
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/tokenizer_config.json",
+      "size": 9984,
+      "mtime_ns": 1796026076417726085
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/video_preprocessor_config.json",
+      "size": 385,
+      "mtime_ns": 1796026077448700452
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B/vocab.json",
+      "size": 6722759,
+      "mtime_ns": 1796026079506649289
+    }
+  ],
+  "p13_parity_sha256": "6572eae2631b318d6dd82fd5b88e8182992f9713fcfaba16e862a040c8dfad9c",
+  "p13_manifest_sha256": "9b0d0cf82c049f82abc754cb90ff06398635e2c54055275828466b33e6352e95",
+  "p13_native_worker_sha256": "1e2fc7e888ade14cb9bece7dd90678f58dd6b47363664aee456e46a358f19130"
+}

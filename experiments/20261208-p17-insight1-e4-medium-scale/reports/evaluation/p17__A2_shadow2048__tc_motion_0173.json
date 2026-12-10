@@ -1,0 +1,48 @@
+{
+  "job": "p17__A2_shadow2048__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e82187187a68e034bea1d34695a6021b0bf952022c360feccdfcd648a34aabec",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "ca47859a5b9985eb1fb2e811eea4a2098bcf78cecf464caca25c99048c5decc3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ca47859a5b9985eb1fb2e811eea4a2098bcf78cecf464caca25c99048c5decc3",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.270921126008034,
+      "finished_at": "2026-12-08T04:27:17.132391+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:08.861355+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red balloon descending and coming to rest on a flat green mat placed on a light wooden floor. The prompt explicitly requires the balloon to rest on a 'sandy beach,' which is entirely absent from the scene. While the action of descending and resting is correctly depicted, the fundamental setting and surface material are wrong, constituting a critical mismatch.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 8.272202420979738,
+  "wall_seconds": 8.454154334962368,
+  "finished_at": "2026-12-08T04:27:17.133587+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A2_shadow2048__tc_motion_0173/candidate.mp4"
+}

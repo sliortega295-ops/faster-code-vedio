@@ -1,0 +1,5183 @@
+{
+  "status": "PASS",
+  "pilot": "vg_sample_0161",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 3,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:24:04.654501+00:00",
+        "inventory_sha256": "e54a61f81ec29c43ec787b7d25b9f762400bf6709880fb7fbfbbe298e01d7b19",
+        "plan_sha256": "008569f2c930d33a707e681a40ff892f17bf7639475b6c28166f39a12b0b4939",
+        "lower_seconds": 0.004256788641214371,
+        "compile": {
+          "ok": true,
+          "seconds": 1.6687000007629396,
+          "meshes": 20,
+          "subjects": 6,
+          "bandwidth_units": 6
+        },
+        "camera_seconds": 0.074378851801157,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 2,
+        "extended_failed": 9,
+        "rgb_failed": 0,
+        "world_seconds": 0.04509999847412109,
+        "projection_seconds": 2.4861000022888184,
+        "extended_seconds": 0.0285,
+        "safe_margin": 0.8647,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "approach"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "approach": {
+            "frame": 34,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 34
+            }
+          },
+          "raise_phone": {
+            "frame": 60,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 34,
+              "successor_onset_frame": 60
+            }
+          },
+          "scan": {
+            "frame": 84,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "raise_phone",
+              "resolved_event": "raise_phone",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 60,
+              "successor_onset_frame": 84
+            }
+          },
+          "doors_shut": {
+            "frame": 92,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 84,
+              "successor_onset_frame": 92
+            }
+          },
+          "glow": {
+            "frame": 101,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 84,
+              "successor_onset_frame": 101
+            }
+          },
+          "stand": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "pillar",
+            "f": 108,
+            "border_margin": 0.1843011530101662,
+            "bbox_px": [
+              423.023855299686,
+              100.25982723753042,
+              507.4668708755194,
+              434.34258709302856
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "courier",
+            "f": 60,
+            "border_margin": 0.19448214094335797,
+            "bbox_px": [
+              418.3255542400762,
+              249.29232465609653,
+              485.41264687800157,
+              438.20171532681326
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "woman",
+            "f": 0,
+            "border_margin": 0.12395300483588667,
+            "bbox_px": [
+              597.1504433641255,
+              305.0164777151775,
+              652.5589553368046,
+              476.56956536927765
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "suitcase",
+            "f": 0,
+            "border_margin": 0.12000000000000037,
+            "bbox_px": [
+              659.8207288030596,
+              422.5672565676984,
+              695.1010754929931,
+              478.7199999999998
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_left",
+            "f": 0,
+            "border_margin": 0.20892798078143893,
+            "bbox_px": [
+              200.57086155018138,
+              152.52626585271844,
+              284.79055774888747,
+              420.93596471978606
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_right",
+            "f": 0,
+            "border_margin": 0.18921920840294312,
+            "bbox_px": [
+              645.7002190778985,
+              172.6550517617313,
+              729.9199152766047,
+              441.06475062879895
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "pillar",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "pillar"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 146.8108,
+            "max_occlusion": 0.1541,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 76,
+            "safe_margin": 1
+          },
+          {
+            "id": "courier",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "courier"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 99,
+            "longest_clear_frames": 67,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0.75,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "woman",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "woman"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 63.0682,
+            "max_occlusion": 0.0013,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 23,
+            "safe_margin": 0.9994
+          },
+          {
+            "id": "suitcase",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "suitcase"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.9555,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 12,
+            "safe_margin": 0.8767
+          },
+          {
+            "id": "door_left",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_left"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 168.2458,
+            "max_occlusion": 0.0002,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 85,
+            "safe_margin": 1
+          },
+          {
+            "id": "door_right",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_right"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 157.1812,
+            "max_occlusion": 0.1274,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 82,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "approach",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "valid_frames": 35,
+            "longest_valid_frames": 32,
+            "latent_cells_any": 9,
+            "latent_cells_full": 8,
+            "safe_margin": 1
+          },
+          {
+            "id": "raise_phone",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "scan",
+            "type": "contact",
+            "targets": [
+              "courier",
+              "pillar"
+            ],
+            "unit_targets": [
+              "courier",
+              "pillar"
+            ],
+            "declared_frames": 8,
+            "valid_frames": 8,
+            "longest_valid_frames": 8,
+            "latent_cells_any": 2,
+            "latent_cells_full": 2,
+            "safe_margin": 0.5
+          },
+          {
+            "id": "doors_shut",
+            "type": "motion",
+            "targets": [
+              "door_left",
+              "door_right"
+            ],
+            "unit_targets": [
+              "door_left",
+              "door_right"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "glow",
+            "type": "motion",
+            "targets": [
+              "pillar"
+            ],
+            "unit_targets": [
+              "pillar"
+            ],
+            "declared_frames": 23,
+            "valid_frames": 23,
+            "longest_valid_frames": 23,
+            "latent_cells_any": 6,
+            "latent_cells_full": 5,
+            "safe_margin": 1
+          },
+          {
+            "id": "stand",
+            "type": "hold",
+            "targets": [
+              "woman",
+              "suitcase"
+            ],
+            "unit_targets": [
+              "woman",
+              "suitcase"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.8691086516849964,
+              3.1850654279054273,
+              10.45902427511431
+            ],
+            "target": [
+              0.2300001668930054,
+              1.53,
+              -0.740999998524785
+            ],
+            "span": 5.114128241302647
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.599999672174454,
+              0,
+              -3.0570000000298023
+            ],
+            "max": [
+              3.0600000059604646,
+              3.06,
+              1.5750000029802322
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "pillar",
+            "courier",
+            "woman",
+            "suitcase",
+            "door_left",
+            "door_right"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "approach",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "old_visible_evidence": 32,
+            "signed_px": -34.6703,
+            "raw_signed_px": -34.6703,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 59,
+                "net_px": -34.6703,
+                "raw_px": -34.6703
+              }
+            ],
+            "net_peak_px": 101.8901,
+            "net_vector": [
+              -78.91239999999999,
+              64.45490000000001
+            ],
+            "world_move": 2.36,
+            "rotation_deg": 73.75,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 34,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 34
+            }
+          },
+          {
+            "id": "doors_shut",
+            "kind": "motion",
+            "targets": [
+              "door_left",
+              "door_right"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 24,
+            "signed_px": -5.9502,
+            "raw_signed_px": -5.9502,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "door_left",
+                "end_frame": 115,
+                "net_px": -3.2164,
+                "raw_px": -3.2164
+              },
+              {
+                "id": "door_right",
+                "end_frame": 115,
+                "net_px": -5.9502,
+                "raw_px": -5.9502
+              }
+            ],
+            "net_peak_px": 77.3856,
+            "net_vector": [
+              -77.15650000000005,
+              5.950199999999995
+            ],
+            "world_move": 0.7333,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 92,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 84,
+              "successor_onset_frame": 92
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "983b8b603de78f7aa2100c6cfce1154cb65bd947fd2d871d69b28e1d55f0cc77"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "8f3ab40baa52487facc2f2343818ba2e52561d6648984f7d16ebef883e9d4ced"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:approach",
+              "event": "approach",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "up",
+              "signed_px": -34.6703,
+              "raw_signed_px": -34.6703,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:approach",
+              "id": "approach",
+              "signed_px": -34.6703,
+              "raw_signed_px": -34.6703,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:raise_phone",
+              "id": "raise_phone"
+            },
+            {
+              "code": "event_signal:scan",
+              "id": "scan",
+              "response_frames": 0
+            },
+            {
+              "code": "directional_screen:doors_shut",
+              "event": "doors_shut",
+              "subjects": [
+                "door_left",
+                "door_right"
+              ],
+              "direction": "up",
+              "signed_px": -5.9502,
+              "raw_signed_px": -5.9502,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:doors_shut",
+              "id": "doors_shut",
+              "signed_px": -5.9502,
+              "raw_signed_px": -5.9502,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:glow",
+              "id": "glow"
+            }
+          ],
+          "omitted": 5
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_00/validation_0/preview.png",
+          "sha256": "5f6f2e3de38ef27a303762bed9c2aa1acf51fcfa6b7e9a2483d7a9445529658c"
+        },
+        "wall_seconds": 7.637427553534508,
+        "finished_at": "2026-12-07T16:24:12.291933+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_01",
+      "error": {
+        "type": "ValueError",
+        "message": "duplicate id",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 170, in expand\n    ids=_unique(entities,\"id\");reqids=_unique(inv[\"requirements\"],\"id\")\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 81, in _unique\n    if len(set(ids))!=len(ids):raise ValueError(\"duplicate \"+key)\nValueError: duplicate id\n"
+      }
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:23:33.010476+00:00",
+        "inventory_sha256": "a418c76e22d420627644beb01b2707f8d3ac21e4fec4a50f2cbc88e7ca1a3381",
+        "plan_sha256": "2de5c7b0ebd989a8305216ecc521ed64bbf6464300559ec230d69c3e4400c9e3",
+        "lower_seconds": 0.0033963173627853394,
+        "compile": {
+          "ok": true,
+          "seconds": 1.195,
+          "meshes": 20,
+          "subjects": 5,
+          "bandwidth_units": 5
+        },
+        "camera_seconds": 0.07468345761299133,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 2,
+        "projection_failed": 4,
+        "extended_failed": 11,
+        "rgb_failed": 0,
+        "world_seconds": 0.04210000228881836,
+        "projection_seconds": 2.5447999992370605,
+        "extended_seconds": 0.032,
+        "safe_margin": 0.7273,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "approach": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "stand": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "raise": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "scan": {
+            "frame": 77,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "raise",
+              "resolved_event": "raise",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 77
+            }
+          },
+          "shut": {
+            "frame": 85,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 77,
+              "successor_onset_frame": 85
+            }
+          },
+          "glow": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 77,
+              "successor_onset_frame": null
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "pillar",
+            "f": 0,
+            "border_margin": 0.11999999999999984,
+            "bbox_px": [
+              220.04736990062733,
+              148.47094575308205,
+              321.3646274353856,
+              478.7200000000001
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "courier",
+            "f": 74,
+            "border_margin": 0.13749403436734475,
+            "bbox_px": [
+              245.8599782132389,
+              233.0364167423557,
+              329.11378989458706,
+              469.20324530416445
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "woman",
+            "f": 0,
+            "border_margin": 0.15121672548418055,
+            "bbox_px": [
+              614.1540994446549,
+              247.36425967731887,
+              683.3929323600817,
+              461.7381013366058
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "doorL",
+            "f": 0,
+            "border_margin": 0.14259147200758898,
+            "bbox_px": [
+              349.59823824724435,
+              77.5697607721284,
+              442.1979689977119,
+              372.9157349659793
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "doorR",
+            "f": 108,
+            "border_margin": 0.1515236677428103,
+            "bbox_px": [
+              457.05303042375306,
+              82.4288752520888,
+              549.6527611742206,
+              377.77484944593976
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "pillar",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "pillar"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 205.3278,
+            "max_occlusion": 0.0002,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 145,
+            "safe_margin": 1
+          },
+          {
+            "id": "courier",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "courier"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 54,
+            "longest_clear_frames": 54,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0.4194,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "woman",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "woman"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 80.0116,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "doorL",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "doorL"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 86.8192,
+            "max_occlusion": 0.7793,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 37,
+            "safe_margin": 1
+          },
+          {
+            "id": "doorR",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "doorR"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 101.1521,
+            "max_occlusion": 0.7067,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 38,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "approach",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "valid_frames": 54,
+            "longest_valid_frames": 54,
+            "latent_cells_any": 14,
+            "latent_cells_full": 13,
+            "safe_margin": 1
+          },
+          {
+            "id": "stand",
+            "type": "hold",
+            "targets": [
+              "woman"
+            ],
+            "unit_targets": [
+              "woman"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "raise",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 17,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "scan",
+            "type": "contact",
+            "targets": [
+              "courier",
+              "pillar"
+            ],
+            "unit_targets": [
+              "courier",
+              "pillar"
+            ],
+            "declared_frames": 7,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "shut",
+            "type": "motion",
+            "targets": [
+              "doorL",
+              "doorR"
+            ],
+            "unit_targets": [
+              "doorL",
+              "doorR"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "glow",
+            "type": "state",
+            "targets": [
+              "doorL",
+              "doorR"
+            ],
+            "unit_targets": [
+              "doorL",
+              "doorR"
+            ],
+            "declared_frames": 32,
+            "valid_frames": 32,
+            "longest_valid_frames": 32,
+            "latent_cells_any": 8,
+            "latent_cells_full": 8,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.221275242820041,
+              2.754783005962148,
+              10.90640097428646
+            ],
+            "target": [
+              0.8026648341529258,
+              1.200000035762787,
+              0.3849999995157123
+            ],
+            "span": 4.092591165338641
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.1499999940395356,
+              -2.3841857821338408e-08,
+              -2.550000000745058
+            ],
+            "max": [
+              2.755329662345387,
+              2.4000000953674316,
+              3.3199999997764826
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "pillar",
+            "courier",
+            "woman",
+            "doorL",
+            "doorR"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "approach",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "old_visible_evidence": 54,
+            "signed_px": -89.8952,
+            "raw_signed_px": -89.8952,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 59,
+                "net_px": -89.8952,
+                "raw_px": -89.8952
+              }
+            ],
+            "net_peak_px": 177.5834,
+            "net_vector": [
+              -153.14929999999998,
+              89.89519999999999
+            ],
+            "world_move": 4.425,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "FAIL",
+              "after": "translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          {
+            "id": "raise",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 17,
+            "old_visible_evidence": 0,
+            "signed_px": -11.4,
+            "raw_signed_px": -11.4,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 76,
+                "net_px": -11.4,
+                "raw_px": -11.4
+              }
+            ],
+            "net_peak_px": 11.428,
+            "net_vector": [
+              0.8000000000000114,
+              11.399999999999977
+            ],
+            "world_move": 0,
+            "rotation_deg": 21.4286,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "FAIL",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "42b3af596271d5dd215e64244c29e2d2bd611de7c2bb3c87ff6b1dd28a5df21e"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "2c0aaa72b0623e36fca05f23a4e043c6195b875a7ef123a0d7ff7240664e8183"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:approach",
+              "event": "approach",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "up",
+              "signed_px": -89.8952,
+              "raw_signed_px": -89.8952,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:approach",
+              "id": "approach",
+              "signed_px": -89.8952,
+              "raw_signed_px": -89.8952,
+              "direction": "up"
+            },
+            {
+              "code": "directional_screen:raise",
+              "event": "raise",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "up",
+              "signed_px": -11.4,
+              "raw_signed_px": -11.4,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:raise",
+              "id": "raise",
+              "signed_px": -11.4,
+              "raw_signed_px": -11.4,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:scan",
+              "id": "scan",
+              "response_frames": 0
+            },
+            {
+              "code": "event_signal:glow",
+              "id": "glow",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_effect:glow",
+              "event": "glow",
+              "subjects": [
+                "doorL",
+                "doorR"
+              ]
+            },
+            {
+              "code": "event_bandwidth:raise",
+              "event": "raise",
+              "want": 8
+            }
+          ],
+          "omitted": 9
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_02/validation_0/preview.png",
+          "sha256": "65ff322fe95c72e5287a309ca791bbf975920fc8006da903968519bc81cff6d1"
+        },
+        "wall_seconds": 7.054071370512247,
+        "finished_at": "2026-12-07T16:23:40.064555+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:24:02.195135+00:00",
+        "inventory_sha256": "36fad922448579b2953d102305efb76bc1d8e17fe97d3f164365ca96cdc36ef7",
+        "plan_sha256": "87a0e14675e5bacf3e40e46cb9553705ddf751389e44799cf211be0651724156",
+        "lower_seconds": 0.0033878907561302185,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5199000015258789,
+          "meshes": 19,
+          "subjects": 5,
+          "bandwidth_units": 5
+        },
+        "camera_seconds": 0.07654241845011711,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 10,
+        "rgb_failed": 0,
+        "world_seconds": 0.0435,
+        "projection_seconds": 2.4516000022888185,
+        "extended_seconds": 0.02929999923706055,
+        "safe_margin": 0.9858,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "approach": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "raise": {
+            "frame": 50,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 50
+            }
+          },
+          "scan": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "raise",
+              "resolved_event": "raise",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 50,
+              "successor_onset_frame": null
+            }
+          },
+          "glow": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "shut": {
+            "frame": 97,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "glow",
+              "resolved_event": "glow",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 97
+            }
+          },
+          "stand": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "pillar",
+            "f": 91,
+            "border_margin": 0.18559622787888969,
+            "bbox_px": [
+              481.07820402999243,
+              100.964347966116,
+              572.3389683971548,
+              404.1872708146038
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "courier",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              224.92905860095846,
+              177.39444184469548,
+              433.352579089129
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "woman",
+            "f": 0,
+            "border_margin": 0.17236860827558623,
+            "bbox_px": [
+              683.1766245702245,
+              253.65649233518928,
+              739.7744976099889,
+              450.2314770980811
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_l",
+            "f": 0,
+            "border_margin": 0.24858008868060827,
+            "bbox_px": [
+              415.8661064741599,
+              135.2275682422509,
+              456.9117510434536,
+              401.4944860157343
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_r",
+            "f": 0,
+            "border_margin": 0.24694298677350487,
+            "bbox_px": [
+              596.5055231803527,
+              143.39609742172988,
+              637.5511677496465,
+              409.66301519521335
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "pillar",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "pillar"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 144.8902,
+            "max_occlusion": 0.1938,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 76,
+            "safe_margin": 1
+          },
+          {
+            "id": "courier",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "courier"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 71.5787,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 19,
+            "safe_margin": 1
+          },
+          {
+            "id": "woman",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "woman"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 67.212,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "door_l",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_l"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 91.0568,
+            "max_occlusion": 0.3805,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 32,
+            "safe_margin": 1
+          },
+          {
+            "id": "door_r",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_r"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 113.4905,
+            "max_occlusion": 0.0016,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 47,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "approach",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "valid_frames": 60,
+            "longest_valid_frames": 60,
+            "latent_cells_any": 15,
+            "latent_cells_full": 15,
+            "safe_margin": 1
+          },
+          {
+            "id": "raise",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "scan",
+            "type": "contact",
+            "targets": [
+              "courier",
+              "pillar"
+            ],
+            "unit_targets": [
+              "courier",
+              "pillar"
+            ],
+            "declared_frames": 12,
+            "valid_frames": 12,
+            "longest_valid_frames": 12,
+            "latent_cells_any": 3,
+            "latent_cells_full": 3,
+            "safe_margin": 0.8438
+          },
+          {
+            "id": "glow",
+            "type": "deform",
+            "targets": [
+              "pillar"
+            ],
+            "unit_targets": [
+              "pillar"
+            ],
+            "declared_frames": 17,
+            "valid_frames": 17,
+            "longest_valid_frames": 17,
+            "latent_cells_any": 5,
+            "latent_cells_full": 4,
+            "safe_margin": 1
+          },
+          {
+            "id": "shut",
+            "type": "motion",
+            "targets": [
+              "door_l",
+              "door_r"
+            ],
+            "unit_targets": [
+              "door_l",
+              "door_r"
+            ],
+            "declared_frames": 28,
+            "valid_frames": 28,
+            "longest_valid_frames": 28,
+            "latent_cells_any": 7,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          },
+          {
+            "id": "stand",
+            "type": "hold",
+            "targets": [
+              "woman"
+            ],
+            "unit_targets": [
+              "woman"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.2179606205937645,
+              2.7429434971184588,
+              10.216947418172012
+            ],
+            "target": [
+              -0.011236695414671871,
+              1.2743055436346264,
+              0.27850000040233125
+            ],
+            "span": 4.7258115837651085
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.76552824464205,
+              -2.3841857821338408e-08,
+              -1.5
+            ],
+            "max": [
+              2.743054853812706,
+              2.5486111111111107,
+              2.0570000008046625
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "pillar",
+            "courier",
+            "woman",
+            "door_l",
+            "door_r"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "approach",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "old_visible_evidence": 60,
+            "signed_px": 289.1878,
+            "raw_signed_px": 289.1878,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 59,
+                "net_px": 289.1878,
+                "raw_px": 289.1878
+              }
+            ],
+            "net_peak_px": 289.3986,
+            "net_vector": [
+              289.18780000000004,
+              -11.043800000000033
+            ],
+            "world_move": 2.6183,
+            "rotation_deg": 32.0833,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          {
+            "id": "raise",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 24,
+            "signed_px": 2.2708,
+            "raw_signed_px": 2.2708,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 71,
+                "net_px": 2.2708,
+                "raw_px": 2.2708
+              }
+            ],
+            "net_peak_px": 59.4468,
+            "net_vector": [
+              59.35640000000001,
+              -3.2778999999999883
+            ],
+            "world_move": 0.5325,
+            "rotation_deg": 67.0833,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 50,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 50
+            }
+          },
+          {
+            "id": "shut",
+            "kind": "motion",
+            "targets": [
+              "door_l",
+              "door_r"
+            ],
+            "declared_frames": 28,
+            "old_visible_evidence": 28,
+            "signed_px": -24.6531,
+            "raw_signed_px": -24.6531,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "door_l",
+                "end_frame": 123,
+                "net_px": -24.6531,
+                "raw_px": -24.6531
+              },
+              {
+                "id": "door_r",
+                "end_frame": 123,
+                "net_px": 2.1743,
+                "raw_px": 2.1743
+              }
+            ],
+            "net_peak_px": 51.045,
+            "net_vector": [
+              -50.998699999999985,
+              -2.1742999999999597
+            ],
+            "world_move": 0.4655,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 97,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "glow",
+              "resolved_event": "glow",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 97
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "6213784588b73b408f7cc80e608cfb78d9cd7ebcd3dd31bbc2e628469a384b3e"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:raise",
+              "event": "raise",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "up",
+              "signed_px": 2.2708,
+              "raw_signed_px": 2.2708,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:raise",
+              "id": "raise",
+              "signed_px": 2.2708,
+              "raw_signed_px": 2.2708,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:scan",
+              "id": "scan"
+            },
+            {
+              "code": "event_signal:glow",
+              "id": "glow",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "directional_screen:shut",
+              "event": "shut",
+              "subjects": [
+                "door_l",
+                "door_r"
+              ],
+              "direction": "up",
+              "signed_px": -24.6531,
+              "raw_signed_px": -24.6531,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:shut",
+              "id": "shut",
+              "signed_px": -24.6531,
+              "raw_signed_px": -24.6531,
+              "direction": "up"
+            },
+            {
+              "code": "event_order:approach",
+              "id": "approach",
+              "event": "approach",
+              "reason": "unknown temporal event ID"
+            }
+          ],
+          "omitted": 4
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/preview.png",
+          "sha256": "3baf0d6c97f27caf5ca8f0581e53c44c59fb67673989de2fc2bc8928d007e849"
+        },
+        "wall_seconds": 6.238494545221329,
+        "finished_at": "2026-12-07T16:24:08.433636+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:24:02.195135+00:00",
+    "inventory_sha256": "36fad922448579b2953d102305efb76bc1d8e17fe97d3f164365ca96cdc36ef7",
+    "plan_sha256": "87a0e14675e5bacf3e40e46cb9553705ddf751389e44799cf211be0651724156",
+    "lower_seconds": 0.0033878907561302185,
+    "compile": {
+      "ok": true,
+      "seconds": 0.5199000015258789,
+      "meshes": 19,
+      "subjects": 5,
+      "bandwidth_units": 5
+    },
+    "camera_seconds": 0.07654241845011711,
+    "world_pass": false,
+    "projection_pass": true,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 1,
+    "projection_failed": 0,
+    "extended_failed": 10,
+    "rgb_failed": 0,
+    "world_seconds": 0.0435,
+    "projection_seconds": 2.4516000022888185,
+    "extended_seconds": 0.02929999923706055,
+    "safe_margin": 0.9858,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "approach": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "signal_translate",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      "raise": {
+        "frame": 50,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "approach",
+          "resolved_event": "approach",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 50
+        }
+      },
+      "scan": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "raise",
+          "resolved_event": "raise",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 50,
+          "successor_onset_frame": null
+        }
+      },
+      "glow": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "scan",
+          "resolved_event": "scan",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": null
+        }
+      },
+      "shut": {
+        "frame": 97,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "glow",
+          "resolved_event": "glow",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 97
+        }
+      },
+      "stand": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "pillar",
+        "f": 91,
+        "border_margin": 0.18559622787888969,
+        "bbox_px": [
+          481.07820402999243,
+          100.964347966116,
+          572.3389683971548,
+          404.1872708146038
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "courier",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          224.92905860095846,
+          177.39444184469548,
+          433.352579089129
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "woman",
+        "f": 0,
+        "border_margin": 0.17236860827558623,
+        "bbox_px": [
+          683.1766245702245,
+          253.65649233518928,
+          739.7744976099889,
+          450.2314770980811
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "door_l",
+        "f": 0,
+        "border_margin": 0.24858008868060827,
+        "bbox_px": [
+          415.8661064741599,
+          135.2275682422509,
+          456.9117510434536,
+          401.4944860157343
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "door_r",
+        "f": 0,
+        "border_margin": 0.24694298677350487,
+        "bbox_px": [
+          596.5055231803527,
+          143.39609742172988,
+          637.5511677496465,
+          409.66301519521335
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "pillar",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "pillar"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 144.8902,
+        "max_occlusion": 0.1938,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 76,
+        "safe_margin": 1
+      },
+      {
+        "id": "courier",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "courier"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 71.5787,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "woman",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "woman"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 67.212,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "door_l",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "door_l"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 91.0568,
+        "max_occlusion": 0.3805,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 32,
+        "safe_margin": 1
+      },
+      {
+        "id": "door_r",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "door_r"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 113.4905,
+        "max_occlusion": 0.0016,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 47,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "approach",
+        "type": "motion",
+        "targets": [
+          "courier"
+        ],
+        "unit_targets": [
+          "courier"
+        ],
+        "declared_frames": 60,
+        "valid_frames": 60,
+        "longest_valid_frames": 60,
+        "latent_cells_any": 15,
+        "latent_cells_full": 15,
+        "safe_margin": 1
+      },
+      {
+        "id": "raise",
+        "type": "motion",
+        "targets": [
+          "courier"
+        ],
+        "unit_targets": [
+          "courier"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      },
+      {
+        "id": "scan",
+        "type": "contact",
+        "targets": [
+          "courier",
+          "pillar"
+        ],
+        "unit_targets": [
+          "courier",
+          "pillar"
+        ],
+        "declared_frames": 12,
+        "valid_frames": 12,
+        "longest_valid_frames": 12,
+        "latent_cells_any": 3,
+        "latent_cells_full": 3,
+        "safe_margin": 0.8438
+      },
+      {
+        "id": "glow",
+        "type": "deform",
+        "targets": [
+          "pillar"
+        ],
+        "unit_targets": [
+          "pillar"
+        ],
+        "declared_frames": 17,
+        "valid_frames": 17,
+        "longest_valid_frames": 17,
+        "latent_cells_any": 5,
+        "latent_cells_full": 4,
+        "safe_margin": 1
+      },
+      {
+        "id": "shut",
+        "type": "motion",
+        "targets": [
+          "door_l",
+          "door_r"
+        ],
+        "unit_targets": [
+          "door_l",
+          "door_r"
+        ],
+        "declared_frames": 28,
+        "valid_frames": 28,
+        "longest_valid_frames": 28,
+        "latent_cells_any": 7,
+        "latent_cells_full": 7,
+        "safe_margin": 1
+      },
+      {
+        "id": "stand",
+        "type": "hold",
+        "targets": [
+          "woman"
+        ],
+        "unit_targets": [
+          "woman"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.2179606205937645,
+          2.7429434971184588,
+          10.216947418172012
+        ],
+        "target": [
+          -0.011236695414671871,
+          1.2743055436346264,
+          0.27850000040233125
+        ],
+        "span": 4.7258115837651085
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.76552824464205,
+          -2.3841857821338408e-08,
+          -1.5
+        ],
+        "max": [
+          2.743054853812706,
+          2.5486111111111107,
+          2.0570000008046625
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "pillar",
+        "courier",
+        "woman",
+        "door_l",
+        "door_r"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "approach",
+        "kind": "motion",
+        "targets": [
+          "courier"
+        ],
+        "declared_frames": 60,
+        "old_visible_evidence": 60,
+        "signed_px": 289.1878,
+        "raw_signed_px": 289.1878,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "courier",
+            "end_frame": 59,
+            "net_px": 289.1878,
+            "raw_px": 289.1878
+          }
+        ],
+        "net_peak_px": 289.3986,
+        "net_vector": [
+          289.18780000000004,
+          -11.043800000000033
+        ],
+        "world_move": 2.6183,
+        "rotation_deg": 32.0833,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "signal_translate",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      {
+        "id": "raise",
+        "kind": "motion",
+        "targets": [
+          "courier"
+        ],
+        "declared_frames": 24,
+        "old_visible_evidence": 24,
+        "signed_px": 2.2708,
+        "raw_signed_px": 2.2708,
+        "direction": "up",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "courier",
+            "end_frame": 71,
+            "net_px": 2.2708,
+            "raw_px": 2.2708
+          }
+        ],
+        "net_peak_px": 59.4468,
+        "net_vector": [
+          59.35640000000001,
+          -3.2778999999999883
+        ],
+        "world_move": 0.5325,
+        "rotation_deg": 67.0833,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 50,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "approach",
+          "resolved_event": "approach",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 50
+        }
+      },
+      {
+        "id": "shut",
+        "kind": "motion",
+        "targets": [
+          "door_l",
+          "door_r"
+        ],
+        "declared_frames": 28,
+        "old_visible_evidence": 28,
+        "signed_px": -24.6531,
+        "raw_signed_px": -24.6531,
+        "direction": "up",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "door_l",
+            "end_frame": 123,
+            "net_px": -24.6531,
+            "raw_px": -24.6531
+          },
+          {
+            "id": "door_r",
+            "end_frame": 123,
+            "net_px": 2.1743,
+            "raw_px": 2.1743
+          }
+        ],
+        "net_peak_px": 51.045,
+        "net_vector": [
+          -50.998699999999985,
+          -2.1742999999999597
+        ],
+        "world_move": 0.4655,
+        "rotation_deg": 0,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 97,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "glow",
+          "resolved_event": "glow",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 97
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "6213784588b73b408f7cc80e608cfb78d9cd7ebcd3dd31bbc2e628469a384b3e"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "directional_screen:raise",
+          "event": "raise",
+          "subjects": [
+            "courier"
+          ],
+          "direction": "up",
+          "signed_px": 2.2708,
+          "raw_signed_px": 2.2708,
+          "want": 81.6,
+          "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+        },
+        {
+          "code": "event_signal:raise",
+          "id": "raise",
+          "signed_px": 2.2708,
+          "raw_signed_px": 2.2708,
+          "direction": "up"
+        },
+        {
+          "code": "event_signal:scan",
+          "id": "scan"
+        },
+        {
+          "code": "event_signal:glow",
+          "id": "glow",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "directional_screen:shut",
+          "event": "shut",
+          "subjects": [
+            "door_l",
+            "door_r"
+          ],
+          "direction": "up",
+          "signed_px": -24.6531,
+          "raw_signed_px": -24.6531,
+          "want": 81.6,
+          "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+        },
+        {
+          "code": "event_signal:shut",
+          "id": "shut",
+          "signed_px": -24.6531,
+          "raw_signed_px": -24.6531,
+          "direction": "up"
+        },
+        {
+          "code": "event_order:approach",
+          "id": "approach",
+          "event": "approach",
+          "reason": "unknown temporal event ID"
+        }
+      ],
+      "omitted": 4
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/preview.png",
+      "sha256": "3baf0d6c97f27caf5ca8f0581e53c44c59fb67673989de2fc2bc8928d007e849"
+    },
+    "wall_seconds": 6.238494545221329,
+    "finished_at": "2026-12-07T16:24:08.433636+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:24:02.195135+00:00",
+    "inventory_sha256": "36fad922448579b2953d102305efb76bc1d8e17fe97d3f164365ca96cdc36ef7",
+    "plan_sha256": "87a0e14675e5bacf3e40e46cb9553705ddf751389e44799cf211be0651724156",
+    "lower_seconds": 0.0033878907561302185,
+    "compile": {
+      "ok": true,
+      "seconds": 0.5199000015258789,
+      "meshes": 19,
+      "subjects": 5,
+      "bandwidth_units": 5
+    },
+    "camera_seconds": 0.07654241845011711,
+    "world_pass": false,
+    "projection_pass": true,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 1,
+    "projection_failed": 0,
+    "extended_failed": 10,
+    "rgb_failed": 0,
+    "world_seconds": 0.0435,
+    "projection_seconds": 2.4516000022888185,
+    "extended_seconds": 0.02929999923706055,
+    "safe_margin": 0.9858,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "approach": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "signal_translate",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      "raise": {
+        "frame": 50,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "approach",
+          "resolved_event": "approach",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 50
+        }
+      },
+      "scan": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "raise",
+          "resolved_event": "raise",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 50,
+          "successor_onset_frame": null
+        }
+      },
+      "glow": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "scan",
+          "resolved_event": "scan",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": null
+        }
+      },
+      "shut": {
+        "frame": 97,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "glow",
+          "resolved_event": "glow",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 97
+        }
+      },
+      "stand": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "pillar",
+        "f": 91,
+        "border_margin": 0.18559622787888969,
+        "bbox_px": [
+          481.07820402999243,
+          100.964347966116,
+          572.3389683971548,
+          404.1872708146038
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "courier",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          224.92905860095846,
+          177.39444184469548,
+          433.352579089129
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "woman",
+        "f": 0,
+        "border_margin": 0.17236860827558623,
+        "bbox_px": [
+          683.1766245702245,
+          253.65649233518928,
+          739.7744976099889,
+          450.2314770980811
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "door_l",
+        "f": 0,
+        "border_margin": 0.24858008868060827,
+        "bbox_px": [
+          415.8661064741599,
+          135.2275682422509,
+          456.9117510434536,
+          401.4944860157343
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "door_r",
+        "f": 0,
+        "border_margin": 0.24694298677350487,
+        "bbox_px": [
+          596.5055231803527,
+          143.39609742172988,
+          637.5511677496465,
+          409.66301519521335
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "pillar",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "pillar"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 144.8902,
+        "max_occlusion": 0.1938,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 76,
+        "safe_margin": 1
+      },
+      {
+        "id": "courier",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "courier"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 71.5787,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "woman",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "woman"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 67.212,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "door_l",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "door_l"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 91.0568,
+        "max_occlusion": 0.3805,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 32,
+        "safe_margin": 1
+      },
+      {
+        "id": "door_r",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "door_r"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 113.4905,
+        "max_occlusion": 0.0016,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 47,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "approach",
+        "type": "motion",
+        "targets": [
+          "courier"
+        ],
+        "unit_targets": [
+          "courier"
+        ],
+        "declared_frames": 60,
+        "valid_frames": 60,
+        "longest_valid_frames": 60,
+        "latent_cells_any": 15,
+        "latent_cells_full": 15,
+        "safe_margin": 1
+      },
+      {
+        "id": "raise",
+        "type": "motion",
+        "targets": [
+          "courier"
+        ],
+        "unit_targets": [
+          "courier"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      },
+      {
+        "id": "scan",
+        "type": "contact",
+        "targets": [
+          "courier",
+          "pillar"
+        ],
+        "unit_targets": [
+          "courier",
+          "pillar"
+        ],
+        "declared_frames": 12,
+        "valid_frames": 12,
+        "longest_valid_frames": 12,
+        "latent_cells_any": 3,
+        "latent_cells_full": 3,
+        "safe_margin": 0.8438
+      },
+      {
+        "id": "glow",
+        "type": "deform",
+        "targets": [
+          "pillar"
+        ],
+        "unit_targets": [
+          "pillar"
+        ],
+        "declared_frames": 17,
+        "valid_frames": 17,
+        "longest_valid_frames": 17,
+        "latent_cells_any": 5,
+        "latent_cells_full": 4,
+        "safe_margin": 1
+      },
+      {
+        "id": "shut",
+        "type": "motion",
+        "targets": [
+          "door_l",
+          "door_r"
+        ],
+        "unit_targets": [
+          "door_l",
+          "door_r"
+        ],
+        "declared_frames": 28,
+        "valid_frames": 28,
+        "longest_valid_frames": 28,
+        "latent_cells_any": 7,
+        "latent_cells_full": 7,
+        "safe_margin": 1
+      },
+      {
+        "id": "stand",
+        "type": "hold",
+        "targets": [
+          "woman"
+        ],
+        "unit_targets": [
+          "woman"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.2179606205937645,
+          2.7429434971184588,
+          10.216947418172012
+        ],
+        "target": [
+          -0.011236695414671871,
+          1.2743055436346264,
+          0.27850000040233125
+        ],
+        "span": 4.7258115837651085
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.76552824464205,
+          -2.3841857821338408e-08,
+          -1.5
+        ],
+        "max": [
+          2.743054853812706,
+          2.5486111111111107,
+          2.0570000008046625
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "pillar",
+        "courier",
+        "woman",
+        "door_l",
+        "door_r"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "approach",
+        "kind": "motion",
+        "targets": [
+          "courier"
+        ],
+        "declared_frames": 60,
+        "old_visible_evidence": 60,
+        "signed_px": 289.1878,
+        "raw_signed_px": 289.1878,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "courier",
+            "end_frame": 59,
+            "net_px": 289.1878,
+            "raw_px": 289.1878
+          }
+        ],
+        "net_peak_px": 289.3986,
+        "net_vector": [
+          289.18780000000004,
+          -11.043800000000033
+        ],
+        "world_move": 2.6183,
+        "rotation_deg": 32.0833,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "signal_translate",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      {
+        "id": "raise",
+        "kind": "motion",
+        "targets": [
+          "courier"
+        ],
+        "declared_frames": 24,
+        "old_visible_evidence": 24,
+        "signed_px": 2.2708,
+        "raw_signed_px": 2.2708,
+        "direction": "up",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "courier",
+            "end_frame": 71,
+            "net_px": 2.2708,
+            "raw_px": 2.2708
+          }
+        ],
+        "net_peak_px": 59.4468,
+        "net_vector": [
+          59.35640000000001,
+          -3.2778999999999883
+        ],
+        "world_move": 0.5325,
+        "rotation_deg": 67.0833,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 50,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "approach",
+          "resolved_event": "approach",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 50
+        }
+      },
+      {
+        "id": "shut",
+        "kind": "motion",
+        "targets": [
+          "door_l",
+          "door_r"
+        ],
+        "declared_frames": 28,
+        "old_visible_evidence": 28,
+        "signed_px": -24.6531,
+        "raw_signed_px": -24.6531,
+        "direction": "up",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "door_l",
+            "end_frame": 123,
+            "net_px": -24.6531,
+            "raw_px": -24.6531
+          },
+          {
+            "id": "door_r",
+            "end_frame": 123,
+            "net_px": 2.1743,
+            "raw_px": 2.1743
+          }
+        ],
+        "net_peak_px": 51.045,
+        "net_vector": [
+          -50.998699999999985,
+          -2.1742999999999597
+        ],
+        "world_move": 0.4655,
+        "rotation_deg": 0,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 97,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "glow",
+          "resolved_event": "glow",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 97
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "6213784588b73b408f7cc80e608cfb78d9cd7ebcd3dd31bbc2e628469a384b3e"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "directional_screen:raise",
+          "event": "raise",
+          "subjects": [
+            "courier"
+          ],
+          "direction": "up",
+          "signed_px": 2.2708,
+          "raw_signed_px": 2.2708,
+          "want": 81.6,
+          "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+        },
+        {
+          "code": "event_signal:raise",
+          "id": "raise",
+          "signed_px": 2.2708,
+          "raw_signed_px": 2.2708,
+          "direction": "up"
+        },
+        {
+          "code": "event_signal:scan",
+          "id": "scan"
+        },
+        {
+          "code": "event_signal:glow",
+          "id": "glow",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "directional_screen:shut",
+          "event": "shut",
+          "subjects": [
+            "door_l",
+            "door_r"
+          ],
+          "direction": "up",
+          "signed_px": -24.6531,
+          "raw_signed_px": -24.6531,
+          "want": 81.6,
+          "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+        },
+        {
+          "code": "event_signal:shut",
+          "id": "shut",
+          "signed_px": -24.6531,
+          "raw_signed_px": -24.6531,
+          "direction": "up"
+        },
+        {
+          "code": "event_order:approach",
+          "id": "approach",
+          "event": "approach",
+          "reason": "unknown temporal event ID"
+        }
+      ],
+      "omitted": 4
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/preview.png",
+      "sha256": "3baf0d6c97f27caf5ca8f0581e53c44c59fb67673989de2fc2bc8928d007e849"
+    },
+    "wall_seconds": 6.238494545221329,
+    "finished_at": "2026-12-07T16:24:08.433636+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:24:02.195135+00:00",
+    "inventory_sha256": "36fad922448579b2953d102305efb76bc1d8e17fe97d3f164365ca96cdc36ef7",
+    "plan_sha256": "87a0e14675e5bacf3e40e46cb9553705ddf751389e44799cf211be0651724156",
+    "lower_seconds": 0.0033878907561302185,
+    "compile": {
+      "ok": true,
+      "seconds": 0.5199000015258789,
+      "meshes": 19,
+      "subjects": 5,
+      "bandwidth_units": 5
+    },
+    "camera_seconds": 0.07654241845011711,
+    "world_pass": false,
+    "projection_pass": true,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 1,
+    "projection_failed": 0,
+    "extended_failed": 10,
+    "rgb_failed": 0,
+    "world_seconds": 0.0435,
+    "projection_seconds": 2.4516000022888185,
+    "extended_seconds": 0.02929999923706055,
+    "safe_margin": 0.9858,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "approach": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "signal_translate",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      "raise": {
+        "frame": 50,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "approach",
+          "resolved_event": "approach",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 50
+        }
+      },
+      "scan": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "raise",
+          "resolved_event": "raise",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 50,
+          "successor_onset_frame": null
+        }
+      },
+      "glow": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "scan",
+          "resolved_event": "scan",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": null
+        }
+      },
+      "shut": {
+        "frame": 97,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "glow",
+          "resolved_event": "glow",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 97
+        }
+      },
+      "stand": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "pillar",
+        "f": 91,
+        "border_margin": 0.18559622787888969,
+        "bbox_px": [
+          481.07820402999243,
+          100.964347966116,
+          572.3389683971548,
+          404.1872708146038
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "courier",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          224.92905860095846,
+          177.39444184469548,
+          433.352579089129
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "woman",
+        "f": 0,
+        "border_margin": 0.17236860827558623,
+        "bbox_px": [
+          683.1766245702245,
+          253.65649233518928,
+          739.7744976099889,
+          450.2314770980811
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "door_l",
+        "f": 0,
+        "border_margin": 0.24858008868060827,
+        "bbox_px": [
+          415.8661064741599,
+          135.2275682422509,
+          456.9117510434536,
+          401.4944860157343
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "door_r",
+        "f": 0,
+        "border_margin": 0.24694298677350487,
+        "bbox_px": [
+          596.5055231803527,
+          143.39609742172988,
+          637.5511677496465,
+          409.66301519521335
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "pillar",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "pillar"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 144.8902,
+        "max_occlusion": 0.1938,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 76,
+        "safe_margin": 1
+      },
+      {
+        "id": "courier",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "courier"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 71.5787,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "woman",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "woman"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 67.212,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 18,
+        "safe_margin": 1
+      },
+      {
+        "id": "door_l",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "door_l"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 91.0568,
+        "max_occlusion": 0.3805,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 32,
+        "safe_margin": 1
+      },
+      {
+        "id": "door_r",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "door_r"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 113.4905,
+        "max_occlusion": 0.0016,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 47,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "approach",
+        "type": "motion",
+        "targets": [
+          "courier"
+        ],
+        "unit_targets": [
+          "courier"
+        ],
+        "declared_frames": 60,
+        "valid_frames": 60,
+        "longest_valid_frames": 60,
+        "latent_cells_any": 15,
+        "latent_cells_full": 15,
+        "safe_margin": 1
+      },
+      {
+        "id": "raise",
+        "type": "motion",
+        "targets": [
+          "courier"
+        ],
+        "unit_targets": [
+          "courier"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      },
+      {
+        "id": "scan",
+        "type": "contact",
+        "targets": [
+          "courier",
+          "pillar"
+        ],
+        "unit_targets": [
+          "courier",
+          "pillar"
+        ],
+        "declared_frames": 12,
+        "valid_frames": 12,
+        "longest_valid_frames": 12,
+        "latent_cells_any": 3,
+        "latent_cells_full": 3,
+        "safe_margin": 0.8438
+      },
+      {
+        "id": "glow",
+        "type": "deform",
+        "targets": [
+          "pillar"
+        ],
+        "unit_targets": [
+          "pillar"
+        ],
+        "declared_frames": 17,
+        "valid_frames": 17,
+        "longest_valid_frames": 17,
+        "latent_cells_any": 5,
+        "latent_cells_full": 4,
+        "safe_margin": 1
+      },
+      {
+        "id": "shut",
+        "type": "motion",
+        "targets": [
+          "door_l",
+          "door_r"
+        ],
+        "unit_targets": [
+          "door_l",
+          "door_r"
+        ],
+        "declared_frames": 28,
+        "valid_frames": 28,
+        "longest_valid_frames": 28,
+        "latent_cells_any": 7,
+        "latent_cells_full": 7,
+        "safe_margin": 1
+      },
+      {
+        "id": "stand",
+        "type": "hold",
+        "targets": [
+          "woman"
+        ],
+        "unit_targets": [
+          "woman"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.2179606205937645,
+          2.7429434971184588,
+          10.216947418172012
+        ],
+        "target": [
+          -0.011236695414671871,
+          1.2743055436346264,
+          0.27850000040233125
+        ],
+        "span": 4.7258115837651085
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.76552824464205,
+          -2.3841857821338408e-08,
+          -1.5
+        ],
+        "max": [
+          2.743054853812706,
+          2.5486111111111107,
+          2.0570000008046625
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "pillar",
+        "courier",
+        "woman",
+        "door_l",
+        "door_r"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "approach",
+        "kind": "motion",
+        "targets": [
+          "courier"
+        ],
+        "declared_frames": 60,
+        "old_visible_evidence": 60,
+        "signed_px": 289.1878,
+        "raw_signed_px": 289.1878,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "courier",
+            "end_frame": 59,
+            "net_px": 289.1878,
+            "raw_px": 289.1878
+          }
+        ],
+        "net_peak_px": 289.3986,
+        "net_vector": [
+          289.18780000000004,
+          -11.043800000000033
+        ],
+        "world_move": 2.6183,
+        "rotation_deg": 32.0833,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "signal_translate",
+          "resolved_event": null,
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 1
+        }
+      },
+      {
+        "id": "raise",
+        "kind": "motion",
+        "targets": [
+          "courier"
+        ],
+        "declared_frames": 24,
+        "old_visible_evidence": 24,
+        "signed_px": 2.2708,
+        "raw_signed_px": 2.2708,
+        "direction": "up",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "courier",
+            "end_frame": 71,
+            "net_px": 2.2708,
+            "raw_px": 2.2708
+          }
+        ],
+        "net_peak_px": 59.4468,
+        "net_vector": [
+          59.35640000000001,
+          -3.2778999999999883
+        ],
+        "world_move": 0.5325,
+        "rotation_deg": 67.0833,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 50,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "approach",
+          "resolved_event": "approach",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 50
+        }
+      },
+      {
+        "id": "shut",
+        "kind": "motion",
+        "targets": [
+          "door_l",
+          "door_r"
+        ],
+        "declared_frames": 28,
+        "old_visible_evidence": 28,
+        "signed_px": -24.6531,
+        "raw_signed_px": -24.6531,
+        "direction": "up",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "door_l",
+            "end_frame": 123,
+            "net_px": -24.6531,
+            "raw_px": -24.6531
+          },
+          {
+            "id": "door_r",
+            "end_frame": 123,
+            "net_px": 2.1743,
+            "raw_px": 2.1743
+          }
+        ],
+        "net_peak_px": 51.045,
+        "net_vector": [
+          -50.998699999999985,
+          -2.1742999999999597
+        ],
+        "world_move": 0.4655,
+        "rotation_deg": 0,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 97,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "glow",
+          "resolved_event": "glow",
+          "resolution": "event_id",
+          "predecessor_onset_frame": null,
+          "successor_onset_frame": 97
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "6213784588b73b408f7cc80e608cfb78d9cd7ebcd3dd31bbc2e628469a384b3e"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "directional_screen:raise",
+          "event": "raise",
+          "subjects": [
+            "courier"
+          ],
+          "direction": "up",
+          "signed_px": 2.2708,
+          "raw_signed_px": 2.2708,
+          "want": 81.6,
+          "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+        },
+        {
+          "code": "event_signal:raise",
+          "id": "raise",
+          "signed_px": 2.2708,
+          "raw_signed_px": 2.2708,
+          "direction": "up"
+        },
+        {
+          "code": "event_signal:scan",
+          "id": "scan"
+        },
+        {
+          "code": "event_signal:glow",
+          "id": "glow",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "directional_screen:shut",
+          "event": "shut",
+          "subjects": [
+            "door_l",
+            "door_r"
+          ],
+          "direction": "up",
+          "signed_px": -24.6531,
+          "raw_signed_px": -24.6531,
+          "want": 81.6,
+          "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+        },
+        {
+          "code": "event_signal:shut",
+          "id": "shut",
+          "signed_px": -24.6531,
+          "raw_signed_px": -24.6531,
+          "direction": "up"
+        },
+        {
+          "code": "event_order:approach",
+          "id": "approach",
+          "event": "approach",
+          "reason": "unknown temporal event ID"
+        }
+      ],
+      "omitted": 4
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/preview.png",
+      "sha256": "3baf0d6c97f27caf5ca8f0581e53c44c59fb67673989de2fc2bc8928d007e849"
+    },
+    "wall_seconds": 6.238494545221329,
+    "finished_at": "2026-12-07T16:24:08.433636+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:24:12.374134+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        -11,
+        1.0,
+        0.9858
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:26:46.100909+00:00",
+        "inventory_sha256": "36fad922448579b2953d102305efb76bc1d8e17fe97d3f164365ca96cdc36ef7",
+        "plan_sha256": "d3d47854a360deb1dc6b96619579e132e925c3a628e961f8bf6d1ead2c3ead7d",
+        "lower_seconds": 0.003094300627708435,
+        "compile": {
+          "ok": true,
+          "seconds": 1.1685,
+          "meshes": 19,
+          "subjects": 5,
+          "bandwidth_units": 5
+        },
+        "camera_seconds": 0.07950014621019363,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 3,
+        "projection_failed": 0,
+        "extended_failed": 9,
+        "rgb_failed": 0,
+        "world_seconds": 0.0565,
+        "projection_seconds": 2.3915,
+        "extended_seconds": 0.0245,
+        "safe_margin": 0.9856,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "approach": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "raise": {
+            "frame": 50,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 50
+            }
+          },
+          "scan": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "raise",
+              "resolved_event": "raise",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 50,
+              "successor_onset_frame": null
+            }
+          },
+          "glow": {
+            "frame": 90,
+            "basis": "observed readable state change",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 90
+            }
+          },
+          "shut": {
+            "frame": 97,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "glow",
+              "resolved_event": "glow",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 90,
+              "successor_onset_frame": 97
+            }
+          },
+          "stand": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "pillar",
+            "f": 91,
+            "border_margin": 0.1686934383744304,
+            "bbox_px": [
+              474.732290771118,
+              91.76923047569014,
+              578.6849495204684,
+              413.3823913738651
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "courier",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              233.2409924766888,
+              177.39444184469542,
+              441.6645129648592
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "woman",
+            "f": 0,
+            "border_margin": 0.15708931806284673,
+            "bbox_px": [
+              683.1766245702245,
+              261.96842621091963,
+              739.7744976099889,
+              458.5434109738114
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_l",
+            "f": 123,
+            "border_margin": 0.23967755182440478,
+            "bbox_px": [
+              500.0984159680251,
+              147.3484940340405,
+              541.1440605373189,
+              413.6154118075238
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_r",
+            "f": 0,
+            "border_margin": 0.2282510375809148,
+            "bbox_px": [
+              637.5599931359478,
+              153.56451778249897,
+              678.6056377052415,
+              419.83143555598235
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "pillar",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "pillar"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 133.2825,
+            "max_occlusion": 0.3177,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 61,
+            "safe_margin": 1
+          },
+          {
+            "id": "courier",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "courier"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 71.4719,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 20,
+            "safe_margin": 1
+          },
+          {
+            "id": "woman",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "woman"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 67.2499,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 19,
+            "safe_margin": 1
+          },
+          {
+            "id": "door_l",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_l"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 62.0916,
+            "max_occlusion": 0.7147,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 16,
+            "safe_margin": 0.9974
+          },
+          {
+            "id": "door_r",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_r"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 67.0603,
+            "max_occlusion": 0.6677,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 16,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "approach",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "valid_frames": 60,
+            "longest_valid_frames": 60,
+            "latent_cells_any": 15,
+            "latent_cells_full": 15,
+            "safe_margin": 1
+          },
+          {
+            "id": "raise",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "scan",
+            "type": "contact",
+            "targets": [
+              "courier",
+              "pillar"
+            ],
+            "unit_targets": [
+              "courier",
+              "pillar"
+            ],
+            "declared_frames": 12,
+            "valid_frames": 12,
+            "longest_valid_frames": 12,
+            "latent_cells_any": 3,
+            "latent_cells_full": 3,
+            "safe_margin": 0.8438
+          },
+          {
+            "id": "glow",
+            "type": "deform",
+            "targets": [
+              "pillar"
+            ],
+            "unit_targets": [
+              "pillar"
+            ],
+            "declared_frames": 17,
+            "valid_frames": 17,
+            "longest_valid_frames": 17,
+            "latent_cells_any": 5,
+            "latent_cells_full": 4,
+            "safe_margin": 1
+          },
+          {
+            "id": "shut",
+            "type": "motion",
+            "targets": [
+              "door_l",
+              "door_r"
+            ],
+            "unit_targets": [
+              "door_l",
+              "door_r"
+            ],
+            "declared_frames": 28,
+            "valid_frames": 28,
+            "longest_valid_frames": 28,
+            "latent_cells_any": 7,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          },
+          {
+            "id": "stand",
+            "type": "hold",
+            "targets": [
+              "woman"
+            ],
+            "unit_targets": [
+              "woman"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.2428092104947948,
+              2.8271612948861256,
+              10.293423514232432
+            ],
+            "target": [
+              -0.011236695414671871,
+              1.3472222103012934,
+              0.27850000040233125
+            ],
+            "span": 4.7258115837651085
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.76552824464205,
+              -2.3841857821338408e-08,
+              -1.5
+            ],
+            "max": [
+              2.743054853812706,
+              2.6944444444444446,
+              2.0570000008046625
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "pillar",
+            "courier",
+            "woman",
+            "door_l",
+            "door_r"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "approach",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "old_visible_evidence": 60,
+            "signed_px": 289.1971,
+            "raw_signed_px": 289.1971,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 59,
+                "net_px": 289.1971,
+                "raw_px": 289.1971
+              }
+            ],
+            "net_peak_px": 289.4052,
+            "net_vector": [
+              289.1971,
+              -10.973599999999976
+            ],
+            "world_move": 2.6183,
+            "rotation_deg": 32.0833,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          {
+            "id": "raise",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 24,
+            "signed_px": 2.5775,
+            "raw_signed_px": 2.5775,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 71,
+                "net_px": 2.5775,
+                "raw_px": 2.5775
+              }
+            ],
+            "net_peak_px": 59.3628,
+            "net_vector": [
+              59.25529999999998,
+              -3.5703000000000316
+            ],
+            "world_move": 0.5325,
+            "rotation_deg": 67.0833,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 50,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 50
+            }
+          },
+          {
+            "id": "shut",
+            "kind": "motion",
+            "targets": [
+              "door_l",
+              "door_r"
+            ],
+            "declared_frames": 28,
+            "old_visible_evidence": 28,
+            "signed_px": -12.1691,
+            "raw_signed_px": -12.1691,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "door_l",
+                "end_frame": 123,
+                "net_px": -12.1691,
+                "raw_px": -12.1691
+              },
+              {
+                "id": "door_r",
+                "end_frame": 123,
+                "net_px": -0.2483,
+                "raw_px": -0.2483
+              }
+            ],
+            "net_peak_px": 138.9959,
+            "net_vector": [
+              -138.99570000000006,
+              0.248299999999972
+            ],
+            "world_move": 1.1444,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 97,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "glow",
+              "resolved_event": "glow",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 90,
+              "successor_onset_frame": 97
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "1881655b8cce244d5ece1858ce90cd2e4a9658f57416a005664d6fb2f5af9f51"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "b744acd5e7107d4994cd0153c0d074d55c9adcc6ec66b3259c712921424cd23f"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:raise",
+              "event": "raise",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "up",
+              "signed_px": 2.5775,
+              "raw_signed_px": 2.5775,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:raise",
+              "id": "raise",
+              "signed_px": 2.5775,
+              "raw_signed_px": 2.5775,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:scan",
+              "id": "scan"
+            },
+            {
+              "code": "event_signal:glow",
+              "id": "glow",
+              "readable_change_frames": 4
+            },
+            {
+              "code": "directional_screen:shut",
+              "event": "shut",
+              "subjects": [
+                "door_l",
+                "door_r"
+              ],
+              "direction": "up",
+              "signed_px": -12.1691,
+              "raw_signed_px": -12.1691,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:shut",
+              "id": "shut",
+              "signed_px": -12.1691,
+              "raw_signed_px": -12.1691,
+              "direction": "up"
+            },
+            {
+              "code": "event_order:approach",
+              "id": "approach",
+              "event": "approach",
+              "reason": "unknown temporal event ID"
+            }
+          ],
+          "omitted": 5
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/symbolic/round_01/validation/preview.png",
+          "sha256": "34e6e8ad770c422dbac2e0c400d97c83dcf969accb16b432f74139a292ecfb4d"
+        },
+        "wall_seconds": 6.784893438220024,
+        "finished_at": "2026-12-07T16:26:52.885809+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T16:26:52.973370+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:26:52.975542+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        -11,
+        1.0,
+        0.9858
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:30:45.369705+00:00",
+        "inventory_sha256": "36fad922448579b2953d102305efb76bc1d8e17fe97d3f164365ca96cdc36ef7",
+        "plan_sha256": "401925076e2db961330d38ccc2d97c88bb92cc7abbca1385dd1d8056b036033e",
+        "lower_seconds": 0.0027629435062408447,
+        "compile": {
+          "ok": true,
+          "seconds": 3.2133999977111816,
+          "meshes": 19,
+          "subjects": 5,
+          "bandwidth_units": 5
+        },
+        "camera_seconds": 0.06981906667351723,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 3,
+        "projection_failed": 0,
+        "extended_failed": 14,
+        "rgb_failed": 0,
+        "world_seconds": 0.05420000076293945,
+        "projection_seconds": 1.9652000007629395,
+        "extended_seconds": 0.030700000762939453,
+        "safe_margin": 0.9858,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "approach": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "raise": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "scan": {
+            "frame": 72,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "raise",
+              "resolved_event": "raise",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 72
+            }
+          },
+          "glow": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "scan",
+              "resolved_event": "scan",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 72,
+              "successor_onset_frame": null
+            }
+          },
+          "shut": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "glow",
+              "resolved_event": "glow",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          "stand": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "pillar",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              591.4893249633129,
+              115.21617955012732,
+              697.9738347657122,
+              478.7199999999999
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "courier",
+            "f": 0,
+            "border_margin": 0.13266402523141999,
+            "bbox_px": [
+              559.1304404174298,
+              216.8170679012284,
+              635.2275855221767,
+              471.8307702741075
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "woman",
+            "f": 0,
+            "border_margin": 0.12294022895632833,
+            "bbox_px": [
+              686.4588180993817,
+              236.6039243218411,
+              755.7083592092089,
+              477.1205154477574
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_l",
+            "f": 0,
+            "border_margin": 0.1832215613599386,
+            "bbox_px": [
+              175.89269890554107,
+              104.01436641214525,
+              226.11352697418,
+              429.80155377848126
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "door_r",
+            "f": 0,
+            "border_margin": 0.18002697692931507,
+            "bbox_px": [
+              535.5508455732016,
+              120.27813718411657,
+              585.7716736418406,
+              446.0653245504526
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "pillar",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "pillar"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 195.5713,
+            "max_occlusion": 0.0001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 136,
+            "safe_margin": 1
+          },
+          {
+            "id": "courier",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "courier"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 71.6499,
+            "max_occlusion": 0.3476,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 29,
+            "safe_margin": 1
+          },
+          {
+            "id": "woman",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "woman"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 80.2023,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 35,
+            "safe_margin": 1
+          },
+          {
+            "id": "door_l",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_l"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 140.3007,
+            "max_occlusion": 0.0003,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 60,
+            "safe_margin": 1
+          },
+          {
+            "id": "door_r",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "door_r"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 136.7901,
+            "max_occlusion": 0.0509,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 59,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "approach",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "valid_frames": 60,
+            "longest_valid_frames": 60,
+            "latent_cells_any": 15,
+            "latent_cells_full": 15,
+            "safe_margin": 1
+          },
+          {
+            "id": "raise",
+            "type": "motion",
+            "targets": [
+              "courier"
+            ],
+            "unit_targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "scan",
+            "type": "contact",
+            "targets": [
+              "courier",
+              "pillar"
+            ],
+            "unit_targets": [
+              "courier",
+              "pillar"
+            ],
+            "declared_frames": 12,
+            "valid_frames": 12,
+            "longest_valid_frames": 12,
+            "latent_cells_any": 3,
+            "latent_cells_full": 3,
+            "safe_margin": 0.8438
+          },
+          {
+            "id": "glow",
+            "type": "deform",
+            "targets": [
+              "pillar"
+            ],
+            "unit_targets": [
+              "pillar"
+            ],
+            "declared_frames": 17,
+            "valid_frames": 17,
+            "longest_valid_frames": 17,
+            "latent_cells_any": 5,
+            "latent_cells_full": 4,
+            "safe_margin": 1
+          },
+          {
+            "id": "shut",
+            "type": "motion",
+            "targets": [
+              "door_l",
+              "door_r"
+            ],
+            "unit_targets": [
+              "door_l",
+              "door_r"
+            ],
+            "declared_frames": 28,
+            "valid_frames": 28,
+            "longest_valid_frames": 28,
+            "latent_cells_any": 7,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          },
+          {
+            "id": "stand",
+            "type": "hold",
+            "targets": [
+              "woman"
+            ],
+            "unit_targets": [
+              "woman"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.7479237807991637,
+              2.4501692562104544,
+              7.271687871221435
+            ],
+            "target": [
+              0.10902742672008836,
+              1.25,
+              -0.8499999940395355
+            ],
+            "span": 3.8624210318388474
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.2100000003725295,
+              0,
+              -2
+            ],
+            "max": [
+              2.4280548538127062,
+              2.5,
+              0.30000001192092896
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "pillar",
+            "courier",
+            "woman",
+            "door_l",
+            "door_r"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "approach",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 60,
+            "old_visible_evidence": 60,
+            "signed_px": 0,
+            "raw_signed_px": 0,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 59,
+                "net_px": 0,
+                "raw_px": 0
+              }
+            ],
+            "net_peak_px": 0,
+            "net_vector": null,
+            "world_move": 0,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal_translate",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          {
+            "id": "raise",
+            "kind": "motion",
+            "targets": [
+              "courier"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 24,
+            "signed_px": 0,
+            "raw_signed_px": 0,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "courier",
+                "end_frame": 71,
+                "net_px": 0,
+                "raw_px": 0
+              }
+            ],
+            "net_peak_px": 0,
+            "net_vector": null,
+            "world_move": 0,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "FAIL",
+              "after": "approach",
+              "resolved_event": "approach",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          },
+          {
+            "id": "shut",
+            "kind": "motion",
+            "targets": [
+              "door_l",
+              "door_r"
+            ],
+            "declared_frames": 28,
+            "old_visible_evidence": 28,
+            "signed_px": -2.7956,
+            "raw_signed_px": -2.7956,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "door_l",
+                "end_frame": 123,
+                "net_px": -2.7956,
+                "raw_px": -2.7956
+              },
+              {
+                "id": "door_r",
+                "end_frame": 123,
+                "net_px": -0.2349,
+                "raw_px": -0.2349
+              }
+            ],
+            "net_peak_px": 62.0739,
+            "net_vector": [
+              62.01089999999999,
+              2.795599999999979
+            ],
+            "world_move": 0.4655,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "FAIL",
+              "after": "glow",
+              "resolved_event": "glow",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": null
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "c83b6db246bea654c5f436d02eb9a38fe9947cffb7660f93d1f6ea606b6dddf7"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "08c17978a9ee03d3d746829c3bbbe8ff52d5eea9b94db621c852fa9e3fec2da3"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:approach",
+              "event": "approach",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "right",
+              "signed_px": 0,
+              "raw_signed_px": 0,
+              "want": 144,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:approach",
+              "id": "approach",
+              "signed_px": 0,
+              "raw_signed_px": 0,
+              "direction": "right"
+            },
+            {
+              "code": "directional_screen:raise",
+              "event": "raise",
+              "subjects": [
+                "courier"
+              ],
+              "direction": "up",
+              "signed_px": 0,
+              "raw_signed_px": 0,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:raise",
+              "id": "raise",
+              "signed_px": 0,
+              "raw_signed_px": 0,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:scan",
+              "id": "scan",
+              "response_frames": 0
+            },
+            {
+              "code": "event_signal:glow",
+              "id": "glow",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "directional_screen:shut",
+              "event": "shut",
+              "subjects": [
+                "door_l",
+                "door_r"
+              ],
+              "direction": "up",
+              "signed_px": -2.7956,
+              "raw_signed_px": -2.7956,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            }
+          ],
+          "omitted": 10
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/symbolic/round_02/validation/preview.png",
+          "sha256": "19e086ec541a3b05163359496d7a514b32d5465c40c26b0191af10bd8dc3ba1f"
+        },
+        "wall_seconds": 8.43588351085782,
+        "finished_at": "2026-12-07T16:30:53.805593+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T16:30:53.881825+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T16:30:53.884410+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Missing required actors and actions: The 'delivery courier in a neon vest' is absent from the scene (only a red figure and a yellow figure are present). The 'woman with a suitcase' is missing her suitcase. The requested motion (courier approaching, raising phone to scan, elevator doors sliding shut) is not depicted; the figures remain static or the"
+    },
+    "status": "MODEL_OR_PATCH_FAILURE",
+    "error": {
+      "type": "ModelError",
+      "message": "ModelError: model finish=length empty=True",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 161, in semantic\n    txt=request(patch_messages(row[\"prompt\"],inv,plan,v.get(\"diagnostics\",{}),pic[\"path\"],a[\"critical_issue\"]),base/\"visual_call\",schema=patch_schema(inv),seed=seed,temperature=.5,max_tokens=8000)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=True\n"
+    },
+    "finished_at": "2026-12-07T16:37:11.741593+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "40a000b161d061e132b1b0c34af208abc56fd7f4cc827527e02ecc5eed38aa44",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 65585,
+    "sha256": "e9e25ff1313c99f16385a0db1fd1690530a1db3067abb1875c3498bbed8ba979"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/render_prompt.txt",
+    "sha256": "eb44526642d1600d73fc3eb71192f16c84eec0b1d03bfd939fcd91dc2f9b7f1b"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/lowered_ir.json",
+    "sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/candidates/sample_03/validation_0/preview.png",
+    "sha256": "3baf0d6c97f27caf5ca8f0581e53c44c59fb67673989de2fc2bc8928d007e849"
+  },
+  "render_seconds": 6.367863699793816,
+  "proxy_cpu_wall_s": 9.530204180628061,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 18213,
+    "cached_input_tokens": 0,
+    "output_tokens": 32968,
+    "reasoning_tokens": 18633,
+    "total_tokens": 51181,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 10,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1633.1539127454162,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 18213,
+    "cached_input_tokens": 0,
+    "output_tokens": 32968,
+    "reasoning_tokens": 18633,
+    "total_tokens": 51181,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 10,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1633.1539127454162,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 18213,
+    "cached_input_tokens": 0,
+    "output_tokens": 32968,
+    "reasoning_tokens": 18633,
+    "total_tokens": 51181,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 10,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1633.1539127454162,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 1010.0650095939636,
+    "cpu_union_s": 41.90176868438721,
+    "llm_cpu_union_s": 1042.607662677765,
+    "overlap_s": 9.359115600585938,
+    "llm_calls_sum_s": 1633.1625006198883,
+    "cpu_calls_sum_s": 45.680903673172
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 1043.483703803271,
+  "finished_at": "2026-12-07T16:37:34.190011+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766",
+      "started_at": "2026-12-07T16:37:21.680251+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f000.png",
+          "sha256": "a13e20cb1d1f37a4f47e396ba3adbedf0712c2d4020d4a3a999c3312fd1ca2ed"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f018.png",
+          "sha256": "0e7be0e50e2b67cb46fadd441d68e8cfb9feaeef8cd19e99f73134bc5b91020b"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f035.png",
+          "sha256": "05a6268b53adb8f39ec8a1e9d3d69063681ecdafb932e2c7f753289d682cef6e"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f053.png",
+          "sha256": "e34a3ede73aadfa96eb4565d385dbe6fb2ca4ea421a8e1534ceb944ad91ad862"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f070.png",
+          "sha256": "e8b0cb6ee3ff2bbb193fe03724cf9de5f540ecf31cc0e4e7ef4970dbd9b01817"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f088.png",
+          "sha256": "6136a3adf0ef818120c4cbe4cd94ea0a70f1748d061af28011acf6405bf2a60c"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f105.png",
+          "sha256": "d17cdad8d8947ca703b7235564d2a700842271b022fee566d9a0d8a19dd014f8"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0161/blind/f123.png",
+          "sha256": "0df3ab507d23be9ab4360f1acbd76a100b49ee76da34d89605e131e322d0c323"
+        }
+      ],
+      "fitted_ir_sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766",
+      "deterministic_seek": true,
+      "wall_seconds": 5.021385610103607,
+      "finished_at": "2026-12-07T16:37:26.701541+00:00"
+    },
+    "prompt_sha256": "40a000b161d061e132b1b0c34af208abc56fd7f4cc827527e02ecc5eed38aa44",
+    "fitted_ir_sha256": "067911b92bf325a0c17c80d0d8f6f985f5a04780e0493fcb95b91d11ff8dd766",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 1,
+      "layout": 1,
+      "action": 1,
+      "reason": "Content: Only a red figure, a yellow figure, a blue pillar, and two door panels are present; the required mirrored reflection, neon vest, suitcase, phone, QR code, and glowing floor indicator are absent. Layout: The camera is a static side view of a flat scene; there is no mirrored pillar or reflection framing the courier as requested. Action: The red figure moves toward the pillar and the doors slide shut, but there is no visible phone-raising, scanning, or panel-glow sequence.",
+      "score": 0.25,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4274,
+      "cached_input_tokens": 0,
+      "output_tokens": 137,
+      "reasoning_tokens": 0,
+      "total_tokens": 4411,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 7.39594816416502,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4de5a9142d06f0123f36f123af28509907f2a52d9bb804e3d916b791d8ca7f60",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "65d07f29414e39fb3ffa6e4533c75aba46cec36b1c7112bf8ccbbee55ab8bf0f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "65d07f29414e39fb3ffa6e4533c75aba46cec36b1c7112bf8ccbbee55ab8bf0f",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.00450237095356,
+      "finished_at": "2026-12-08T21:21:17.653856+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:06.649242+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a green humanoid figure and a red, four-legged creature with a wide, flat head. The red creature is not an elephant, and the green figure is not clearly identifiable as a girl. The spatial relationship of the figure being to the left of the creature is present, but the core subjects are incorrect. The figure performs a walking animation, but the overall scene fails to match the prompt's essential requirements.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 11.005733624100685,
+  "wall_seconds": 11.246337682008743,
+  "finished_at": "2026-12-08T21:21:17.655002+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_spatial_0088/candidate.mp4"
+}

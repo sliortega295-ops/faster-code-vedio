@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s1024__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ea7537de5feece149ff634a90290b9caa808fdee4dff71db70f26a7240d78186",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "6a9bcd8dedc65be163ee41f43c8dfd7ba3e80c84206703c8b9ec13e07b55bfa2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6a9bcd8dedc65be163ee41f43c8dfd7ba3e80c84206703c8b9ec13e07b55bfa2",
+      "usage": {
+        "input_tokens": 2355,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 13.062611244618893,
+      "finished_at": "2026-12-08T09:55:29.803912+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:16.741157+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames consistently show a green tractor with a rear plow on the right side of a red-roofed farmhouse, actively turning soil. The tractor moves forward along the dirt path, the plow engages the ground, and the camera tracks the action smoothly. All explicit prompt elements (tractor, plowing, right of farmhouse) are present and correctly oriented with stable identity and natural motion.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 13.064413148909807,
+  "wall_seconds": 13.448407612740993,
+  "finished_at": "2026-12-08T09:55:29.805606+00:00",
+  "usage": {
+    "input_tokens": 2355,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s1024__tc_spatial_0175/candidate.mp4"
+}

@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "id": "girl",
+      "label": "girl",
+      "shape": "biped",
+      "size": [
+        0.5,
+        1.6,
+        0.4
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "elephant",
+      "label": "elephant",
+      "shape": "quadruped",
+      "size": [
+        3,
+        2,
+        1.5
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "girl"
+      ],
+      "description": "girl walks",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "left_of",
+      "kind": "split",
+      "subjects": [
+        "girl",
+        "elephant"
+      ],
+      "description": "girl is on the left of elephant"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "elephant"
+      ],
+      "description": "elephant stands still"
+    }
+  ]
+}

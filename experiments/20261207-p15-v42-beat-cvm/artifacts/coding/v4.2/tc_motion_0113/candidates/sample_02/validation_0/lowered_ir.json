@@ -1,0 +1,163 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "suitcase",
+      "label": "suitcase",
+      "pos": [
+        2.2,
+        0.42000000000000004,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.9,
+            0.6,
+            0.25
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "body",
+          "color_id": "brown"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.4,
+            0.15,
+            0.08
+          ],
+          "pos": [
+            0,
+            0.375,
+            0
+          ],
+          "id": "handle",
+          "color_id": "brown"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.12,
+            0.06,
+            0.12
+          ],
+          "pos": [
+            -0.3,
+            -0.33,
+            0
+          ],
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "id": "wheel_l",
+          "color_id": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 120
+          }
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.12,
+            0.06,
+            0.12
+          ],
+          "pos": [
+            0.3,
+            -0.33,
+            0
+          ],
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "id": "wheel_r",
+          "color_id": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 120
+          }
+        }
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            2.2,
+            0.39,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.168,
+          "pos": [
+            -2.2,
+            0.39,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.4693626385066483,
+      1.5471666942468478,
+      7.543579885626046
+    ],
+    "target": [
+      0.01830495356037165,
+      0.43242640741300487,
+      0
+    ],
+    "span": 3.7899827375629043
+  },
+  "events": [
+    {
+      "id": "roll_left",
+      "type": "motion",
+      "subjects": [
+        "suitcase"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.168,
+      "evidence": [
+        "suitcase"
+      ]
+    },
+    {
+      "id": "wheels_spin",
+      "type": "motion",
+      "subjects": [
+        "suitcase"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.168,
+      "evidence": [
+        "suitcase"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "12bada3fb8d33c5eb4596aa2be10e08e8695a72f2ecc788c03890098c2bb4b18",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "7a0c1eed25e34c14ddb2733e160495c206f3f794c2e343fc1656476633d45d04",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7a0c1eed25e34c14ddb2733e160495c206f3f794c2e343fc1656476633d45d04",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.228039354085922,
+      "finished_at": "2026-12-08T21:24:53.195001+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:44.966857+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a static, low-poly 3D scene. A grey, blocky figure is sitting to the left of a red vending machine, which matches the layout. However, the figure is not a recognizable gorilla, and the background is a plain grey void, not a forest. The scene is completely static with no action or camera movement.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.229208055883646,
+  "wall_seconds": 8.46591455116868,
+  "finished_at": "2026-12-08T21:24:53.196087+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_spatial_0011/candidate.mp4"
+}

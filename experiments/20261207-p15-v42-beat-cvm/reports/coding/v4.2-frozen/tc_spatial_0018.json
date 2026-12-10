@@ -1,0 +1,2175 @@
+{
+  "status": "PASS",
+  "pilot": "tc_spatial_0018",
+  "version": "v4.2-frozen",
+  "seed": 42,
+  "selected_sample": 2,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_00",
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 87, in initial\n    raw=initial_call(row,version,i,\"inventory\",inventory_messages(row[\"prompt\"]),inventory_schema(),base,reuse)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 80, in initial_call\n    return request(messages,base/(kind+\"_call\"),schema=schema,seed=42+i,temperature=.75,max_tokens=12000)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      }
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:43:41.107042+00:00",
+        "inventory_sha256": "a3237691b822477ba4131924f04447fe17860a2f3c75d0e25a22f475ddca3430",
+        "plan_sha256": "b2970da743e9e1558bbb62af65315ba135f076c223c8e4a0510afeb6df115d5c",
+        "lower_seconds": 0.002298075705766678,
+        "compile": {
+          "ok": true,
+          "seconds": 5.46470000076294,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05719621852040291,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.02489999771118164,
+        "projection_seconds": 2.0315,
+        "extended_seconds": 0.034300003051757816,
+        "safe_margin": 0.9217,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "pos_right"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "pos_right",
+            "description": "toddler is to the right of the dog"
+          },
+          {
+            "code": "after_requirement_unbound",
+            "event": "walk",
+            "after": "pos_right",
+            "candidate_events": []
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "AUDIT_UNBOUND_REQUIREMENT",
+              "after": "pos_right",
+              "candidate_events": []
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "toddler",
+            "f": 123,
+            "border_margin": 0.12710577018381944,
+            "bbox_px": [
+              790.835214335916,
+              235.82348072746348,
+              837.9784606235334,
+              339.0837500745886
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "dog",
+            "f": 0,
+            "border_margin": 0.1200000000000001,
+            "bbox_px": [
+              115.2000000000001,
+              244.84194784471646,
+              198.8592488642135,
+              312.19606105636797
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "toddler",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "toddler"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 47.3919,
+            "max_occlusion": 0.0022,
+            "safe_fraction": 0.8065,
+            "min_grid_cells_25pct": 8,
+            "safe_margin": 0.8329
+          },
+          {
+            "id": "dog",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "dog"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 53.8321,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 10,
+            "safe_margin": 0.9323
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "toddler"
+            ],
+            "unit_targets": [
+              "toddler"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.9488204773581024,
+              1.6520743774665747,
+              8.4698613686496
+            ],
+            "target": [
+              1.190959394879282,
+              0.3977999990984798,
+              -0.017962282711790054
+            ],
+            "span": 4.310718677892797
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7790000140666962,
+              0,
+              -0.2319245671521148
+            ],
+            "max": [
+              4.16091880382526,
+              0.7955999981969596,
+              0.19600000172853468
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "toddler",
+            "dog"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "walk",
+            "kind": "motion",
+            "targets": [
+              "toddler"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 298.0835,
+            "raw_signed_px": 298.0835,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "toddler",
+                "end_frame": 123,
+                "net_px": 298.0835,
+                "raw_px": 298.0835
+              }
+            ],
+            "net_peak_px": 298.3653,
+            "net_vector": [
+              298.08349999999996,
+              12.965599999999995
+            ],
+            "world_move": 2.483,
+            "rotation_deg": 19.6875,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "AUDIT_UNBOUND_REQUIREMENT",
+              "after": "pos_right",
+              "candidate_events": []
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "357e243eaa3cb1e91767c702883813d3c29b57ac0a27782b5ba57a75474f32a7"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "acb057a30618eda7e12a491202f5ab93369d701fb09c2e91d9b688738453c43f"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "framing48:toddler",
+              "id": "toddler",
+              "diameter": 47.3919,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_01/validation_0/preview.png",
+          "sha256": "2d797044dd472ad924079779febae5fbc17f14222217ac2a361e6ec039c8d2b2"
+        },
+        "wall_seconds": 10.52346969768405,
+        "finished_at": "2026-12-07T16:43:51.630522+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:44:19.990674+00:00",
+        "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+        "plan_sha256": "5a623481193aad93785362ec2267a1887e36588d4c80bdbe174bb0c66c2cd316",
+        "lower_seconds": 0.0024812407791614532,
+        "compile": {
+          "ok": true,
+          "seconds": 5.781599998474121,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.055854395031929016,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.024799999237060548,
+        "projection_seconds": 2.1591999969482423,
+        "extended_seconds": 0.03770000076293945,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "toddler is to the right of dog"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "dog",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              236.7798523946087,
+              319.8506606775486,
+              389.95324881438273
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "toddler",
+            "f": 120,
+            "border_margin": 0.12012442278208948,
+            "bbox_px": [
+              755.2975980860372,
+              154.0458999691782,
+              844.6805541291941,
+              342.4040849118877
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "dog",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "dog"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 100.0892,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 40,
+            "safe_margin": 1
+          },
+          {
+            "id": "toddler",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "toddler"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 88.3601,
+            "max_occlusion": 0.0013,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 29,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "toddler"
+            ],
+            "unit_targets": [
+              "toddler"
+            ],
+            "declared_frames": 120,
+            "valid_frames": 120,
+            "longest_valid_frames": 120,
+            "latent_cells_any": 30,
+            "latent_cells_full": 30,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.082732590898848,
+              1.2085529837504878,
+              3.0491685780742497
+            ],
+            "target": [
+              0.00013284191173457138,
+              0.3232124997913838,
+              -0.5579999990016222
+            ],
+            "span": 1.9783665098881267
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.9550000011920929,
+              0,
+              -1.5570000000298023
+            ],
+            "max": [
+              0.9552656850155621,
+              0.6464249995827676,
+              0.4410000020265579
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "dog",
+            "toddler"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "c194fd066331d181b4120b04999de5d4745f6f2415944f41288f20308ab83455"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "c2f998b3957cab0557a9901c1037164a9055b1b9b1eb2fa26ec444dceb617833"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/preview.png",
+          "sha256": "30b8bbb27719a87c9cc0dc9eb549a0b1786cf1557b9adbda8ddf71f4e76b2d28"
+        },
+        "wall_seconds": 11.045751295983791,
+        "finished_at": "2026-12-07T16:44:31.036432+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:42:56.457649+00:00",
+        "inventory_sha256": "0a23747170c051a44bcd89ab31ee05448d2b9ca68bb794e7b1dbcfa7a3d6baaf",
+        "plan_sha256": "fc00602d524baee4aef92199af1574e9ab5d501513faae0c48c5d92f890ae34c",
+        "lower_seconds": 0.0017210021615028381,
+        "compile": {
+          "ok": true,
+          "seconds": 0.44279999923706054,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.050994738936424255,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.025200000762939455,
+        "projection_seconds": 2.1078000030517576,
+        "extended_seconds": 0.0355,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "toddler is to the right of the dog"
+          }
+        ],
+        "inventory_warnings": [
+          {
+            "code": "absent_temporal_predecessor",
+            "event": "walk"
+          }
+        ],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "toddler",
+            "f": 123,
+            "border_margin": 0.11999999999999993,
+            "bbox_px": [
+              767.8566098578688,
+              163.4285495368147,
+              844.8000000000001,
+              300.73970055923934
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "dog",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              273.0870067308896,
+              235.48819607400495,
+              382.67690703392407
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "toddler",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "toddler"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 71.1863,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 21,
+            "safe_margin": 1
+          },
+          {
+            "id": "dog",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "dog"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 76.0966,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 23,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "toddler"
+            ],
+            "unit_targets": [
+              "toddler"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.473533871060689,
+              1.5087489166679735,
+              3.4942380517384644
+            ],
+            "target": [
+              -0.37370572061409335,
+              0.2983500009536743,
+              -1.4373255823639244
+            ],
+            "span": 2.5469163398993415
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.4169999927282333,
+              0,
+              -3.046151163446349
+            ],
+            "max": [
+              0.6695885515000466,
+              0.5967000019073486,
+              0.17149999871850014
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "toddler",
+            "dog"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "d0e67a3b974545219ce682db7c4a644f3644d2d7c53faf8487ef1e86bc2ba080"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "d17c77182e3fe51798e5109e62ebb74d9f28cc6e4ead89615342ddffd2e5f835"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_03/validation_0/preview.png",
+          "sha256": "b9c4f862ca9a0371e4316f82ee13a6e8d8b81873a312f2afce958364802536c4"
+        },
+        "wall_seconds": 5.53281594067812,
+        "finished_at": "2026-12-07T16:43:01.990475+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:44:19.990674+00:00",
+    "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+    "plan_sha256": "5a623481193aad93785362ec2267a1887e36588d4c80bdbe174bb0c66c2cd316",
+    "lower_seconds": 0.0024812407791614532,
+    "compile": {
+      "ok": true,
+      "seconds": 5.781599998474121,
+      "meshes": 17,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.055854395031929016,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.024799999237060548,
+    "projection_seconds": 2.1591999969482423,
+    "extended_seconds": 0.03770000076293945,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "right_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "right_of",
+        "description": "toddler is to the right of dog"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "walk": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "dog",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          236.7798523946087,
+          319.8506606775486,
+          389.95324881438273
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "toddler",
+        "f": 120,
+        "border_margin": 0.12012442278208948,
+        "bbox_px": [
+          755.2975980860372,
+          154.0458999691782,
+          844.6805541291941,
+          342.4040849118877
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "dog",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "dog"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 100.0892,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 40,
+        "safe_margin": 1
+      },
+      {
+        "id": "toddler",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "toddler"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 88.3601,
+        "max_occlusion": 0.0013,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 29,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "walk",
+        "type": "motion",
+        "targets": [
+          "toddler"
+        ],
+        "unit_targets": [
+          "toddler"
+        ],
+        "declared_frames": 120,
+        "valid_frames": 120,
+        "longest_valid_frames": 120,
+        "latent_cells_any": 30,
+        "latent_cells_full": 30,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.082732590898848,
+          1.2085529837504878,
+          3.0491685780742497
+        ],
+        "target": [
+          0.00013284191173457138,
+          0.3232124997913838,
+          -0.5579999990016222
+        ],
+        "span": 1.9783665098881267
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.9550000011920929,
+          0,
+          -1.5570000000298023
+        ],
+        "max": [
+          0.9552656850155621,
+          0.6464249995827676,
+          0.4410000020265579
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "dog",
+        "toddler"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/lowered_ir.json",
+      "sha256": "c194fd066331d181b4120b04999de5d4745f6f2415944f41288f20308ab83455"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/rgb_qa.json",
+      "sha256": "c2f998b3957cab0557a9901c1037164a9055b1b9b1eb2fa26ec444dceb617833"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/preview.png",
+      "sha256": "30b8bbb27719a87c9cc0dc9eb549a0b1786cf1557b9adbda8ddf71f4e76b2d28"
+    },
+    "wall_seconds": 11.045751295983791,
+    "finished_at": "2026-12-07T16:44:31.036432+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T17:18:45.038588+00:00",
+    "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+    "plan_sha256": "b48dc51cee69a9900e2d0d6db80fd53d4e11fd526eaa08b1d268d6c3fcf39210",
+    "lower_seconds": 0.003137703984975815,
+    "compile": {
+      "ok": true,
+      "seconds": 8.201399997711182,
+      "meshes": 17,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.030044831335544586,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.0115,
+    "projection_seconds": 2.6012000007629394,
+    "extended_seconds": 0.03390000152587891,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "right_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "right_of",
+        "description": "toddler is to the right of dog"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "walk": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "dog",
+        "f": 0,
+        "border_margin": 0.11999999999999988,
+        "bbox_px": [
+          115.19999999999989,
+          262.15505964133075,
+          288.6779275773709,
+          391.9968264986447
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "toddler",
+        "f": 120,
+        "border_margin": 0.17516948751977518,
+        "bbox_px": [
+          716.0692982507751,
+          171.0385819225017,
+          791.8372919810158,
+          330.7057310922829
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "dog",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "dog"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 84.5306,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 27,
+        "safe_margin": 1
+      },
+      {
+        "id": "toddler",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "toddler"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 73.855,
+        "max_occlusion": 0.0009,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 20,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "walk",
+        "type": "motion",
+        "targets": [
+          "toddler"
+        ],
+        "unit_targets": [
+          "toddler"
+        ],
+        "declared_frames": 120,
+        "valid_frames": 120,
+        "longest_valid_frames": 120,
+        "latent_cells_any": 30,
+        "latent_cells_full": 30,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.622599269325664,
+          1.4380573936037266,
+          3.507459271749835
+        ],
+        "target": [
+          0.00013284191173457138,
+          0.3232124997913838,
+          -1.03478582167473
+        ],
+        "span": 2.3338647110040402
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.9550000011920929,
+          -1.3877787807814457e-17,
+          -2.510571645376018
+        ],
+        "max": [
+          0.9552656850155621,
+          0.6464249995827676,
+          0.4410000020265579
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "dog",
+        "toddler"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0018/validation_uniform/lowered_ir.json",
+      "sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0018/validation_uniform/rgb_qa.json",
+      "sha256": "84939f9b9a7cd4c18583b85b1618412f4da44b830bb807b55a3d49d0103d5ef1"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0018/validation_uniform/preview.png",
+      "sha256": "d38312af1f1be7e045a7c2794fd11b9d643324ee3d3d1aa1bab4e38aa7fbfd27"
+    },
+    "wall_seconds": 13.511772096157074,
+    "finished_at": "2026-12-07T17:18:58.550370+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:44:19.990674+00:00",
+    "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+    "plan_sha256": "5a623481193aad93785362ec2267a1887e36588d4c80bdbe174bb0c66c2cd316",
+    "lower_seconds": 0.0024812407791614532,
+    "compile": {
+      "ok": true,
+      "seconds": 5.781599998474121,
+      "meshes": 17,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.055854395031929016,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.024799999237060548,
+    "projection_seconds": 2.1591999969482423,
+    "extended_seconds": 0.03770000076293945,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "right_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "right_of",
+        "description": "toddler is to the right of dog"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "walk": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "dog",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          236.7798523946087,
+          319.8506606775486,
+          389.95324881438273
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "toddler",
+        "f": 120,
+        "border_margin": 0.12012442278208948,
+        "bbox_px": [
+          755.2975980860372,
+          154.0458999691782,
+          844.6805541291941,
+          342.4040849118877
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "dog",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "dog"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 100.0892,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 40,
+        "safe_margin": 1
+      },
+      {
+        "id": "toddler",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "toddler"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 88.3601,
+        "max_occlusion": 0.0013,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 29,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "walk",
+        "type": "motion",
+        "targets": [
+          "toddler"
+        ],
+        "unit_targets": [
+          "toddler"
+        ],
+        "declared_frames": 120,
+        "valid_frames": 120,
+        "longest_valid_frames": 120,
+        "latent_cells_any": 30,
+        "latent_cells_full": 30,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.082732590898848,
+          1.2085529837504878,
+          3.0491685780742497
+        ],
+        "target": [
+          0.00013284191173457138,
+          0.3232124997913838,
+          -0.5579999990016222
+        ],
+        "span": 1.9783665098881267
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.9550000011920929,
+          0,
+          -1.5570000000298023
+        ],
+        "max": [
+          0.9552656850155621,
+          0.6464249995827676,
+          0.4410000020265579
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "dog",
+        "toddler"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/lowered_ir.json",
+      "sha256": "c194fd066331d181b4120b04999de5d4745f6f2415944f41288f20308ab83455"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/rgb_qa.json",
+      "sha256": "c2f998b3957cab0557a9901c1037164a9055b1b9b1eb2fa26ec444dceb617833"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/candidates/sample_02/validation_0/preview.png",
+      "sha256": "30b8bbb27719a87c9cc0dc9eb549a0b1786cf1557b9adbda8ddf71f4e76b2d28"
+    },
+    "wall_seconds": 11.045751295983791,
+    "finished_at": "2026-12-07T16:44:31.036432+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T16:50:58.688727+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": true,
+    "audit": {
+      "pass": false,
+      "critical_issue": "The requested action of 'walking' is absent; the green figure (toddler) remains in a static standing pose with no leg movement or forward displacement across all frames, while the red figure (dog) also remains stationary."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T16:52:45.026494+00:00",
+      "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+      "plan_sha256": "b48dc51cee69a9900e2d0d6db80fd53d4e11fd526eaa08b1d268d6c3fcf39210",
+      "lower_seconds": 0.0031790658831596375,
+      "compile": {
+        "ok": true,
+        "seconds": 3.823199996948242,
+        "meshes": 17,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.03046700730919838,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.014200000762939454,
+      "projection_seconds": 2.6458999977111817,
+      "extended_seconds": 0.03390000152587891,
+      "safe_margin": 1,
+      "requirement_coverage": 0.5,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "right_of"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "right_of",
+          "description": "toddler is to the right of dog"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "walk": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "dog",
+          "f": 0,
+          "border_margin": 0.11999999999999988,
+          "bbox_px": [
+            115.19999999999989,
+            262.15505964133075,
+            288.6779275773709,
+            391.9968264986447
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "toddler",
+          "f": 120,
+          "border_margin": 0.17516948751977518,
+          "bbox_px": [
+            716.0692982507751,
+            171.0385819225017,
+            791.8372919810158,
+            330.7057310922829
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "dog",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "dog"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 84.5306,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 27,
+          "safe_margin": 1
+        },
+        {
+          "id": "toddler",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "toddler"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 73.855,
+          "max_occlusion": 0.0009,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 20,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "walk",
+          "type": "motion",
+          "targets": [
+            "toddler"
+          ],
+          "unit_targets": [
+            "toddler"
+          ],
+          "declared_frames": 120,
+          "valid_frames": 120,
+          "longest_valid_frames": 120,
+          "latent_cells_any": 30,
+          "latent_cells_full": 30,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            2.622599269325664,
+            1.4380573936037266,
+            3.507459271749835
+          ],
+          "target": [
+            0.00013284191173457138,
+            0.3232124997913838,
+            -1.03478582167473
+          ],
+          "span": 2.3338647110040402
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -0.9550000011920929,
+            -1.3877787807814457e-17,
+            -2.510571645376018
+          ],
+          "max": [
+            0.9552656850155621,
+            0.6464249995827676,
+            0.4410000020265579
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "dog",
+          "toddler"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/lowered_ir.json",
+        "sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/rgb_qa.json",
+        "sha256": "84939f9b9a7cd4c18583b85b1618412f4da44b830bb807b55a3d49d0103d5ef1"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/preview.png",
+        "sha256": "d38312af1f1be7e045a7c2794fd11b9d643324ee3d3d1aa1bab4e38aa7fbfd27"
+      },
+      "wall_seconds": 9.29614032059908,
+      "finished_at": "2026-12-07T16:52:54.322641+00:00"
+    },
+    "nonregression_pass": true,
+    "rejection_reasons": [],
+    "state": {
+      "inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/inventory.json",
+      "plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/plan.json",
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:52:45.026494+00:00",
+        "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+        "plan_sha256": "b48dc51cee69a9900e2d0d6db80fd53d4e11fd526eaa08b1d268d6c3fcf39210",
+        "lower_seconds": 0.0031790658831596375,
+        "compile": {
+          "ok": true,
+          "seconds": 3.823199996948242,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.03046700730919838,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.014200000762939454,
+        "projection_seconds": 2.6458999977111817,
+        "extended_seconds": 0.03390000152587891,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "toddler is to the right of dog"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "dog",
+            "f": 0,
+            "border_margin": 0.11999999999999988,
+            "bbox_px": [
+              115.19999999999989,
+              262.15505964133075,
+              288.6779275773709,
+              391.9968264986447
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "toddler",
+            "f": 120,
+            "border_margin": 0.17516948751977518,
+            "bbox_px": [
+              716.0692982507751,
+              171.0385819225017,
+              791.8372919810158,
+              330.7057310922829
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "dog",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "dog"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 84.5306,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 27,
+            "safe_margin": 1
+          },
+          {
+            "id": "toddler",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "toddler"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 73.855,
+            "max_occlusion": 0.0009,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 20,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "toddler"
+            ],
+            "unit_targets": [
+              "toddler"
+            ],
+            "declared_frames": 120,
+            "valid_frames": 120,
+            "longest_valid_frames": 120,
+            "latent_cells_any": 30,
+            "latent_cells_full": 30,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.622599269325664,
+              1.4380573936037266,
+              3.507459271749835
+            ],
+            "target": [
+              0.00013284191173457138,
+              0.3232124997913838,
+              -1.03478582167473
+            ],
+            "span": 2.3338647110040402
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.9550000011920929,
+              -1.3877787807814457e-17,
+              -2.510571645376018
+            ],
+            "max": [
+              0.9552656850155621,
+              0.6464249995827676,
+              0.4410000020265579
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "dog",
+            "toddler"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/lowered_ir.json",
+          "sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/rgb_qa.json",
+          "sha256": "84939f9b9a7cd4c18583b85b1618412f4da44b830bb807b55a3d49d0103d5ef1"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/preview.png",
+          "sha256": "d38312af1f1be7e045a7c2794fd11b9d643324ee3d3d1aa1bab4e38aa7fbfd27"
+        },
+        "wall_seconds": 9.29614032059908,
+        "finished_at": "2026-12-07T16:52:54.322641+00:00"
+      }
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T16:52:54.410926+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 119517,
+    "sha256": "e681764b303162c5058c281eff24c54c35c2a0e6921c90d7a413e321e31da162"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/render_prompt.txt",
+    "sha256": "b79b9b090b906de9cdc8e2ec107c3b16b21e265f8101e28c361dff3fe8701781"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/lowered_ir.json",
+    "sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/semantic/validation/preview.png",
+    "sha256": "d38312af1f1be7e045a7c2794fd11b9d643324ee3d3d1aa1bab4e38aa7fbfd27"
+  },
+  "render_seconds": 5.806489314883947,
+  "proxy_cpu_wall_s": 11.522066712379456,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 11692,
+    "cached_input_tokens": 0,
+    "output_tokens": 22308,
+    "reasoning_tokens": 6134,
+    "total_tokens": 34000,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1048.0164320468903,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 11692,
+    "cached_input_tokens": 0,
+    "output_tokens": 22308,
+    "reasoning_tokens": 6134,
+    "total_tokens": 34000,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1048.0164320468903,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 11692,
+    "cached_input_tokens": 0,
+    "output_tokens": 22308,
+    "reasoning_tokens": 6134,
+    "total_tokens": 34000,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1048.0164320468903,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 671.3724632263184,
+    "cpu_union_s": 47.92018365859985,
+    "llm_cpu_union_s": 692.1905829906464,
+    "overlap_s": 27.10206389427185,
+    "llm_calls_sum_s": 1048.0189900398254,
+    "cpu_calls_sum_s": 47.92018365859985
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 692.7086817920208,
+  "finished_at": "2026-12-07T16:53:15.317118+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57",
+      "started_at": "2026-12-07T16:53:06.322736+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f000.png",
+          "sha256": "0485d7a7968124a691155916e464fbb4d29f1dc4a197e77e43844f74be7616bd"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f018.png",
+          "sha256": "f44228fd44b4d7d17e4978d6b74e708bfcee03e85844c58e533cd2be9124463b"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f035.png",
+          "sha256": "346728fd34e2fd0f6d5b6d24ed37860a78f1797b85db9158dd0995cfd3c4e73f"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f053.png",
+          "sha256": "adb33d02f03d54f1e3c7fd2e74e3f51c52ec3e8761d3e3605c68eba3f6774f4e"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f070.png",
+          "sha256": "6e6522f92e6904126fdcc412292118fcd79afb3eba8c28e0119a9a449c63235d"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f088.png",
+          "sha256": "072292a309b3ee88f0f4e600a789be91b4517a71d0cdb0d143730c9b10f0bf64"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f105.png",
+          "sha256": "3a6e0f9c398c383aecd8e095acfb356faa4c554794ff86b68cae873df241c10b"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0018/blind/f123.png",
+          "sha256": "644b440405bb5a697bb33a4bce6f1a6ad254418db5d11e9a7112e4b0f549635b"
+        }
+      ],
+      "fitted_ir_sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57",
+      "deterministic_seek": true,
+      "wall_seconds": 2.52544217184186,
+      "finished_at": "2026-12-07T16:53:08.848074+00:00"
+    },
+    "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+    "fitted_ir_sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 3,
+      "action": 2,
+      "reason": "Content: A red dog and a green human figure are present, but the human is a full-sized adult, not a toddler, and the background is a generic grid rather than a park. Layout: The human is correctly positioned to the right of the dog, and the camera angle is consistent. Action: The dog's legs move in a walking cycle, but the human figure remains largely static with minimal leg movement, failing to clearly depict walking.",
+      "score": 0.5833333333333334,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4203,
+      "cached_input_tokens": 0,
+      "output_tokens": 123,
+      "reasoning_tokens": 0,
+      "total_tokens": 4326,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 6.3897166810929775,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  },
+  "compiler_reconciliation": {
+    "task": "tc_spatial_0018",
+    "prior_status": "PASS",
+    "prior_coding_sha256": "ec245d790d5ecf201abfb44c80c82645f0fc4737d9fbe135ea184e8500545dcb",
+    "status": "UNCHANGED",
+    "at": "2026-12-07T17:18:44.871801+00:00",
+    "compiler_sha256": "ae834fe94305d72584ff4edbbac62d641ce33a9723851f20b445498ea7f516ea",
+    "lowered_pre_camera_exact": true,
+    "lowered_sha256": "7023ed6b3ed774b5b9755713fe0356403a0fae4839198e6629ce0f5d3e73cef6",
+    "reused_proxy_sha256": "e681764b303162c5058c281eff24c54c35c2a0e6921c90d7a413e321e31da162",
+    "validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T17:18:45.038588+00:00",
+      "inventory_sha256": "128e98f72339ab5c0e10b099cbb12282e2ce109b022948171ec84f7ded57ef71",
+      "plan_sha256": "b48dc51cee69a9900e2d0d6db80fd53d4e11fd526eaa08b1d268d6c3fcf39210",
+      "lower_seconds": 0.003137703984975815,
+      "compile": {
+        "ok": true,
+        "seconds": 8.201399997711182,
+        "meshes": 17,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.030044831335544586,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.0115,
+      "projection_seconds": 2.6012000007629394,
+      "extended_seconds": 0.03390000152587891,
+      "safe_margin": 1,
+      "requirement_coverage": 0.5,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "right_of"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "right_of",
+          "description": "toddler is to the right of dog"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "walk": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "dog",
+          "f": 0,
+          "border_margin": 0.11999999999999988,
+          "bbox_px": [
+            115.19999999999989,
+            262.15505964133075,
+            288.6779275773709,
+            391.9968264986447
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "toddler",
+          "f": 120,
+          "border_margin": 0.17516948751977518,
+          "bbox_px": [
+            716.0692982507751,
+            171.0385819225017,
+            791.8372919810158,
+            330.7057310922829
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "dog",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "dog"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 84.5306,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 27,
+          "safe_margin": 1
+        },
+        {
+          "id": "toddler",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "toddler"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 73.855,
+          "max_occlusion": 0.0009,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 20,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "walk",
+          "type": "motion",
+          "targets": [
+            "toddler"
+          ],
+          "unit_targets": [
+            "toddler"
+          ],
+          "declared_frames": 120,
+          "valid_frames": 120,
+          "longest_valid_frames": 120,
+          "latent_cells_any": 30,
+          "latent_cells_full": 30,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            2.622599269325664,
+            1.4380573936037266,
+            3.507459271749835
+          ],
+          "target": [
+            0.00013284191173457138,
+            0.3232124997913838,
+            -1.03478582167473
+          ],
+          "span": 2.3338647110040402
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -0.9550000011920929,
+            -1.3877787807814457e-17,
+            -2.510571645376018
+          ],
+          "max": [
+            0.9552656850155621,
+            0.6464249995827676,
+            0.4410000020265579
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "dog",
+          "toddler"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0018/validation_uniform/lowered_ir.json",
+        "sha256": "6e9be4482554787fb0802548f8f7aca11eac8fc721ce1074e563d5d1ef6afb57"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0018/validation_uniform/rgb_qa.json",
+        "sha256": "84939f9b9a7cd4c18583b85b1618412f4da44b830bb807b55a3d49d0103d5ef1"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0018/validation_uniform/preview.png",
+        "sha256": "d38312af1f1be7e045a7c2794fd11b9d643324ee3d3d1aa1bab4e38aa7fbfd27"
+      },
+      "wall_seconds": 13.511772096157074,
+      "finished_at": "2026-12-07T17:18:58.550370+00:00"
+    },
+    "old_gate": true,
+    "new_gate": true,
+    "cpu_validation_wall_s": 13.511772096157074,
+    "cpu_seconds": 13.782712329179049
+  },
+  "source_initial_receipt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2/tc_spatial_0018.json",
+    "sha256": "ec245d790d5ecf201abfb44c80c82645f0fc4737d9fbe135ea184e8500545dcb"
+  }
+}

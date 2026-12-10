@@ -1,0 +1,120 @@
+{
+  "placements": [
+    {
+      "id": "photographer",
+      "pos": [
+        -1.5,
+        0.9,
+        0.5
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "tripod",
+      "pos": [
+        0,
+        0.65,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "tree",
+      "pos": [
+        2.5,
+        1.45,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "photographer",
+      "parts": [
+        {
+          "id": "arm_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2,
+              "rotation": [
+                -40,
+                0,
+                15
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                -40,
+                0,
+                15
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "photographer",
+        "tripod"
+      ],
+      "gap": 0.5,
+      "requirement": "position_left"
+    },
+    {
+      "relation": "left_of",
+      "subjects": [
+        "tripod",
+        "tree"
+      ],
+      "gap": 1.0,
+      "requirement": "position_left"
+    }
+  ],
+  "events": [
+    {
+      "id": "setup",
+      "kind": "motion",
+      "subjects": [
+        "photographer"
+      ],
+      "actors": [
+        "photographer"
+      ],
+      "requirement": "setup",
+      "start": 0.5,
+      "end": 5.16,
+      "direction": "toward",
+      "after": "none",
+      "frame_exit": false
+    },
+    {
+      "id": "stationary",
+      "kind": "hold",
+      "subjects": [
+        "tree",
+        "tripod"
+      ],
+      "requirement": "stationary",
+      "start": 0,
+      "end": 5.16
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

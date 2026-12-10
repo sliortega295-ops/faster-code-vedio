@@ -1,0 +1,3604 @@
+{
+  "status": "PASS",
+  "pilot": "phy_133",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 2,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:28:00.655067+00:00",
+        "inventory_sha256": "b9409137a735cfb478416d340061a7dd0e841859086ff59ab29c9f28427ace8e",
+        "plan_sha256": "26aaa3c3e8eac94f8d32e127316b12beb8d859144a46e3f12a0abeeb111fc662",
+        "lower_seconds": 0.0016741789877414703,
+        "compile": {
+          "ok": true,
+          "seconds": 8.259700000762939,
+          "meshes": 4,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.047338150441646576,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 3,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.017400001525878905,
+        "projection_seconds": 1.485,
+        "extended_seconds": 0.026200000762939452,
+        "safe_margin": 0.5391,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "hurl": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "impact": {
+            "frame": 29,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "hurl",
+              "resolved_event": "hurl",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 29
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.12549163993091766,
+            "bbox_px": [
+              120.47197433368096,
+              183.04730912932737,
+              163.46686023140305,
+              309.54467880388404
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "rock",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              737.1762722001228,
+              260.16143064482986,
+              844.8,
+              363.21083965237744
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 33,
+            "longest_clear_frames": 33,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0.25,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "rock",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "rock"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 115.1168,
+            "max_occlusion": 0.0004,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 48,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "hurl",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 29,
+            "valid_frames": 29,
+            "longest_valid_frames": 29,
+            "latent_cells_any": 8,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          },
+          {
+            "id": "impact",
+            "type": "contact",
+            "targets": [
+              "bottle",
+              "rock"
+            ],
+            "unit_targets": [
+              "bottle",
+              "rock"
+            ],
+            "declared_frames": 19,
+            "valid_frames": 4,
+            "longest_valid_frames": 4,
+            "latent_cells_any": 2,
+            "latent_cells_full": 0,
+            "safe_margin": 0.1563
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.6985990647200735,
+              2.0253719158532073,
+              9.459565241366228
+            ],
+            "target": [
+              -0.375,
+              0.6274999995529652,
+              0
+            ],
+            "span": 4.78298757675768
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.6500000059604645,
+              0,
+              -0.30000001192092896
+            ],
+            "max": [
+              2.9000000059604645,
+              1.2549999991059304,
+              0.30000001192092896
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "rock"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "hurl",
+            "kind": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "declared_frames": 29,
+            "old_visible_evidence": 29,
+            "signed_px": 573.8043,
+            "raw_signed_px": 573.8043,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bottle",
+                "end_frame": 28,
+                "net_px": 573.8043,
+                "raw_px": 573.8043
+              }
+            ],
+            "net_peak_px": 574.3749,
+            "net_vector": [
+              573.8043,
+              25.596100000000035
+            ],
+            "world_move": 5.2986,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "signal",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "48fc86fc2c66898bcdaff1118141a240007198e40bbcccc7157e67b94df4ca99"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "f7e1883eed59a7dac06da9c511bac43c689197e7c34fab0ea8befa8fa9a9dd77"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:impact",
+              "id": "impact",
+              "response_frames": 1
+            },
+            {
+              "code": "diameter:bottle",
+              "id": "bottle",
+              "f": 43,
+              "d": 0,
+              "want": 32
+            },
+            {
+              "code": "event_bandwidth:impact",
+              "event": "impact",
+              "want": 8
+            },
+            {
+              "code": "occlusion:bottle",
+              "id": "bottle",
+              "f": 43,
+              "occ": 1,
+              "want": "<=.90"
+            },
+            {
+              "code": "framing48:bottle",
+              "id": "bottle",
+              "diameter": 0,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:hurl",
+              "id": "hurl",
+              "event": "hurl",
+              "reason": "unknown temporal event ID"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_00/validation_0/preview.png",
+          "sha256": "bcdfffe08de4aa760d24cdf37cab3e269266305a25b93978dbebee41affd350c"
+        },
+        "wall_seconds": 12.600097872316837,
+        "finished_at": "2026-12-07T16:28:13.255172+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:27:32.409497+00:00",
+        "inventory_sha256": "a560821b3c5dca6d34e8617214e70aac34c6cc0af5c589d2e292bfc4073fa3ff",
+        "plan_sha256": "18b1c086aec9292f7ff5dd6ebff3b5e41aadae51544f89989f335aaf3dab3f06",
+        "lower_seconds": 0.0020899511873722076,
+        "compile": {
+          "ok": true,
+          "seconds": 1.152,
+          "meshes": 5,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05673343315720558,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 3,
+        "extended_failed": 2,
+        "rgb_failed": 0,
+        "world_seconds": 0.024200000762939454,
+        "projection_seconds": 1.772400001525879,
+        "extended_seconds": 0.02989999771118164,
+        "safe_margin": 0.5,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [
+          {
+            "code": "absent_temporal_predecessor",
+            "event": "hurl"
+          }
+        ],
+        "observed_event_onsets": {
+          "hurl": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "impact": {
+            "frame": 72,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "hurl",
+              "resolved_event": "hurl",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 72
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.13192999093189245,
+            "bbox_px": [
+              126.65279129461675,
+              234.18802229753848,
+              166.68210018532076,
+              335.18247468796517
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "rock",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              657.0400531870432,
+              206.25241955057746,
+              844.7999999999998,
+              370.2347081805804
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 69,
+            "longest_clear_frames": 69,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0.5484,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "rock",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "rock"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 169.2418,
+            "max_occlusion": 0.0012,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 98,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "hurl",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 69,
+            "longest_valid_frames": 69,
+            "latent_cells_any": 18,
+            "latent_cells_full": 17,
+            "safe_margin": 1
+          },
+          {
+            "id": "impact",
+            "type": "contact",
+            "targets": [
+              "bottle",
+              "rock"
+            ],
+            "unit_targets": [
+              "bottle",
+              "rock"
+            ],
+            "declared_frames": 36,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.5864287337195755,
+              2.209897523871466,
+              10.084221898228105
+            ],
+            "target": [
+              0.3098664187704141,
+              0.719717983329381,
+              2.980232227667301e-09
+            ],
+            "span": 5.137335887422112
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.1500000059604645,
+              -2.7755575615628914e-17,
+              -0.5
+            ],
+            "max": [
+              3.7697328435012927,
+              1.439435966658762,
+              0.5000000059604645
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "rock"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "hurl",
+            "kind": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "declared_frames": 72,
+            "old_visible_evidence": 69,
+            "signed_px": 520.6048,
+            "raw_signed_px": 520.6048,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bottle",
+                "end_frame": 70,
+                "net_px": 520.6048,
+                "raw_px": 520.6048
+              }
+            ],
+            "net_peak_px": 522.597,
+            "net_vector": [
+              520.6048000000001,
+              45.58789999999999
+            ],
+            "world_move": 5.2986,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "990f3cfab663b45cfc1fc9e5a9540e964519c196570ca68798e502130a7cce56"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "ab3e35891c4218859fc77355f4bc11057ba00ad9f1e4ce2017ae249b8bc7d7fe"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:impact",
+              "id": "impact",
+              "response_frames": 0
+            },
+            {
+              "code": "diameter:bottle",
+              "id": "bottle",
+              "f": 71,
+              "d": 0,
+              "want": 32
+            },
+            {
+              "code": "event_bandwidth:impact",
+              "event": "impact",
+              "want": 8
+            },
+            {
+              "code": "occlusion:bottle",
+              "id": "bottle",
+              "f": 71,
+              "occ": 1,
+              "want": "<=.90"
+            },
+            {
+              "code": "framing48:bottle",
+              "id": "bottle",
+              "diameter": 0,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_01/validation_0/preview.png",
+          "sha256": "104f16ca77c88c4ba75b1a23f8d8c6ceb18f440bd48370343ae189974d63096c"
+        },
+        "wall_seconds": 5.9029512740671635,
+        "finished_at": "2026-12-07T16:27:38.312455+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:29:48.655832+00:00",
+        "inventory_sha256": "3fb1a468400a9893ac04fa7429dd0c07c2cb10cbe72e058509f008355d540d2e",
+        "plan_sha256": "5836a6caf1897f98027e793e7c6269368e2f6231885ac11d466e82424b496ecd",
+        "lower_seconds": 0.0017369873821735382,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5067000007629394,
+          "meshes": 4,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.0437699630856514,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 2,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.0185,
+        "projection_seconds": 1.6165,
+        "extended_seconds": 0.026,
+        "safe_margin": 0.5375,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "hurl"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "hurl": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "collide",
+              "resolved_event": "collide",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 24,
+              "successor_onset_frame": 1
+            }
+          },
+          "collide": {
+            "frame": 24,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "hurl",
+              "resolved_event": "hurl",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 24
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.16194947603764287,
+            "bbox_px": [
+              155.47149699613715,
+              247.4457203256391,
+              216.06445339248967,
+              269.9438872806386
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "rock",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              493.9144870350904,
+              118.26867550065005,
+              844.8,
+              442.8568245394058
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 21,
+            "longest_clear_frames": 21,
+            "min_diam_px": 15.6353,
+            "max_occlusion": 0.7757,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 2,
+            "safe_margin": 0.1499
+          },
+          {
+            "id": "rock",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "rock"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 369.6609,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 435,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "hurl",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 21,
+            "longest_valid_frames": 21,
+            "latent_cells_any": 6,
+            "latent_cells_full": 5,
+            "safe_margin": 1
+          },
+          {
+            "id": "collide",
+            "type": "contact",
+            "targets": [
+              "bottle",
+              "rock"
+            ],
+            "unit_targets": [
+              "bottle",
+              "rock"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.438873169565854,
+              2.7173535318662214,
+              9.929755584170668
+            ],
+            "target": [
+              0.21250000149011616,
+              1.25,
+              0
+            ],
+            "span": 4.883929119874254
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.8249999970197677,
+              0,
+              -1.25
+            ],
+            "max": [
+              3.25,
+              2.5,
+              1.25
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "rock"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "hurl",
+            "kind": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 21,
+            "signed_px": 301.2781,
+            "raw_signed_px": 301.2781,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bottle",
+                "end_frame": 23,
+                "net_px": 301.2781,
+                "raw_px": 301.2781
+              }
+            ],
+            "net_peak_px": 301.5872,
+            "net_vector": [
+              301.2781,
+              13.651599999999974
+            ],
+            "world_move": 2.9613,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "collide",
+              "resolved_event": "collide",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 24,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "82d41f245a4bd169d66ed2c133d1ceb41048c946a7aac846749dce0c1160c26c"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "29e477010264d71458de7d1ed1a787b40b401dfc771a00b80b310ead8a87b394"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:collide",
+              "id": "collide",
+              "response_frames": 0
+            },
+            {
+              "code": "event_bandwidth:collide",
+              "event": "collide",
+              "want": 8
+            },
+            {
+              "code": "diameter:bottle",
+              "id": "bottle",
+              "f": 24,
+              "d": 15.6353,
+              "want": 32
+            },
+            {
+              "code": "framing48:bottle",
+              "id": "bottle",
+              "diameter": 15.6353,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:hurl",
+              "id": "hurl",
+              "event": "hurl",
+              "reason": "observed successor begins before predecessor"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02/validation_0/preview.png",
+          "sha256": "4f8c4235a3a620b1d80ffd2ea9512399d958a8e14342f4c19b39c776d8c3039d"
+        },
+        "wall_seconds": 5.127821654081345,
+        "finished_at": "2026-12-07T16:29:53.783662+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:34:44.068774+00:00",
+        "inventory_sha256": "3636185d5269ca7b7afe9bbdb59f4aa1d83a816ff02631f055e33fd22f5c957b",
+        "plan_sha256": "6b9936292230f13a192fa7e921e1c73d052f03270efe00b8fa252089bb2a9f61",
+        "lower_seconds": 0.002239082008600235,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4716000022888184,
+          "meshes": 4,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04776078835129738,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 1,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.020599998474121094,
+        "projection_seconds": 1.5014000015258788,
+        "extended_seconds": 0.02410000228881836,
+        "safe_margin": 0.8,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "hurl": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "impact": {
+            "frame": 29,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "hurl",
+              "resolved_event": "hurl",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 29
+            }
+          },
+          "shatter": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "impact",
+              "resolved_event": "impact",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 29,
+              "successor_onset_frame": null
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.1333547838514027,
+            "bbox_px": [
+              128.0205924973466,
+              189.84787541010658,
+              175.54633597931064,
+              368.27028357814714
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "rock",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              664.0210925850901,
+              276.4034140397789,
+              844.8,
+              448.26520108708144
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 68.6366,
+            "max_occlusion": 0.1494,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "rock",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "rock"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 193.5951,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 129,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "hurl",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 29,
+            "valid_frames": 29,
+            "longest_valid_frames": 29,
+            "latent_cells_any": 8,
+            "latent_cells_full": 7,
+            "safe_margin": 1
+          },
+          {
+            "id": "impact",
+            "type": "contact",
+            "targets": [
+              "bottle",
+              "rock"
+            ],
+            "unit_targets": [
+              "bottle",
+              "rock"
+            ],
+            "declared_frames": 4,
+            "valid_frames": 4,
+            "longest_valid_frames": 4,
+            "latent_cells_any": 2,
+            "latent_cells_full": 0,
+            "safe_margin": 0.1563
+          },
+          {
+            "id": "shatter",
+            "type": "deform",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 12,
+            "valid_frames": 12,
+            "longest_valid_frames": 12,
+            "latent_cells_any": 4,
+            "latent_cells_full": 2,
+            "safe_margin": 0.8438
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.320504180489154,
+              2.128124607132694,
+              7.48801691217004
+            ],
+            "target": [
+              -0.11250000000000004,
+              1.0215950486144232,
+              0
+            ],
+            "span": 3.6058351725979536
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.525,
+              0,
+              -0.4000000059604645
+            ],
+            "max": [
+              2.3,
+              2.0431900972288464,
+              0.4000000059604645
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "rock"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "hurl",
+            "kind": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "declared_frames": 29,
+            "old_visible_evidence": 29,
+            "signed_px": 485.2866,
+            "raw_signed_px": 485.2866,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bottle",
+                "end_frame": 28,
+                "net_px": 485.2866,
+                "raw_px": 485.2866
+              }
+            ],
+            "net_peak_px": 486.1327,
+            "net_vector": [
+              485.2866,
+              28.668800000000033
+            ],
+            "world_move": 3.4757,
+            "rotation_deg": 13.8272,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "b721a0cf6842fbd78a73d28008c0a65fd1c6c111b11e35576e568dedfd79075e"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "9c71fdae4989d265a556edaaa0f197e858c42f7d898f897ea5321fed33787073"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:impact",
+              "id": "impact",
+              "response_frames": 6
+            },
+            {
+              "code": "event_signal:shatter",
+              "id": "shatter",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_effect:shatter",
+              "event": "shatter",
+              "subjects": [
+                "bottle"
+              ]
+            },
+            {
+              "code": "event_bandwidth:impact",
+              "event": "impact",
+              "want": 8
+            },
+            {
+              "code": "event_order:shatter",
+              "id": "shatter",
+              "event": "shatter",
+              "reason": "unobserved event onset"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_03/validation_0/preview.png",
+          "sha256": "b572a9486a1469a1ac86c17b649c66d5f685f20358f09bfff38a0728363a9192"
+        },
+        "wall_seconds": 4.844176068902016,
+        "finished_at": "2026-12-07T16:34:48.912953+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:29:48.655832+00:00",
+    "inventory_sha256": "3fb1a468400a9893ac04fa7429dd0c07c2cb10cbe72e058509f008355d540d2e",
+    "plan_sha256": "5836a6caf1897f98027e793e7c6269368e2f6231885ac11d466e82424b496ecd",
+    "lower_seconds": 0.0017369873821735382,
+    "compile": {
+      "ok": true,
+      "seconds": 0.5067000007629394,
+      "meshes": 4,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.0437699630856514,
+    "world_pass": true,
+    "projection_pass": false,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 2,
+    "extended_failed": 3,
+    "rgb_failed": 0,
+    "world_seconds": 0.0185,
+    "projection_seconds": 1.6165,
+    "extended_seconds": 0.026,
+    "safe_margin": 0.5375,
+    "requirement_coverage": 1,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "hurl"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "hurl": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "collide",
+          "resolved_event": "collide",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 24,
+          "successor_onset_frame": 1
+        }
+      },
+      "collide": {
+        "frame": 24,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "hurl",
+          "resolved_event": "hurl",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 24
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "bottle",
+        "f": 0,
+        "border_margin": 0.16194947603764287,
+        "bbox_px": [
+          155.47149699613715,
+          247.4457203256391,
+          216.06445339248967,
+          269.9438872806386
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "rock",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          493.9144870350904,
+          118.26867550065005,
+          844.8,
+          442.8568245394058
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "bottle",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bottle"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 21,
+        "longest_clear_frames": 21,
+        "min_diam_px": 15.6353,
+        "max_occlusion": 0.7757,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 2,
+        "safe_margin": 0.1499
+      },
+      {
+        "id": "rock",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "rock"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 369.6609,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 435,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "hurl",
+        "type": "motion",
+        "targets": [
+          "bottle"
+        ],
+        "unit_targets": [
+          "bottle"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 21,
+        "longest_valid_frames": 21,
+        "latent_cells_any": 6,
+        "latent_cells_full": 5,
+        "safe_margin": 1
+      },
+      {
+        "id": "collide",
+        "type": "contact",
+        "targets": [
+          "bottle",
+          "rock"
+        ],
+        "unit_targets": [
+          "bottle",
+          "rock"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.438873169565854,
+          2.7173535318662214,
+          9.929755584170668
+        ],
+        "target": [
+          0.21250000149011616,
+          1.25,
+          0
+        ],
+        "span": 4.883929119874254
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.8249999970197677,
+          0,
+          -1.25
+        ],
+        "max": [
+          3.25,
+          2.5,
+          1.25
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "bottle",
+        "rock"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "hurl",
+        "kind": "motion",
+        "targets": [
+          "bottle"
+        ],
+        "declared_frames": 24,
+        "old_visible_evidence": 21,
+        "signed_px": 301.2781,
+        "raw_signed_px": 301.2781,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "bottle",
+            "end_frame": 23,
+            "net_px": 301.2781,
+            "raw_px": 301.2781
+          }
+        ],
+        "net_peak_px": 301.5872,
+        "net_vector": [
+          301.2781,
+          13.651599999999974
+        ],
+        "world_move": 2.9613,
+        "rotation_deg": 0,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "collide",
+          "resolved_event": "collide",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 24,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02/validation_0/lowered_ir.json",
+      "sha256": "82d41f245a4bd169d66ed2c133d1ceb41048c946a7aac846749dce0c1160c26c"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02/validation_0/rgb_qa.json",
+      "sha256": "29e477010264d71458de7d1ed1a787b40b401dfc771a00b80b310ead8a87b394"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:collide",
+          "id": "collide",
+          "response_frames": 0
+        },
+        {
+          "code": "event_bandwidth:collide",
+          "event": "collide",
+          "want": 8
+        },
+        {
+          "code": "diameter:bottle",
+          "id": "bottle",
+          "f": 24,
+          "d": 15.6353,
+          "want": 32
+        },
+        {
+          "code": "framing48:bottle",
+          "id": "bottle",
+          "diameter": 15.6353,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "event_order:hurl",
+          "id": "hurl",
+          "event": "hurl",
+          "reason": "observed successor begins before predecessor"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/candidates/sample_02/validation_0/preview.png",
+      "sha256": "4f8c4235a3a620b1d80ffd2ea9512399d958a8e14342f4c19b39c776d8c3039d"
+    },
+    "wall_seconds": 5.127821654081345,
+    "finished_at": "2026-12-07T16:29:53.783662+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:46:08.408151+00:00",
+    "inventory_sha256": "ba29a0e9bdd6c6fed397630c32a0a1a3c68dd2988eb39d797b3a8e0831483aea",
+    "plan_sha256": "c052e2bd4636bdb12c394680ad340de78dbab008564c98ac76030e52dcf99988",
+    "lower_seconds": 0.0017251484096050262,
+    "compile": {
+      "ok": true,
+      "seconds": 0.5748999977111816,
+      "meshes": 4,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.027134235948324203,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 0,
+    "world_seconds": 0.008600002288818359,
+    "projection_seconds": 1.6562999992370606,
+    "extended_seconds": 0.02569999694824219,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "hurl"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "hurl": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "collide",
+          "resolved_event": "collide",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 24,
+          "successor_onset_frame": 1
+        }
+      },
+      "collide": {
+        "frame": 24,
+        "basis": "realized contact trigger",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "hurl",
+          "resolved_event": "hurl",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 24
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "bottle",
+        "f": 29,
+        "border_margin": 0.15750475542062936,
+        "bbox_px": [
+          336.69043124527013,
+          85.68258694882238,
+          548.159956190851,
+          313.1988484879815
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "rock",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          486.58049997021214,
+          156.62894873500682,
+          834.7666062073502,
+          478.7199999999999
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "bottle",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bottle"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 120.012,
+        "max_occlusion": 0.2723,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 50,
+        "safe_margin": 1
+      },
+      {
+        "id": "rock",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "rock"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 364.8558,
+        "max_occlusion": 0.0122,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 425,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "hurl",
+        "type": "motion",
+        "targets": [
+          "bottle"
+        ],
+        "unit_targets": [
+          "bottle"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      },
+      {
+        "id": "collide",
+        "type": "contact",
+        "targets": [
+          "bottle",
+          "rock"
+        ],
+        "unit_targets": [
+          "bottle",
+          "rock"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          1.1329448984270383,
+          1.2375989420745326,
+          4.063911534808158
+        ],
+        "target": [
+          -0.18750000298023228,
+          0.637061004031149,
+          0
+        ],
+        "span": 1.968717239215965
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.3750000059604646,
+          -0.0022260295483769177,
+          -0.5
+        ],
+        "max": [
+          1,
+          1.2763480376106748,
+          0.5
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "bottle",
+        "rock"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "hurl",
+        "kind": "motion",
+        "targets": [
+          "bottle"
+        ],
+        "declared_frames": 24,
+        "old_visible_evidence": 24,
+        "signed_px": 201.5952,
+        "raw_signed_px": 201.5952,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "bottle",
+            "end_frame": 23,
+            "net_px": 201.5952,
+            "raw_px": 201.5952
+          }
+        ],
+        "net_peak_px": 201.6726,
+        "net_vector": [
+          201.59519999999998,
+          5.586100000000016
+        ],
+        "world_move": 0.8146,
+        "rotation_deg": 0,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "collide",
+          "resolved_event": "collide",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 24,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/lowered_ir.json",
+      "sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/rgb_qa.json",
+      "sha256": "c5dd9b143c9ea535b1f8830e25a860060ace563d0dd1cc834baf6b9d044d2013"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_order:hurl",
+          "id": "hurl",
+          "event": "hurl",
+          "reason": "observed successor begins before predecessor"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/preview.png",
+      "sha256": "34f8363255915ea142eb4fdae3dbc5d74cf1f65e45b98f362bee062d8313a53b"
+    },
+    "wall_seconds": 5.219176907092333,
+    "finished_at": "2026-12-07T16:46:13.627334+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:46:08.408151+00:00",
+    "inventory_sha256": "ba29a0e9bdd6c6fed397630c32a0a1a3c68dd2988eb39d797b3a8e0831483aea",
+    "plan_sha256": "c052e2bd4636bdb12c394680ad340de78dbab008564c98ac76030e52dcf99988",
+    "lower_seconds": 0.0017251484096050262,
+    "compile": {
+      "ok": true,
+      "seconds": 0.5748999977111816,
+      "meshes": 4,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.027134235948324203,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 0,
+    "world_seconds": 0.008600002288818359,
+    "projection_seconds": 1.6562999992370606,
+    "extended_seconds": 0.02569999694824219,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "hurl"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "hurl": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "FAIL",
+          "after": "collide",
+          "resolved_event": "collide",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 24,
+          "successor_onset_frame": 1
+        }
+      },
+      "collide": {
+        "frame": 24,
+        "basis": "realized contact trigger",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "hurl",
+          "resolved_event": "hurl",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 1,
+          "successor_onset_frame": 24
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "bottle",
+        "f": 29,
+        "border_margin": 0.15750475542062936,
+        "bbox_px": [
+          336.69043124527013,
+          85.68258694882238,
+          548.159956190851,
+          313.1988484879815
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "rock",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          486.58049997021214,
+          156.62894873500682,
+          834.7666062073502,
+          478.7199999999999
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "bottle",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bottle"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 120.012,
+        "max_occlusion": 0.2723,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 50,
+        "safe_margin": 1
+      },
+      {
+        "id": "rock",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "rock"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 364.8558,
+        "max_occlusion": 0.0122,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 425,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "hurl",
+        "type": "motion",
+        "targets": [
+          "bottle"
+        ],
+        "unit_targets": [
+          "bottle"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      },
+      {
+        "id": "collide",
+        "type": "contact",
+        "targets": [
+          "bottle",
+          "rock"
+        ],
+        "unit_targets": [
+          "bottle",
+          "rock"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 24,
+        "longest_valid_frames": 24,
+        "latent_cells_any": 6,
+        "latent_cells_full": 6,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          1.1329448984270383,
+          1.2375989420745326,
+          4.063911534808158
+        ],
+        "target": [
+          -0.18750000298023228,
+          0.637061004031149,
+          0
+        ],
+        "span": 1.968717239215965
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.3750000059604646,
+          -0.0022260295483769177,
+          -0.5
+        ],
+        "max": [
+          1,
+          1.2763480376106748,
+          0.5
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "bottle",
+        "rock"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "hurl",
+        "kind": "motion",
+        "targets": [
+          "bottle"
+        ],
+        "declared_frames": 24,
+        "old_visible_evidence": 24,
+        "signed_px": 201.5952,
+        "raw_signed_px": 201.5952,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "bottle",
+            "end_frame": 23,
+            "net_px": 201.5952,
+            "raw_px": 201.5952
+          }
+        ],
+        "net_peak_px": 201.6726,
+        "net_vector": [
+          201.59519999999998,
+          5.586100000000016
+        ],
+        "world_move": 0.8146,
+        "rotation_deg": 0,
+        "signal_pass": true,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "FAIL",
+          "after": "collide",
+          "resolved_event": "collide",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 24,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/lowered_ir.json",
+      "sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/rgb_qa.json",
+      "sha256": "c5dd9b143c9ea535b1f8830e25a860060ace563d0dd1cc834baf6b9d044d2013"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_order:hurl",
+          "id": "hurl",
+          "event": "hurl",
+          "reason": "observed successor begins before predecessor"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/preview.png",
+      "sha256": "34f8363255915ea142eb4fdae3dbc5d74cf1f65e45b98f362bee062d8313a53b"
+    },
+    "wall_seconds": 5.219176907092333,
+    "finished_at": "2026-12-07T16:46:13.627334+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:34:48.991239+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        -5,
+        1.0,
+        0.5375
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:40:25.998840+00:00",
+        "inventory_sha256": "3fb1a468400a9893ac04fa7429dd0c07c2cb10cbe72e058509f008355d540d2e",
+        "plan_sha256": "c6e5755e41b0251ea26f70016cf0f6cfaa4b88f6c63a789015a980d35ee57c73",
+        "lower_seconds": 0.0012482739984989166,
+        "compile": {
+          "ok": true,
+          "seconds": 4.4525,
+          "meshes": 4,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04173973202705383,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 3,
+        "extended_failed": 5,
+        "rgb_failed": 0,
+        "world_seconds": 0.01770000076293945,
+        "projection_seconds": 1.6412000007629395,
+        "extended_seconds": 0.02310000228881836,
+        "safe_margin": 0.4892,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "hurl"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "hurl": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "collide",
+              "resolved_event": "collide",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 24,
+              "successor_onset_frame": 1
+            }
+          },
+          "collide": {
+            "frame": 24,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "hurl",
+              "resolved_event": "hurl",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 24
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.22302392821950717,
+            "bbox_px": [
+              214.1029710907269,
+              247.6608538153877,
+              289.63819252490765,
+              275.7070843325598
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "rock",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              358.6853813492978,
+              74.08818847100889,
+              796.0995049725184,
+              478.7199999999999
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 14,
+            "longest_clear_frames": 14,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "rock",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "rock"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 461.5664,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 683,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "hurl",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 14,
+            "longest_valid_frames": 14,
+            "latent_cells_any": 4,
+            "latent_cells_full": 3,
+            "safe_margin": 0.957
+          },
+          {
+            "id": "collide",
+            "type": "contact",
+            "targets": [
+              "bottle",
+              "rock"
+            ],
+            "unit_targets": [
+              "bottle",
+              "rock"
+            ],
+            "declared_frames": 12,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.7043805295304737,
+              2.3605665186747116,
+              7.515335500898624
+            ],
+            "target": [
+              0.2625000014901161,
+              1.25,
+              0
+            ],
+            "span": 3.9177975331850106
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7249999970197678,
+              0,
+              -1.25
+            ],
+            "max": [
+              2.25,
+              2.5,
+              1.25
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "rock"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "hurl",
+            "kind": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 14,
+            "signed_px": 109.5988,
+            "raw_signed_px": 109.5988,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bottle",
+                "end_frame": 20,
+                "net_px": 109.5988,
+                "raw_px": 109.5988
+              }
+            ],
+            "net_peak_px": 109.7039,
+            "net_vector": [
+              109.59880000000001,
+              4.800399999999968
+            ],
+            "world_move": 0.975,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "collide",
+              "resolved_event": "collide",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 24,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "540300523d240f9aa3426d3d74aa8b067ee1ab6c06f0013f1555d9ccaf2c2e19"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "2524aa612ae80e5f91f3c314368f7267aa103c7ac035970eb59ba84badd5bd92"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:hurl",
+              "event": "hurl",
+              "subjects": [
+                "bottle"
+              ],
+              "direction": "right",
+              "signed_px": 109.5988,
+              "raw_signed_px": 109.5988,
+              "want": 144,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:hurl",
+              "id": "hurl",
+              "signed_px": 109.5988,
+              "raw_signed_px": 109.5988,
+              "direction": "right"
+            },
+            {
+              "code": "event_signal:collide",
+              "id": "collide",
+              "response_frames": 0
+            },
+            {
+              "code": "diameter:bottle",
+              "id": "bottle",
+              "f": 21,
+              "d": 0,
+              "want": 32
+            },
+            {
+              "code": "event_bandwidth:collide",
+              "event": "collide",
+              "want": 8
+            },
+            {
+              "code": "occlusion:bottle",
+              "id": "bottle",
+              "f": 21,
+              "occ": 1,
+              "want": "<=.90"
+            },
+            {
+              "code": "framing48:bottle",
+              "id": "bottle",
+              "diameter": 0,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:hurl",
+              "id": "hurl",
+              "event": "hurl",
+              "reason": "observed successor begins before predecessor"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_01/validation/preview.png",
+          "sha256": "06cf119de75049e6fc2e94e7a642ead7f2ab1491c0001684165f37273f1f74df"
+        },
+        "wall_seconds": 9.089411333203316,
+        "finished_at": "2026-12-07T16:40:35.088256+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T16:40:35.159723+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": true,
+      "started_at": "2026-12-07T16:40:35.161560+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        -5,
+        1.0,
+        0.5375
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:46:08.408151+00:00",
+        "inventory_sha256": "ba29a0e9bdd6c6fed397630c32a0a1a3c68dd2988eb39d797b3a8e0831483aea",
+        "plan_sha256": "c052e2bd4636bdb12c394680ad340de78dbab008564c98ac76030e52dcf99988",
+        "lower_seconds": 0.0017251484096050262,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5748999977111816,
+          "meshes": 4,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.027134235948324203,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.008600002288818359,
+        "projection_seconds": 1.6562999992370606,
+        "extended_seconds": 0.02569999694824219,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "hurl"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "hurl": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "collide",
+              "resolved_event": "collide",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 24,
+              "successor_onset_frame": 1
+            }
+          },
+          "collide": {
+            "frame": 24,
+            "basis": "realized contact trigger",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "hurl",
+              "resolved_event": "hurl",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 24
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 29,
+            "border_margin": 0.15750475542062936,
+            "bbox_px": [
+              336.69043124527013,
+              85.68258694882238,
+              548.159956190851,
+              313.1988484879815
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "rock",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              486.58049997021214,
+              156.62894873500682,
+              834.7666062073502,
+              478.7199999999999
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 120.012,
+            "max_occlusion": 0.2723,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 50,
+            "safe_margin": 1
+          },
+          {
+            "id": "rock",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "rock"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 364.8558,
+            "max_occlusion": 0.0122,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 425,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "hurl",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          },
+          {
+            "id": "collide",
+            "type": "contact",
+            "targets": [
+              "bottle",
+              "rock"
+            ],
+            "unit_targets": [
+              "bottle",
+              "rock"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 24,
+            "longest_valid_frames": 24,
+            "latent_cells_any": 6,
+            "latent_cells_full": 6,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.1329448984270383,
+              1.2375989420745326,
+              4.063911534808158
+            ],
+            "target": [
+              -0.18750000298023228,
+              0.637061004031149,
+              0
+            ],
+            "span": 1.968717239215965
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.3750000059604646,
+              -0.0022260295483769177,
+              -0.5
+            ],
+            "max": [
+              1,
+              1.2763480376106748,
+              0.5
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "rock"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "hurl",
+            "kind": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "declared_frames": 24,
+            "old_visible_evidence": 24,
+            "signed_px": 201.5952,
+            "raw_signed_px": 201.5952,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bottle",
+                "end_frame": 23,
+                "net_px": 201.5952,
+                "raw_px": 201.5952
+              }
+            ],
+            "net_peak_px": 201.6726,
+            "net_vector": [
+              201.59519999999998,
+              5.586100000000016
+            ],
+            "world_move": 0.8146,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "collide",
+              "resolved_event": "collide",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 24,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "c5dd9b143c9ea535b1f8830e25a860060ace563d0dd1cc834baf6b9d044d2013"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_order:hurl",
+              "id": "hurl",
+              "event": "hurl",
+              "reason": "observed successor begins before predecessor"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/preview.png",
+          "sha256": "34f8363255915ea142eb4fdae3dbc5d74cf1f65e45b98f362bee062d8313a53b"
+        },
+        "wall_seconds": 5.219176907092333,
+        "finished_at": "2026-12-07T16:46:13.627334+00:00"
+      },
+      "repair_kind": "patch",
+      "state": {
+        "inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/inventory.json",
+        "plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/plan.json",
+        "validation": {
+          "status": "PASS",
+          "compile_ok": true,
+          "gate_pass": false,
+          "started_at": "2026-12-07T16:46:08.408151+00:00",
+          "inventory_sha256": "ba29a0e9bdd6c6fed397630c32a0a1a3c68dd2988eb39d797b3a8e0831483aea",
+          "plan_sha256": "c052e2bd4636bdb12c394680ad340de78dbab008564c98ac76030e52dcf99988",
+          "lower_seconds": 0.0017251484096050262,
+          "compile": {
+            "ok": true,
+            "seconds": 0.5748999977111816,
+            "meshes": 4,
+            "subjects": 2,
+            "bandwidth_units": 2
+          },
+          "camera_seconds": 0.027134235948324203,
+          "world_pass": true,
+          "projection_pass": true,
+          "dual_pass": true,
+          "extended_pass": false,
+          "rgb_contrast_pass": true,
+          "world_failed": 0,
+          "projection_failed": 0,
+          "extended_failed": 1,
+          "rgb_failed": 0,
+          "world_seconds": 0.008600002288818359,
+          "projection_seconds": 1.6562999992370606,
+          "extended_seconds": 0.02569999694824219,
+          "safe_margin": 1,
+          "requirement_coverage": 1,
+          "contract_audit": [
+            {
+              "code": "requirement_mismatch",
+              "requirement": "hurl"
+            }
+          ],
+          "inventory_warnings": [],
+          "observed_event_onsets": {
+            "hurl": {
+              "frame": 1,
+              "basis": "observed pose and screen motion",
+              "signal_pass": true,
+              "order_check": {
+                "status": "FAIL",
+                "after": "collide",
+                "resolved_event": "collide",
+                "resolution": "event_id",
+                "predecessor_onset_frame": 24,
+                "successor_onset_frame": 1
+              }
+            },
+            "collide": {
+              "frame": 24,
+              "basis": "realized contact trigger",
+              "signal_pass": true,
+              "order_check": {
+                "status": "PASS",
+                "after": "hurl",
+                "resolved_event": "hurl",
+                "resolution": "event_id",
+                "predecessor_onset_frame": 1,
+                "successor_onset_frame": 24
+              }
+            }
+          },
+          "border_margins": [
+            {
+              "id": "bottle",
+              "f": 29,
+              "border_margin": 0.15750475542062936,
+              "bbox_px": [
+                336.69043124527013,
+                85.68258694882238,
+                548.159956190851,
+                313.1988484879815
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "rock",
+              "f": 0,
+              "border_margin": 0.12000000000000016,
+              "bbox_px": [
+                486.58049997021214,
+                156.62894873500682,
+                834.7666062073502,
+                478.7199999999999
+              ],
+              "want": 0.08
+            }
+          ],
+          "environment_audit": {
+            "all_foreground_free": false,
+            "ground_required": true,
+            "grounded_foreground": true,
+            "explicit_surface": false,
+            "ballistic_ground": false,
+            "requested": {},
+            "resolved": {
+              "ground": true,
+              "background": "neutral_sky",
+              "ground_color": "neutral_ground",
+              "ground_y": 0
+            }
+          },
+          "spatial": [
+            {
+              "id": "bottle",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "bottle"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 120.012,
+              "max_occlusion": 0.2723,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 50,
+              "safe_margin": 1
+            },
+            {
+              "id": "rock",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "rock"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 364.8558,
+              "max_occlusion": 0.0122,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 425,
+              "safe_margin": 1
+            }
+          ],
+          "events": [
+            {
+              "id": "hurl",
+              "type": "motion",
+              "targets": [
+                "bottle"
+              ],
+              "unit_targets": [
+                "bottle"
+              ],
+              "declared_frames": 24,
+              "valid_frames": 24,
+              "longest_valid_frames": 24,
+              "latent_cells_any": 6,
+              "latent_cells_full": 6,
+              "safe_margin": 1
+            },
+            {
+              "id": "collide",
+              "type": "contact",
+              "targets": [
+                "bottle",
+                "rock"
+              ],
+              "unit_targets": [
+                "bottle",
+                "rock"
+              ],
+              "declared_frames": 24,
+              "valid_frames": 24,
+              "longest_valid_frames": 24,
+              "latent_cells_any": 6,
+              "latent_cells_full": 6,
+              "safe_margin": 1
+            }
+          ],
+          "camera_fit": {
+            "camera": {
+              "mode": "orthographic",
+              "pos": [
+                1.1329448984270383,
+                1.2375989420745326,
+                4.063911534808158
+              ],
+              "target": [
+                -0.18750000298023228,
+                0.637061004031149,
+                0
+              ],
+              "span": 1.968717239215965
+            },
+            "fit_frames": 1,
+            "world_bounds": {
+              "min": [
+                -1.3750000059604646,
+                -0.0022260295483769177,
+                -0.5
+              ],
+              "max": [
+                1,
+                1.2763480376106748,
+                0.5
+              ]
+            },
+            "intent": "fixed",
+            "requested_view": "three_quarter",
+            "geometry_rescaled": false,
+            "foreground_only": true,
+            "framed_ids": [
+              "bottle",
+              "rock"
+            ],
+            "motion_preserving": true
+          },
+          "directional_measures": [
+            {
+              "id": "hurl",
+              "kind": "motion",
+              "targets": [
+                "bottle"
+              ],
+              "declared_frames": 24,
+              "old_visible_evidence": 24,
+              "signed_px": 201.5952,
+              "raw_signed_px": 201.5952,
+              "direction": "right",
+              "direction_min_px": 144,
+              "by_actor": [
+                {
+                  "id": "bottle",
+                  "end_frame": 23,
+                  "net_px": 201.5952,
+                  "raw_px": 201.5952
+                }
+              ],
+              "net_peak_px": 201.6726,
+              "net_vector": [
+                201.59519999999998,
+                5.586100000000016
+              ],
+              "world_move": 0.8146,
+              "rotation_deg": 0,
+              "signal_pass": true,
+              "pass": false,
+              "observed_onset_frame": 1,
+              "onset_basis": "observed pose and screen motion",
+              "order_check": {
+                "status": "FAIL",
+                "after": "collide",
+                "resolved_event": "collide",
+                "resolution": "event_id",
+                "predecessor_onset_frame": 24,
+                "successor_onset_frame": 1
+              }
+            }
+          ],
+          "fitted_ir": {
+            "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/lowered_ir.json",
+            "sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f"
+          },
+          "rgb_qa": {
+            "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/rgb_qa.json",
+            "sha256": "c5dd9b143c9ea535b1f8830e25a860060ace563d0dd1cc834baf6b9d044d2013"
+          },
+          "diagnostics": {
+            "errors": [
+              {
+                "code": "event_order:hurl",
+                "id": "hurl",
+                "event": "hurl",
+                "reason": "observed successor begins before predecessor"
+              }
+            ],
+            "omitted": 0
+          },
+          "preview": {
+            "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/preview.png",
+            "sha256": "34f8363255915ea142eb4fdae3dbc5d74cf1f65e45b98f362bee062d8313a53b"
+          },
+          "wall_seconds": 5.219176907092333,
+          "finished_at": "2026-12-07T16:46:13.627334+00:00"
+        }
+      },
+      "finished_at": "2026-12-07T16:46:13.707399+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T16:46:13.709681+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Action absent and mechanical contact broken: the bottle never collides with the rock (green cube) in any frame, instead falling away to the left; additionally, the requested 'glass' material is rendered as opaque grey plastic, and the 'rock' is a smooth green cube rather than a rugged surface."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "started_at": "2026-12-07T16:48:45.238081+00:00",
+      "inventory_sha256": "9410dfea77dca5db5d6278d84e8ae36cee57bae165c4cf31a9e70b792e2d9bb4",
+      "plan_sha256": "f7a20c478a47f648f374c0cfb1d65090147e757775669fa6b511ec47c1afa3c1",
+      "lower_seconds": 0.0016266293823719025,
+      "compile": {
+        "ok": true,
+        "seconds": 0.4639000015258789,
+        "meshes": 4,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.02943740412592888,
+      "world_pass": false,
+      "projection_pass": false,
+      "dual_pass": false,
+      "extended_pass": false,
+      "rgb_contrast_pass": true,
+      "world_failed": 1,
+      "projection_failed": 1,
+      "extended_failed": 1,
+      "rgb_failed": 0,
+      "world_seconds": 0.012600002288818359,
+      "projection_seconds": 1.6655,
+      "extended_seconds": 0.024700000762939454,
+      "safe_margin": 0.8517,
+      "requirement_coverage": 1,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "hurl"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "hurl": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "collide",
+            "resolved_event": "collide",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 17,
+            "successor_onset_frame": 1
+          }
+        },
+        "collide": {
+          "frame": 17,
+          "basis": "realized contact trigger",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "hurl",
+            "resolved_event": "hurl",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 17
+          }
+        }
+      },
+      "border_margins": [
+        {
+          "id": "bottle",
+          "f": 0,
+          "border_margin": 0.1498038037607426,
+          "bbox_px": [
+            143.81165161031288,
+            160.44309618233584,
+            374.64232945691174,
+            258.8666604142737
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "rock",
+          "f": 0,
+          "border_margin": 0.12000000000000005,
+          "bbox_px": [
+            511.45924934390825,
+            74.41854393356452,
+            844.8,
+            382.7768353329322
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "bottle",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "bottle"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 91.531,
+          "max_occlusion": 0.5393,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 31,
+          "safe_margin": 1
+        },
+        {
+          "id": "rock",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "rock"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 350.9169,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 394,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "hurl",
+          "type": "motion",
+          "targets": [
+            "bottle"
+          ],
+          "unit_targets": [
+            "bottle"
+          ],
+          "declared_frames": 17,
+          "valid_frames": 17,
+          "longest_valid_frames": 17,
+          "latent_cells_any": 5,
+          "latent_cells_full": 4,
+          "safe_margin": 1
+        },
+        {
+          "id": "collide",
+          "type": "contact",
+          "targets": [
+            "bottle",
+            "rock"
+          ],
+          "unit_targets": [
+            "bottle",
+            "rock"
+          ],
+          "declared_frames": 7,
+          "valid_frames": 7,
+          "longest_valid_frames": 7,
+          "latent_cells_any": 2,
+          "latent_cells_full": 1,
+          "safe_margin": 0.4067
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            1.1339598899909102,
+            0.946599758087262,
+            4.374803711352183
+          ],
+          "target": [
+            -0.28750000298023226,
+            0.3001202327193448,
+            0
+          ],
+          "span": 2.056394210594869
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -1.5750000059604645,
+            -0.3997595345613104,
+            -0.5
+          ],
+          "max": [
+            1,
+            1,
+            0.5
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "bottle",
+          "rock"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "hurl",
+          "kind": "motion",
+          "targets": [
+            "bottle"
+          ],
+          "declared_frames": 17,
+          "old_visible_evidence": 17,
+          "signed_px": 177.296,
+          "raw_signed_px": 177.296,
+          "direction": "right",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "bottle",
+              "end_frame": 16,
+              "net_px": 177.296,
+              "raw_px": 177.296
+            }
+          ],
+          "net_peak_px": 177.4774,
+          "net_vector": [
+            177.29600000000002,
+            8.022300000000001
+          ],
+          "world_move": 0.7524,
+          "rotation_deg": 0,
+          "signal_pass": true,
+          "pass": false,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "FAIL",
+            "after": "collide",
+            "resolved_event": "collide",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 17,
+            "successor_onset_frame": 1
+          }
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/semantic/validation/lowered_ir.json",
+        "sha256": "13972233d50fc111649eed5da62cd8e96c2a8634df1626d09ea76bd858f41114"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/semantic/validation/rgb_qa.json",
+        "sha256": "bd5058e3eb3e48116d31c18b368750f30f44ee041f72b50045d8693b197dd723"
+      },
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_bandwidth:collide",
+            "event": "collide",
+            "want": 8
+          },
+          {
+            "code": "event_order:hurl",
+            "id": "hurl",
+            "event": "hurl",
+            "reason": "observed successor begins before predecessor"
+          },
+          {
+            "code": "ground:bottle",
+            "id": "bottle",
+            "f": 48,
+            "bottom": -0.3998
+          }
+        ],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/semantic/validation/preview.png",
+        "sha256": "a8d30cd1d44633ad460259e0c3fe03c8d650136ecdac01843ca6517508111a63"
+      },
+      "wall_seconds": 5.190367456525564,
+      "finished_at": "2026-12-07T16:48:50.428457+00:00"
+    },
+    "nonregression_pass": false,
+    "rejection_reasons": [
+      "world_pass_regressed",
+      "world_failed_increased",
+      "projection_pass_regressed",
+      "projection_failed_increased",
+      "dual_pass_regressed"
+    ],
+    "status": "PASS",
+    "finished_at": "2026-12-07T16:48:50.512269+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 77067,
+    "sha256": "db79fd754e1d38bc494a82f911e963faf18acc02b863d9be714e4efa5b50e735"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/render_prompt.txt",
+    "sha256": "d3171f5518761b3c95efc2697112fb75c69a3879b3f4d58692375d6b3e383877"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/lowered_ir.json",
+    "sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/symbolic/round_02/validation/preview.png",
+    "sha256": "34f8363255915ea142eb4fdae3dbc5d74cf1f65e45b98f362bee062d8313a53b"
+  },
+  "render_seconds": 8.877532254904509,
+  "proxy_cpu_wall_s": 12.047714244574308,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 16763,
+    "cached_input_tokens": 0,
+    "output_tokens": 39883,
+    "reasoning_tokens": 33813,
+    "total_tokens": 56646,
+    "coverage": {
+      "input_tokens": 12,
+      "cached_input_tokens": 12,
+      "output_tokens": 12,
+      "reasoning_tokens": 12,
+      "total_tokens": 12
+    },
+    "calls": 12,
+    "successful_calls": 12,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1938.5084308609366,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 16763,
+    "cached_input_tokens": 0,
+    "output_tokens": 39883,
+    "reasoning_tokens": 33813,
+    "total_tokens": 56646,
+    "coverage": {
+      "input_tokens": 12,
+      "cached_input_tokens": 12,
+      "output_tokens": 12,
+      "reasoning_tokens": 12,
+      "total_tokens": 12
+    },
+    "calls": 12,
+    "successful_calls": 12,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1938.5084308609366,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 16763,
+    "cached_input_tokens": 0,
+    "output_tokens": 39883,
+    "reasoning_tokens": 33813,
+    "total_tokens": 56646,
+    "coverage": {
+      "input_tokens": 12,
+      "cached_input_tokens": 12,
+      "output_tokens": 12,
+      "reasoning_tokens": 12,
+      "total_tokens": 12
+    },
+    "calls": 12,
+    "successful_calls": 12,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1938.5084308609366,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 1383.2174360752106,
+    "cpu_union_s": 60.02172899246216,
+    "llm_cpu_union_s": 1419.608272075653,
+    "overlap_s": 23.630892992019653,
+    "llm_calls_sum_s": 1938.5123238563538,
+    "cpu_calls_sum_s": 60.02172899246216
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 1420.820842500776,
+  "finished_at": "2026-12-07T16:49:13.446826+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f",
+      "started_at": "2026-12-07T16:49:02.949973+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f000.png",
+          "sha256": "f5490c528097e2dddeb130ddab4a6bff420fd08625e994e978385cdda0de3a8e"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f018.png",
+          "sha256": "9cfc898631ab51efab8df48daed133113cad5378a9feccae8f678c738fcbed45"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f035.png",
+          "sha256": "077ed6672ea497b367f872fe795e8f28ca6af0d1223dec6dbb49cd5fac7e7d27"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f053.png",
+          "sha256": "76656b25d1a48b05dabc3b052b4c6050b54ccb3cedc9e5d5ce3082332725cde5"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f070.png",
+          "sha256": "76656b25d1a48b05dabc3b052b4c6050b54ccb3cedc9e5d5ce3082332725cde5"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f088.png",
+          "sha256": "76656b25d1a48b05dabc3b052b4c6050b54ccb3cedc9e5d5ce3082332725cde5"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f105.png",
+          "sha256": "76656b25d1a48b05dabc3b052b4c6050b54ccb3cedc9e5d5ce3082332725cde5"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_133/blind/f123.png",
+          "sha256": "76656b25d1a48b05dabc3b052b4c6050b54ccb3cedc9e5d5ce3082332725cde5"
+        }
+      ],
+      "fitted_ir_sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f",
+      "deterministic_seek": true,
+      "wall_seconds": 2.922314766794443,
+      "finished_at": "2026-12-07T16:49:05.872207+00:00"
+    },
+    "prompt_sha256": "9368d8035a9e9a57dd8084ce0169a44b9fe479f3521a770f3f81474167b17bad",
+    "fitted_ir_sha256": "5c14b60a2ca43bf08cc0cd947931454d51afa5d032f70f2a0faf861cae80678f",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 3,
+      "action": 2,
+      "reason": "The scene includes a bottle-like primitive and a solid block, but the bottle lacks distinct 'glass' or 'delicate' features (e.g., transparency, thin neck) and the block is a simple cube rather than a 'rugged rock'. The camera remains static, providing a clear view of the interaction. The sequence shows the bottle moving toward the block and colliding, but the motion appears slow and lacks the 'significant force' or dynamic impact (like shattering) described in the prompt.",
+      "score": 0.5833333333333334,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4217,
+      "cached_input_tokens": 0,
+      "output_tokens": 135,
+      "reasoning_tokens": 0,
+      "total_tokens": 4352,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 7.452657915651798,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

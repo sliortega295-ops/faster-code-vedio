@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b95eacd2c6b9ded503aaf1ee1babec2285e833b75d51d47f9f01372d868489e4",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "d66839fd4f510acd3e9722436d066745476b151267065b04cdf0a88b841ea74a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d66839fd4f510acd3e9722436d066745476b151267065b04cdf0a88b841ea74a",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.623662646859884,
+      "finished_at": "2026-12-08T01:03:38.214362+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:31.590618+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible evidence shows exactly three pandas in a garden setting, each holding and chewing bamboo across all frames. Their positions (left, center, right) remain consistent, and the chewing motion is continuous and natural. No essential prompt element is missing or contradicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 6.624368064105511,
+  "wall_seconds": 6.943237442523241,
+  "finished_at": "2026-12-08T01:03:38.215007+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_count_0070/candidate.mp4"
+}

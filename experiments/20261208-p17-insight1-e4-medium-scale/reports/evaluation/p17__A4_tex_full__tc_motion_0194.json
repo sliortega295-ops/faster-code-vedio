@@ -1,0 +1,48 @@
+{
+  "job": "p17__A4_tex_full__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "76734e15bb255db2cc01077ad2966aa34d0ba6ab4ad11455c2575c3373bbf9a6",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "71ec36c55b5bfff52e7660d70036cf559ae9fee0d29510bdfb4f0ecfb791e659",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "71ec36c55b5bfff52e7660d70036cf559ae9fee0d29510bdfb4f0ecfb791e659",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.903189312666655,
+      "finished_at": "2026-12-08T04:26:07.767758+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:58.864458+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a statue being lowered by a crane and a ceramic vase being lifted, but the statue is not lowered from the pedestal; it is lowered onto the pedestal. The vase is lifted, but the statue's movement is not from the pedestal, which is a critical mismatch. The layout and visual coherence are mostly correct, but the action_time is mostly incorrect due to the statue's movement not matching the prompt.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 8.904254004359245,
+  "wall_seconds": 9.149534523487091,
+  "finished_at": "2026-12-08T04:26:07.768741+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A4_tex_full__tc_motion_0194/candidate.mp4"
+}

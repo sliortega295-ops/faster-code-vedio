@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_spatial_0186",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d4c36e1613263af2a49ff89856f6bd9a49634287b371476476f66ad2abf6f574",
+  "prompt_sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839",
+  "request_sha256": "df7246ee8d756b62cfd058a98f2df98cd71e957ff65b6627a667dd7144f18905",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "df7246ee8d756b62cfd058a98f2df98cd71e957ff65b6627a667dd7144f18905",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 106,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.262267362326384,
+      "finished_at": "2026-12-08T09:53:20.937565+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:09.674948+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 4,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a penguin standing to the right of a box, but it is not waddling. The penguin remains in a static position, only turning its head and shifting its weight slightly, which contradicts the explicit action requested in the prompt.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 11.26372293382883,
+  "wall_seconds": 11.526594705879688,
+  "finished_at": "2026-12-08T09:53:20.938688+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0186",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_spatial_0186/candidate.mp4"
+}

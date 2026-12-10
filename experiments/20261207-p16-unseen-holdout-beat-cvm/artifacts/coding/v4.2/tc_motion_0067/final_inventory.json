@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "id": "egg",
+      "label": "egg",
+      "shape": "sphere",
+      "size": [
+        0.3,
+        0.42,
+        0.3
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "table",
+      "label": "table surface",
+      "shape": "box",
+      "size": [
+        3,
+        0.15,
+        1.2
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "egg"
+      ],
+      "description": "egg rolls from left to right on table",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "table"
+      ],
+      "description": "table stays still"
+    }
+  ]
+}

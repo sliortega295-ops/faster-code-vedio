@@ -1,0 +1,154 @@
+{
+  "inventory_ids": [
+    "ball",
+    "puppy"
+  ],
+  "requirements": [
+    {
+      "id": "roll_left",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball rolls left",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball rotates as it rolls",
+      "signal": "rotate"
+    },
+    {
+      "id": "dash_right",
+      "kind": "motion",
+      "subjects": [
+        "puppy"
+      ],
+      "description": "puppy dashes right",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "dash_right",
+    "roll_left",
+    "spin"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [
+    {
+      "code": "primitive_local_spin",
+      "id": "ball"
+    }
+  ],
+  "defaults": [],
+  "layout": {
+    "passes": 2,
+    "total_translation": 0.235,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "roll_left",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "roll_left",
+      "start": 0,
+      "end": 5.168,
+      "direction": "left",
+      "after": "spin",
+      "frame_exit": false,
+      "evidence": [
+        "ball"
+      ]
+    },
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "requirement": "spin",
+      "start": 0,
+      "end": 5.168,
+      "signal": "rotate",
+      "evidence": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ]
+    },
+    {
+      "id": "dash_right",
+      "kind": "motion",
+      "subjects": [
+        "puppy"
+      ],
+      "actors": [
+        "puppy"
+      ],
+      "requirement": "dash_right",
+      "start": 0,
+      "end": 5.168,
+      "direction": "right",
+      "frame_exit": false,
+      "evidence": [
+        "puppy"
+      ]
+    }
+  ],
+  "palette": {
+    "ball": "red",
+    "puppy": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "ball",
+    "puppy"
+  ],
+  "directional_events": [
+    "roll_left",
+    "dash_right"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

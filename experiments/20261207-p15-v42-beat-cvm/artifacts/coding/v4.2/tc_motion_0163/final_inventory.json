@@ -1,0 +1,47 @@
+{
+  "entities": [
+    {
+      "id": "ball",
+      "label": "tennis ball",
+      "shape": "sphere",
+      "size": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "court",
+      "label": "clay court surface",
+      "shape": "plane",
+      "size": [
+        4,
+        0.02,
+        4
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "drop",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "tennis ball drops downward",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "land",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "court"
+      ],
+      "description": "ball lands back onto the clay court"
+    }
+  ]
+}

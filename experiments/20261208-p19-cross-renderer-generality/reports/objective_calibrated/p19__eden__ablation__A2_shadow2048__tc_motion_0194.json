@@ -1,0 +1,108 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_motion_0194",
+  "status": "PASS",
+  "video_sha256": "384f409456780a76164d88771898d11be44afe3da61b723e1f42aecb1f59011b",
+  "protocol": "frozen P6.5 NMS=.5 / exclusive identities / late detection",
+  "result": {
+    "score": 0.10051026344299317,
+    "strict_pass": false,
+    "tracking_valid": true,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "statue": {
+        "box": [
+          420.3912048339844,
+          93.99549102783203,
+          469.08843994140625,
+          230.11380004882812
+        ],
+        "confidence": 0.8392507433891296
+      },
+      "ceramic vase": {
+        "box": [
+          690.4466552734375,
+          315.69329833984375,
+          739.1795043945312,
+          401.39764404296875
+        ],
+        "confidence": 0.6425656080245972
+      }
+    },
+    "objects": [
+      {
+        "object": "statue",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -1.1881103515625,
+          95.76918029785156
+        ],
+        "signed_fraction": 0.1995191256205241,
+        "strict_correct": true,
+        "score": 0.1995191256205241,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            -0.4644012451171875,
+            96.92408752441406
+          ]
+        }
+      },
+      {
+        "object": "ceramic vase",
+        "required_direction": "up",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -0.2706146240234375,
+          -0.720672607421875
+        ],
+        "signed_fraction": 0.0015014012654622395,
+        "strict_correct": false,
+        "score": 0.0015014012654622395,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.453094482421875,
+            0.434234619140625
+          ]
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 285,
+      "delta": [
+        0.7237091064453125,
+        1.1549072265625
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 2.933391820639372
+}

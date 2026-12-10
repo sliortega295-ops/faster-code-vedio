@@ -1,0 +1,89 @@
+{
+  "inventory_ids": [
+    "honey"
+  ],
+  "requirements": [
+    {
+      "id": "spread",
+      "kind": "motion",
+      "subjects": [
+        "honey"
+      ],
+      "description": "honey slowly spreads outward into surrounding area",
+      "signal": "scale"
+    }
+  ],
+  "covered_requirements": [],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "spread",
+      "event": "spread"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "spread",
+      "description": "honey slowly spreads outward into surrounding area"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "spread",
+      "kind": "deform",
+      "subjects": [
+        "honey"
+      ],
+      "requirement": "spread",
+      "start": 0,
+      "end": 5.16,
+      "signal": "scale",
+      "evidence": [
+        "honey"
+      ]
+    }
+  ],
+  "palette": {
+    "honey": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "honey"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": true,
+    "ground_required": false,
+    "grounded_foreground": false,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": false,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "honey": "green"
+  }
+}

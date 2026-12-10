@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "faf0e741cad60dc902e486da2bb2e506a68098461244128e712beca79076beab",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "8b72a52aac081ff4723c773afad81e41de2783da435619478acb1333e5ea5c9b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8b72a52aac081ff4723c773afad81e41de2783da435619478acb1333e5ea5c9b",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 117,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.202694162726402,
+      "finished_at": "2026-12-08T01:03:21.290107+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:14.087271+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single red toy car starting at the far left and moving steadily rightward, passing a gray building, a green tree, a brown building, and a blue tree in that order. The scene composition, object identities, and camera framing remain stable and consistent across all frames, fully satisfying the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.2045305371284485,
+  "wall_seconds": 7.439322002232075,
+  "finished_at": "2026-12-08T01:03:21.291842+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_motion_0085/candidate.mp4"
+}

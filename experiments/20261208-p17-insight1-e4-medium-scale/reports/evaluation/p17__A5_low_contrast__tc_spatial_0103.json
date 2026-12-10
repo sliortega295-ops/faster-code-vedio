@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "90723698a3ca8c2ef0168a39226c58d9368609366454b679de2a33a6ac27e0d7",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "965971266766f303b4ea91d2522fc3dbec9e8ae70bfd3c1123864c08ef47f675",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "965971266766f303b4ea91d2522fc3dbec9e8ae70bfd3c1123864c08ef47f675",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 176,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 15.007049016654491,
+      "finished_at": "2026-12-08T04:25:46.009771+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:31.002562+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single hot air balloon floating in a sky at dusk with a single sheep standing on top of the balloon, matching the prompt's subjects and counts. The spatial composition (balloon centered, sheep on top, horizon below) and identity of both subjects remain stable across all frames. The action is a gentle, continuous float with subtle camera drift, consistent with 'floating.' The main minor issue is visual coherence: the sheep has an unnatural, bright greenish-yellow tint and a slightly artificial, cut-out look against the sky, which reduces naturalness, but it does not contradict the prompt.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 15.008839793503284,
+  "wall_seconds": 15.363423887640238,
+  "finished_at": "2026-12-08T04:25:46.011442+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 176,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_spatial_0103/candidate.mp4"
+}

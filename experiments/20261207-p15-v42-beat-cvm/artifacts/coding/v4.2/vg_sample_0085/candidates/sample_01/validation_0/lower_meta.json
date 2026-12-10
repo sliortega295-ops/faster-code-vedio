@@ -1,0 +1,327 @@
+{
+  "inventory_ids": [
+    "ball",
+    "ramp",
+    "dumbbell",
+    "phone",
+    "bench",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+  ],
+  "requirements": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball rolls off ramp to the right",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "clip",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "dumbbell"
+      ],
+      "description": "ball clips dumbbell"
+    },
+    {
+      "id": "skid",
+      "kind": "motion",
+      "subjects": [
+        "dumbbell"
+      ],
+      "description": "dumbbell skids right into bottles",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "topple",
+      "kind": "motion",
+      "subjects": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "description": "bottles topple one-by-one sequentially right",
+      "direction": "right",
+      "signal": "rotate"
+    },
+    {
+      "id": "knock",
+      "kind": "contact",
+      "subjects": [
+        "b5",
+        "phone"
+      ],
+      "description": "last bottle knocks phone"
+    },
+    {
+      "id": "slide",
+      "kind": "motion",
+      "subjects": [
+        "phone"
+      ],
+      "description": "phone slides and stops",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "light",
+      "kind": "state",
+      "subjects": [
+        "phone"
+      ],
+      "description": "screen lights up",
+      "signal": "scale"
+    }
+  ],
+  "covered_requirements": [
+    "clip",
+    "knock",
+    "light",
+    "roll",
+    "skid",
+    "slide",
+    "topple"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [
+    {
+      "code": "primitive_local_spin",
+      "id": "ball"
+    }
+  ],
+  "defaults": [],
+  "layout": {
+    "passes": 12,
+    "total_translation": 1.0799,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "track",
+    "view": "three_quarter",
+    "track": "ball"
+  },
+  "relations": [
+    {
+      "relation": "row",
+      "subjects": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "gap": 0.35
+    }
+  ],
+  "events": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "actors": [
+        "ball"
+      ],
+      "requirement": "roll",
+      "start": 0,
+      "end": 2.5,
+      "direction": "right",
+      "after": "glide",
+      "frame_exit": false,
+      "evidence": [
+        "ball"
+      ]
+    },
+    {
+      "id": "clip",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "dumbbell"
+      ],
+      "actors": [
+        "ball",
+        "dumbbell"
+      ],
+      "requirement": "clip",
+      "start": 1.5,
+      "end": 1.8,
+      "after": "roll",
+      "evidence": [
+        "ball",
+        "dumbbell"
+      ]
+    },
+    {
+      "id": "skid",
+      "kind": "motion",
+      "subjects": [
+        "dumbbell"
+      ],
+      "actors": [
+        "dumbbell"
+      ],
+      "requirement": "skid",
+      "start": 1.5,
+      "end": 3.5,
+      "direction": "right",
+      "after": "clip",
+      "evidence": [
+        "dumbbell"
+      ]
+    },
+    {
+      "id": "topple",
+      "kind": "motion",
+      "subjects": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "actors": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "requirement": "topple",
+      "start": 2.5,
+      "end": 4.2,
+      "direction": "right",
+      "after": "skid",
+      "evidence": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    },
+    {
+      "id": "knock",
+      "kind": "contact",
+      "subjects": [
+        "b5",
+        "phone"
+      ],
+      "actors": [
+        "b5",
+        "phone"
+      ],
+      "requirement": "knock",
+      "start": 4.0,
+      "end": 4.3,
+      "after": "topple",
+      "evidence": [
+        "b5",
+        "phone"
+      ]
+    },
+    {
+      "id": "slide",
+      "kind": "motion",
+      "subjects": [
+        "phone"
+      ],
+      "actors": [
+        "phone"
+      ],
+      "requirement": "slide",
+      "start": 4.0,
+      "end": 4.8,
+      "direction": "right",
+      "after": "knock",
+      "evidence": [
+        "phone"
+      ]
+    },
+    {
+      "id": "light",
+      "kind": "state",
+      "subjects": [
+        "phone"
+      ],
+      "actors": [
+        "phone"
+      ],
+      "requirement": "light",
+      "start": 4.8,
+      "end": 5.16,
+      "after": "slide",
+      "evidence": [
+        "phone"
+      ]
+    }
+  ],
+  "palette": {
+    "b1": "red",
+    "b2": "green",
+    "b3": "black",
+    "b4": "blue",
+    "b5": "yellow",
+    "ball": "cyan",
+    "bench": "pink",
+    "dumbbell": "lime",
+    "phone": "brown",
+    "ramp": "orange"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "ball",
+    "ramp",
+    "dumbbell",
+    "phone",
+    "bench",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+  ],
+  "directional_events": [
+    "roll",
+    "skid",
+    "topple",
+    "slide"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

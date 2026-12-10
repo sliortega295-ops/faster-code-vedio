@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1a278a1ca8b400d6f811d0028d50cbdffcbb3b56c4df7781d2ef178545de1503",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "1b28b4099ed3bb5d357f6d4d235a7451d57659196a3b43af747a58e37d4e0296",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1b28b4099ed3bb5d357f6d4d235a7451d57659196a3b43af747a58e37d4e0296",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.917736038565636,
+      "finished_at": "2026-12-08T21:21:16.675975+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:04.758138+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires an elephant, but the video shows a girl walking on the left of a dog (a bulldog). The girl is walking, but the key subject (elephant) is absent and replaced by a different animal, which is a critical mismatch. The layout and action are otherwise consistent with a girl walking on the left side of a stationary animal, but the animal's identity is wrong.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 11.91866673156619,
+  "wall_seconds": 12.188024375587702,
+  "finished_at": "2026-12-08T21:21:16.676828+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_spatial_0088/candidate.mp4"
+}

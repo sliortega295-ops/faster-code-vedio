@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_draft__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7200a34198ee769a6ddf6b4de2639e39fb2f45774f6695aaf99885650e5f6d85",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "102eac96c21db32804a7b695db6c3a2eb00a591ba08b881bfb983286eacc5feb",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "102eac96c21db32804a7b695db6c3a2eb00a591ba08b881bfb983286eacc5feb",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 108,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.234237004071474,
+      "finished_at": "2026-12-08T01:03:27.695431+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:21.461085+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red balloon descending and resting on a flat, light-gray surface with a green patch, not a sandy beach. The descent and resting action are present and temporally coherent, but the essential setting (sandy beach) is absent/contradicted.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.236287783831358,
+  "wall_seconds": 6.398317076265812,
+  "finished_at": "2026-12-08T01:03:27.697407+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_draft__tc_motion_0173/candidate.mp4"
+}

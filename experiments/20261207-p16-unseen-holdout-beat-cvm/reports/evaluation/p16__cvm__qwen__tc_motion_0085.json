@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "128209f7b549227ca03e95a7da6466d3cb45cc18758323d9d966ab6b04fe76fe",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "2c1e9b8525d52cde68d7349333335e9a65384f4dfd3d57bcd7f417e004b6e705",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2c1e9b8525d52cde68d7349333335e9a65384f4dfd3d57bcd7f417e004b6e705",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.574016992002726,
+      "finished_at": "2026-12-08T01:03:21.518921+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:12.944748+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a red toy car entering from the left side of the screen and driving steadily to the right, passing a consistent row of miniature buildings and trees. The spatial layout remains stable, the car's identity is persistent, and the motion is smooth and continuous, fully satisfying all aspects of the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.57555491104722,
+  "wall_seconds": 8.817661833018064,
+  "finished_at": "2026-12-08T01:03:21.520333+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_motion_0085/candidate.mp4"
+}

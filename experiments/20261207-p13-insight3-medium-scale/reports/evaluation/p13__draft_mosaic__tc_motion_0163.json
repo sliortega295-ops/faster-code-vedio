@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_motion_0163",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7303f583d46da9c0e5de52a4dea18feae777442a059af0f145fffaf3f3bc48c7",
+  "prompt_sha256": "2df7cd72327ff9906aa0c8a6d9d3b781d0e8d41a8b1de1defeafc41706271b13",
+  "request_sha256": "6931d9599e8e8991d4d1967ca975046861913900a9bc4e2a370034139cd8643f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6931d9599e8e8991d4d1967ca975046861913900a9bc4e2a370034139cd8643f",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.650648679584265,
+      "finished_at": "2026-12-07T11:56:43.533946+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:56:32.883189+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a black ball, not a tennis ball, which is a direct contradiction of the prompt's subject. The ball does drop and land on the clay court, but it then remains stationary for the rest of the clip, failing to show the expected bounce or subsequent motion. The layout is consistent, with the ball and court maintaining their positions, and the visual style is coherent, but the core content and action are flawed.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 10.651756975799799,
+  "wall_seconds": 10.815467551350594,
+  "finished_at": "2026-12-07T11:56:43.534982+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0163",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_motion_0163/draft_mosaic.mp4"
+}

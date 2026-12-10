@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s2027__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d3f9a6194cd19eb18a42f3fc75957824dbe563e2553296a18eeb16b3c5769ded",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "4da0c03ea0bf37f64a57813c4243662dc52ae04677a174255e0b572421da4bb0",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "4da0c03ea0bf37f64a57813c4243662dc52ae04677a174255e0b572421da4bb0",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.992915257811546,
+      "finished_at": "2026-12-08T09:54:00.585666+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:52.592678+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a red vending machine in a forest setting. The spatial composition (gorilla left, machine right, forest background) is stable across all frames. The gorilla exhibits subtle, natural movements (head turns, slight body shifts) appropriate for a 'sitting' state. Visual quality is high with no temporal artifacts or identity breaks.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.99402767047286,
+  "wall_seconds": 8.232831839472055,
+  "finished_at": "2026-12-08T09:54:00.586725+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s2027__tc_spatial_0011/candidate.mp4"
+}

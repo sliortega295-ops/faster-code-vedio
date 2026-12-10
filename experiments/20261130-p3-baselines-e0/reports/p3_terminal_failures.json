@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-01T01:32:24.867823+00:00",
+  "failures": [
+    {
+      "id": "e0__coda__qwen__vg_sample_0082",
+      "status": "FAIL",
+      "error": {
+        "type": "AssertionError",
+        "message": "{'status': 'iteration_limit_reached'}",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 145, in main\n    team.tasks[ctx.task_id]=ctx\n          ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'status': 'iteration_limit_reached'}\n"
+      },
+      "harness_result": {
+        "status": "iteration_limit_reached"
+      },
+      "coding_wall_seconds": 22227.747691385448,
+      "known_token_sums": {
+        "input_tokens": 12465029,
+        "cached_input_tokens": 0,
+        "output_tokens": 397960,
+        "reasoning_tokens": 209624
+      },
+      "model_attempts": 383,
+      "usage_reported_calls": 355,
+      "final_video_status": "SKIP",
+      "evaluation_status": "NOT_RUN",
+      "score": null,
+      "prior_attempt": {
+        "type": "ContextBudgetError",
+        "message": "Context still exceeds budget after compaction. Original instructions/goals and unseen images were preserved. Use smaller image batches/previews, shorter tool output or explicitly raise HARNESS_CONTEXT_* limits; audit: experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0082/episode/scene/.harness/context/event_0003_8971316e",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 104, in main\n    prepare(workspace)\n           ^^^^^^^^^^^^\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 100, in runner\n    raise last\n           ^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/chat_agent.py\", line 187, in run_chat_agent\n    return run_prompt_tool_agent(client, settings, workspace, goal, tools, schemas)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/chat_agent.py\", line 415, in run_prompt_tool_agent\n    response = request_with_retry(\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/providers/api_retry.py\", line 154, in request_with_retry\n    response = call()\n               ^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/chat_agent.py\", line 407, in call_model\n    return compressor.call(\n           ^^^^^^^^^^^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/context_compaction.py\", line 548, in call\n    self.prepare(request, turn_dir, summarize)\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/context_compaction.py\", line 490, in prepare\n    raise ContextBudgetError(\ncoda_davinci.agents.context_compaction.ContextBudgetError: Context still exceeds budget after compaction. Original instructions/goals and unseen images were preserved. Use smaller image batches/previews, shorter tool output or explicitly raise HARNESS_CONTEXT_* limits; audit: experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0082/episode/scene/.harness/context/event_0003_8971316e\n"
+      },
+      "resume_root_iterations": 300,
+      "resume_audit_range": [
+        23,
+        322
+      ],
+      "released_max_turns_per_activation": 300,
+      "team_model_requests": 381,
+      "resume_log": "experiments/20261130-p3-baselines-e0/logs/e0__coda__qwen__vg_sample_0082.resume1.log",
+      "full_candidate_frames": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0082/episode/scene/renders/f7977e13ceb64fb9b65a8e6fe495fcfb/frames",
+      "full_candidate_frame_count": 124,
+      "full_candidate_fps": 24.0,
+      "sequence_manifest_sha256": "cc2fc1c5b6c6ab22d0681eafb97d49c4a09690719de538805fce6f57b0c83417",
+      "self_rejection_observation": "Root model log 2026-12-01 00:08:35 UTC: apple visibly above table in frames 0/11/14/43, washed-out scene; domino cascade present. It subsequently revised the scene, never produced an accepted MP4; 25th preview rebuild was interrupted by the native loop ending.",
+      "accepted_proxy": null
+    }
+  ]
+}

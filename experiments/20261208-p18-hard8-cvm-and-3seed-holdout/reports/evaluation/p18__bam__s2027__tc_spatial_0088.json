@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s2027__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c8f07572dc445a3b6616c1903018f3ee12960ee91f879b50b5811516af37d785",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "e1449f0aa998fbe05343b39c3a9985a6d83fb345bd8590ee9ac5490ac9fef87a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e1449f0aa998fbe05343b39c3a9985a6d83fb345bd8590ee9ac5490ac9fef87a",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.4021274000406265,
+      "finished_at": "2026-12-08T09:56:21.101274+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:56:13.699078+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a girl (green figure) walking on the left side of a red elephant. The spatial relationship is maintained throughout the clip. The girl's walking animation is somewhat stiff and repetitive, but the core action and layout are correct and consistent.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 7.40323143824935,
+  "wall_seconds": 7.553069591522217,
+  "finished_at": "2026-12-08T09:56:21.102328+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s2027__tc_spatial_0088/candidate.mp4"
+}

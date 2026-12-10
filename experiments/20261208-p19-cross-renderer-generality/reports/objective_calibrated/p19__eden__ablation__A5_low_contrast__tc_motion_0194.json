@@ -1,0 +1,108 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_motion_0194",
+  "status": "PASS",
+  "video_sha256": "b742866ebb581ce4faadff7783d8e86aef2cf292992c3dde171ec95ea2535b84",
+  "protocol": "frozen P6.5 NMS=.5 / exclusive identities / late detection",
+  "result": {
+    "score": 0.10270521640777587,
+    "strict_pass": false,
+    "tracking_valid": true,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "statue": {
+        "box": [
+          420.07415771484375,
+          94.31295776367188,
+          468.85638427734375,
+          230.04026794433594
+        ],
+        "confidence": 0.7975355386734009
+      },
+      "ceramic vase": {
+        "box": [
+          690.4284057617188,
+          315.8624572753906,
+          739.2799072265625,
+          402.43255615234375
+        ],
+        "confidence": 0.6302098035812378
+      }
+    },
+    "objects": [
+      {
+        "object": "statue",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -1.862213134765625,
+          97.66417694091797
+        ],
+        "signed_fraction": 0.2034670352935791,
+        "strict_correct": true,
+        "score": 0.2034670352935791,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            -0.0574798583984375,
+            98.55379486083984
+          ]
+        }
+      },
+      {
+        "object": "ceramic vase",
+        "required_direction": "up",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -0.9392852783203125,
+          -0.932830810546875
+        ],
+        "signed_fraction": 0.0019433975219726562,
+        "strict_correct": false,
+        "score": 0.0019433975219726562,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.865447998046875,
+            -0.043212890625
+          ]
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 246,
+      "delta": [
+        1.8047332763671875,
+        0.889617919921875
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 2.906145825982094
+}

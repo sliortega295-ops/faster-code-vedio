@@ -1,0 +1,3734 @@
+{
+  "status": "PASS",
+  "pilot": "tc_count_0162",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:53:22.674601+00:00",
+        "inventory_sha256": "310280eb6c4a8b9218b827e9e456dba47260badd6750448c6a01157c7efa4014",
+        "plan_sha256": "99ba727069a881d276f0dff1eb149230f479cd73669af4de14f400415bbbcdb9",
+        "lower_seconds": 0.0019121766090393066,
+        "compile": {
+          "ok": true,
+          "seconds": 2.3577000007629394,
+          "meshes": 27,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.05834820494055748,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 5,
+        "extended_failed": 4,
+        "rgb_failed": 0,
+        "world_seconds": 0.030599998474121093,
+        "projection_seconds": 2.8557000007629396,
+        "extended_seconds": 0.03429999923706055,
+        "safe_margin": 0.3394,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "ignored_unsubstantiated_frame_exit",
+            "event": "swoop",
+            "exemption_granted": false
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "lounge": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "swoop": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "cat",
+            "f": 0,
+            "border_margin": 0.12000000000000026,
+            "bbox_px": [
+              345.2557760990628,
+              432.83779109565836,
+              418.57898824942066,
+              478.71999999999986
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird1",
+            "f": 123,
+            "border_margin": 0.14972309159892921,
+            "bbox_px": [
+              143.73416793497205,
+              374.3637702770795,
+              222.9260819915319,
+              406.15610253085583
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird2",
+            "f": 0,
+            "border_margin": 0.12359991111317781,
+            "bbox_px": [
+              738.7050579742026,
+              67.23835164556873,
+              816.265832065028,
+              106.22797797398333
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "cat",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cat"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 40.6217,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 7,
+            "safe_margin": 0.6972
+          },
+          {
+            "id": "bird1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 19.674,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 2,
+            "safe_margin": 0
+          },
+          {
+            "id": "bird2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 20.1851,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 2,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "lounge",
+            "type": "hold",
+            "targets": [
+              "cat"
+            ],
+            "unit_targets": [
+              "cat"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "swoop",
+            "type": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "unit_targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.110487914655387,
+              3.6913444253285217,
+              11.049587520698571
+            ],
+            "target": [
+              0.5199568324903423,
+              2.0583719853077067,
+              -0.0009308805968362699
+            ],
+            "span": 5.352297645529177
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.731003287921316,
+              0,
+              -0.7018617671541371
+            ],
+            "max": [
+              3.7709169529020006,
+              4.116743970615413,
+              0.7000000059604645
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "cat",
+            "bird1",
+            "bird2"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "swoop",
+            "kind": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 0,
+            "signed_px": 246.5833,
+            "raw_signed_px": 246.5833,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "bird1",
+                "end_frame": 123,
+                "net_px": 246.5833,
+                "raw_px": 246.5833
+              },
+              {
+                "id": "bird2",
+                "end_frame": 123,
+                "net_px": 276.9031,
+                "raw_px": 276.9031
+              }
+            ],
+            "net_peak_px": 595.5429,
+            "net_vector": [
+              -527.2533,
+              276.9031
+            ],
+            "world_move": 6.2187,
+            "rotation_deg": 14.9194,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "690a414489641f9a9d1f4190a6cc58c4ea26562eec74fb5a460be5322890f44a"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "d52e0efe894c91739402c65eaa6337fc018bc28346858596ba2810ed1eb4fe95"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:swoop",
+              "id": "swoop",
+              "signed_px": 246.5833,
+              "raw_signed_px": 246.5833,
+              "direction": "down"
+            },
+            {
+              "code": "event_bandwidth:swoop",
+              "event": "swoop",
+              "want": 8
+            },
+            {
+              "code": "diameter:bird1",
+              "id": "bird1",
+              "f": 0,
+              "d": 19.674,
+              "want": 32
+            },
+            {
+              "code": "diameter:bird2",
+              "id": "bird2",
+              "f": 1,
+              "d": 20.1851,
+              "want": 32
+            },
+            {
+              "code": "framing48:cat",
+              "id": "cat",
+              "diameter": 40.6217,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "framing48:bird1",
+              "id": "bird1",
+              "diameter": 19.674,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "framing48:bird2",
+              "id": "bird2",
+              "diameter": 20.1851,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "subject_presence:bird1",
+              "id": "bird1",
+              "want": 8
+            }
+          ],
+          "omitted": 1
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00/validation_0/preview.png",
+          "sha256": "748ba380a2a06d9f4fd6485360b98261a121b0c01b915b6754ec5e7c6b004eb2"
+        },
+        "wall_seconds": 8.299922358244658,
+        "finished_at": "2026-12-07T20:53:30.974525+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:52:20.620947+00:00",
+        "inventory_sha256": "9841387efcd05c1aa3e29065ced91e37c93e0049d34525a680013a8331c5a7a6",
+        "plan_sha256": "e7d5d1d45a6c4b0a98fd7f01856b1ced9b60f13aaa7938555f771959369d8f9c",
+        "lower_seconds": 0.0018451735377311707,
+        "compile": {
+          "ok": true,
+          "seconds": 1.9485,
+          "meshes": 28,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.05627114325761795,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 9,
+        "extended_failed": 6,
+        "rgb_failed": 0,
+        "world_seconds": 0.02989999771118164,
+        "projection_seconds": 2.9032000007629395,
+        "extended_seconds": 0.02930000305175781,
+        "safe_margin": 0,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "above"
+          }
+        ],
+        "inventory_warnings": [
+          {
+            "code": "ambient_to_thin_prop",
+            "id": "ambient_ground",
+            "from": "box",
+            "kind": "floor"
+          }
+        ],
+        "observed_event_onsets": {
+          "lounge": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "swoop": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": null
+          },
+          "above": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "cat",
+            "f": 0,
+            "border_margin": 0.2643781674472323,
+            "bbox_px": [
+              418.35602879429376,
+              364.356951362099,
+              472.4030680600491,
+              400.17827690870564
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird_a",
+            "f": 123,
+            "border_margin": 0.15865756896853161,
+            "bbox_px": [
+              759.1488000118231,
+              152.3905954027696,
+              807.6887337902097,
+              167.18710556397224
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird_b",
+            "f": 0,
+            "border_margin": 0.12000000000000023,
+            "bbox_px": [
+              115.20000000000022,
+              166.5696988135985,
+              163.73993377838676,
+              181.3662089748011
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": true,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "cat",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cat"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 29.683,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 5,
+            "safe_margin": 0
+          },
+          {
+            "id": "bird_a",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird_a"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 13.9116,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "bird_b",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird_b"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 13.9116,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "lounge",
+            "type": "hold",
+            "targets": [
+              "cat"
+            ],
+            "unit_targets": [
+              "cat"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "swoop",
+            "type": "motion",
+            "targets": [
+              "bird_a",
+              "bird_b"
+            ],
+            "unit_targets": [
+              "bird_a",
+              "bird_b"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "above",
+            "type": "split",
+            "targets": [
+              "bird_a",
+              "bird_b"
+            ],
+            "unit_targets": [
+              "bird_a",
+              "bird_b"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.607601149795353,
+              3.7470040094023154,
+              14.258405650594185
+            ],
+            "target": [
+              -0.02631578947368407,
+              1.639500000104308,
+              -0.0033242260316717065
+            ],
+            "span": 6.994429546326208
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -4.7620435294214944,
+              0,
+              -0.6066484550435757
+            ],
+            "max": [
+              4.709411950474126,
+              3.279000000208616,
+              0.6000000029802323
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "cat",
+            "bird_a",
+            "bird_b"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "swoop",
+            "kind": "motion",
+            "targets": [
+              "bird_a",
+              "bird_b"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 0,
+            "signed_px": 587.1864,
+            "raw_signed_px": 587.1864,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bird_a",
+                "end_frame": 123,
+                "net_px": 587.1864,
+                "raw_px": 587.1864
+              },
+              {
+                "id": "bird_b",
+                "end_frame": 123,
+                "net_px": 661.7419,
+                "raw_px": 661.7419
+              }
+            ],
+            "net_peak_px": 662.4435,
+            "net_vector": [
+              661.7419,
+              30.4812
+            ],
+            "world_move": 8.9474,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "67e11241a189204e7a2cf64acc7313067c388fe910f563362d137230c9ade2cf"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "c1efbd808f2bd1e57cf95e4b6ee7fbef14ad5b8eae019a8e4e84e54523e33590"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:lounge",
+              "id": "lounge"
+            },
+            {
+              "code": "event_signal:swoop",
+              "id": "swoop",
+              "signed_px": 587.1864,
+              "raw_signed_px": 587.1864,
+              "direction": "right"
+            },
+            {
+              "code": "event_signal:above",
+              "id": "above",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_effect:above",
+              "event": "above",
+              "subjects": [
+                "bird_a",
+                "bird_b"
+              ]
+            },
+            {
+              "code": "event_bandwidth:above",
+              "event": "above",
+              "want": 8
+            },
+            {
+              "code": "event_bandwidth:lounge",
+              "event": "lounge",
+              "want": 8
+            },
+            {
+              "code": "event_bandwidth:swoop",
+              "event": "swoop",
+              "want": 8
+            },
+            {
+              "code": "diameter:bird_a",
+              "id": "bird_a",
+              "f": 49,
+              "d": 13.9116,
+              "want": 32
+            }
+          ],
+          "omitted": 8
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_01/validation_0/preview.png",
+          "sha256": "222c7304c9891c8366dd8f0548c7689eeb262a13dcafc730065cd4474361984f"
+        },
+        "wall_seconds": 7.836587022989988,
+        "finished_at": "2026-12-07T20:52:28.457537+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:52:27.325985+00:00",
+        "inventory_sha256": "ea642f9574100a8e83ce396f172390b047859574aa3e83b20fe794ed60f1bc54",
+        "plan_sha256": "9d02c0383c5658a89d8a293f40cb62650f07f172d3ab64690725129fe472fbb5",
+        "lower_seconds": 0.0016859322786331177,
+        "compile": {
+          "ok": true,
+          "seconds": 0.44220000076293947,
+          "meshes": 27,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.047144562005996704,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 8,
+        "extended_failed": 6,
+        "rgb_failed": 0,
+        "world_seconds": 0.027200000762939453,
+        "projection_seconds": 2.8242999992370605,
+        "extended_seconds": 0.03520000076293945,
+        "safe_margin": 0,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "ignored_unsubstantiated_frame_exit",
+            "event": "swoop",
+            "exemption_granted": false
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "lounge": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "swoop": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "cat",
+            "f": 0,
+            "border_margin": 0.25625185135173695,
+            "bbox_px": [
+              310.16824071938987,
+              363.6789554107895,
+              368.88041070042027,
+              404.5989928646551
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird1",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              161.42875672875456,
+              166.49800177744572,
+              186.74498790966416
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird2",
+            "f": 123,
+            "border_margin": 0.128608592370115,
+            "bbox_px": [
+              785.237749547244,
+              152.72327547093514,
+              836.5357513246896,
+              178.03950665184468
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "cat",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cat"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 28.4566,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0
+          },
+          {
+            "id": "bird1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 17.4808,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 1,
+            "safe_margin": 0
+          },
+          {
+            "id": "bird2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 17.4808,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 1,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "lounge",
+            "type": "hold",
+            "targets": [
+              "cat"
+            ],
+            "unit_targets": [
+              "cat"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "swoop",
+            "type": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "unit_targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.620477979929181,
+              2.9915685905055023,
+              11.169419865144604
+            ],
+            "target": [
+              -0.019736842105263275,
+              1.3360000007599593,
+              -0.03400936441215133
+            ],
+            "span": 5.4518390996768
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.722800569247394,
+              0,
+              -0.5090187308508606
+            ],
+            "max": [
+              3.6833268850368674,
+              2.6720000015199186,
+              0.4410000020265579
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "cat",
+            "bird1",
+            "bird2"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "swoop",
+            "kind": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 0,
+            "signed_px": 565.521,
+            "raw_signed_px": 565.521,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "bird1",
+                "end_frame": 123,
+                "net_px": 566.5697,
+                "raw_px": 566.5697
+              },
+              {
+                "id": "bird2",
+                "end_frame": 123,
+                "net_px": 565.521,
+                "raw_px": 565.521
+              }
+            ],
+            "net_peak_px": 567.1691,
+            "net_vector": [
+              566.5697,
+              26.068900000000014
+            ],
+            "world_move": 5.9605,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "a43d1267d7e8f07623bf61aa8950364c27c3e8cbd139ac126feac2dc2aa538f1"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "3eb56c016946e8f12386fccd21433ef5ebc0b95efc79a1b9a56563f6d4dba9a2"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:lounge",
+              "id": "lounge"
+            },
+            {
+              "code": "event_signal:swoop",
+              "id": "swoop",
+              "signed_px": 565.521,
+              "raw_signed_px": 565.521,
+              "direction": "right"
+            },
+            {
+              "code": "event_bandwidth:lounge",
+              "event": "lounge",
+              "want": 8
+            },
+            {
+              "code": "event_bandwidth:swoop",
+              "event": "swoop",
+              "want": 8
+            },
+            {
+              "code": "diameter:bird1",
+              "id": "bird1",
+              "f": 120,
+              "d": 17.4808,
+              "want": 32
+            },
+            {
+              "code": "diameter:bird2",
+              "id": "bird2",
+              "f": 89,
+              "d": 17.4808,
+              "want": 32
+            },
+            {
+              "code": "diameter:cat",
+              "id": "cat",
+              "f": 0,
+              "d": 28.4566,
+              "want": 32
+            },
+            {
+              "code": "framing48:cat",
+              "id": "cat",
+              "diameter": 28.4566,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 6
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_02/validation_0/preview.png",
+          "sha256": "2660ec8170a96b811a993fd51dc58a0369da54a1dfd80368e8c72977d6bbc68c"
+        },
+        "wall_seconds": 6.279114153236151,
+        "finished_at": "2026-12-07T20:52:33.605107+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_03",
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 87, in initial\n    raw=initial_call(row,version,i,\"inventory\",inventory_messages(row[\"prompt\"]),inventory_schema(),base,reuse)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 80, in initial_call\n    return request(messages,base/(kind+\"_call\"),schema=schema,seed=42+i,temperature=.75,max_tokens=12000)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      }
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:53:22.674601+00:00",
+    "inventory_sha256": "310280eb6c4a8b9218b827e9e456dba47260badd6750448c6a01157c7efa4014",
+    "plan_sha256": "99ba727069a881d276f0dff1eb149230f479cd73669af4de14f400415bbbcdb9",
+    "lower_seconds": 0.0019121766090393066,
+    "compile": {
+      "ok": true,
+      "seconds": 2.3577000007629394,
+      "meshes": 27,
+      "subjects": 3,
+      "bandwidth_units": 3
+    },
+    "camera_seconds": 0.05834820494055748,
+    "world_pass": true,
+    "projection_pass": false,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 5,
+    "extended_failed": 4,
+    "rgb_failed": 0,
+    "world_seconds": 0.030599998474121093,
+    "projection_seconds": 2.8557000007629396,
+    "extended_seconds": 0.03429999923706055,
+    "safe_margin": 0.3394,
+    "requirement_coverage": 1,
+    "contract_audit": [
+      {
+        "code": "ignored_unsubstantiated_frame_exit",
+        "event": "swoop",
+        "exemption_granted": false
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "lounge": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "swoop": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "lounge",
+          "resolved_event": "lounge",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "cat",
+        "f": 0,
+        "border_margin": 0.12000000000000026,
+        "bbox_px": [
+          345.2557760990628,
+          432.83779109565836,
+          418.57898824942066,
+          478.71999999999986
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "bird1",
+        "f": 123,
+        "border_margin": 0.14972309159892921,
+        "bbox_px": [
+          143.73416793497205,
+          374.3637702770795,
+          222.9260819915319,
+          406.15610253085583
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "bird2",
+        "f": 0,
+        "border_margin": 0.12359991111317781,
+        "bbox_px": [
+          738.7050579742026,
+          67.23835164556873,
+          816.265832065028,
+          106.22797797398333
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "cat",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cat"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 40.6217,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 7,
+        "safe_margin": 0.6972
+      },
+      {
+        "id": "bird1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bird1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 19.674,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 2,
+        "safe_margin": 0
+      },
+      {
+        "id": "bird2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bird2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 20.1851,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 2,
+        "safe_margin": 0
+      }
+    ],
+    "events": [
+      {
+        "id": "lounge",
+        "type": "hold",
+        "targets": [
+          "cat"
+        ],
+        "unit_targets": [
+          "cat"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "swoop",
+        "type": "motion",
+        "targets": [
+          "bird1",
+          "bird2"
+        ],
+        "unit_targets": [
+          "bird1",
+          "bird2"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          4.110487914655387,
+          3.6913444253285217,
+          11.049587520698571
+        ],
+        "target": [
+          0.5199568324903423,
+          2.0583719853077067,
+          -0.0009308805968362699
+        ],
+        "span": 5.352297645529177
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -2.731003287921316,
+          0,
+          -0.7018617671541371
+        ],
+        "max": [
+          3.7709169529020006,
+          4.116743970615413,
+          0.7000000059604645
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "cat",
+        "bird1",
+        "bird2"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "swoop",
+        "kind": "motion",
+        "targets": [
+          "bird1",
+          "bird2"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 0,
+        "signed_px": 246.5833,
+        "raw_signed_px": 246.5833,
+        "direction": "down",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "bird1",
+            "end_frame": 123,
+            "net_px": 246.5833,
+            "raw_px": 246.5833
+          },
+          {
+            "id": "bird2",
+            "end_frame": 123,
+            "net_px": 276.9031,
+            "raw_px": 276.9031
+          }
+        ],
+        "net_peak_px": 595.5429,
+        "net_vector": [
+          -527.2533,
+          276.9031
+        ],
+        "world_move": 6.2187,
+        "rotation_deg": 14.9194,
+        "signal_pass": false,
+        "pass": false,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "lounge",
+          "resolved_event": "lounge",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "690a414489641f9a9d1f4190a6cc58c4ea26562eec74fb5a460be5322890f44a"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "d52e0efe894c91739402c65eaa6337fc018bc28346858596ba2810ed1eb4fe95"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:swoop",
+          "id": "swoop",
+          "signed_px": 246.5833,
+          "raw_signed_px": 246.5833,
+          "direction": "down"
+        },
+        {
+          "code": "event_bandwidth:swoop",
+          "event": "swoop",
+          "want": 8
+        },
+        {
+          "code": "diameter:bird1",
+          "id": "bird1",
+          "f": 0,
+          "d": 19.674,
+          "want": 32
+        },
+        {
+          "code": "diameter:bird2",
+          "id": "bird2",
+          "f": 1,
+          "d": 20.1851,
+          "want": 32
+        },
+        {
+          "code": "framing48:cat",
+          "id": "cat",
+          "diameter": 40.6217,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:bird1",
+          "id": "bird1",
+          "diameter": 19.674,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:bird2",
+          "id": "bird2",
+          "diameter": 20.1851,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "subject_presence:bird1",
+          "id": "bird1",
+          "want": 8
+        }
+      ],
+      "omitted": 1
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/candidates/sample_00/validation_0/preview.png",
+      "sha256": "748ba380a2a06d9f4fd6485360b98261a121b0c01b915b6754ec5e7c6b004eb2"
+    },
+    "wall_seconds": 8.299922358244658,
+    "finished_at": "2026-12-07T20:53:30.974525+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T21:03:25.147720+00:00",
+    "inventory_sha256": "3d6f29199dd7dfca3cd9774d557f715d315d040f1a9aabf3e207bdcb99438555",
+    "plan_sha256": "889462d1596a283d6b52ac5495c35dbf191c4c9b2cd5a12ca9f6684db71ef7ab",
+    "lower_seconds": 0.0019291490316390991,
+    "compile": {
+      "ok": true,
+      "seconds": 0.4365,
+      "meshes": 27,
+      "subjects": 3,
+      "bandwidth_units": 3
+    },
+    "camera_seconds": 0.05699947848916054,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 3,
+    "rgb_failed": 0,
+    "world_seconds": 0.030400001525878906,
+    "projection_seconds": 2.8229000015258787,
+    "extended_seconds": 0.031800003051757814,
+    "safe_margin": 0.7938,
+    "requirement_coverage": 1,
+    "contract_audit": [
+      {
+        "code": "ignored_unsubstantiated_frame_exit",
+        "event": "swoop",
+        "exemption_granted": false
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "lounge": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "swoop": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "lounge",
+          "resolved_event": "lounge",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "cat",
+        "f": 0,
+        "border_margin": 0.1305389401043253,
+        "bbox_px": [
+          426.6260409237916,
+          420.29442053408195,
+          508.42428467238017,
+          472.98681658324705
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "bird1",
+        "f": 123,
+        "border_margin": 0.20827992576605325,
+        "bbox_px": [
+          282.02268295926933,
+          375.4275243151178,
+          424.5180609333185,
+          430.69572038326703
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "bird2",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          540.9136385441344,
+          65.28000000000003,
+          677.9773170407307,
+          137.6649446129031
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "cat",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cat"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 45.6401,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 9,
+        "safe_margin": 0.8003
+      },
+      {
+        "id": "bird1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bird1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 35.6825,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 5,
+        "safe_margin": 0.5859
+      },
+      {
+        "id": "bird2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bird2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 35.5395,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 5,
+        "safe_margin": 0.5826
+      }
+    ],
+    "events": [
+      {
+        "id": "lounge",
+        "type": "hold",
+        "targets": [
+          "cat"
+        ],
+        "unit_targets": [
+          "cat"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "swoop",
+        "type": "motion",
+        "targets": [
+          "bird1",
+          "bird2"
+        ],
+        "unit_targets": [
+          "bird1",
+          "bird2"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.9206731440224254,
+          3.383355434439493,
+          8.536933411643542
+        ],
+        "target": [
+          0.14605599540964975,
+          2.12146040230911,
+          -0.0024601086061425415
+        ],
+        "span": 5.8011142623456635
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7318187613364693,
+          0,
+          -1.0549202172122851
+        ],
+        "max": [
+          2.023930752155769,
+          4.24292080461822,
+          1.05
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "cat",
+        "bird1",
+        "bird2"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "swoop",
+        "kind": "motion",
+        "targets": [
+          "bird1",
+          "bird2"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 248.6426,
+        "raw_signed_px": 248.6426,
+        "direction": "down",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "bird1",
+            "end_frame": 123,
+            "net_px": 248.6426,
+            "raw_px": 248.6426
+          },
+          {
+            "id": "bird2",
+            "end_frame": 123,
+            "net_px": 266.4759,
+            "raw_px": 266.4759
+          }
+        ],
+        "net_peak_px": 334.3032,
+        "net_vector": [
+          -201.8644,
+          266.47589999999997
+        ],
+        "world_move": 3.7521,
+        "rotation_deg": 19.9194,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "lounge",
+          "resolved_event": "lounge",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/lowered_ir.json",
+      "sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/rgb_qa.json",
+      "sha256": "65832956a0455c950cb4df869a3b1dbb1fa3237d407cf2368b3d4375b62b46b7"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "framing48:cat",
+          "id": "cat",
+          "diameter": 45.6401,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:bird1",
+          "id": "bird1",
+          "diameter": 35.6825,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:bird2",
+          "id": "bird2",
+          "diameter": 35.5395,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/preview.png",
+      "sha256": "cbf397d4605c2f41e392b98ac184459df844552ff33d4bdcddb5f3b3ec6440d8"
+    },
+    "wall_seconds": 6.2855690233409405,
+    "finished_at": "2026-12-07T21:03:31.433296+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T21:03:25.147720+00:00",
+    "inventory_sha256": "3d6f29199dd7dfca3cd9774d557f715d315d040f1a9aabf3e207bdcb99438555",
+    "plan_sha256": "889462d1596a283d6b52ac5495c35dbf191c4c9b2cd5a12ca9f6684db71ef7ab",
+    "lower_seconds": 0.0019291490316390991,
+    "compile": {
+      "ok": true,
+      "seconds": 0.4365,
+      "meshes": 27,
+      "subjects": 3,
+      "bandwidth_units": 3
+    },
+    "camera_seconds": 0.05699947848916054,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 3,
+    "rgb_failed": 0,
+    "world_seconds": 0.030400001525878906,
+    "projection_seconds": 2.8229000015258787,
+    "extended_seconds": 0.031800003051757814,
+    "safe_margin": 0.7938,
+    "requirement_coverage": 1,
+    "contract_audit": [
+      {
+        "code": "ignored_unsubstantiated_frame_exit",
+        "event": "swoop",
+        "exemption_granted": false
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "lounge": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "swoop": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "lounge",
+          "resolved_event": "lounge",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "cat",
+        "f": 0,
+        "border_margin": 0.1305389401043253,
+        "bbox_px": [
+          426.6260409237916,
+          420.29442053408195,
+          508.42428467238017,
+          472.98681658324705
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "bird1",
+        "f": 123,
+        "border_margin": 0.20827992576605325,
+        "bbox_px": [
+          282.02268295926933,
+          375.4275243151178,
+          424.5180609333185,
+          430.69572038326703
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "bird2",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          540.9136385441344,
+          65.28000000000003,
+          677.9773170407307,
+          137.6649446129031
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "cat",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cat"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 45.6401,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 9,
+        "safe_margin": 0.8003
+      },
+      {
+        "id": "bird1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bird1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 35.6825,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 5,
+        "safe_margin": 0.5859
+      },
+      {
+        "id": "bird2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "bird2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 35.5395,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 5,
+        "safe_margin": 0.5826
+      }
+    ],
+    "events": [
+      {
+        "id": "lounge",
+        "type": "hold",
+        "targets": [
+          "cat"
+        ],
+        "unit_targets": [
+          "cat"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "swoop",
+        "type": "motion",
+        "targets": [
+          "bird1",
+          "bird2"
+        ],
+        "unit_targets": [
+          "bird1",
+          "bird2"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.9206731440224254,
+          3.383355434439493,
+          8.536933411643542
+        ],
+        "target": [
+          0.14605599540964975,
+          2.12146040230911,
+          -0.0024601086061425415
+        ],
+        "span": 5.8011142623456635
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7318187613364693,
+          0,
+          -1.0549202172122851
+        ],
+        "max": [
+          2.023930752155769,
+          4.24292080461822,
+          1.05
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "cat",
+        "bird1",
+        "bird2"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "swoop",
+        "kind": "motion",
+        "targets": [
+          "bird1",
+          "bird2"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 248.6426,
+        "raw_signed_px": 248.6426,
+        "direction": "down",
+        "direction_min_px": 81.6,
+        "by_actor": [
+          {
+            "id": "bird1",
+            "end_frame": 123,
+            "net_px": 248.6426,
+            "raw_px": 248.6426
+          },
+          {
+            "id": "bird2",
+            "end_frame": 123,
+            "net_px": 266.4759,
+            "raw_px": 266.4759
+          }
+        ],
+        "net_peak_px": 334.3032,
+        "net_vector": [
+          -201.8644,
+          266.47589999999997
+        ],
+        "world_move": 3.7521,
+        "rotation_deg": 19.9194,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "lounge",
+          "resolved_event": "lounge",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/lowered_ir.json",
+      "sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/rgb_qa.json",
+      "sha256": "65832956a0455c950cb4df869a3b1dbb1fa3237d407cf2368b3d4375b62b46b7"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "framing48:cat",
+          "id": "cat",
+          "diameter": 45.6401,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:bird1",
+          "id": "bird1",
+          "diameter": 35.6825,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:bird2",
+          "id": "bird2",
+          "diameter": 35.5395,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/preview.png",
+      "sha256": "cbf397d4605c2f41e392b98ac184459df844552ff33d4bdcddb5f3b3ec6440d8"
+    },
+    "wall_seconds": 6.2855690233409405,
+    "finished_at": "2026-12-07T21:03:31.433296+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": true,
+      "started_at": "2026-12-07T21:00:17.862276+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        -9,
+        1.0,
+        0.3394
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T21:03:25.147720+00:00",
+        "inventory_sha256": "3d6f29199dd7dfca3cd9774d557f715d315d040f1a9aabf3e207bdcb99438555",
+        "plan_sha256": "889462d1596a283d6b52ac5495c35dbf191c4c9b2cd5a12ca9f6684db71ef7ab",
+        "lower_seconds": 0.0019291490316390991,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4365,
+          "meshes": 27,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.05699947848916054,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.030400001525878906,
+        "projection_seconds": 2.8229000015258787,
+        "extended_seconds": 0.031800003051757814,
+        "safe_margin": 0.7938,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "ignored_unsubstantiated_frame_exit",
+            "event": "swoop",
+            "exemption_granted": false
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "lounge": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "swoop": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "cat",
+            "f": 0,
+            "border_margin": 0.1305389401043253,
+            "bbox_px": [
+              426.6260409237916,
+              420.29442053408195,
+              508.42428467238017,
+              472.98681658324705
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird1",
+            "f": 123,
+            "border_margin": 0.20827992576605325,
+            "bbox_px": [
+              282.02268295926933,
+              375.4275243151178,
+              424.5180609333185,
+              430.69572038326703
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird2",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              540.9136385441344,
+              65.28000000000003,
+              677.9773170407307,
+              137.6649446129031
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "cat",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cat"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 45.6401,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 9,
+            "safe_margin": 0.8003
+          },
+          {
+            "id": "bird1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 35.6825,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 5,
+            "safe_margin": 0.5859
+          },
+          {
+            "id": "bird2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 35.5395,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 5,
+            "safe_margin": 0.5826
+          }
+        ],
+        "events": [
+          {
+            "id": "lounge",
+            "type": "hold",
+            "targets": [
+              "cat"
+            ],
+            "unit_targets": [
+              "cat"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "swoop",
+            "type": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "unit_targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.9206731440224254,
+              3.383355434439493,
+              8.536933411643542
+            ],
+            "target": [
+              0.14605599540964975,
+              2.12146040230911,
+              -0.0024601086061425415
+            ],
+            "span": 5.8011142623456635
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7318187613364693,
+              0,
+              -1.0549202172122851
+            ],
+            "max": [
+              2.023930752155769,
+              4.24292080461822,
+              1.05
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "cat",
+            "bird1",
+            "bird2"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "swoop",
+            "kind": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 248.6426,
+            "raw_signed_px": 248.6426,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "bird1",
+                "end_frame": 123,
+                "net_px": 248.6426,
+                "raw_px": 248.6426
+              },
+              {
+                "id": "bird2",
+                "end_frame": 123,
+                "net_px": 266.4759,
+                "raw_px": 266.4759
+              }
+            ],
+            "net_peak_px": 334.3032,
+            "net_vector": [
+              -201.8644,
+              266.47589999999997
+            ],
+            "world_move": 3.7521,
+            "rotation_deg": 19.9194,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "65832956a0455c950cb4df869a3b1dbb1fa3237d407cf2368b3d4375b62b46b7"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "framing48:cat",
+              "id": "cat",
+              "diameter": 45.6401,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "framing48:bird1",
+              "id": "bird1",
+              "diameter": 35.6825,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "framing48:bird2",
+              "id": "bird2",
+              "diameter": 35.5395,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/preview.png",
+          "sha256": "cbf397d4605c2f41e392b98ac184459df844552ff33d4bdcddb5f3b3ec6440d8"
+        },
+        "wall_seconds": 6.2855690233409405,
+        "finished_at": "2026-12-07T21:03:31.433296+00:00"
+      },
+      "repair_kind": "patch",
+      "state": {
+        "inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/inventory.json",
+        "plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/plan.json",
+        "validation": {
+          "status": "PASS",
+          "compile_ok": true,
+          "gate_pass": false,
+          "started_at": "2026-12-07T21:03:25.147720+00:00",
+          "inventory_sha256": "3d6f29199dd7dfca3cd9774d557f715d315d040f1a9aabf3e207bdcb99438555",
+          "plan_sha256": "889462d1596a283d6b52ac5495c35dbf191c4c9b2cd5a12ca9f6684db71ef7ab",
+          "lower_seconds": 0.0019291490316390991,
+          "compile": {
+            "ok": true,
+            "seconds": 0.4365,
+            "meshes": 27,
+            "subjects": 3,
+            "bandwidth_units": 3
+          },
+          "camera_seconds": 0.05699947848916054,
+          "world_pass": true,
+          "projection_pass": true,
+          "dual_pass": true,
+          "extended_pass": false,
+          "rgb_contrast_pass": true,
+          "world_failed": 0,
+          "projection_failed": 0,
+          "extended_failed": 3,
+          "rgb_failed": 0,
+          "world_seconds": 0.030400001525878906,
+          "projection_seconds": 2.8229000015258787,
+          "extended_seconds": 0.031800003051757814,
+          "safe_margin": 0.7938,
+          "requirement_coverage": 1,
+          "contract_audit": [
+            {
+              "code": "ignored_unsubstantiated_frame_exit",
+              "event": "swoop",
+              "exemption_granted": false
+            }
+          ],
+          "inventory_warnings": [],
+          "observed_event_onsets": {
+            "lounge": {
+              "frame": 0,
+              "basis": "observed valid hold interval",
+              "signal_pass": true,
+              "order_check": null
+            },
+            "swoop": {
+              "frame": 1,
+              "basis": "observed pose and screen motion",
+              "signal_pass": true,
+              "order_check": {
+                "status": "PASS",
+                "after": "lounge",
+                "resolved_event": "lounge",
+                "resolution": "event_id",
+                "predecessor_onset_frame": 0,
+                "successor_onset_frame": 1
+              }
+            }
+          },
+          "border_margins": [
+            {
+              "id": "cat",
+              "f": 0,
+              "border_margin": 0.1305389401043253,
+              "bbox_px": [
+                426.6260409237916,
+                420.29442053408195,
+                508.42428467238017,
+                472.98681658324705
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "bird1",
+              "f": 123,
+              "border_margin": 0.20827992576605325,
+              "bbox_px": [
+                282.02268295926933,
+                375.4275243151178,
+                424.5180609333185,
+                430.69572038326703
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "bird2",
+              "f": 0,
+              "border_margin": 0.12000000000000005,
+              "bbox_px": [
+                540.9136385441344,
+                65.28000000000003,
+                677.9773170407307,
+                137.6649446129031
+              ],
+              "want": 0.08
+            }
+          ],
+          "environment_audit": {
+            "all_foreground_free": false,
+            "ground_required": true,
+            "grounded_foreground": true,
+            "explicit_surface": false,
+            "ballistic_ground": false,
+            "requested": {},
+            "resolved": {
+              "ground": true,
+              "background": "neutral_sky",
+              "ground_color": "neutral_ground",
+              "ground_y": 0
+            }
+          },
+          "spatial": [
+            {
+              "id": "cat",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "cat"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 45.6401,
+              "max_occlusion": 0,
+              "safe_fraction": 0,
+              "min_grid_cells_25pct": 9,
+              "safe_margin": 0.8003
+            },
+            {
+              "id": "bird1",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "bird1"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 35.6825,
+              "max_occlusion": 0,
+              "safe_fraction": 0,
+              "min_grid_cells_25pct": 5,
+              "safe_margin": 0.5859
+            },
+            {
+              "id": "bird2",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "bird2"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 35.5395,
+              "max_occlusion": 0,
+              "safe_fraction": 0,
+              "min_grid_cells_25pct": 5,
+              "safe_margin": 0.5826
+            }
+          ],
+          "events": [
+            {
+              "id": "lounge",
+              "type": "hold",
+              "targets": [
+                "cat"
+              ],
+              "unit_targets": [
+                "cat"
+              ],
+              "declared_frames": 124,
+              "valid_frames": 124,
+              "longest_valid_frames": 124,
+              "latent_cells_any": 31,
+              "latent_cells_full": 31,
+              "safe_margin": 1
+            },
+            {
+              "id": "swoop",
+              "type": "motion",
+              "targets": [
+                "bird1",
+                "bird2"
+              ],
+              "unit_targets": [
+                "bird1",
+                "bird2"
+              ],
+              "declared_frames": 124,
+              "valid_frames": 124,
+              "longest_valid_frames": 124,
+              "latent_cells_any": 31,
+              "latent_cells_full": 31,
+              "safe_margin": 1
+            }
+          ],
+          "camera_fit": {
+            "camera": {
+              "mode": "orthographic",
+              "pos": [
+                2.9206731440224254,
+                3.383355434439493,
+                8.536933411643542
+              ],
+              "target": [
+                0.14605599540964975,
+                2.12146040230911,
+                -0.0024601086061425415
+              ],
+              "span": 5.8011142623456635
+            },
+            "fit_frames": 1,
+            "world_bounds": {
+              "min": [
+                -1.7318187613364693,
+                0,
+                -1.0549202172122851
+              ],
+              "max": [
+                2.023930752155769,
+                4.24292080461822,
+                1.05
+              ]
+            },
+            "intent": "fixed",
+            "requested_view": "three_quarter",
+            "geometry_rescaled": false,
+            "foreground_only": true,
+            "framed_ids": [
+              "cat",
+              "bird1",
+              "bird2"
+            ],
+            "motion_preserving": true
+          },
+          "directional_measures": [
+            {
+              "id": "swoop",
+              "kind": "motion",
+              "targets": [
+                "bird1",
+                "bird2"
+              ],
+              "declared_frames": 124,
+              "old_visible_evidence": 124,
+              "signed_px": 248.6426,
+              "raw_signed_px": 248.6426,
+              "direction": "down",
+              "direction_min_px": 81.6,
+              "by_actor": [
+                {
+                  "id": "bird1",
+                  "end_frame": 123,
+                  "net_px": 248.6426,
+                  "raw_px": 248.6426
+                },
+                {
+                  "id": "bird2",
+                  "end_frame": 123,
+                  "net_px": 266.4759,
+                  "raw_px": 266.4759
+                }
+              ],
+              "net_peak_px": 334.3032,
+              "net_vector": [
+                -201.8644,
+                266.47589999999997
+              ],
+              "world_move": 3.7521,
+              "rotation_deg": 19.9194,
+              "signal_pass": true,
+              "pass": true,
+              "observed_onset_frame": 1,
+              "onset_basis": "observed pose and screen motion",
+              "order_check": {
+                "status": "PASS",
+                "after": "lounge",
+                "resolved_event": "lounge",
+                "resolution": "event_id",
+                "predecessor_onset_frame": 0,
+                "successor_onset_frame": 1
+              }
+            }
+          ],
+          "fitted_ir": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/lowered_ir.json",
+            "sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0"
+          },
+          "rgb_qa": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/rgb_qa.json",
+            "sha256": "65832956a0455c950cb4df869a3b1dbb1fa3237d407cf2368b3d4375b62b46b7"
+          },
+          "diagnostics": {
+            "errors": [
+              {
+                "code": "framing48:cat",
+                "id": "cat",
+                "diameter": 45.6401,
+                "want": 48,
+                "reason": "fitted camera cannot resolve every expected subject at this scale"
+              },
+              {
+                "code": "framing48:bird1",
+                "id": "bird1",
+                "diameter": 35.6825,
+                "want": 48,
+                "reason": "fitted camera cannot resolve every expected subject at this scale"
+              },
+              {
+                "code": "framing48:bird2",
+                "id": "bird2",
+                "diameter": 35.5395,
+                "want": 48,
+                "reason": "fitted camera cannot resolve every expected subject at this scale"
+              }
+            ],
+            "omitted": 0
+          },
+          "preview": {
+            "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/preview.png",
+            "sha256": "cbf397d4605c2f41e392b98ac184459df844552ff33d4bdcddb5f3b3ec6440d8"
+          },
+          "wall_seconds": 6.2855690233409405,
+          "finished_at": "2026-12-07T21:03:31.433296+00:00"
+        }
+      },
+      "finished_at": "2026-12-07T21:03:31.499838+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T21:03:31.503018+00:00",
+      "prior_validation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        -3,
+        1.0,
+        0.7938
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T21:04:36.747764+00:00",
+        "inventory_sha256": "3d6f29199dd7dfca3cd9774d557f715d315d040f1a9aabf3e207bdcb99438555",
+        "plan_sha256": "a47b948a876f5879a1bb4f66053ef1b2f08591b5184341a4bea9bb9eba6d5d96",
+        "lower_seconds": 0.001955527812242508,
+        "compile": {
+          "ok": true,
+          "seconds": 0.42710000228881834,
+          "meshes": 27,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.060812342911958694,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.0325,
+        "projection_seconds": 2.8853999977111817,
+        "extended_seconds": 0.031,
+        "safe_margin": 0.9407,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "lounge": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "swoop": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "cat",
+            "f": 0,
+            "border_margin": 0.13822113360574242,
+            "bbox_px": [
+              402.1353831151437,
+              397.33157937254833,
+              513.0929756163104,
+              468.8077033184761
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird1",
+            "f": 123,
+            "border_margin": 0.2637555724675399,
+            "bbox_px": [
+              253.2053495688383,
+              302.0342503438194,
+              446.49732453030623,
+              377.0043926912836
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "bird2",
+            "f": 0,
+            "border_margin": 0.11999999999999982,
+            "bbox_px": [
+              520.8706612550662,
+              65.2799999999999,
+              706.7946504311619,
+              163.46865075225517
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "cat",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cat"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 61.8451,
+            "max_occlusion": 0.0013,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 14,
+            "safe_margin": 0.9967
+          },
+          {
+            "id": "bird1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 48.5072,
+            "max_occlusion": 0.0132,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 9,
+            "safe_margin": 0.8526
+          },
+          {
+            "id": "bird2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bird2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 48.6121,
+            "max_occlusion": 0.019,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 9,
+            "safe_margin": 0.8544
+          }
+        ],
+        "events": [
+          {
+            "id": "lounge",
+            "type": "hold",
+            "targets": [
+              "cat"
+            ],
+            "unit_targets": [
+              "cat"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "swoop",
+            "type": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "unit_targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.3967296183609497,
+              2.5245250882131662,
+              6.785397725131138
+            ],
+            "target": [
+              0.19122091295087895,
+              1.52146040230911,
+              -0.0024601086061425415
+            ],
+            "span": 4.276597461681371
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.3414889262540106,
+              0,
+              -1.0549202172122851
+            ],
+            "max": [
+              1.7239307521557685,
+              3.04292080461822,
+              1.05
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "cat",
+            "bird1",
+            "bird2"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "swoop",
+            "kind": "motion",
+            "targets": [
+              "bird1",
+              "bird2"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 140.006,
+            "raw_signed_px": 140.006,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "bird1",
+                "end_frame": 123,
+                "net_px": 140.006,
+                "raw_px": 140.006
+              },
+              {
+                "id": "bird2",
+                "end_frame": 123,
+                "net_px": 189.1791,
+                "raw_px": 189.1791
+              }
+            ],
+            "net_peak_px": 276.6423,
+            "net_vector": [
+              -201.8471,
+              189.1791
+            ],
+            "world_move": 2.3185,
+            "rotation_deg": 19.9194,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "lounge",
+              "resolved_event": "lounge",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "02b6dac5a71909a303f71b552b1bc6da050803b6ad19b6542d12918592c61e2d"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "48dc46290038aa559c74cd647afd7d18b4a2e3b182862cf5b6b8780bca3f7e73"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "penetration:bird1:bird2",
+              "ids": [
+                "bird1",
+                "bird2"
+              ],
+              "f": 123,
+              "ratio": 0.4171,
+              "want": "overlap depth <= 25% minimum edge"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_02/validation/preview.png",
+          "sha256": "e1a7e10db46d7c9d142d6aa6901ec0c5eaa4a5f2a89a77f1e4fccc6941cf16cc"
+        },
+        "wall_seconds": 6.361081067472696,
+        "finished_at": "2026-12-07T21:04:43.108852+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T21:04:43.181132+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T21:04:43.183597+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Missing required actors: The scene contains only two flying birds and a small black object on the ground; the requested 'cat' is absent. Additionally, the birds are static stand-ins (identical orientation and shape across all frames) rather than exhibiting the requested 'swooping' motion."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "started_at": "2026-12-07T21:05:55.694906+00:00",
+      "inventory_sha256": "f16303135ae368326a9e73a444e7e588a18ae42c19b8e4aa779cb08e309ee764",
+      "plan_sha256": "1afb0d0fc7298fc75ec90a922b77efac6ae289ce3feb24d207c663a89dc0e7f8",
+      "lower_seconds": 0.0018848404288291931,
+      "compile": {
+        "ok": true,
+        "seconds": 1.292599998474121,
+        "meshes": 27,
+        "subjects": 3,
+        "bandwidth_units": 3
+      },
+      "camera_seconds": 0.05643156170845032,
+      "world_pass": false,
+      "projection_pass": true,
+      "dual_pass": false,
+      "extended_pass": false,
+      "rgb_contrast_pass": true,
+      "world_failed": 2,
+      "projection_failed": 0,
+      "extended_failed": 2,
+      "rgb_failed": 0,
+      "world_seconds": 0.029399997711181642,
+      "projection_seconds": 2.7622000007629395,
+      "extended_seconds": 0.03140000152587891,
+      "safe_margin": 0.9296,
+      "requirement_coverage": 1,
+      "contract_audit": [
+        {
+          "code": "ignored_unsubstantiated_frame_exit",
+          "event": "swoop",
+          "exemption_granted": false
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "lounge": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "swoop": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "lounge",
+            "resolved_event": "lounge",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        }
+      },
+      "border_margins": [
+        {
+          "id": "cat",
+          "f": 0,
+          "border_margin": 0.12957310508896214,
+          "bbox_px": [
+            406.27664280344504,
+            394.63832150188796,
+            532.3230650345831,
+            473.5122308316046
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "bird1",
+          "f": 123,
+          "border_margin": 0.19903434257006047,
+          "bbox_px": [
+            265.0170853877638,
+            359.26939959464244,
+            463.5623769712973,
+            435.7253176418871
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "bird2",
+          "f": 0,
+          "border_margin": 0.12000000000000005,
+          "bbox_px": [
+            520.9336977378757,
+            65.28000000000003,
+            694.9829146122361,
+            182.25947731565032
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "cat",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "cat"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 69.2277,
+          "max_occlusion": 0.0011,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 19,
+          "safe_margin": 1
+        },
+        {
+          "id": "bird1",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "bird1"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 47.0684,
+          "max_occlusion": 0.1046,
+          "safe_fraction": 0.8065,
+          "min_grid_cells_25pct": 8,
+          "safe_margin": 0.8271
+        },
+        {
+          "id": "bird2",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "bird2"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 46.7427,
+          "max_occlusion": 0.1512,
+          "safe_fraction": 0.7581,
+          "min_grid_cells_25pct": 8,
+          "safe_margin": 0.8211
+        }
+      ],
+      "events": [
+        {
+          "id": "lounge",
+          "type": "hold",
+          "targets": [
+            "cat"
+          ],
+          "unit_targets": [
+            "cat"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        },
+        {
+          "id": "swoop",
+          "type": "motion",
+          "targets": [
+            "bird1",
+            "bird2"
+          ],
+          "unit_targets": [
+            "bird1",
+            "bird2"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            4.047327695480987,
+            4.581267250602174,
+            11.917979454934297
+          ],
+          "target": [
+            0.17237070301725166,
+            2.8189379934094743,
+            -0.007911888033474646
+          ],
+          "span": 7.78379180287713
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -2.5558047693941273,
+            0,
+            -1.5658237760669493
+          ],
+          "max": [
+            2.9005461754286306,
+            5.6378759868189485,
+            1.55
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "cat",
+          "bird1",
+          "bird2"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "swoop",
+          "kind": "motion",
+          "targets": [
+            "bird1",
+            "bird2"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 228.8777,
+          "raw_signed_px": 228.8777,
+          "direction": "down",
+          "direction_min_px": 81.6,
+          "by_actor": [
+            {
+              "id": "bird1",
+              "end_frame": 123,
+              "net_px": 228.8777,
+              "raw_px": 228.8777
+            },
+            {
+              "id": "bird2",
+              "end_frame": 123,
+              "net_px": 248.5744,
+              "raw_px": 248.5744
+            }
+          ],
+          "net_peak_px": 319.2769,
+          "net_vector": [
+            -200.3709,
+            248.5744
+          ],
+          "world_move": 4.7264,
+          "rotation_deg": 37.7582,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "PASS",
+            "after": "lounge",
+            "resolved_event": "lounge",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/semantic/validation/lowered_ir.json",
+        "sha256": "4e4a429d5ed6aaddda500f2b636a92508361b7608ca375bd4b2c4f3db326c925"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/semantic/validation/rgb_qa.json",
+        "sha256": "43ad7310bbf76c69d651819863f93107a63041cc6c10a9653239c85450273fb0"
+      },
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "framing48:bird1",
+            "id": "bird1",
+            "diameter": 47.0684,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "framing48:bird2",
+            "id": "bird2",
+            "diameter": 46.7427,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "penetration:bird1:bird2",
+            "ids": [
+              "bird1",
+              "bird2"
+            ],
+            "f": 60,
+            "ratio": 0.6384,
+            "want": "overlap depth <= 25% minimum edge"
+          },
+          {
+            "code": "penetration:cat:bird1",
+            "ids": [
+              "cat",
+              "bird1"
+            ],
+            "f": 123,
+            "ratio": 0.434,
+            "want": "overlap depth <= 25% minimum edge"
+          }
+        ],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/semantic/validation/preview.png",
+        "sha256": "79edeaf77520bcda2d0ebbb99ffabe5ceb84d7321e5007dab8fbd5a9efe26aa8"
+      },
+      "wall_seconds": 7.137859284877777,
+      "finished_at": "2026-12-07T21:06:02.832772+00:00"
+    },
+    "nonregression_pass": false,
+    "rejection_reasons": [
+      "world_pass_regressed",
+      "world_failed_increased",
+      "dual_pass_regressed"
+    ],
+    "status": "PASS",
+    "finished_at": "2026-12-07T21:06:02.901128+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 70366,
+    "sha256": "f76c4552952640e6ed4fb163126abc480a7036ecc1c08c5cd5293d4a8babbd67"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/render_prompt.txt",
+    "sha256": "928202c0e50e2aa0c883b8c0518e8622547d4ef58051232b88353d7c8ad16626"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/lowered_ir.json",
+    "sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/symbolic/round_01/validation/preview.png",
+    "sha256": "cbf397d4605c2f41e392b98ac184459df844552ff33d4bdcddb5f3b3ec6440d8"
+  },
+  "render_seconds": 5.302883144468069,
+  "proxy_cpu_wall_s": 11.016208097338676,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 15141,
+    "cached_input_tokens": 0,
+    "output_tokens": 25582,
+    "reasoning_tokens": 9891,
+    "total_tokens": 40723,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1242.1052177995443,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 15141,
+    "cached_input_tokens": 0,
+    "output_tokens": 25582,
+    "reasoning_tokens": 9891,
+    "total_tokens": 40723,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1242.1052177995443,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 15141,
+    "cached_input_tokens": 0,
+    "output_tokens": 25582,
+    "reasoning_tokens": 9891,
+    "total_tokens": 40723,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1242.1052177995443,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 894.7518930435181,
+    "cpu_union_s": 52.08468270301819,
+    "llm_cpu_union_s": 925.5524916648865,
+    "overlap_s": 21.28408408164978,
+    "llm_calls_sum_s": 1242.1179459095001,
+    "cpu_calls_sum_s": 53.21623468399048
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 926.5741212032735,
+  "finished_at": "2026-12-07T21:06:23.833266+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0",
+      "started_at": "2026-12-07T21:06:14.325111+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f000.png",
+          "sha256": "c4f7fb8d8bbc9636b5eead528729e08362a8c4bbb925d2693b344d3efbdff9c8"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f018.png",
+          "sha256": "bdc35a516ce580f10b549315065ca521dd46622e8623de4917b3446926aa2328"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f035.png",
+          "sha256": "973e8e6da23960cedf4aa3ece76a41b7bc4bf0ca4ce7b69a279200cb4b386094"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f053.png",
+          "sha256": "b83eb58153e5d3e6ce9c4f1f52cf0294a39dd69d1a4c2feb917b8ed321f43dc9"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f070.png",
+          "sha256": "2b1075add6be2f036b8f052f7fa26a30fac08faa028dc404386ff4d20103facf"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f088.png",
+          "sha256": "16b9aa598f6004e36e8c0dca5ad000a2c9678a2f50eb119ceb84dc13ea896049"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f105.png",
+          "sha256": "4330e0be22b09e690050c94b736ea96a89ad9b0375a713e2c2b8822ef071fa72"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_count_0162/blind/f123.png",
+          "sha256": "eaee060b4ffbfe9b47618f9e7e270dd7c615fd6dddfcaa2ff2ef27df186ab86f"
+        }
+      ],
+      "fitted_ir_sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0",
+      "deterministic_seek": true,
+      "wall_seconds": 3.010169979184866,
+      "finished_at": "2026-12-07T21:06:17.335191+00:00"
+    },
+    "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+    "fitted_ir_sha256": "b847f989954e5e4c916b7893b1ca7a18b5a37620db6dcde40e16fe4a384eb4b0",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 3,
+      "action": 3,
+      "reason": "Content: The scene contains the correct number of entities (one black cat, two birds), but the birds are rendered as airplanes, which contradicts the prompt's request for 'birds'. Layout: The spatial arrangement is correct, with the cat on the ground and the birds in the sky overhead. Action: The birds are shown moving across the sky, consistent with 'swooping', while the cat remains stationary, consistent with 'lounging'.",
+      "score": 0.6666666666666666,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4206,
+      "cached_input_tokens": 0,
+      "output_tokens": 125,
+      "reasoning_tokens": 0,
+      "total_tokens": 4331,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 6.42574404925108,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

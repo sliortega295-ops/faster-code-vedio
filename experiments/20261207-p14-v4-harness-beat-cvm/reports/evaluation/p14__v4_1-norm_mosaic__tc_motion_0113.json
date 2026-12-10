@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_motion_0113",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1a5c30c409e5427a8c95abe5bcf35857ae817439c6e1a23c87b62da523bd0f85",
+  "prompt_sha256": "be4adaf6ffda4705e0d4c8b8de588b26b9c33377f2a9c443f2479da18729ef15",
+  "request_sha256": "150cdafbc792971e8772230420c0a5821997cca74e231c1d52d62d430438ffed",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "150cdafbc792971e8772230420c0a5821997cca74e231c1d52d62d430438ffed",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 143,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.1333105601370335,
+      "finished_at": "2026-12-07T15:19:03.021757+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:55.888342+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video shows a single black and brown suitcase rolling from the right side of the frame to the left across a polished, reflective floor. The wheels are visible and appear to be spinning as the suitcase moves. The camera remains static, and the background elements (chairs, floor reflections) shift consistently with the leftward motion, confirming the action and direction described in the prompt. The subject, action, and environment are all present and correctly depicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.1344083324074745,
+  "wall_seconds": 7.370844457298517,
+  "finished_at": "2026-12-07T15:19:03.022776+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0113",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_motion_0113/candidate.mp4"
+}

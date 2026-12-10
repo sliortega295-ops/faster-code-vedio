@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "at": "2026-12-08T10:11:25.178673+00:00",
+  "leased_cards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "phases": {
+    "cvm_coding": {
+      "status": "PASS",
+      "sha256": "a31a0d1a096aef0b01baf9a0081f43530d4cc55ea41cc55fee9b373618e03ffe",
+      "leased": [
+        2,
+        4,
+        7
+      ]
+    },
+    "cvm_cpu": {
+      "status": "PASS",
+      "sha256": "08cfc2b70a4ac226552b80f8f4c304a8bfc531bc26686747451af65cb42a65b2",
+      "leased": []
+    },
+    "eval": {
+      "status": "PASS",
+      "sha256": "7f33d1aac34538e680e73303006e5af65c399c3c232bfb2a6894bbf54fdd8a81",
+      "leased": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    "native_seed": {
+      "status": "PASS",
+      "sha256": "581e738a9036846b6d3fc68baaae1f7dc501968ff0b5acccb0e535cbbf705ef5",
+      "leased": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "phase2_render": {
+      "status": "PASS",
+      "sha256": "a2cd999e0c50d4ac6d015c3ec29f879770afc67ed959020def61df15519e56e1",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    }
+  },
+  "all_own_processes_gone": true,
+  "live_own": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "owned_compute_apps": [],
+  "foreign_processes_never_signaled": true,
+  "foreign_compute_apps_observed": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "physical_zero_by_card": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "7": true
+  },
+  "strict_all_leased_zero": true,
+  "physical_zero_release_evidence_by_card": {
+    "1": [
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/eval_cleanup.json",
+        "sha256": "7f33d1aac34538e680e73303006e5af65c399c3c232bfb2a6894bbf54fdd8a81",
+        "at": "2026-12-08T10:10:59.771087+00:00"
+      },
+      {
+        "phase": "phase2_render",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/phase2_render_cleanup.json",
+        "sha256": "a2cd999e0c50d4ac6d015c3ec29f879770afc67ed959020def61df15519e56e1",
+        "at": "2026-12-08T09:50:04.974464+00:00"
+      }
+    ],
+    "2": [
+      {
+        "phase": "native_seed",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/native_seed_cleanup.json",
+        "sha256": "581e738a9036846b6d3fc68baaae1f7dc501968ff0b5acccb0e535cbbf705ef5",
+        "at": "2026-12-08T08:27:13.186651+00:00"
+      }
+    ],
+    "3": [
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/eval_cleanup.json",
+        "sha256": "7f33d1aac34538e680e73303006e5af65c399c3c232bfb2a6894bbf54fdd8a81",
+        "at": "2026-12-08T10:10:59.771087+00:00"
+      }
+    ],
+    "4": [
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/eval_cleanup.json",
+        "sha256": "7f33d1aac34538e680e73303006e5af65c399c3c232bfb2a6894bbf54fdd8a81",
+        "at": "2026-12-08T10:10:59.771087+00:00"
+      },
+      {
+        "phase": "native_seed",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/native_seed_cleanup.json",
+        "sha256": "581e738a9036846b6d3fc68baaae1f7dc501968ff0b5acccb0e535cbbf705ef5",
+        "at": "2026-12-08T08:27:13.186651+00:00"
+      },
+      {
+        "phase": "phase2_render",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/phase2_render_cleanup.json",
+        "sha256": "a2cd999e0c50d4ac6d015c3ec29f879770afc67ed959020def61df15519e56e1",
+        "at": "2026-12-08T09:50:04.974464+00:00"
+      }
+    ],
+    "5": [
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/eval_cleanup.json",
+        "sha256": "7f33d1aac34538e680e73303006e5af65c399c3c232bfb2a6894bbf54fdd8a81",
+        "at": "2026-12-08T10:10:59.771087+00:00"
+      },
+      {
+        "phase": "native_seed",
+        "receipt": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/reports/native_seed_cleanup.json",
+        "sha256": "581e738a9036846b6d3fc68baaae1f7dc501968ff0b5acccb0e535cbbf705ef5",
+        "at": "2026-12-08T08:27:13.186651+00:00"
+      }
+    ],
+    "7": []
+  },
+  "smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 6
+  },
+  "unreadable": {},
+  "recorded_identity_count": 1112,
+  "permanent_excluded": [
+    0,
+    6
+  ],
+  "note": "PASS means all P18 identities/context gone and zero MiB/0% on leased cards without external compute applications. Occupancy by others after release is not disturbed."
+}

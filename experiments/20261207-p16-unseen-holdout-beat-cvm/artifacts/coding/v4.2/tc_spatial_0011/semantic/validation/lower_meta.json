@@ -1,0 +1,117 @@
+{
+  "inventory_ids": [
+    "gorilla",
+    "vending"
+  ],
+  "requirements": [
+    {
+      "id": "left_of",
+      "kind": "split",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "description": "gorilla sits on the left side of vending machine",
+      "signal": "contact"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "description": "both stationary"
+    }
+  ],
+  "covered_requirements": [
+    "still"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "left_of"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "left_of",
+      "description": "gorilla sits on the left side of vending machine"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 2,
+    "total_translation": 0.0758,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "gap": 0,
+      "requirement": "left_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "gorilla",
+        "vending"
+      ]
+    }
+  ],
+  "palette": {
+    "gorilla": "red",
+    "vending": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "gorilla",
+    "vending"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {
+      "ground_required": true,
+      "background": "neutral_sky",
+      "ground_color_requested": false,
+      "background_color_requested": false
+    },
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

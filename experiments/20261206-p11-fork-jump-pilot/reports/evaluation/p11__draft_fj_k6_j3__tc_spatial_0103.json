@@ -1,0 +1,48 @@
+{
+  "job": "p11__draft_fj_k6_j3__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c84e6a75ac108b23e5e6bca53785d3b0e788be5ad741732bef69434d90b1657f",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "9fe863dcb966fb205ddaebe6e403df30786840f6db9dd3a137b203fac93248eb",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "9fe863dcb966fb205ddaebe6e403df30786840f6db9dd3a137b203fac93248eb",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.051498156040907,
+      "finished_at": "2026-12-07T06:24:32.043263+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T06:24:24.991645+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video contains a hot air balloon and a sheep, but the sheep is positioned above the balloon, not below it. The prompt explicitly requires the balloon to be 'under a sheep', which is the opposite of the depicted spatial relationship. The scene is also static with no floating motion, and the sheep appears as a flat, pasted-in graphic rather than a natural part of the scene.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 7.052910961210728,
+  "wall_seconds": 7.221482329070568,
+  "finished_at": "2026-12-07T06:24:32.044586+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/draft_fj_k6_j3.mp4"
+}

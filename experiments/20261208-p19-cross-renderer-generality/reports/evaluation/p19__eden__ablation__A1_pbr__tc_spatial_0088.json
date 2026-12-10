@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e6b2a109218be2fa705505b7c2071f8c4a06c39edf4f78327e6ac86279f1a6df",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "c2f1aa0bf2b42784eaa2996c3b765849964c0fd2c15996790f66471aaecc31ea",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c2f1aa0bf2b42784eaa2996c3b765849964c0fd2c15996790f66471aaecc31ea",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 158,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.240956768393517,
+      "finished_at": "2026-12-08T21:25:11.491479+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:00.250402+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 3,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a green humanoid figure and a red, four-legged animal-like figure. The figure is on the left and the animal is on the right, satisfying the spatial layout. However, the animal is not an elephant; it has a low, wide body and short legs, more resembling a stylized bear or a generic quadruped. The humanoid figure performs a walking animation, but it is not clearly identifiable as a 'girl'. The core subject 'elephant' is incorrect, which is a critical mismatch.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 11.242209199815989,
+  "wall_seconds": 11.486224137246609,
+  "finished_at": "2026-12-08T21:25:11.492641+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_spatial_0088/candidate.mp4"
+}

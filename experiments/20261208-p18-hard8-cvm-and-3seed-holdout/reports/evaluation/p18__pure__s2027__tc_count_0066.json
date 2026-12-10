@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s2027__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "aa41ac59c5cc0054d5869e420e6f6dc4346f23d9a14046011f2f5a8809195fc9",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "8f3e67e5166fbfccc8ce6aaf8c2862a798bfaf1e3350a7afc4a55d8a191801e0",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8f3e67e5166fbfccc8ce6aaf8c2862a798bfaf1e3350a7afc4a55d8a191801e0",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.502668518573046,
+      "finished_at": "2026-12-08T09:54:29.375900+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:54:19.873137+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires exactly three apples rolling over grass. The video shows a changing number of apples (starting with 2, then 3, then 4, then 5) that appear to pop into existence rather than roll in, and they settle into static positions. The count is wrong and the 'rolling' action is not convincingly depicted.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 9.503598395735025,
+  "wall_seconds": 9.737967316061258,
+  "finished_at": "2026-12-08T09:54:29.376760+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s2027__tc_count_0066/candidate.mp4"
+}

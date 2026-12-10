@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s2027__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ebd50008cd57faeffc5998146695a4004440a0b7150e3e45d94a669af31032bc",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "05caf4b09baaeb1c43af3b14ae33c0a938b5cf2857ff15017dc3e30ed5fa8bad",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "05caf4b09baaeb1c43af3b14ae33c0a938b5cf2857ff15017dc3e30ed5fa8bad",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.3837248384952545,
+      "finished_at": "2026-12-08T09:56:45.960697+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:56:39.576864+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 0,
+    "critical_mismatch": true,
+    "reason": "Visible evidence shows only two apples in the foreground across all frames, not three. The apples do not roll; they remain in a static cluster with minor positional jitter. The background is heavily corrupted with a pixelated mosaic, and the apples appear to float above the grass rather than rest on it, indicating severe temporal and spatial incoherence.",
+    "score": 0.1875,
+    "pass": false
+  },
+  "api_wall_seconds": 6.3845889791846275,
+  "wall_seconds": 6.603644732385874,
+  "finished_at": "2026-12-08T09:56:45.961478+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s2027__tc_count_0066/candidate.mp4"
+}

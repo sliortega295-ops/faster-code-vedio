@@ -1,0 +1,48 @@
+{
+  "job": "p18__cvm__s2027__tc_spatial_0186",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5cfdef545c9467d7a435cedbf22994efbb9e9d2163a7dbb733f1ec49486b8d36",
+  "prompt_sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839",
+  "request_sha256": "12f5b0ebbd41edd9b04d2830882e3e9542918e0e9c4fd9aeddefbb8e87fb07c5",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "12f5b0ebbd41edd9b04d2830882e3e9542918e0e9c4fd9aeddefbb8e87fb07c5",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 168,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.880021374672651,
+      "finished_at": "2026-12-08T09:56:13.539319+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:56:03.659189+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video shows a single penguin positioned to the right of a brown box on a green field, matching the prompt's subjects and spatial relationship. The penguin performs a continuous waddling motion (swaying body, alternating feet) throughout the sequence, and the camera remains static, preserving the layout. The 3D rendering is clean and temporally stable with no flickering or identity breaks. The only minor issue is that the waddle is a subtle in-place sway rather than a pronounced forward walk, but it still satisfies the 'waddling' action.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 9.881506849080324,
+  "wall_seconds": 10.069772820919752,
+  "finished_at": "2026-12-08T09:56:13.540729+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 168,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0186",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__s2027__tc_spatial_0186/candidate.mp4"
+}

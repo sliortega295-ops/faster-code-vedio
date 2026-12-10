@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_motion_0163",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2f4c560375bfdd2534f7e21b42c4298272851cf9ba6eb0ece3bc6a9e167a6390",
+  "prompt_sha256": "2df7cd72327ff9906aa0c8a6d9d3b781d0e8d41a8b1de1defeafc41706271b13",
+  "request_sha256": "1dc9405493f208c58cccccfa1a6de629cd3e7dbf07b6dfccf5d848b5fbde7598",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1dc9405493f208c58cccccfa1a6de629cd3e7dbf07b6dfccf5d848b5fbde7598",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.038124866783619,
+      "finished_at": "2026-12-07T15:19:06.782063+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:59.743834+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single yellow tennis ball on a red clay court with white lines. The ball starts elevated (Frame 0), descends through Frames 8-24, makes contact with the clay around Frame 32, and then remains on the surface with minor settling/rolling through the end. Subject, setting, and the drop-then-land action all match the prompt with stable identity and natural motion.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.039146009832621,
+  "wall_seconds": 7.310898154973984,
+  "finished_at": "2026-12-07T15:19:06.783007+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0163",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_motion_0163/candidate.mp4"
+}

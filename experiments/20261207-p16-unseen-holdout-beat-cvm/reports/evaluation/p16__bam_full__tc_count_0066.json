@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a42e87283a964948dadd3fe604a12380ea4af5790122a316858418b22fcfdb4b",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "3ed04d5c5c8115f04cbda4e38f2db41518762949549f44e27331c7433927623f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "3ed04d5c5c8115f04cbda4e38f2db41518762949549f44e27331c7433927623f",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.800434496253729,
+      "finished_at": "2026-12-08T01:03:40.871392+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:34.070867+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows more than three apples (two additional apples are visible in the background in early frames), and the apples are largely stationary rather than rolling. The camera moves across the grass, but the requested rolling action is not clearly depicted. Persistent identity of the three foreground apples is maintained, and visual quality is stable, but the core action and count requirements are not fully met.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 6.801301904022694,
+  "wall_seconds": 7.104233805090189,
+  "finished_at": "2026-12-08T01:03:40.872193+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_count_0066/candidate.mp4"
+}

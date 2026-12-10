@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4c9f9adba9e1df44b89cb5ecf1269ea21484382bc87844b2fcda2f03357e470c",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "714764919f497ab4e9e00220579b61e3e591dd7bde8aa869726e809348041789",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "714764919f497ab4e9e00220579b61e3e591dd7bde8aa869726e809348041789",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.1658023186028,
+      "finished_at": "2026-12-08T21:25:59.849727+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:50.683814+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows three abstract, sheep-like figures with colored snouts (red, green, black) in a plain grey void, not pandas in a garden. The count of three is correct, but the subjects, setting, and the action of 'munching bamboo' are entirely absent. The figures are static and do not perform any eating motion.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 9.167029395699501,
+  "wall_seconds": 9.454064022749662,
+  "finished_at": "2026-12-08T21:25:59.850872+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 125,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_count_0070/candidate.mp4"
+}

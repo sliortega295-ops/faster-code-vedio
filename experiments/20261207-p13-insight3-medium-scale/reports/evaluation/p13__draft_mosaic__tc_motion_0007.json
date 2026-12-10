@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "8e64c6b042a5be76271bb64143638e932be849f52a683b1b9635bf060b342f29",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "6d18723a7d73ef700b3e886df8e7967f791203df39c6639ec01f1253e4964f1f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6d18723a7d73ef700b3e886df8e7967f791203df39c6639ec01f1253e4964f1f",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.527827996760607,
+      "finished_at": "2026-12-07T11:56:01.217526+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:55:50.689596+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a black ball moving leftward and a red puppy moving rightward with a running gait, matching the prompt. Subjects, counts, and attributes are consistent; spatial composition and identity remain stable; motion and event order are correct; rendering is clean and temporally stable.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 10.529031559824944,
+  "wall_seconds": 10.695980090647936,
+  "finished_at": "2026-12-07T11:56:01.218657+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_motion_0007/draft_mosaic.mp4"
+}

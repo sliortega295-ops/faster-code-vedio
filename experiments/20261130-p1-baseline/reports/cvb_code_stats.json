@@ -1,0 +1,1364 @@
+{
+  "created_at": "2026-11-30T14:16:40.275824+00:00",
+  "dataset": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench",
+  "case_count": 22,
+  "complete_count": 22,
+  "method": {
+    "scope": "case-local source files incl. HTML and JS/MJS; no shared library double-count or dataset metadata; instrumentation included",
+    "source_suffixes": [
+      ".cjs",
+      ".css",
+      ".glsl",
+      ".htm",
+      ".html",
+      ".js",
+      ".jsx",
+      ".mjs",
+      ".ts",
+      ".tsx",
+      ".wgsl"
+    ],
+    "lines": "physical lines via splitlines (including blank/comment lines)",
+    "chars": "Unicode code points including whitespace and newlines, decoded without newline normalization",
+    "estimated_tokens_chars_div_4": "ceil(case total_chars/4)",
+    "qwen_token_count": "sum of each complete file's local Qwen3.8-27B tokenizer encode(add_special_tokens=False); not chat/inference tokens",
+    "rank": "actual Qwen token count ascending; shared vendored files excluded",
+    "excluded_shared": [
+      "shared/rapier.mjs",
+      "shared/scene-host.js",
+      "shared/three.module.js"
+    ]
+  },
+  "totals": {
+    "source_files": 70,
+    "js_files": 48,
+    "total_lines": 15236,
+    "total_chars": 705474,
+    "estimated_tokens_chars_div_4": 176378,
+    "qwen_token_count": 279881
+  },
+  "means": {
+    "source_files": 3.1818181818181817,
+    "js_files": 2.1818181818181817,
+    "total_lines": 692.5454545454545,
+    "total_chars": 32067,
+    "estimated_tokens_chars_div_4": 8017.181818181818,
+    "qwen_token_count": 12721.863636363636
+  },
+  "heaviest_top5": [
+    {
+      "case": "scene_world_editing_01_b",
+      "source_files": 9,
+      "js_files": 8,
+      "total_lines": 883,
+      "total_chars": 47169,
+      "estimated_tokens_chars_div_4": 11793,
+      "qwen_token_count": 17535
+    },
+    {
+      "case": "scene_world_editing_01_a",
+      "source_files": 9,
+      "js_files": 8,
+      "total_lines": 883,
+      "total_chars": 47169,
+      "estimated_tokens_chars_div_4": 11793,
+      "qwen_token_count": 17535
+    },
+    {
+      "case": "robotics_simulation_02_b",
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 698,
+      "total_chars": 42261,
+      "estimated_tokens_chars_div_4": 10566,
+      "qwen_token_count": 17312
+    },
+    {
+      "case": "robotics_simulation_02_a",
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 698,
+      "total_chars": 42261,
+      "estimated_tokens_chars_div_4": 10566,
+      "qwen_token_count": 17312
+    },
+    {
+      "case": "robotics_simulation_01_b",
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 754,
+      "total_chars": 41125,
+      "estimated_tokens_chars_div_4": 10282,
+      "qwen_token_count": 17260
+    }
+  ],
+  "lightest_top5": [
+    {
+      "case": "physical_grounding_02",
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 560,
+      "total_chars": 17194,
+      "estimated_tokens_chars_div_4": 4299,
+      "qwen_token_count": 7219
+    },
+    {
+      "case": "product_cinematography_02",
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 553,
+      "total_chars": 18552,
+      "estimated_tokens_chars_div_4": 4638,
+      "qwen_token_count": 7229
+    },
+    {
+      "case": "architectural_cinematics_01",
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 563,
+      "total_chars": 17210,
+      "estimated_tokens_chars_div_4": 4303,
+      "qwen_token_count": 7379
+    },
+    {
+      "case": "architectural_cinematics_02",
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 407,
+      "total_chars": 17286,
+      "estimated_tokens_chars_div_4": 4322,
+      "qwen_token_count": 7564
+    },
+    {
+      "case": "product_cinematography_01",
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 662,
+      "total_chars": 20924,
+      "estimated_tokens_chars_div_4": 5231,
+      "qwen_token_count": 8487
+    }
+  ],
+  "cases": [
+    {
+      "case": "architectural_cinematics_01",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/architectural_cinematics_01/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/architectural_cinematics_01/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/architectural_cinematics_01/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/architectural_cinematics_01/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 563,
+      "total_chars": 17210,
+      "estimated_tokens_chars_div_4": 4303,
+      "qwen_token_count": 7379,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 28,
+          "chars": 625,
+          "utf8_bytes": 625,
+          "qwen_token_count": 213,
+          "sha256": "a500caccb37a69f6e9ae68c878a22d5e3ea559f8b01a7a5baa34497642d58f21"
+        },
+        {
+          "path": "scene.js",
+          "lines": 535,
+          "chars": 16585,
+          "utf8_bytes": 16585,
+          "qwen_token_count": 7166,
+          "sha256": "e4895c22ecb10f117b34a7be2cabaac4d058c72d200320586aacf96c345c942d"
+        }
+      ]
+    },
+    {
+      "case": "architectural_cinematics_02",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/architectural_cinematics_02/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/architectural_cinematics_02/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/architectural_cinematics_02/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/architectural_cinematics_02/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 407,
+      "total_chars": 17286,
+      "estimated_tokens_chars_div_4": 4322,
+      "qwen_token_count": 7564,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 26,
+          "chars": 604,
+          "utf8_bytes": 604,
+          "qwen_token_count": 200,
+          "sha256": "8fd1924be0f9aee770776ea3af820c2032949fe178ddd829c70d8d3b047b37da"
+        },
+        {
+          "path": "scene.js",
+          "lines": 381,
+          "chars": 16682,
+          "utf8_bytes": 16682,
+          "qwen_token_count": 7364,
+          "sha256": "f36a9078a7dd6ea6e0bd1c29027e6a7dfb352fe87e1aa8b0a2748cc034787f8a"
+        }
+      ]
+    },
+    {
+      "case": "bullet_time_01",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/bullet_time_01/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/bullet_time_01/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/bullet_time_01/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/bullet_time_01/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 719,
+      "total_chars": 27367,
+      "estimated_tokens_chars_div_4": 6842,
+      "qwen_token_count": 10869,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 26,
+          "chars": 582,
+          "utf8_bytes": 582,
+          "qwen_token_count": 199,
+          "sha256": "4f501f5b7c0934c23832fe777d98e52a1a11c9e03be2593c80f4734650bedbfc"
+        },
+        {
+          "path": "scene.js",
+          "lines": 693,
+          "chars": 26785,
+          "utf8_bytes": 26785,
+          "qwen_token_count": 10670,
+          "sha256": "e252babe9ef45f67777a856c987bfdb2e96fd53675132b0b05bfacb8e4fae451"
+        }
+      ]
+    },
+    {
+      "case": "bullet_time_02",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/bullet_time_02/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/bullet_time_02/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/bullet_time_02/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/bullet_time_02/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 660,
+      "total_chars": 24755,
+      "estimated_tokens_chars_div_4": 6189,
+      "qwen_token_count": 9984,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 25,
+          "chars": 588,
+          "utf8_bytes": 588,
+          "qwen_token_count": 197,
+          "sha256": "c18468a3d043331261bfcee0ad46378ec6cc3745f1f85216d4b38932c83b2f2c"
+        },
+        {
+          "path": "scene.js",
+          "lines": 635,
+          "chars": 24167,
+          "utf8_bytes": 24167,
+          "qwen_token_count": 9787,
+          "sha256": "810512c5e564735a14964c7abca0db6d12e2a9990bdf4ae36c24be0287a084d1"
+        }
+      ]
+    },
+    {
+      "case": "gaming_01",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/gaming_01/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/gaming_01/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/gaming_01/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/gaming_01/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 677,
+      "total_chars": 21284,
+      "estimated_tokens_chars_div_4": 5321,
+      "qwen_token_count": 8547,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 27,
+          "chars": 590,
+          "utf8_bytes": 590,
+          "qwen_token_count": 198,
+          "sha256": "d7581ffd88e8f83629e2b981ed55ccb5ae26cb372ae03702db2000bf06af1aa1"
+        },
+        {
+          "path": "scene.js",
+          "lines": 650,
+          "chars": 20694,
+          "utf8_bytes": 20694,
+          "qwen_token_count": 8349,
+          "sha256": "5fd426291e5ae64745ed4bd97970cebfaef43a83f27fa91cca0f42f009e8a806"
+        }
+      ]
+    },
+    {
+      "case": "gaming_02",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/gaming_02/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/gaming_02/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/gaming_02/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/gaming_02/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 638,
+      "total_chars": 23888,
+      "estimated_tokens_chars_div_4": 5972,
+      "qwen_token_count": 9992,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 26,
+          "chars": 583,
+          "utf8_bytes": 583,
+          "qwen_token_count": 200,
+          "sha256": "ba27523d0730db9bdadef62f3d4747c2688f5573f482c906a9918c1c72e1fba5"
+        },
+        {
+          "path": "scene.js",
+          "lines": 612,
+          "chars": 23305,
+          "utf8_bytes": 23305,
+          "qwen_token_count": 9792,
+          "sha256": "b4025eec6c6002a6dc8030e210a1adda956fca091c283eca04d5bcd25e92bf09"
+        }
+      ]
+    },
+    {
+      "case": "physical_grounding_01",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/physical_grounding_01/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/physical_grounding_01/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/physical_grounding_01/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/physical_grounding_01/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 1433,
+      "total_chars": 49204,
+      "estimated_tokens_chars_div_4": 12301,
+      "qwen_token_count": 16595,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 26,
+          "chars": 594,
+          "utf8_bytes": 594,
+          "qwen_token_count": 213,
+          "sha256": "115e52f5e7d668d94c5074df65e1b71e9ab349d080ded1712ed8d7c5a6a14933"
+        },
+        {
+          "path": "scene.js",
+          "lines": 1407,
+          "chars": 48610,
+          "utf8_bytes": 48610,
+          "qwen_token_count": 16382,
+          "sha256": "fd01fb9d74035fa7faa2f3fd51c2c90db35ebc711c4b63a3d53850b4447bcedd"
+        }
+      ]
+    },
+    {
+      "case": "physical_grounding_02",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/physical_grounding_02/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/physical_grounding_02/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/physical_grounding_02/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/physical_grounding_02/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 560,
+      "total_chars": 17194,
+      "estimated_tokens_chars_div_4": 4299,
+      "qwen_token_count": 7219,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 28,
+          "chars": 658,
+          "utf8_bytes": 658,
+          "qwen_token_count": 226,
+          "sha256": "372c278b3c9505c95a9a7cad6584beb5fba509eb51ad2d2786656aacc3cdaa15"
+        },
+        {
+          "path": "scene.js",
+          "lines": 532,
+          "chars": 16536,
+          "utf8_bytes": 16536,
+          "qwen_token_count": 6993,
+          "sha256": "b9446768e378388727806beb3543ec8ce18232068d326da413047c7345bf25f7"
+        }
+      ]
+    },
+    {
+      "case": "product_cinematography_01",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/product_cinematography_01/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_01/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 662,
+      "total_chars": 20924,
+      "estimated_tokens_chars_div_4": 5231,
+      "qwen_token_count": 8487,
+      "files": [
+        {
+          "path": "app.js",
+          "lines": 636,
+          "chars": 20336,
+          "utf8_bytes": 20336,
+          "qwen_token_count": 8289,
+          "sha256": "02b0daef0488b1953ba5e0b56f2f81f70d15f99436bd38a878556a03cd162c8e"
+        },
+        {
+          "path": "index.html",
+          "lines": 26,
+          "chars": 588,
+          "utf8_bytes": 588,
+          "qwen_token_count": 198,
+          "sha256": "54c3aa0308ed1d21fd10371f7223665500c217602243deaeba239c5ddac8dca2"
+        }
+      ]
+    },
+    {
+      "case": "product_cinematography_02",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/product_cinematography_02/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_02/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_02/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/product_cinematography_02/prompt.txt"
+        }
+      },
+      "source_files": 2,
+      "js_files": 1,
+      "total_lines": 553,
+      "total_chars": 18552,
+      "estimated_tokens_chars_div_4": 4638,
+      "qwen_token_count": 7229,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 26,
+          "chars": 580,
+          "utf8_bytes": 580,
+          "qwen_token_count": 201,
+          "sha256": "4fc489b0b2cfde46fd25a204d760c91ff91682a414e2d1e056dc308a0d7800ad"
+        },
+        {
+          "path": "scene.js",
+          "lines": 527,
+          "chars": 17972,
+          "utf8_bytes": 17972,
+          "qwen_token_count": 7028,
+          "sha256": "8e5e84f514a03883f9893befd76d9aca950d813a181ad3478fe125668d66a632"
+        }
+      ]
+    },
+    {
+      "case": "robotics_simulation_01_a",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/robotics_simulation_01_a/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_01_a/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_01_a/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_01_a/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 754,
+      "total_chars": 41125,
+      "estimated_tokens_chars_div_4": 10282,
+      "qwen_token_count": 17260,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 13,
+          "chars": 504,
+          "utf8_bytes": 504,
+          "qwen_token_count": 165,
+          "sha256": "862786785d5d3c1b4d722e86025b54a75310a061a606989c8e3badc9d2dc04bb"
+        },
+        {
+          "path": "main.js",
+          "lines": 736,
+          "chars": 40339,
+          "utf8_bytes": 40339,
+          "qwen_token_count": 17031,
+          "sha256": "1807074c9e672be0518ef3f94c7f9598954195b7466a257cca9baa755c73664f"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 64,
+          "sha256": "aef52ae255a5d5d8e83b80c8cf735533397cc5d3f5b6ee027237e19ced74a954"
+        }
+      ]
+    },
+    {
+      "case": "robotics_simulation_01_b",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/robotics_simulation_01_b/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_01_b/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_01_b/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_01_b/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 754,
+      "total_chars": 41125,
+      "estimated_tokens_chars_div_4": 10282,
+      "qwen_token_count": 17260,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 13,
+          "chars": 504,
+          "utf8_bytes": 504,
+          "qwen_token_count": 165,
+          "sha256": "862786785d5d3c1b4d722e86025b54a75310a061a606989c8e3badc9d2dc04bb"
+        },
+        {
+          "path": "main.js",
+          "lines": 736,
+          "chars": 40339,
+          "utf8_bytes": 40339,
+          "qwen_token_count": 17031,
+          "sha256": "1807074c9e672be0518ef3f94c7f9598954195b7466a257cca9baa755c73664f"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 64,
+          "sha256": "8860f7cfff6e6f99bfc0711769d1e8b8832098ec2f2cdc057de8291de721a15f"
+        }
+      ]
+    },
+    {
+      "case": "robotics_simulation_02_a",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/robotics_simulation_02_a/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_02_a/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_02_a/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_02_a/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 698,
+      "total_chars": 42261,
+      "estimated_tokens_chars_div_4": 10566,
+      "qwen_token_count": 17312,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 13,
+          "chars": 511,
+          "utf8_bytes": 511,
+          "qwen_token_count": 171,
+          "sha256": "b7ea1fc1fe157431ad6dee937388199f4f02aa11159fe7a51ecc62404c4e98a0"
+        },
+        {
+          "path": "main.js",
+          "lines": 680,
+          "chars": 41468,
+          "utf8_bytes": 41468,
+          "qwen_token_count": 17077,
+          "sha256": "fc9b1fd3c4d5877b1e82a325636e91eec17c3d7139656f18d2157562b904eea3"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 64,
+          "sha256": "bcc66129d8599a2f6c3858cff3f9aab6c55a5d5bcfd3e312d48fb6dd0bea09d3"
+        }
+      ]
+    },
+    {
+      "case": "robotics_simulation_02_b",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/robotics_simulation_02_b/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_02_b/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_02_b/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/robotics_simulation_02_b/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 698,
+      "total_chars": 42261,
+      "estimated_tokens_chars_div_4": 10566,
+      "qwen_token_count": 17312,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 13,
+          "chars": 511,
+          "utf8_bytes": 511,
+          "qwen_token_count": 171,
+          "sha256": "b7ea1fc1fe157431ad6dee937388199f4f02aa11159fe7a51ecc62404c4e98a0"
+        },
+        {
+          "path": "main.js",
+          "lines": 680,
+          "chars": 41468,
+          "utf8_bytes": 41468,
+          "qwen_token_count": 17077,
+          "sha256": "fc9b1fd3c4d5877b1e82a325636e91eec17c3d7139656f18d2157562b904eea3"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 64,
+          "sha256": "fee66f7073736598a81e8aaa23475f97dd70abba26f3fdd1908c62ad6f5df901"
+        }
+      ]
+    },
+    {
+      "case": "scene_world_editing_01_a",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/scene_world_editing_01_a/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_a/prompt.txt"
+        }
+      },
+      "source_files": 9,
+      "js_files": 8,
+      "total_lines": 883,
+      "total_chars": 47169,
+      "estimated_tokens_chars_div_4": 11793,
+      "qwen_token_count": 17535,
+      "files": [
+        {
+          "path": "camera-audit.js",
+          "lines": 52,
+          "chars": 2617,
+          "utf8_bytes": 2617,
+          "qwen_token_count": 701,
+          "sha256": "b0583cd587294ae405aed57537342bf8d149d1a674896386d81a87b2173eeaee"
+        },
+        {
+          "path": "furniture.js",
+          "lines": 229,
+          "chars": 13468,
+          "utf8_bytes": 13468,
+          "qwen_token_count": 6322,
+          "sha256": "5f9218f7573c60fbe77d5daab0fe1aa7ffef304c598ebc39d5d8dc1bfcdd21c3"
+        },
+        {
+          "path": "geometry.js",
+          "lines": 74,
+          "chars": 3476,
+          "utf8_bytes": 3476,
+          "qwen_token_count": 1185,
+          "sha256": "21680fb80376b15b1abf2110bbce6042c66f1d5981a043e4b9d0bc30f2f2b182"
+        },
+        {
+          "path": "index.html",
+          "lines": 13,
+          "chars": 511,
+          "utf8_bytes": 511,
+          "qwen_token_count": 170,
+          "sha256": "186d098ca4fcab66ae68c2d35a32a8b472b97a088337bd8a98ae5cf26008ba14"
+        },
+        {
+          "path": "main.js",
+          "lines": 169,
+          "chars": 8916,
+          "utf8_bytes": 8916,
+          "qwen_token_count": 2503,
+          "sha256": "714bf9ea3cb1391c6b30c8ea67aa3ad7c9b56fc22d4bbadda1d53391dc71fc47"
+        },
+        {
+          "path": "materials.js",
+          "lines": 127,
+          "chars": 5241,
+          "utf8_bytes": 5241,
+          "qwen_token_count": 2028,
+          "sha256": "cc6e399edbc4e3454a2d16213c8589c65a5d36f9ca0f0e6ac68f0e3114edd557"
+        },
+        {
+          "path": "room.js",
+          "lines": 110,
+          "chars": 6533,
+          "utf8_bytes": 6533,
+          "qwen_token_count": 3039,
+          "sha256": "ca01f342ec1831c7b09fca2fd233e824a280bd09676af33f335c72aac437da02"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 65,
+          "sha256": "e2c7b9bc19c8c3af476790043d1fe2326a987c10807e5b44c890742c8d38e554"
+        },
+        {
+          "path": "state-audit.js",
+          "lines": 104,
+          "chars": 6125,
+          "utf8_bytes": 6125,
+          "qwen_token_count": 1522,
+          "sha256": "226ef4aa240ebceb63cf0777dc7ba156988f28ded80c9cdff118e3a2278dfe8c"
+        }
+      ]
+    },
+    {
+      "case": "scene_world_editing_01_b",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/scene_world_editing_01_b/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_b/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_b/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_01_b/prompt.txt"
+        }
+      },
+      "source_files": 9,
+      "js_files": 8,
+      "total_lines": 883,
+      "total_chars": 47169,
+      "estimated_tokens_chars_div_4": 11793,
+      "qwen_token_count": 17535,
+      "files": [
+        {
+          "path": "camera-audit.js",
+          "lines": 52,
+          "chars": 2617,
+          "utf8_bytes": 2617,
+          "qwen_token_count": 701,
+          "sha256": "b0583cd587294ae405aed57537342bf8d149d1a674896386d81a87b2173eeaee"
+        },
+        {
+          "path": "furniture.js",
+          "lines": 229,
+          "chars": 13468,
+          "utf8_bytes": 13468,
+          "qwen_token_count": 6322,
+          "sha256": "5f9218f7573c60fbe77d5daab0fe1aa7ffef304c598ebc39d5d8dc1bfcdd21c3"
+        },
+        {
+          "path": "geometry.js",
+          "lines": 74,
+          "chars": 3476,
+          "utf8_bytes": 3476,
+          "qwen_token_count": 1185,
+          "sha256": "21680fb80376b15b1abf2110bbce6042c66f1d5981a043e4b9d0bc30f2f2b182"
+        },
+        {
+          "path": "index.html",
+          "lines": 13,
+          "chars": 511,
+          "utf8_bytes": 511,
+          "qwen_token_count": 170,
+          "sha256": "186d098ca4fcab66ae68c2d35a32a8b472b97a088337bd8a98ae5cf26008ba14"
+        },
+        {
+          "path": "main.js",
+          "lines": 169,
+          "chars": 8916,
+          "utf8_bytes": 8916,
+          "qwen_token_count": 2503,
+          "sha256": "714bf9ea3cb1391c6b30c8ea67aa3ad7c9b56fc22d4bbadda1d53391dc71fc47"
+        },
+        {
+          "path": "materials.js",
+          "lines": 127,
+          "chars": 5241,
+          "utf8_bytes": 5241,
+          "qwen_token_count": 2028,
+          "sha256": "cc6e399edbc4e3454a2d16213c8589c65a5d36f9ca0f0e6ac68f0e3114edd557"
+        },
+        {
+          "path": "room.js",
+          "lines": 110,
+          "chars": 6533,
+          "utf8_bytes": 6533,
+          "qwen_token_count": 3039,
+          "sha256": "ca01f342ec1831c7b09fca2fd233e824a280bd09676af33f335c72aac437da02"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 65,
+          "sha256": "6d2d49b3bf6e82d2c921e2ba0e16d3aa79b85ba4db880e7b039adaee3eb7b8c4"
+        },
+        {
+          "path": "state-audit.js",
+          "lines": 104,
+          "chars": 6125,
+          "utf8_bytes": 6125,
+          "qwen_token_count": 1522,
+          "sha256": "226ef4aa240ebceb63cf0777dc7ba156988f28ded80c9cdff118e3a2278dfe8c"
+        }
+      ]
+    },
+    {
+      "case": "scene_world_editing_02_a",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/scene_world_editing_02_a/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_02_a/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_02_a/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_02_a/prompt.txt"
+        }
+      },
+      "source_files": 4,
+      "js_files": 3,
+      "total_lines": 685,
+      "total_chars": 33893,
+      "estimated_tokens_chars_div_4": 8474,
+      "qwen_token_count": 12235,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 15,
+          "chars": 510,
+          "utf8_bytes": 510,
+          "qwen_token_count": 174,
+          "sha256": "ef363fdde3d32e5d198c1284d8564bb041f7dd4e14b9ab051fa2fa19ab499152"
+        },
+        {
+          "path": "main.js",
+          "lines": 434,
+          "chars": 23206,
+          "utf8_bytes": 23206,
+          "qwen_token_count": 7548,
+          "sha256": "88271baf897f15c25058507154add29d2f98b989cd95ef6aed519f1f412773e8"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 65,
+          "sha256": "ab26bf4ff989f66601147c93732e1d46c7550a1df8ec73f1eb05861efbb78cc4"
+        },
+        {
+          "path": "textures.js",
+          "lines": 231,
+          "chars": 9895,
+          "utf8_bytes": 9895,
+          "qwen_token_count": 4448,
+          "sha256": "82d98670034b623e112e69a88fea8eb7c2e185e5dc87449361831ae64b08d346"
+        }
+      ]
+    },
+    {
+      "case": "scene_world_editing_02_b",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/scene_world_editing_02_b/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_02_b/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_02_b/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/scene_world_editing_02_b/prompt.txt"
+        }
+      },
+      "source_files": 4,
+      "js_files": 3,
+      "total_lines": 685,
+      "total_chars": 33893,
+      "estimated_tokens_chars_div_4": 8474,
+      "qwen_token_count": 12235,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 15,
+          "chars": 510,
+          "utf8_bytes": 510,
+          "qwen_token_count": 174,
+          "sha256": "ef363fdde3d32e5d198c1284d8564bb041f7dd4e14b9ab051fa2fa19ab499152"
+        },
+        {
+          "path": "main.js",
+          "lines": 434,
+          "chars": 23206,
+          "utf8_bytes": 23206,
+          "qwen_token_count": 7548,
+          "sha256": "88271baf897f15c25058507154add29d2f98b989cd95ef6aed519f1f412773e8"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 282,
+          "utf8_bytes": 282,
+          "qwen_token_count": 65,
+          "sha256": "a782d2a28cd9186ccfe86b4efc3ab5d595f65d4953e7e192f102f9147072811a"
+        },
+        {
+          "path": "textures.js",
+          "lines": 231,
+          "chars": 9895,
+          "utf8_bytes": 9895,
+          "qwen_token_count": 4448,
+          "sha256": "82d98670034b623e112e69a88fea8eb7c2e185e5dc87449361831ae64b08d346"
+        }
+      ]
+    },
+    {
+      "case": "trajectory_variation_01_a",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/trajectory_variation_01_a/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_01_a/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_01_a/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_01_a/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 599,
+      "total_chars": 34132,
+      "estimated_tokens_chars_div_4": 8533,
+      "qwen_token_count": 14914,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 11,
+          "chars": 504,
+          "utf8_bytes": 504,
+          "qwen_token_count": 160,
+          "sha256": "a6066bbbeff55226de60fd73d9621fdf6b60d72369014b09afd839bc024eb3ca"
+        },
+        {
+          "path": "main.js",
+          "lines": 583,
+          "chars": 33345,
+          "utf8_bytes": 33345,
+          "qwen_token_count": 14691,
+          "sha256": "d171a251cd3d237dcdd1758ca2b01fd241d7e23d94bb75faf1cbecd491ec965b"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 283,
+          "utf8_bytes": 283,
+          "qwen_token_count": 63,
+          "sha256": "e87ea17ddee3ccbc8add0dc424acac411a8772c2063b7b9395441ff0470626d2"
+        }
+      ]
+    },
+    {
+      "case": "trajectory_variation_01_b",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/trajectory_variation_01_b/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_01_b/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_01_b/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_01_b/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 599,
+      "total_chars": 34132,
+      "estimated_tokens_chars_div_4": 8533,
+      "qwen_token_count": 14914,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 11,
+          "chars": 504,
+          "utf8_bytes": 504,
+          "qwen_token_count": 160,
+          "sha256": "a6066bbbeff55226de60fd73d9621fdf6b60d72369014b09afd839bc024eb3ca"
+        },
+        {
+          "path": "main.js",
+          "lines": 583,
+          "chars": 33345,
+          "utf8_bytes": 33345,
+          "qwen_token_count": 14691,
+          "sha256": "d171a251cd3d237dcdd1758ca2b01fd241d7e23d94bb75faf1cbecd491ec965b"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 283,
+          "utf8_bytes": 283,
+          "qwen_token_count": 63,
+          "sha256": "b0e6a5cb32c8cf1b3572087119206987cc7c657b1e23cc04432a72fbfc34adc9"
+        }
+      ]
+    },
+    {
+      "case": "trajectory_variation_02_a",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/trajectory_variation_02_a/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_02_a/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_02_a/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_02_a/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 563,
+      "total_chars": 35325,
+      "estimated_tokens_chars_div_4": 8832,
+      "qwen_token_count": 13752,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 11,
+          "chars": 502,
+          "utf8_bytes": 502,
+          "qwen_token_count": 163,
+          "sha256": "ed1c609e6a68e7a510f310550d240902b0466f1244de0ea0259602a8b794e0c2"
+        },
+        {
+          "path": "main.js",
+          "lines": 547,
+          "chars": 34540,
+          "utf8_bytes": 34540,
+          "qwen_token_count": 13526,
+          "sha256": "1f951208f00bb32201f56eab3039adf3bad8ffa619f41e12efac46411c2840ed"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 283,
+          "utf8_bytes": 283,
+          "qwen_token_count": 63,
+          "sha256": "5f0a5b331bdafeafd454debf8f9e1e1bbce2c7f1ac3a676f15ca1ad139ab147c"
+        }
+      ]
+    },
+    {
+      "case": "trajectory_variation_02_b",
+      "complete": true,
+      "required": {
+        "threejs_entry": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Programs/trajectory_variation_02_b/index.html"
+        },
+        "code_video": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_02_b/code_video.mp4"
+        },
+        "reference": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_02_b/reference.png"
+        },
+        "prompt": {
+          "present": true,
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/CodeVideoBench/Cases/trajectory_variation_02_b/prompt.txt"
+        }
+      },
+      "source_files": 3,
+      "js_files": 2,
+      "total_lines": 563,
+      "total_chars": 35325,
+      "estimated_tokens_chars_div_4": 8832,
+      "qwen_token_count": 13752,
+      "files": [
+        {
+          "path": "index.html",
+          "lines": 11,
+          "chars": 502,
+          "utf8_bytes": 502,
+          "qwen_token_count": 163,
+          "sha256": "ed1c609e6a68e7a510f310550d240902b0466f1244de0ea0259602a8b794e0c2"
+        },
+        {
+          "path": "main.js",
+          "lines": 547,
+          "chars": 34540,
+          "utf8_bytes": 34540,
+          "qwen_token_count": 13526,
+          "sha256": "1f951208f00bb32201f56eab3039adf3bad8ffa619f41e12efac46411c2840ed"
+        },
+        {
+          "path": "selection-adapter.mjs",
+          "lines": 5,
+          "chars": 283,
+          "utf8_bytes": 283,
+          "qwen_token_count": 63,
+          "sha256": "fb2da0b1eeea7f6bbfbe3c8dfb50ff64a7c5235a06a3e9107f364db580ae6b8e"
+        }
+      ]
+    }
+  ]
+}

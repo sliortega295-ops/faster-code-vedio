@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b742866ebb581ce4faadff7783d8e86aef2cf292992c3dde171ec95ea2535b84",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "de70ef777ecb42a02cac5251980cdcbf4e0f19f1999208b428d8a1cd8e4100c2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "de70ef777ecb42a02cac5251980cdcbf4e0f19f1999208b428d8a1cd8e4100c2",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 98,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.917726419866085,
+      "finished_at": "2026-12-08T21:23:55.803470+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:47.885632+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows a static scene with a crane, a statue, a pedestal, and a vase. The statue is not lowered from the pedestal, and the vase is not lifted upwards. The required actions are completely absent.",
+    "score": 0.0625,
+    "pass": false
+  },
+  "api_wall_seconds": 7.919023185968399,
+  "wall_seconds": 8.150110352784395,
+  "finished_at": "2026-12-08T21:23:55.804683+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_motion_0194/candidate.mp4"
+}

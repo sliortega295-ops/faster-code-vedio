@@ -1,0 +1,102 @@
+{
+  "job": "p11__draft_direct8_selected__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "18174df95c7016a8721ed7fd2166623c757a1ed274a23bacefceca02079af222",
+  "protocol": "frozen P6.5 NMS .5 / calibrated identity and motion",
+  "result": {
+    "score": null,
+    "strict_pass": null,
+    "tracking_valid": false,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "ball": {
+        "box": [
+          297.42108154296875,
+          184.435302734375,
+          424.55810546875,
+          310.3583068847656
+        ],
+        "confidence": 0.6391178965568542
+      },
+      "puppy": {
+        "box": [
+          458.9294738769531,
+          231.29307556152344,
+          605.75439453125,
+          308.8540954589844
+        ],
+        "confidence": 0.486432820558548
+      }
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -246.02752685546875,
+          0.8116779327392578
+        ],
+        "signed_fraction": 0.2874153351115289,
+        "strict_correct": true,
+        "score": 0.2874153351115289,
+        "tracks": {
+          "sampled": 128,
+          "visible": 127,
+          "delta": [
+            -249.44189453125,
+            0.3257293701171875
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": false,
+        "net_xy_px": null,
+        "signed_fraction": null,
+        "strict_correct": null,
+        "score": null,
+        "tracks": {
+          "sampled": 128,
+          "visible": 0,
+          "delta": null
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 19,
+      "delta": [
+        -3.41436767578125,
+        -0.4859485626220703
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 2.948256030678749
+}

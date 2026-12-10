@@ -1,0 +1,119 @@
+{
+  "entities": [
+    {
+      "id": "pillar",
+      "label": "mirrored pillar",
+      "shape": "cylinder",
+      "size": [
+        0.6,
+        2.5,
+        0.6
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "courier",
+      "label": "delivery courier",
+      "shape": "biped",
+      "size": [
+        0.5,
+        1.8,
+        0.3
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "woman",
+      "label": "woman with suitcase",
+      "shape": "biped",
+      "size": [
+        0.45,
+        1.7,
+        0.25
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "door_l",
+      "label": "left elevator door",
+      "shape": "box",
+      "size": [
+        0.05,
+        2.2,
+        1.0
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "door_r",
+      "label": "right elevator door",
+      "shape": "box",
+      "size": [
+        0.05,
+        2.2,
+        1.0
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "approach",
+      "kind": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "description": "courier approaches pillar",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "raise",
+      "kind": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "description": "courier raises phone to scan height",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "scan",
+      "kind": "contact",
+      "subjects": [
+        "courier",
+        "pillar"
+      ],
+      "description": "phone contacts QR code on pillar",
+      "signal": "contact"
+    },
+    {
+      "id": "glow",
+      "kind": "deform",
+      "subjects": [
+        "pillar"
+      ],
+      "description": "panel indicator glows",
+      "signal": "scale"
+    },
+    {
+      "id": "shut",
+      "kind": "motion",
+      "subjects": [
+        "door_l",
+        "door_r"
+      ],
+      "description": "elevator doors slide shut",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "stand",
+      "kind": "hold",
+      "subjects": [
+        "woman"
+      ],
+      "description": "woman stands still outside reflection"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "placements": [
+    {
+      "id": "a",
+      "pos": [
+        -4,
+        1.5,
+        0
+      ],
+      "support": "free"
+    },
+    {
+      "id": "b",
+      "pos": [
+        -4,
+        3,
+        -1.5
+      ],
+      "support": "free"
+    },
+    {
+      "id": "c",
+      "pos": [
+        -4,
+        0.5,
+        1
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "a",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -4,
+            1.5,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            4,
+            1.5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -4,
+            3,
+            -1.5
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            4,
+            3,
+            -1.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -4,
+            0.5,
+            1
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            4,
+            0.5,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "separated",
+      "subjects": [
+        "a",
+        "b",
+        "c"
+      ],
+      "gap": 1.2
+    }
+  ],
+  "events": [
+    {
+      "id": "fly",
+      "kind": "motion",
+      "subjects": [
+        "a",
+        "b",
+        "c"
+      ],
+      "actors": [
+        "a",
+        "b",
+        "c"
+      ],
+      "requirement": "fly",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "after": "",
+      "frame_exit": true
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "front"
+  }
+}

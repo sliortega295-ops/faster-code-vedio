@@ -1,0 +1,108 @@
+{
+  "inventory_ids": [
+    "m1",
+    "m2"
+  ],
+  "requirements": [
+    {
+      "id": "glide",
+      "kind": "motion",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "description": "both motorcycles glide down the highway",
+      "direction": "down",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "glide"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "relations": [
+    {
+      "relation": "separated",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "gap": 0.4
+    }
+  ],
+  "events": [
+    {
+      "id": "glide",
+      "kind": "motion",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "actors": [
+        "m1",
+        "m2"
+      ],
+      "requirement": "glide",
+      "start": 0,
+      "end": 5.16,
+      "direction": "down",
+      "after": "glide",
+      "frame_exit": false,
+      "evidence": [
+        "m1",
+        "m2"
+      ]
+    }
+  ],
+  "palette": {
+    "m1": "black",
+    "m2": "black"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "m1",
+    "m2"
+  ],
+  "directional_events": [
+    "glide"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "m1": "black",
+    "m2": "black"
+  }
+}

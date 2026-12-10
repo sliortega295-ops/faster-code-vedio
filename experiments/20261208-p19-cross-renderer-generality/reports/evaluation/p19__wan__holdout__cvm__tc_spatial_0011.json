@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__cvm__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e76036203b65f17e3ba02d8ff3c925aaf87e968368ccc94a3f9d91a551a38d89",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "c91f25eb21027e6b870d163b10787c4f06c4ec6ee8062298c13f227db3982574",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c91f25eb21027e6b870d163b10787c4f06c4ec6ee8062298c13f227db3982574",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.652336969971657,
+      "finished_at": "2026-12-08T21:20:51.259648+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:42.607224+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a vending machine within a forest setting, exactly matching the prompt. The spatial composition (gorilla left, machine right) and subject identity are stable across all frames. The scene is static, which is appropriate for the prompt. Minor visual artifacts, such as the slightly unnatural, static appearance of the gorilla and the vending machine's glass, prevent a perfect score in visual coherence.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 8.653131540864706,
+  "wall_seconds": 9.059541892260313,
+  "finished_at": "2026-12-08T21:20:51.260375+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__cvm__tc_spatial_0011/candidate.mp4"
+}

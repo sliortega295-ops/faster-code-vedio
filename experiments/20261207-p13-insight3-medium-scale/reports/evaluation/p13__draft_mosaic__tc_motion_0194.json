@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "fcb1b9a3acac7291af0ac85874e7a004c2a911223aa3b24ffd19a45e3017b4f4",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "eaaaf0cca80bad683ed9d90636beb1ff335febcc63a3b7baa34cef368bf54b67",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "eaaaf0cca80bad683ed9d90636beb1ff335febcc63a3b7baa34cef368bf54b67",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 112,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.845390897244215,
+      "finished_at": "2026-12-07T11:59:55.186069+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:59:48.340585+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a statue suspended from a crane, but it does not move downward from the pedestal; it remains at a constant height throughout all frames. The ceramic vase on the right also remains stationary on the ground and is never lifted upwards. Both essential actions specified in the prompt are absent.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 6.84665784612298,
+  "wall_seconds": 7.005622588098049,
+  "finished_at": "2026-12-07T11:59:55.187267+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_motion_0194/draft_mosaic.mp4"
+}

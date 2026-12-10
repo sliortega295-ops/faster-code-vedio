@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s1024__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "33e0160763910e6590eea4cb7b468b7efc5778322669a556eaa85d4b173fb706",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "ade8df24ea7587be46c43a73fa8534cc67f33dfccbb6ba6e9e2f3fbebe57dd55",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ade8df24ea7587be46c43a73fa8534cc67f33dfccbb6ba6e9e2f3fbebe57dd55",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 176,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 13.418592300266027,
+      "finished_at": "2026-12-08T09:55:42.942631+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:29.523942+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a green vending machine, set against a forest background, matching all explicit prompt requirements. The spatial composition (gorilla left, machine right) and subject identity remain stable across all frames. The action is a static 'sitting' pose, which is correctly depicted. The primary minor issue is visual coherence: the gorilla's fur is a non-naturalistic bright red, and the ground is a clean, tiled surface rather than natural forest floor, which slightly detracts from the overall naturalness, though the scene remains stable and clear.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 13.419595468789339,
+  "wall_seconds": 13.684280175715685,
+  "finished_at": "2026-12-08T09:55:42.943561+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 176,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s1024__tc_spatial_0011/candidate.mp4"
+}

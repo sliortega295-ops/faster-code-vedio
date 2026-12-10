@@ -1,0 +1,48 @@
+{
+  "job": "p17__A2_shadow2048__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7a9380f7e27f355fcec4ff8c7cab3b8941e4d484251d9ddf7110713bdc8161c7",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "3323656b8cf4af5e58033f1772f47a327f12f87a40bb744b12fb8d25e2bcd58d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "3323656b8cf4af5e58033f1772f47a327f12f87a40bb744b12fb8d25e2bcd58d",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 15.045249421149492,
+      "finished_at": "2026-12-08T04:25:43.023434+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:27.977974+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a red hot air balloon and a green sheep, but the sheep is positioned above the balloon and drifts away to the upper right, not 'under' it. The balloon is static, not 'floating' in a dynamic sense. The sheep's color (bright green) and the overall composition are unnatural and do not match a realistic scene.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 15.0461715310812,
+  "wall_seconds": 15.311887014657259,
+  "finished_at": "2026-12-08T04:25:43.024179+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A2_shadow2048__tc_spatial_0103/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "eaf5d476a058fb316a4baf8fce1097b445192a6a0cb100f9a371d7d8e8c3554e",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "0cc2fac46339188a2fee864a15cc73f50f6eae9dec6e14d6035178caeb7d67d7",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0cc2fac46339188a2fee864a15cc73f50f6eae9dec6e14d6035178caeb7d67d7",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.364425625652075,
+      "finished_at": "2026-12-08T21:24:07.854894+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:00.490362+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows a red ball moving left and a green object moving right, but the green object is a low-poly, abstract shape that does not resemble a puppy. The motion and spatial layout are correct, but the subject identity is wrong.",
+    "score": 0.75,
+    "pass": false
+  },
+  "api_wall_seconds": 7.365700826048851,
+  "wall_seconds": 7.597355522215366,
+  "finished_at": "2026-12-08T21:24:07.856092+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_motion_0007/candidate.mp4"
+}

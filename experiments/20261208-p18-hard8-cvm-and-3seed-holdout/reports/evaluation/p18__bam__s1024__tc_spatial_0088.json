@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s1024__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c5863114d2451675b45a1a75789e3f3e89e7d04184bb49c42cb74bbf12ddddc9",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "6d32676627114187afa67493710f24331add21dc07c6c2e642bbb4e40aeaf657",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6d32676627114187afa67493710f24331add21dc07c6c2e642bbb4e40aeaf657",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 161,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.029615812003613,
+      "finished_at": "2026-12-08T09:55:42.697837+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:31.668151+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a girl walking on the right side of the elephant (from the viewer's perspective), not the left. The girl is consistently positioned to the right of the elephant's body and head in all frames. Additionally, there is a large, unnatural red/maroon animal-like figure (possibly a person in a costume or a digital artifact) walking alongside the girl, which is not mentioned in the prompt and significantly distorts the scene. The core spatial requirement ('left of an elephant') is contradicted by the visual evidence.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 11.030500255525112,
+  "wall_seconds": 11.279748782515526,
+  "finished_at": "2026-12-08T09:55:42.698667+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s1024__tc_spatial_0088/candidate.mp4"
+}

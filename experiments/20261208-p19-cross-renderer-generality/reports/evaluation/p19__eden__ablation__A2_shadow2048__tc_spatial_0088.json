@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a8628096b3319c6a9e464be1d31c54b11083d178a25fcc82da7f2a188fc3e7f7",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "ce391f38132cef4ce4cc28e15a1ba93e29622e30ecb44e358520d21ab6361303",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ce391f38132cef4ce4cc28e15a1ba93e29622e30ecb44e358520d21ab6361303",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.09419111162424,
+      "finished_at": "2026-12-08T21:25:11.679850+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:01.585547+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a green humanoid figure and a red, four-legged creature. The figure is on the left and the creature is on the right, which matches the spatial layout. The figure performs a walking animation. However, the creature is not an elephant; it is a stylized, red, cat-like or dog-like animal. This is a critical mismatch with the prompt's explicit requirement for an 'elephant'.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 10.096053395420313,
+  "wall_seconds": 10.363692332059145,
+  "finished_at": "2026-12-08T21:25:11.681631+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_spatial_0088/candidate.mp4"
+}

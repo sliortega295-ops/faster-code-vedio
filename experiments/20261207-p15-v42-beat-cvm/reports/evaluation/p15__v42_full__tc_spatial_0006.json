@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7ecb14d35758b8c4384e83817f3e66ef819022e93a3adae7e55a72f51919077d",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "96b0162746d20c70c4514e06712212209727e313b7333d7e7632768984fd2492",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "96b0162746d20c70c4514e06712212209727e313b7333d7e7632768984fd2492",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.321675643324852,
+      "finished_at": "2026-12-07T18:31:47.718171+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:31:40.396247+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a red-suited photographer on the left of a stylized tree, actively adjusting a camera mounted on a tripod in a desert setting. Subject, count, and spatial relationship (photographer left of tree) are consistent and stable across all frames. The action is continuous and coherent, though the 'setting up' motion is subtle and repetitive rather than a clear multi-step assembly, which slightly limits action_time. No contradictions or missing essential elements.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 7.322634279727936,
+  "wall_seconds": 7.585443492978811,
+  "finished_at": "2026-12-07T18:31:47.718900+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 145,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_spatial_0006/candidate.mp4"
+}

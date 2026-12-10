@@ -1,0 +1,296 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "balloon",
+      "label": "hot air balloon",
+      "pos": [
+        0.0,
+        2.5,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.9,
+            1.5,
+            0.9
+          ],
+          "pos": [
+            0,
+            0.9,
+            0
+          ],
+          "id": "envelope",
+          "color_id": "red"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.5,
+            0.3,
+            0.5
+          ],
+          "pos": [
+            0,
+            -0.5,
+            0
+          ],
+          "id": "basket",
+          "color_id": "brown"
+        }
+      ],
+      "support": "free",
+      "inside": "sheep",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            0,
+            1.8,
+            0
+          ]
+        },
+        {
+          "t_sec": 1.3,
+          "pos": [
+            0,
+            3.2,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.6,
+          "pos": [
+            0,
+            1.8,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.9,
+          "pos": [
+            0,
+            3.2,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            0,
+            1.8,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sheep",
+      "label": "sheep",
+      "pos": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "color_id": "green",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.62,
+            0.24,
+            0.325
+          ],
+          "pos": [
+            0.0,
+            0.03,
+            -0.03
+          ],
+          "id": "body"
+        },
+        {
+          "type": "sphere",
+          "size": [
+            0.32,
+            0.174,
+            0.14
+          ],
+          "pos": [
+            0.0,
+            0.11399999999999999,
+            0.175
+          ],
+          "id": "head"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.12,
+            0.20400000000000001,
+            0.07
+          ],
+          "pos": [
+            -0.2,
+            -0.174,
+            -0.13
+          ],
+          "id": "leg_0_0"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.12,
+            0.20400000000000001,
+            0.07
+          ],
+          "pos": [
+            -0.2,
+            -0.174,
+            0.095
+          ],
+          "id": "leg_0_1"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.12,
+            0.20400000000000001,
+            0.07
+          ],
+          "pos": [
+            0.2,
+            -0.174,
+            -0.13
+          ],
+          "id": "leg_1_0"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.12,
+            0.20400000000000001,
+            0.07
+          ],
+          "pos": [
+            0.2,
+            -0.174,
+            0.095
+          ],
+          "id": "leg_1_1"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.1,
+            0.072,
+            0.135
+          ],
+          "pos": [
+            0.0,
+            0.078,
+            -0.215
+          ],
+          "rot": [
+            15,
+            0,
+            0
+          ],
+          "id": "tail"
+        },
+        {
+          "type": "cone",
+          "size": [
+            0.1,
+            0.10200000000000001,
+            0.05
+          ],
+          "pos": [
+            -0.15,
+            0.20400000000000001,
+            0.175
+          ],
+          "rot": [
+            0,
+            0,
+            25
+          ],
+          "id": "ear_l"
+        },
+        {
+          "type": "cone",
+          "size": [
+            0.1,
+            0.10200000000000001,
+            0.05
+          ],
+          "pos": [
+            0.15,
+            0.20400000000000001,
+            0.175
+          ],
+          "rot": [
+            0,
+            0,
+            -25
+          ],
+          "id": "ear_r"
+        }
+      ],
+      "grounded": true
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.9906875583333155,
+      3.7806766090202943,
+      9.204389863117301
+    ],
+    "target": [
+      0,
+      2.420512820512821,
+      0
+    ],
+    "span": 6.5154534371205415
+  },
+  "events": [
+    {
+      "id": "float",
+      "type": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "balloon"
+      ]
+    },
+    {
+      "id": "still",
+      "type": "hold",
+      "subjects": [
+        "sheep"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "sheep"
+      ]
+    }
+  ]
+}

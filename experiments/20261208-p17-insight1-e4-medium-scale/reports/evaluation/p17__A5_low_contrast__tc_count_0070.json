@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1eed90ebce1b59da41c495d982e635baa7f026999bc917b52bca73db0694a492",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "631bbe1cb4c735d33f756d136c475a2ec29b73999f5c276759290faf873eb7f8",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "631bbe1cb4c735d33f756d136c475a2ec29b73999f5c276759290faf873eb7f8",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.987184848636389,
+      "finished_at": "2026-12-08T04:27:30.847896+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:23.860629+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires three pandas, but the video consistently shows only two pandas eating bamboo. The third panda is absent from the scene throughout the clip. The two visible pandas are correctly depicted munching bamboo in a garden setting, with stable identities and natural motion, but the explicit count requirement is unmet.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 6.988454192876816,
+  "wall_seconds": 7.296303741633892,
+  "finished_at": "2026-12-08T04:27:30.849104+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_count_0070/candidate.mp4"
+}

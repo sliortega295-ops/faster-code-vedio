@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_spatial_0186",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a6f953cbb8f6b4aa670e40faa72abb29cf5533efb7a1f25ffd1f755ed37f8b7b",
+  "prompt_sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839",
+  "request_sha256": "f8e590b7bef946bfceabc8ce431e38713737701bd6bf361e7193fdf835155c53",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "f8e590b7bef946bfceabc8ce431e38713737701bd6bf361e7193fdf835155c53",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 14.407771553844213,
+      "finished_at": "2026-12-08T01:02:59.480054+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:45.071463+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video shows a single penguin positioned to the right of a brown box throughout the sequence, satisfying the core spatial and subject requirements. The penguin performs a waddling motion, indicated by the rhythmic shifting of its body and feet, which aligns with the requested action. The visual style is consistent, though the background is a simple, flat color, and the penguin's movement is somewhat mechanical rather than fluid.",
+    "score": 0.875,
+    "pass": true
+  },
+  "api_wall_seconds": 14.409993391484022,
+  "wall_seconds": 14.680169999599457,
+  "finished_at": "2026-12-08T01:02:59.481487+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0186",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_spatial_0186/candidate.mp4"
+}

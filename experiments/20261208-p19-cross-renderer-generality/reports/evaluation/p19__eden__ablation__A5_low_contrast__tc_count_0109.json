@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "231b8be316082f3446619001fb0931b15a4eacc49b5038e96e1377fa7b5a56b3",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "237bc836f7ef783b78aa1401228e23d4917e343c7ed38a549b30b4a92d3b1d00",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "237bc836f7ef783b78aa1401228e23d4917e343c7ed38a549b30b4a92d3b1d00",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.504577983170748,
+      "finished_at": "2026-12-08T21:24:44.714929+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:34.210238+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows four figures standing around a large white canvas, but there is no visible painting action, no paint, brushes, or color application on the canvas at any point. The figures remain static in pose and position throughout the entire sequence. While the count (four) and the presence of a large canvas are correct, the core action of 'painting together' is completely absent.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 10.505996394902468,
+  "wall_seconds": 10.733005858957767,
+  "finished_at": "2026-12-08T21:24:44.716265+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_count_0109/candidate.mp4"
+}

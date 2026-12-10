@@ -1,0 +1,48 @@
+{
+  "job": "p18__cvm__s1024__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9cf5406c52cb0aeae7f1695d82a81e78542871876678c654f3b829605781f023",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "72cf0eb762f22763b95bd769fa63564ecf053a30282f130284257219b676daa5",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "72cf0eb762f22763b95bd769fa63564ecf053a30282f130284257219b676daa5",
+      "usage": {
+        "input_tokens": 2355,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 14.268333043903112,
+      "finished_at": "2026-12-08T09:55:27.610602+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:13.341311+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a red tractor with a plow attachment moving from right to left across a green field, leaving a trail of turned earth. A farmhouse is consistently positioned on the left side of the frame, meaning the tractor is operating on the right of the farmhouse. All elements (tractor, plow, farmhouse, field) are present, correctly positioned, and behave naturally over time.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 14.270181875675917,
+  "wall_seconds": 14.489570420235395,
+  "finished_at": "2026-12-08T09:55:27.611518+00:00",
+  "usage": {
+    "input_tokens": 2355,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__s1024__tc_spatial_0175/candidate.mp4"
+}

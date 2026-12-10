@@ -1,0 +1,48 @@
+{
+  "job": "p17__A4_tex_full__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c3d6420e5e6fc0a9549d78f0b66fb7b3b69220fe068d5711763b49453678c782",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "eff74687fb8c56f1e2bf0a30e16a23b1f400bcd7704fac7a9a2d436022d17a33",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "eff74687fb8c56f1e2bf0a30e16a23b1f400bcd7704fac7a9a2d436022d17a33",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 174,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 14.285082422196865,
+      "finished_at": "2026-12-08T04:26:44.478607+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:30.193455+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 3,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows four girls painting a large canvas together, matching the prompt's core subjects and action. However, the prompt specifies 'a large canvas,' and while the canvas is sizable, it is not exceptionally large relative to the room or the girls, which could be a minor discrepancy. The layout and action are consistent, with the girls actively painting and interacting around the canvas. Visual coherence is maintained throughout the frames, with no significant temporal instability or unnatural elements. The critical mismatch is flagged due to the potential underestimation of the canvas's size as 'large' in the context of the scene.",
+    "score": 0.75,
+    "pass": false
+  },
+  "api_wall_seconds": 14.285952433943748,
+  "wall_seconds": 14.545787263661623,
+  "finished_at": "2026-12-08T04:26:44.479425+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 174,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A4_tex_full__tc_count_0109/candidate.mp4"
+}

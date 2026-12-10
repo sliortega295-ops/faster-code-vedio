@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e7b4671b54d2fdb560da6e4a6abfb1c43f7bb569a7ba7679b3ebd2291e3d8daf",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "53ed2a8ae5e44a570474d69bcded8ae102238d54cdf918be5922919314baf4dd",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "53ed2a8ae5e44a570474d69bcded8ae102238d54cdf918be5922919314baf4dd",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.353193406015635,
+      "finished_at": "2026-12-08T09:53:32.769960+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:24.416698+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires the tractor to move left across the field. In the provided frames, the tractor is stationary or moving imperceptibly to the right relative to the camera, and the background field does not shift to indicate leftward motion. The tires are not shown leaving new, deep tracks in the soil as it moves; the ground texture remains static. The core action of 'moving left' is absent and contradicted by the visual evidence.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.353985086083412,
+  "wall_seconds": 8.744814731180668,
+  "finished_at": "2026-12-08T09:53:32.770700+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_motion_0115/candidate.mp4"
+}

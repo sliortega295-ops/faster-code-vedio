@@ -1,0 +1,116 @@
+{
+  "entities": [
+    {
+      "id": "suitcase",
+      "label": "suitcase",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.9,
+            0.6,
+            0.25
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "color": "brown"
+        },
+        {
+          "id": "handle",
+          "shape": "box",
+          "size": [
+            0.4,
+            0.15,
+            0.08
+          ],
+          "pos": [
+            0,
+            0.375,
+            0
+          ],
+          "color": "brown"
+        },
+        {
+          "id": "wheel_l",
+          "shape": "cylinder",
+          "size": [
+            0.12,
+            0.06,
+            0.12
+          ],
+          "pos": [
+            -0.3,
+            -0.33,
+            0
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 120
+          }
+        },
+        {
+          "id": "wheel_r",
+          "shape": "cylinder",
+          "size": [
+            0.12,
+            0.06,
+            0.12
+          ],
+          "pos": [
+            0.3,
+            -0.33,
+            0
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": 120
+          }
+        }
+      ],
+      "size": [
+        0.9,
+        0.8400000000000001,
+        0.25
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "roll_left",
+      "kind": "motion",
+      "subjects": [
+        "suitcase"
+      ],
+      "description": "suitcase rolls left across floor",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "wheels_spin",
+      "kind": "motion",
+      "subjects": [
+        "suitcase"
+      ],
+      "description": "wheels spin smoothly as suitcase moves",
+      "signal": "rotate"
+    }
+  ]
+}

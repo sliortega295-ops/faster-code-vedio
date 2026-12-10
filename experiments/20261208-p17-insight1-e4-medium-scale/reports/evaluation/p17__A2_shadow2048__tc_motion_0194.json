@@ -1,0 +1,48 @@
+{
+  "job": "p17__A2_shadow2048__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9d229a4e01180c794fc0fc33eb23799cbca997687b045a5c7423f0ccc71bb594",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "fcea8085f7cb062ef4ac0836e8cc623b16d0a6db0b02026caa67845113a572f1",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "fcea8085f7cb062ef4ac0836e8cc623b16d0a6db0b02026caa67845113a572f1",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.419861167669296,
+      "finished_at": "2026-12-08T04:26:01.282514+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:52.862551+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows the opposite of the requested actions. The statue remains stationary on the pedestal throughout the clip, while the crane's hook lowers toward it. Simultaneously, the blue ceramic vase, which is not attached to the crane, floats upwards on its own. The prompt required the statue to be lowered by the crane and the vase to be lifted, neither of which happens as described.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 8.420935943722725,
+  "wall_seconds": 8.618349604308605,
+  "finished_at": "2026-12-08T04:26:01.283515+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A2_shadow2048__tc_motion_0194/candidate.mp4"
+}

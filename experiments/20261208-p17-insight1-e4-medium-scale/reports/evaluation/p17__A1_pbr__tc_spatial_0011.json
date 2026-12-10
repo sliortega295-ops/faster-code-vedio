@@ -1,0 +1,48 @@
+{
+  "job": "p17__A1_pbr__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "bb2c1aa83053cb3fba37a6e624ec812c3e9b435cb19edcbffebcc1b476167652",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "883438abaab6aa9733e4c123b6886843898dac2bba3f612e717c9d7ad032e4da",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "883438abaab6aa9733e4c123b6886843898dac2bba3f612e717c9d7ad032e4da",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 157,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.243170250207186,
+      "finished_at": "2026-12-08T04:26:44.048464+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:34.805222+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a green vending machine within a forest setting, matching all explicit prompt requirements. The spatial composition (gorilla left, machine right) and subject identity remain stable across all frames. The action is a static sit, which is correctly depicted. Minor visual artifacts, such as slight morphing in the gorilla's facial features and the vending machine's text/logo, prevent a perfect score in visual coherence, but the core content and layout are fully satisfied.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 9.244053535163403,
+  "wall_seconds": 9.495230935513973,
+  "finished_at": "2026-12-08T04:26:44.049293+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 157,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A1_pbr__tc_spatial_0011/candidate.mp4"
+}

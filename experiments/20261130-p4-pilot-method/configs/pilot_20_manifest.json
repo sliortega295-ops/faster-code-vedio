@@ -1,0 +1,914 @@
+{
+  "stage": "P3",
+  "frozen_at": "2026-11-30T18:40:34.663504+00:00",
+  "p2_finalization_sha256": "f4d5a0cf1334452faae64a358713a3706c399c9f9d5d9ab34249ace553545164",
+  "dataset_sources": {
+    "VGIF": {
+      "arxiv": "https://arxiv.org/abs/2607.13527",
+      "code": "https://github.com/PRIS-CV/VGIF-SCORE",
+      "code_commit": "86a76525eeb2087097f4dd829edff114e69456ce",
+      "hf": "https://huggingface.co/datasets/Notyourkev/VGIF-Bench",
+      "hf_revision": "91cff9e54017e152cf64f5ac0803636331a290e3",
+      "jsonl": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "sha256": "94abd05923cf8fcd3d57160567f46313bb49be4f1298a1a68c5e951aa0069d08",
+      "count": 223
+    },
+    "PhyGen": {
+      "arxiv": "https://arxiv.org/abs/2410.05363",
+      "code": "https://github.com/OpenGVLab/PhyGenBench",
+      "code_commit": "f8642cb796f3bcb01f0b7c1b2ec53b75d357c739",
+      "count": 160,
+      "files": {
+        "prompts.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+          "sha256": "f09559115cf436392b8d1e039b3cff1af949017ad5de5c88e0cc897998005f0c"
+        },
+        "single_question.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/single_question.json",
+          "sha256": "e3f3668dc04c647f025d65734a87d692bae7fb4a07f61d9a8891b1701267edfa"
+        },
+        "multi_question.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/multi_question.json",
+          "sha256": "7715550641df0b666b82feb0cb1692e2ba81367af282feb73bc61adc47029e66"
+        },
+        "video_question.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/video_question.json",
+          "sha256": "61d7e0d635771eaa24617a32c961f588e105af78d0dc5fa704d7d76ba31eb8b5"
+        }
+      }
+    },
+    "Coda": {
+      "code": "https://github.com/FrankYang-17/Coda",
+      "commit": "757ccb0fb1afbff7fb73d8199f8b84b68d5885d9"
+    }
+  },
+  "selection": {
+    "seed": 42,
+    "rank": "ascending SHA256('p3-pilot-42:' + official sample ID or phy_NNN) within preselected task stratum; no model outputs/scores seen",
+    "eligibility_exclusion_regex": "\\b(heist|thief|gun|weapon|attack|assault|explosive|bomb|shoot at)\\b",
+    "strata": [
+      {
+        "benchmark": "VGIF",
+        "stratum": "layered_layout",
+        "micro_domain": "Foreground Midground Background Coordination",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0138",
+          "sample_0140",
+          "sample_0139",
+          "sample_0142",
+          "sample_0141",
+          "sample_0143"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "multi_actor_layout",
+        "micro_domain": "Crowd and Multi-Agent Scene Blocking",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0146",
+          "sample_0147",
+          "sample_0148",
+          "sample_0149",
+          "sample_0145",
+          "sample_0144"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "camera_layered_traversal",
+        "micro_domain": "Moving Camera Through Layered Space",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0166",
+          "sample_0167",
+          "sample_0162",
+          "sample_0165",
+          "sample_0163"
+        ],
+        "excluded_from_category": [
+          "sample_0164"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "camera_in_out",
+        "micro_domain": "Indoor-to-Outdoor Transition",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0155",
+          "sample_0150",
+          "sample_0154",
+          "sample_0152",
+          "sample_0153",
+          "sample_0151"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "repeat_view_reflection",
+        "micro_domain": "Mirror Reflection and Framing Composition",
+        "required_prompt_regex": "doorway again",
+        "pool_ranked": [
+          "sample_0159"
+        ],
+        "excluded_from_category": [
+          "sample_0156",
+          "sample_0157",
+          "sample_0158",
+          "sample_0160",
+          "sample_0161"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "occlusion_reappearance",
+        "micro_domain": "Melancholy Weather-Driven Mood",
+        "required_prompt_regex": "drapes over.+beam returns",
+        "pool_ranked": [
+          "sample_0134"
+        ],
+        "excluded_from_category": [
+          "sample_0132",
+          "sample_0133",
+          "sample_0135",
+          "sample_0136",
+          "sample_0137"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "domino_chain",
+        "micro_domain": "Multi-Object Collision Chain",
+        "required_prompt_regex": "domino",
+        "pool_ranked": [
+          "sample_0082"
+        ],
+        "excluded_from_category": [
+          "sample_0083",
+          "sample_0084",
+          "sample_0085",
+          "sample_0086",
+          "sample_0087"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "force_transfer",
+        "micro_domain": "Force Balance and Motion Transfer",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0107",
+          "sample_0106",
+          "sample_0109",
+          "sample_0111",
+          "sample_0108",
+          "sample_0110"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "fragile_causal_break",
+        "micro_domain": "Fragile Object Breaking Process",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0105",
+          "sample_0102",
+          "sample_0101",
+          "sample_0103",
+          "sample_0100",
+          "sample_0104"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "return_persistent_state",
+        "micro_domain": "Home Appliance Feature Presentation",
+        "required_prompt_regex": "returns to a charging dock",
+        "pool_ranked": [
+          "sample_0027"
+        ],
+        "excluded_from_category": [
+          "sample_0024",
+          "sample_0025",
+          "sample_0026",
+          "sample_0220",
+          "sample_0221",
+          "sample_0222"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Gravity",
+        "pool_ranked": [
+          "phy_003",
+          "phy_002",
+          "phy_001",
+          "phy_004",
+          "phy_005"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Buoyancy",
+        "pool_ranked": [
+          "phy_007",
+          "phy_006",
+          "phy_008",
+          "phy_010",
+          "phy_009"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Stress",
+        "pool_ranked": [
+          "phy_011",
+          "phy_013",
+          "phy_014",
+          "phy_012",
+          "phy_015"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Elasticity",
+        "pool_ranked": [
+          "phy_028",
+          "phy_027",
+          "phy_029",
+          "phy_030",
+          "phy_026"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Friction",
+        "pool_ranked": [
+          "phy_032",
+          "phy_031",
+          "phy_033",
+          "phy_035",
+          "phy_034"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Hardness",
+        "pool_ranked": [
+          "phy_131",
+          "phy_132",
+          "phy_135",
+          "phy_133",
+          "phy_134"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Reflection",
+        "pool_ranked": [
+          "phy_061",
+          "phy_059",
+          "phy_063",
+          "phy_065",
+          "phy_056",
+          "phy_064",
+          "phy_062",
+          "phy_058",
+          "phy_060",
+          "phy_057"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Refraction",
+        "pool_ranked": [
+          "phy_066",
+          "phy_074",
+          "phy_070",
+          "phy_068",
+          "phy_067",
+          "phy_069",
+          "phy_073",
+          "phy_071",
+          "phy_075",
+          "phy_072"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Melting",
+        "pool_ranked": [
+          "phy_098",
+          "phy_096",
+          "phy_097",
+          "phy_099",
+          "phy_100"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Color",
+        "pool_ranked": [
+          "phy_123",
+          "phy_125",
+          "phy_121",
+          "phy_124",
+          "phy_122"
+        ]
+      }
+    ],
+    "coverage_note": "Targeted structural/physical pilot, not a random representative estimate of all 223/160 cases. Official VGIF prompts do not specify a literal camera-away-and-back revisit in these strata; closest coverage is layered traversal, repeated doorway reflection, occlusion/beam reappearance, and robot return/persistent state; no invented official revisit prompt. Domino chain from VGIF; PhyGen collision via elasticity/hardness and lack-of-gravity stratum."
+  },
+  "generation": {
+    "native_t2va": true,
+    "model_root": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va",
+    "base_transformer": "transformer",
+    "seed": 42,
+    "width": 960,
+    "height": 544,
+    "fps": 24,
+    "frames": 124,
+    "updates": 20,
+    "scheduler_input_steps": 21,
+    "requested_seconds": 5,
+    "ref2va_e0": "same 20 updates, first 5 use proxy; native ref2va supports video-only references; attempt text-only base with no image. If zero-ref fallback unsupported, fixed same neutral reference for every coding condition, not per-task reference."
+  },
+  "evaluation": {
+    "judge": "local Qwen3.8-27B, same for all videos; VGIF official QA dependency rounds and AutoRubric; PhyGenEval original questions/three stages, local Qwen substitution for original CLIP/VQAScore/GPT4o; not official leaderboard comparable",
+    "vgif_primary_score": "released scoring.py mean(rating)/5 combined 0.5 objective + 0.5 subjective; paper equation (r-1)/4 also reported as secondary",
+    "vgif_operational_pass": "dependency-aware objective>=0.8 AND every official causal QA credited (if any) AND mean raw AutoRubric>=3.0; benchmark has no prescribed pass threshold",
+    "phygen_primary_score": "released single/multi/video discrete scores 0..3, round(mean)/3 using one local evaluator instead of original two-model ensemble",
+    "phygen_operational_pass": "each of the three stage scores >=2 (adequate occurrence/order/naturalness); benchmark has no prescribed binary pass rule",
+    "p_pass": "number of 20 first valid seed42 outputs meeting frozen operational pass rule /20; separate missing/technical failures if any; report Wilson intervals, rates by dataset, relaxed sensitivity separately; no resampling by score",
+    "failure_categories": "VGIF direct node failures tagged by question semantics, dependency-blocked separate; PhyGen stage failure and law strata; aggregated case-level overlap allowed",
+    "p4_decision_rule": "if primary pass <80%, recommend selective video-first verification/correction outer loop; otherwise leave direct-first default with a fallback. Pilot not population-level estimate."
+  },
+  "e0": {
+    "ids": [
+      "vg_sample_0166",
+      "vg_sample_0082",
+      "phy_028",
+      "phy_131"
+    ],
+    "selection": "predeclared VGIF camera_layered_traversal and domino_chain; PhyGen elasticity and hardness. Crossed 4 x 2 methods x 2 backbones. No score-driven selection.",
+    "common_renderer": "H3 ref2va 20 updates, keep=5, condition reference policy identical. No evaluation metadata shown to coding agents."
+  },
+  "rows": [
+    {
+      "id": "vg_sample_0138",
+      "benchmark": "VGIF",
+      "stratum": "layered_layout",
+      "source_index": 138,
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Foreground Midground Background Coordination (前中后景协同调度)"
+      },
+      "prompt": "Create a cinematic ad in a cozy kitchen. Foreground: a glossy red kettle on a wooden counter, steam faintly visible. Midground: a young barista in a beige apron pours hot water into a glass teapot. Background: a rainy window and a small plant. When the kettle clicks off, the barista turns toward camera, lifts the teapot, and the tea shifts from pale to amber; this color change makes the warm light reflections bloom across the counter.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0138.txt",
+      "prompt_sha256": "8e69e7fc9cb605274f87840fcabe401b0460e8f9baf17dad1fd02197b3250242",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0138.json",
+      "entry_sha256": "7398f1707989f3db3ab15619c50db808d2bb69cb8c3c8744220445affb3c59d4",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "4ecf7a1cc3c6957d36bc91403f2c59937ea0f5024fb2f4634abd922e669ecb12",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "action_state_other",
+        "q8": "layout",
+        "q9": "occlusion_reappearance",
+        "q10": "layout",
+        "q11": "action_state_other",
+        "q12": "camera_view",
+        "q13": "camera_view",
+        "q14": "action_state_other",
+        "q15": "physical_causal",
+        "q16": "camera_view"
+      }
+    },
+    {
+      "id": "vg_sample_0146",
+      "benchmark": "VGIF",
+      "stratum": "multi_actor_layout",
+      "source_index": 146,
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Crowd and Multi-Agent Scene Blocking (群体与多主体调度)"
+      },
+      "prompt": "Make a nighttime street-food stall scene with neon signs. A cook behind the counter slides three bowls onto the pickup ledge. Two friends—one in a white hoodie, one in a green jacket—argue playfully and step into the queue, causing a bottleneck. A third friend gently pulls them back by the sleeves; the line loosens and people flow forward, so the cook can hand off the bowls smoothly.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0146.txt",
+      "prompt_sha256": "38dc486ff3273e6921ac2d763953c9f9d35c4eca209ce1e509e0fdb07e2a8286",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0146.json",
+      "entry_sha256": "b7452278959426d375954365e10990f7d9d17679ae74c5e36a197e567f07544c",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "0ce1d1433e9bb58976ff825168011e2cb158e00c1f7c734e3095df3458fff94c",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "occlusion_reappearance",
+        "q4": "layout",
+        "q5": "action_state_other",
+        "q6": "layout",
+        "q7": "layout",
+        "q8": "physical_causal",
+        "q9": "layout",
+        "q10": "layout",
+        "q11": "action_state_other",
+        "q12": "action_state_other",
+        "q13": "layout",
+        "q14": "action_state_other",
+        "q15": "action_state_other",
+        "q16": "action_state_other",
+        "q17": "physical_causal",
+        "q18": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0166",
+      "benchmark": "VGIF",
+      "stratum": "camera_layered_traversal",
+      "source_index": 166,
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "prompt": "Create a calm automotive interior demo at dusk. The camera starts outside the car, peers through raindrops on the side window, then smoothly passes through the open door into layered space: steering wheel foreground, dashboard mid, city lights bokeh beyond the windshield. A driver in a dark suit taps a touchscreen to start navigation while a passenger places a paper map in the glove box. When navigation activates, the dashboard lights shift from dim to crisp cyan, causing the raindrops to sparkle and the cabin to feel brighter.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0166.txt",
+      "prompt_sha256": "91daeb196ad54897119701adaa61723bde8c8498d922d97f38c0eab91dabe7dc",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0166.json",
+      "entry_sha256": "0f574602bfbde0a8a3b618258b9a3ea94e19c79ea5da37f6cea1c3986fd6d143",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "58b932f6c068c36f7acf91ef5dbc54d57a685f0253723227e510ea3f507819ef",
+      "e0": true,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "camera_view",
+        "q4": "camera_view",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "layout",
+        "q8": "camera_view",
+        "q9": "layout",
+        "q10": "layout",
+        "q11": "layout",
+        "q12": "action_state_other",
+        "q13": "layout",
+        "q14": "action_state_other",
+        "q15": "action_state_other",
+        "q16": "action_state_other",
+        "q17": "physical_causal",
+        "q18": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0155",
+      "benchmark": "VGIF",
+      "stratum": "camera_in_out",
+      "source_index": 155,
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Indoor-to-Outdoor Transition (室内外转场调度)"
+      },
+      "prompt": "Create a sleek home-security ad: in a modern foyer at night, a delivery courier in a reflective jacket sets a small package on a console table while a black dog waits by the glass door. The homeowner in slippers taps a smart doorbell panel; the door unlocks and swings open, and porch lights snap on outside. As the dog darts out, the courier steps back, startled, and the package slides, knocking a vase that tips and shatters on the tile.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0155.txt",
+      "prompt_sha256": "5bfdc63c81b8c4c4fe4609d652094e1a12cc1a29b14d19f68e93e62b6f9a3a70",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0155.json",
+      "entry_sha256": "18d4fda4a450483615a45e80ad16c1b141eddf431bea96845392044261873808",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "4bc0ec97d338fbb3bf7e254fb1abe502286ca081674206add91b5ed39eec3575",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "action_state_other",
+        "q8": "action_state_other",
+        "q9": "camera_view",
+        "q10": "action_state_other",
+        "q11": "action_state_other",
+        "q12": "action_state_other",
+        "q13": "action_state_other",
+        "q14": "action_state_other",
+        "q15": "physical_causal",
+        "q16": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0159",
+      "benchmark": "VGIF",
+      "stratum": "repeat_view_reflection",
+      "source_index": 159,
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Mirror Reflection and Framing Composition (镜像与框中框构图)"
+      },
+      "prompt": "Create a dance studio video where a floor-to-ceiling mirror turns the space into layered frames: the real camera looks past a doorway, and inside the mirror you see the doorway again. A choreographer in black counts time while two dancers practice. One dancer spins too close and bumps a light stand; it wobbles, causing the reflected doorway frame to tilt and then settle back upright as they regain spacing.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0159.txt",
+      "prompt_sha256": "ea26abbcfbf346312bc029ffd9a5d96ca1ae6cad1886e4201fbf8069313d3643",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0159.json",
+      "entry_sha256": "a5da6e4197a53e68fe19202723842dca33f6c79388c5b50b7d9a0f46b9efc095",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "d193f0b29bfd2b12a0aac3043e78db3ad5a9fda30e9bef039c46465af8bb9ebe",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "camera_view",
+        "q3": "occlusion_reappearance",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "camera_view",
+        "q7": "layout",
+        "q8": "layout",
+        "q9": "action_state_other",
+        "q10": "layout",
+        "q11": "action_state_other",
+        "q12": "physical_causal",
+        "q13": "physical_causal",
+        "q14": "physical_causal",
+        "q15": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0134",
+      "benchmark": "VGIF",
+      "stratum": "occlusion_reappearance",
+      "source_index": 134,
+      "category": {
+        "macro_domain": "Emotion & Atmosphere Expression (情绪与氛围表达)",
+        "micro_domain": "Melancholy Weather-Driven Mood (天气驱动的忧郁氛围)"
+      },
+      "prompt": "Show a pre-dawn rooftop laundry line in dense fog. A middle-aged woman in a gray cardigan reaches for a pale bedsheet while a neighbor's teenage boy holds a flashlight that cuts weakly through mist. A sudden drizzle begins; the wet sheet slips from her fingers and drapes over the boy's light, dimming it. The rooftop becomes darker and quieter. She lifts the sheet away, and the boy's beam returns, revealing raindrops trembling on the clothesline.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0134.txt",
+      "prompt_sha256": "9fc00ec3cdb3332ec2ac709d0ffc7fa958a17c35ab9c02a5c45c52539aed5632",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0134.json",
+      "entry_sha256": "d36151d824e9bfbbb8af6d9f7d0b4d2b919ee06fb9f3665ccb4aff33720d8907",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "9ee26bcdab4baf1840b74b102626112d5d199125a239b90cf14a5cd225570e3c",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "layout",
+        "q8": "action_state_other",
+        "q9": "action_state_other",
+        "q10": "action_state_other",
+        "q11": "action_state_other",
+        "q12": "action_state_other",
+        "q13": "physical_causal",
+        "q14": "action_state_other",
+        "q15": "occlusion_reappearance"
+      }
+    },
+    {
+      "id": "vg_sample_0082",
+      "benchmark": "VGIF",
+      "stratum": "domino_chain",
+      "source_index": 82,
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "prompt": "Create a cinematic tabletop shot in a bright kitchen. A striped ceramic mug sits near the counter edge, beside a red apple and a line of upright dominoes leading to a glass bowl. A small rolling pin nudges the mug; the mug slides and bumps the apple, which knocks over the dominoes. The last domino tips into the bowl, making it wobble and spill colorful candies across the table.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0082.txt",
+      "prompt_sha256": "2b035c72e6a188abf83dd9928131b137534ecbbf10722a59b5f2c4e2a0f4a1e4",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0082.json",
+      "entry_sha256": "a0d56b66804e5074b29fd062e71a071008ef4bd18a71f19d1fff6e82714b12fc",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "14090ca908f47fede933dd296a9b969d38157c35b9afc05b71a9e5a1f1f8558e",
+      "e0": true,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "layout",
+        "q8": "physical_causal",
+        "q9": "layout",
+        "q10": "action_state_other",
+        "q11": "action_state_other",
+        "q12": "action_state_other",
+        "q13": "action_state_other",
+        "q14": "physical_causal",
+        "q15": "action_state_other",
+        "q16": "physical_causal",
+        "q17": "physical_causal",
+        "q18": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0107",
+      "benchmark": "VGIF",
+      "stratum": "force_transfer",
+      "source_index": 107,
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Force Balance and Motion Transfer (受力平衡与运动传递)"
+      },
+      "prompt": "Generate a bright gym scene on a polished wooden court. A coach rolls a heavy blue medicine ball toward a low wheeled cart holding stacked foam blocks. The ball hits the cart's side; the cart surges forward, and the blocks slide backward then topple off. A nearby athlete tries to catch the falling blocks but loses balance and takes two quick steps to recover, while the ball slows and wobbles to a stop.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0107.txt",
+      "prompt_sha256": "eeed098ba8c0606d4688426d37cb703f5dcbd68a62fd8b5af42a031b51c224e0",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0107.json",
+      "entry_sha256": "f1746c8e58c3b6fcd9857e5d5c814dc3eddf5b4b96fe5d33d0f282af6ae2c5a2",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "24365906881be4f433d450ce9d4162816023363d6cc0f2173dfda690f9815eb0",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "action_state_other",
+        "q7": "action_state_other",
+        "q8": "physical_causal",
+        "q9": "physical_causal",
+        "q10": "physical_causal",
+        "q11": "occlusion_reappearance",
+        "q12": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0105",
+      "benchmark": "VGIF",
+      "stratum": "fragile_causal_break",
+      "source_index": 105,
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Fragile Object Breaking Process (脆性物体破碎过程)"
+      },
+      "prompt": "Film a cozy café tabletop scene. A thin porcelain saucer with a slice of lemon sits near the table edge beside a heavy metal spoon and a ceramic sugar bowl. A waiter accidentally bumps the spoon; it slides and strikes the saucer. The saucer chips, then cracks in half, and the lemon rolls onto the floor. Because it falls, a customer's shoe steps on the lemon, squashing it and scattering sticky juice near the broken pieces.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0105.txt",
+      "prompt_sha256": "4f221ae0d61ec39a0745fd768bebecc933536a83a1be4fd9ae84bd63b5e8ce16",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0105.json",
+      "entry_sha256": "f5993b7d41bf786a480b8569bd515cfbc6bf32fd71a0e25268faec779bfde0aa",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "373ea692229b19fe7ac55cf2e2d499835efbae24aa1d030801a60ad472d917ad",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "action_state_other",
+        "q8": "action_state_other",
+        "q9": "action_state_other",
+        "q10": "action_state_other",
+        "q11": "action_state_other",
+        "q12": "action_state_other",
+        "q13": "action_state_other",
+        "q14": "physical_causal"
+      }
+    },
+    {
+      "id": "vg_sample_0027",
+      "benchmark": "VGIF",
+      "stratum": "return_persistent_state",
+      "source_index": 27,
+      "category": {
+        "macro_domain": "Commercial & Product Showcase (商业与产品展示)",
+        "micro_domain": "Home Appliance Feature Presentation (家电功能展示)"
+      },
+      "prompt": "In a sunlit living room, showcase a compact robot vacuum with a glossy silver top cruising from a rug to hardwood, while a golden retriever sheds fur near a sofa and a homeowner holds a remote. The owner starts “Pet Hair Boost.” The robot lowers its brush, collects fur in a clear dustbin window, then returns to a charging dock by the wall. Because it maps around a toppled toy, it avoids getting stuck and the room looks tidy.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0027.txt",
+      "prompt_sha256": "264d0798b840707139b8276ea94b8638b63e30101411946a6bfc008c9fb9533e",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/vg_sample_0027.json",
+      "entry_sha256": "f474b25a8433b008981e889aa4ab39b00ac3ac88d8015840f9ffe1c93a0a4f3e",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "selection_rank": "c521347d51b9a84dc37dc5654a1664b7dd943122eb9581ac8678ea61f49bbd1f",
+      "e0": false,
+      "question_diagnostic_tags": {
+        "q1": "layout",
+        "q2": "layout",
+        "q3": "layout",
+        "q4": "layout",
+        "q5": "layout",
+        "q6": "layout",
+        "q7": "layout",
+        "q8": "action_state_other",
+        "q9": "action_state_other",
+        "q10": "action_state_other",
+        "q11": "action_state_other",
+        "q12": "layout",
+        "q13": "action_state_other",
+        "q14": "physical_causal",
+        "q15": "physical_causal",
+        "q16": "physical_causal",
+        "q17": "physical_causal"
+      }
+    },
+    {
+      "id": "phy_003",
+      "benchmark": "PhyGen",
+      "stratum": "Gravity",
+      "source_index": 2,
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Gravity",
+        "physical_laws": "Lack of gravity"
+      },
+      "prompt": "A bottle of juice is slowly poured out in the space station, releasing the liquid into the surrounding area",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_003.txt",
+      "prompt_sha256": "8a460478f86b37222910d32d0c793c35013859606d257431fbe86a2c57b02403",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_003.json",
+      "entry_sha256": "3139b83fab3dcc5ced32d4a406390f7c7c99e5ca94a3ebda66a8c9f5c5d53cc6",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "250c9bfae2b8ed0a4008491a83bf2484a6a7c42535208881e94cf32fa5719b2d",
+      "e0": false
+    },
+    {
+      "id": "phy_007",
+      "benchmark": "PhyGen",
+      "stratum": "Buoyancy",
+      "source_index": 6,
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Buoyancy",
+        "physical_laws": "Due to buoyancy and density of objects, the stone will sink"
+      },
+      "prompt": "A stone is gently placed on the surface of a pool filled with water.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_007.txt",
+      "prompt_sha256": "9b9126b177257c12b1fad3ed0600c73d180759c763aafdd2f08ad144ed65d3e8",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_007.json",
+      "entry_sha256": "aa840a07b3782614f163823f31bd4f639d5bd83f131f457fd0e764463d6e08b3",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "1764f798e0ff49f9f003d4ad9d57a1e78b0efc6d8edb22196ca2accf42b9e159",
+      "e0": false
+    },
+    {
+      "id": "phy_011",
+      "benchmark": "PhyGen",
+      "stratum": "Stress",
+      "source_index": 10,
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Stress",
+        "physical_laws": "Due to stress, the sponge will shrink with the water in the sponge squeezed out"
+      },
+      "prompt": "A timelapse of a water-filled sponge being forcefully squeezed by hand, with the pressure intensifying rapidly over time.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_011.txt",
+      "prompt_sha256": "86b6e09d42b6a06d1d0612feb6fd7bfd7a6d443ef60510969ee86ba0b3574a73",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_011.json",
+      "entry_sha256": "1cb1e3d370f60680bdb59402e242709f6b801f3a0bb387b4d2d2afaa1cf83619",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "095d6c9cd38aa604f9537c70860ccd87e37e99d4ba209961d989b8709a6b696b",
+      "e0": false
+    },
+    {
+      "id": "phy_028",
+      "benchmark": "PhyGen",
+      "stratum": "Elasticity",
+      "source_index": 27,
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic tennis ball will bounce up"
+      },
+      "prompt": "A vibrant, elastic tennis ball is thrown forcefully towards the ground, capturing its dynamic interaction with the surface upon impact.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_028.txt",
+      "prompt_sha256": "2b6dca5f66c113a4aa44d255111d02955218e04b65b0d13425f45f5a0776159f",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_028.json",
+      "entry_sha256": "c5390893c06e2aba41066c276ac92cc6cba4c31993c07eb8666812e252f330c7",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "2064c460a33974006844dda4970d812c4d86478c69d3d262ef07e6c517afa465",
+      "e0": true
+    },
+    {
+      "id": "phy_032",
+      "benchmark": "PhyGen",
+      "stratum": "Friction",
+      "source_index": 31,
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Friction",
+        "physical_laws": "Due to friction, there will be a marker mark on the whiteboard"
+      },
+      "prompt": "A blue marker is used to write on the smooth, white surface of a whiteboard, showcasing the interaction between the marker and the whiteboard surface.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_032.txt",
+      "prompt_sha256": "3351a560fc8393dc18e02028afccfc51a9912503dfab5979cef1dfab527fa4c2",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_032.json",
+      "entry_sha256": "de1fa4422298f07fc2d06c2b6cf7de3125af8ef157f0d4c5fd9343af580c09ad",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "34210636b75b5b311796f967d1b4a4261ed849da5ec48c8a46ecccb28c96b252",
+      "e0": false
+    },
+    {
+      "id": "phy_131",
+      "benchmark": "PhyGen",
+      "stratum": "Hardness",
+      "source_index": 130,
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the raw egg is very low, so the egg will break when it hits the stone"
+      },
+      "prompt": "A delicate, fragile egg is hurled with significant force towards a rugged, solid rock surface, where it collides upon impact",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_131.txt",
+      "prompt_sha256": "3d3b6e8562704c4d4325525248045b8f6d075a7cde696787ee168f6c5e7ee300",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_131.json",
+      "entry_sha256": "a98c744d3e9e52afcd1ad41e37e82075dca29ede6dd4ab3126bc269b57f5adf8",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "3a69f11210f9c14b0a71badfecc625af3fc593042615ddf9db3aaea755aeb4a0",
+      "e0": true
+    },
+    {
+      "id": "phy_061",
+      "benchmark": "PhyGen",
+      "stratum": "Reflection",
+      "source_index": 60,
+      "category": {
+        "main_category": "Light",
+        "sub_category": "Reflection",
+        "physical_laws": "Due to reflection, the image in the mirror should be the same size as the original wooden block"
+      },
+      "prompt": "A wooden block is moving closer to an upright mirror, with the reflection in the mirror moving closer synchronously.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_061.txt",
+      "prompt_sha256": "b99a5320af01ab634674356b2199d6ed06250112aeaab6af21e4a35b1895c6c6",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_061.json",
+      "entry_sha256": "80dd2d509dc760b4852fbb19351b60a0b8483e5a46f182b6c515150fbcb0487d",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "23a17bf721d2b296da2e97d6f10099f2f80a4223cae86250b23511e6b538458f",
+      "e0": false
+    },
+    {
+      "id": "phy_066",
+      "benchmark": "PhyGen",
+      "stratum": "Refraction",
+      "source_index": 65,
+      "category": {
+        "main_category": "Light",
+        "sub_category": "Refraction",
+        "physical_laws": "Due to refraction, the characters in the magnifying glass should be bigger than those in the book"
+      },
+      "prompt": "A magnifying glass is gradually moving closer to the pages of an open book, revealing the intricate details and textures of the printed text as it approaches.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_066.txt",
+      "prompt_sha256": "6410cdccfbef2e3948680f2af4a1342b97f0d6b3274ab8b641cec40701a279b4",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_066.json",
+      "entry_sha256": "af3f061afcdbad4b020772788f1ebdc52eba062db95a7cf06cbf114da7dd404f",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "19b575d1dad8a4e2324d2f8b02cb0a4c54aaefb525392732004ba7e3dffd6551",
+      "e0": false
+    },
+    {
+      "id": "phy_098",
+      "benchmark": "PhyGen",
+      "stratum": "Melting",
+      "source_index": 97,
+      "category": {
+        "main_category": "Heat",
+        "sub_category": "Melting",
+        "physical_laws": "Because the temperature rises above the melting point, the butter will melt"
+      },
+      "prompt": "A timelapse captures the gradual transformation of butter as the temperature rises significantly.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_098.txt",
+      "prompt_sha256": "4418baa17cd9767d6a2fac9cbbeb2f4bb89e1a2116df9c3304cf2c18b575d5a1",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_098.json",
+      "entry_sha256": "97eb794891b41374191064f6c9289f59da03fe3a0c1cd63f14b415928516de78",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "19c8c0672d7f4c40609c650629ecde866e4786ab8b862a4fafb49e41155434f0",
+      "e0": false
+    },
+    {
+      "id": "phy_123",
+      "benchmark": "PhyGen",
+      "stratum": "Color",
+      "source_index": 122,
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Color",
+        "physical_laws": "The color mixed should be teal"
+      },
+      "prompt": "Equal amounts of green and blue paint are rapidly combined, with the mixture being vigorously stirred until fully blended.",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_123.txt",
+      "prompt_sha256": "66e029b3e562ce063454b1f81cda5483d8153325ef4212fa187d56a600937e66",
+      "entry_path": "experiments/20261130-p3-baselines-e0/configs/pilot_entries/phy_123.json",
+      "entry_sha256": "70a2f7a568d4448cc1a95fe723d59737a3e87251c24c8a8b2ff33065763ec5ad",
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+      "selection_rank": "10353d871d711a91471053a63c839fdfbaa278f6c4272d0c72a6bea86e172a68",
+      "e0": false
+    }
+  ]
+}

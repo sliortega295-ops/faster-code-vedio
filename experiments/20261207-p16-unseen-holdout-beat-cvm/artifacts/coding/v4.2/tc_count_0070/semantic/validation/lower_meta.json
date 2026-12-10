@@ -1,0 +1,203 @@
+{
+  "inventory_ids": [
+    "p1",
+    "p2",
+    "p3",
+    "b1",
+    "b2",
+    "b3"
+  ],
+  "requirements": [
+    {
+      "id": "munch1",
+      "kind": "contact",
+      "subjects": [
+        "p1",
+        "b1"
+      ],
+      "description": "panda one chews bamboo stalk one"
+    },
+    {
+      "id": "munch2",
+      "kind": "contact",
+      "subjects": [
+        "p2",
+        "b2"
+      ],
+      "description": "panda two chews bamboo stalk two"
+    },
+    {
+      "id": "munch3",
+      "kind": "contact",
+      "subjects": [
+        "p3",
+        "b3"
+      ],
+      "description": "panda three chews bamboo stalk three"
+    },
+    {
+      "id": "chew",
+      "kind": "motion",
+      "subjects": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "description": "pandas bob heads in chewing rhythm",
+      "signal": "rotate"
+    }
+  ],
+  "covered_requirements": [
+    "chew",
+    "munch1",
+    "munch2",
+    "munch3"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "munch1",
+      "kind": "contact",
+      "subjects": [
+        "p1",
+        "b1"
+      ],
+      "actors": [
+        "p1",
+        "b1"
+      ],
+      "requirement": "munch1",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "after": "chew",
+      "evidence": [
+        "p1",
+        "b1"
+      ]
+    },
+    {
+      "id": "munch2",
+      "kind": "contact",
+      "subjects": [
+        "p2",
+        "b2"
+      ],
+      "actors": [
+        "p2",
+        "b2"
+      ],
+      "requirement": "munch2",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "after": "chew",
+      "evidence": [
+        "p2",
+        "b2"
+      ]
+    },
+    {
+      "id": "munch3",
+      "kind": "contact",
+      "subjects": [
+        "p3",
+        "b3"
+      ],
+      "actors": [
+        "p3",
+        "b3"
+      ],
+      "requirement": "munch3",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "after": "chew",
+      "evidence": [
+        "p3",
+        "b3"
+      ]
+    },
+    {
+      "id": "chew",
+      "kind": "motion",
+      "subjects": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "actors": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "requirement": "chew",
+      "start": 0,
+      "end": 5.168,
+      "signal": "rotate",
+      "evidence": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    }
+  ],
+  "palette": {
+    "b1": "red",
+    "b2": "green",
+    "b3": "black",
+    "p1": "gray",
+    "p2": "gray",
+    "p3": "gray"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "p1",
+    "p2",
+    "p3",
+    "b1",
+    "b2",
+    "b3"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {
+      "background_color_requested": false
+    },
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "p1": "white",
+    "p2": "white",
+    "p3": "white"
+  }
+}

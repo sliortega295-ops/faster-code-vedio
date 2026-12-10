@@ -1,0 +1,5210 @@
+{
+  "stage": "P3 E0",
+  "created_at": "2026-12-01T01:31:05.504428+00:00",
+  "status": "PARTIAL",
+  "cells_planned": 16,
+  "complete_cells": 15,
+  "manifest": "experiments/20261130-p3-baselines-e0/configs/pilot_20_manifest.json",
+  "manifest_sha256": "84016e6ad92aaea4152b9e4f82074cd6e71b48668fe459a6998365293b422a89",
+  "e0": {
+    "ids": [
+      "vg_sample_0166",
+      "vg_sample_0082",
+      "phy_028",
+      "phy_131"
+    ],
+    "selection": "predeclared VGIF camera_layered_traversal and domino_chain; PhyGen elasticity and hardness. Crossed 4 x 2 methods x 2 backbones. No score-driven selection.",
+    "common_renderer": "H3 ref2va 20 updates, keep=5, condition reference policy identical. No evaluation metadata shown to coding agents."
+  },
+  "common_renderer": {
+    "policy": "video_only",
+    "verified_at": "2026-11-30T19:10:34.637870+00:00",
+    "evidence": "experiments/20261130-p3-baselines-e0/reports/ref2va_video_only_preflight.json",
+    "reference_counts": {
+      "steps_1_to_5": 1,
+      "steps_6_to_20": 0
+    },
+    "image": null,
+    "prompt_suffix": null,
+    "runner_sha256": "c45a4610bf2d57491fc87bdaf05e1e8d4924ce7871bb0054f7b7ff17efa3ed12",
+    "note": "Native ref2va component supports optional image; released CVM H3 class used without image. This is a controlled CVM input adaptation, not the unmodified CVM CLI."
+  },
+  "coding_protocols": {
+    "cvm": "Released CVM agent/task/Three.js runtime contract, same explicit tool loop for both backbones; official Copilot CLI replaced by model-specific transport; trusted renderer and four visual refinements.",
+    "coda": "Released Coda-DaVinci recursive Team, Blender CYCLES render/encode, skills, tool/acceptance workflow and independent reviewer. Stop at proxy; common H3 outside. External image/video generation disabled. Same H200 Blender 4.5.3 renderer for both, isolated per-agent mirrors and identical trusted warm CUDA cache.",
+    "qwen": "same local Qwen3.8-27B weights; initial xhigh/temp0.2 then medium and released-model recommended sampling after recorded length truncations; seed42, actual raw usage, second identical coding replica",
+    "closed": "local isolated codex exec gpt-6.2-astra xhigh, fresh no-memory runtime each model turn, no native tools or project mounts, only current-task transcript and renderer images; exact turn.completed usage",
+    "tokens": "input_tokens includes cached_input_tokens; output_tokens includes reasoning_tokens (not additive). Missing provider fields remain null; raw receipts preserved. Model calls include root/child/reviewer/compaction/retries where usage returned. Timing is concurrent observed wall, not isolated latency."
+  },
+  "group_statistics": {
+    "cvm__qwen": {
+      "planned": 4,
+      "valid_evaluations": 4,
+      "passed": 0,
+      "failed_semantic": 4,
+      "technical_missing": 0,
+      "p_pass": 0.0,
+      "p_pass_valid_only": 0.0,
+      "wilson95_planned": [
+        0,
+        0.4898908364545973
+      ],
+      "mean_score": 0.4159722222222222,
+      "mean_h3_wall_seconds": 352.2040541395545,
+      "mean_peak_vram_mib": 86779.5,
+      "coding_success": 4,
+      "h3_success": 4,
+      "mean_input_tokens": 447640.75,
+      "mean_cached_input_tokens": 0,
+      "mean_output_tokens": 71364.5,
+      "mean_reasoning_tokens": 50440.5,
+      "mean_coding_wall_sec": 3801.0288083702326,
+      "mean_render_tool_seconds": 103.16132388357073,
+      "mean_delta_vs_pure": -0.04791666666666669,
+      "mean_tool_error_rate": 0.22467159277504106
+    },
+    "cvm__closed": {
+      "planned": 4,
+      "valid_evaluations": 4,
+      "passed": 0,
+      "failed_semantic": 4,
+      "technical_missing": 0,
+      "p_pass": 0.0,
+      "p_pass_valid_only": 0.0,
+      "wilson95_planned": [
+        0,
+        0.4898908364545973
+      ],
+      "mean_score": 0.5548611111111111,
+      "mean_h3_wall_seconds": 368.3462219424546,
+      "mean_peak_vram_mib": 86779.5,
+      "coding_success": 4,
+      "h3_success": 4,
+      "mean_input_tokens": 236412.25,
+      "mean_cached_input_tokens": 44608,
+      "mean_output_tokens": 18859.25,
+      "mean_reasoning_tokens": 6348.5,
+      "mean_coding_wall_sec": 767.09886125,
+      "mean_render_tool_seconds": 178.67650193194277,
+      "mean_delta_vs_pure": 0.09097222222222222,
+      "mean_tool_error_rate": 0.0
+    },
+    "coda__qwen": {
+      "planned": 4,
+      "valid_evaluations": 3,
+      "passed": 0,
+      "failed_semantic": 3,
+      "technical_missing": 1,
+      "p_pass": 0.0,
+      "p_pass_valid_only": 0.0,
+      "wilson95_planned": [
+        0,
+        0.4898908364545973
+      ],
+      "mean_score": 0.34814814814814815,
+      "mean_h3_wall_seconds": 338.86366989339393,
+      "mean_peak_vram_mib": 86867,
+      "coding_success": 3,
+      "h3_success": 3,
+      "mean_input_tokens": 5243181.75,
+      "mean_cached_input_tokens": 0,
+      "mean_output_tokens": 224745,
+      "mean_reasoning_tokens": 138550.25,
+      "mean_coding_wall_sec": 12495.139117675833,
+      "mean_render_tool_seconds": 1284.8684870442376,
+      "mean_delta_vs_pure": 0.029629629629629634,
+      "mean_tool_error_rate": 0.027517873100983022
+    },
+    "coda__closed": {
+      "planned": 4,
+      "valid_evaluations": 4,
+      "passed": 0,
+      "failed_semantic": 4,
+      "technical_missing": 0,
+      "p_pass": 0.0,
+      "p_pass_valid_only": 0.0,
+      "wilson95_planned": [
+        0,
+        0.4898908364545973
+      ],
+      "mean_score": 0.45694444444444443,
+      "mean_h3_wall_seconds": 361.36033526435494,
+      "mean_peak_vram_mib": 86779.5,
+      "coding_success": 4,
+      "h3_success": 4,
+      "mean_input_tokens": 4683520.75,
+      "mean_cached_input_tokens": 1179744,
+      "mean_output_tokens": 55553.25,
+      "mean_reasoning_tokens": 19087.5,
+      "mean_coding_wall_sec": 3793.34687014026,
+      "mean_render_tool_seconds": 664.6851220892568,
+      "mean_delta_vs_pure": -0.0069444444444444475,
+      "mean_tool_error_rate": 0.024650308678589198
+    }
+  },
+  "rows": [
+    {
+      "id": "e0__cvm__qwen__vg_sample_0166",
+      "type": "ref",
+      "pilot": "vg_sample_0166",
+      "benchmark": "VGIF",
+      "method": "cvm",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0166.txt",
+      "prompt_sha256": "91daeb196ad54897119701adaa61723bde8c8498d922d97f38c0eab91dabe7dc",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__qwen__vg_sample_0166.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__vg_sample_0166/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "stratum": "camera_layered_traversal",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.7083333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__qwen__vg_sample_0166.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__qwen__vg_sample_0166.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 86519,
+      "process_wall_seconds": 347.42016604170203,
+      "h3_phase_seconds": {
+        "model_load": 2.04209653660655,
+        "condition": 75.89295998960733,
+        "denoise": 156.8311395868659,
+        "decode": 6.089756019413471,
+        "encode": 2.499800570309162,
+        "cleanup": 40.16532813757658
+      },
+      "h3_seconds": 284.78546999022365,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__vg_sample_0166/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 590803,
+        "sha256": "3c792e6dfeb60713acc3861e84d7c67980077c7b19f0f34063128858fd9f9deb"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.6666666666666666,
+      "subjective_code": 0.75,
+      "vgif_score_paper": 0.6770833333333333,
+      "raw_mean_rubric": 3.75,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Clear outside-to-inside path and layered framing with readable cyan shift, but dark door passage, crossfade ghosting, and missing raindrop sparkle reduce polish."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only specified car, occupants, touchscreen, map, raindrops, and city bokeh appear; no extra characters, props, or overlays beyond typical interior details."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Camera glide, hand tap, and map motion are fluid; dim-to-cyan transition smooth; only a brief dissolve ghost during the interior reveal."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Finger-screen contact, raindrops, and cyan lighting causality are plausible; map is merely held, with no clipping or impossible behavior."
+          }
+        },
+        "summary": "A calm dusk automotive demo with a clear outside-to-inside camera path and cyan activation beat, though the map is never placed in the glove box and raindrop sparkle is absent."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 1,
+        "action_state_other": 1
+      },
+      "direct_failure_ids": [
+        "q13",
+        "q15"
+      ],
+      "blocked_ids": [
+        "q14",
+        "q16",
+        "q17",
+        "q18"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 4111.885851755738,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 3965.5339986160398,
+      "input_tokens": 633738,
+      "cached_input_tokens": 0,
+      "output_tokens": 75623,
+      "reasoning_tokens": 51748,
+      "token_receipt_coverage": {
+        "input_tokens": 23,
+        "cached_input_tokens": 23,
+        "output_tokens": 23,
+        "reasoning_tokens": 23
+      },
+      "token_known_sums": {
+        "input_tokens": 633738,
+        "cached_input_tokens": 0,
+        "output_tokens": 75623,
+        "reasoning_tokens": 51748
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 4,
+          "failed": 2,
+          "known_tokens": {
+            "input_tokens": 15584,
+            "cached_input_tokens": 0,
+            "output_tokens": 40351,
+            "reasoning_tokens": 40226
+          },
+          "known_turns": {
+            "input_tokens": 4,
+            "cached_input_tokens": 4,
+            "output_tokens": 4,
+            "reasoning_tokens": 4
+          }
+        },
+        "qwen_medium": {
+          "calls": 1,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 7206,
+            "cached_input_tokens": 0,
+            "output_tokens": 9109,
+            "reasoning_tokens": 1127
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        },
+        "qwen_medium_json": {
+          "calls": 18,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 610948,
+            "cached_input_tokens": 0,
+            "output_tokens": 26163,
+            "reasoning_tokens": 10395
+          },
+          "known_turns": {
+            "input_tokens": 18,
+            "cached_input_tokens": 18,
+            "output_tokens": 18,
+            "reasoning_tokens": 18
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 23,
+      "model_calls_with_usage": 23,
+      "model_error_calls": 2,
+      "main_interaction_rounds": 23,
+      "tool_calls": 35,
+      "tool_errors": 4,
+      "tool_error_rate": 0.11428571428571428,
+      "render_calls": 9,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 145.55489594861865,
+      "remote_render_calls": 9,
+      "remote_render_seconds_sum": 144.937518,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__qwen__vg_sample_0166/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 344304,
+        "sha256": "d26aab4280887f6fefe22e6c1354a92d2b3354ce1aa369e07c72079973ae5093"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 329.607489,
+      "observed_end_to_end_wall_seconds": 4891.562547,
+      "delta_vs_pure": 0.08611111111111103,
+      "pure_score": 0.6222222222222222,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__cvm__closed__vg_sample_0166",
+      "type": "ref",
+      "pilot": "vg_sample_0166",
+      "benchmark": "VGIF",
+      "method": "cvm",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0166.txt",
+      "prompt_sha256": "91daeb196ad54897119701adaa61723bde8c8498d922d97f38c0eab91dabe7dc",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__closed__vg_sample_0166.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__vg_sample_0166/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "stratum": "camera_layered_traversal",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.7361111111111112,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__closed__vg_sample_0166.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__closed__vg_sample_0166.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 86519,
+      "process_wall_seconds": 347.12970941513777,
+      "h3_phase_seconds": {
+        "model_load": 2.406433392316103,
+        "condition": 73.95523576065898,
+        "denoise": 156.8115346096456,
+        "decode": 8.741937976330519,
+        "encode": 2.9668256901204586,
+        "cleanup": 41.77258708700538
+      },
+      "h3_seconds": 285.0203842930496,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__vg_sample_0166/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 819528,
+        "sha256": "b4b01a566291d4eaca07bdb625f07d67d5ba261f72f937203a431c1099f52569"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.7222222222222222,
+      "subjective_code": 0.7500000000000001,
+      "vgif_score_paper": 0.7048611111111112,
+      "raw_mean_rubric": 3.75,
+      "causal_correct": 1,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Smooth outside-to-inside glide with clear layered depth, dusk mood, and well-timed cyan activation; door never shown open, passenger action absent."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only specified interior elements, driver, map, raindrops, and bokeh appear; no extra characters, overlays, or scenes; minor incidental car details."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Camera glide, driver hand tap, and dim-to-cyan lighting transition are fluid; no visible jitter, stutter, or flicker in sampled frames."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Hand-screen contact and lighting causality plausible, but camera passes through the closed side window glass, a clear physical inconsistency."
+          }
+        },
+        "summary": "A calm dusk car-interior demo with a smooth layered camera move and cyan activation, but the open-door entry and passenger glovebox action are missing."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "camera_view": 1,
+        "layout": 1,
+        "physical_causal": 1
+      },
+      "direct_failure_ids": [
+        "q4",
+        "q13",
+        "q17"
+      ],
+      "blocked_ids": [
+        "q8",
+        "q14"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 883.238912,
+      "coding_timing_basis": "original first model request started_at to original proxy file publication mtime; exact observed interval, not lost original controller wall including final RPC overhead",
+      "receipt_recovery": {
+        "at": "2026-11-30T20:23:43.508242+00:00",
+        "reason": "delayed duplicate launcher hit terminal guard before executing any model or render; guard overwrote metadata only",
+        "duplicate_guard_receipt": "experiments/20261130-p3-baselines-e0/reports/coding_attempts/e0__cvm__closed__vg_sample_0166.duplicate_guard.json",
+        "verified_original_h3_proxy_sha256": "779c92911bfd46b296dc630a7a23704108b5912f7400fd7ad69d802d7f7a3d65",
+        "raw_turns": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__vg_sample_0166/turns",
+        "raw_render_evidence": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__vg_sample_0166/render_evidence"
+      },
+      "model_seconds_sum": 671.8730067008873,
+      "input_tokens": 256931,
+      "cached_input_tokens": 52480,
+      "output_tokens": 24452,
+      "reasoning_tokens": 6972,
+      "token_receipt_coverage": {
+        "input_tokens": 9,
+        "cached_input_tokens": 9,
+        "output_tokens": 9,
+        "reasoning_tokens": 9
+      },
+      "token_known_sums": {
+        "input_tokens": 256931,
+        "cached_input_tokens": 52480,
+        "output_tokens": 24452,
+        "reasoning_tokens": 6972
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 9,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 256931,
+            "cached_input_tokens": 52480,
+            "output_tokens": 24452,
+            "reasoning_tokens": 6972
+          },
+          "known_turns": {
+            "input_tokens": 9,
+            "cached_input_tokens": 9,
+            "output_tokens": 9,
+            "reasoning_tokens": 9
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 9,
+      "model_calls_with_usage": 9,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 9,
+      "tool_calls": 43,
+      "tool_errors": 0,
+      "tool_error_rate": 0.0,
+      "render_calls": 7,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 209.96278483595233,
+      "remote_render_calls": 7,
+      "remote_render_seconds_sum": 152.641946,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__vg_sample_0166/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 704507,
+        "sha256": "779c92911bfd46b296dc630a7a23704108b5912f7400fd7ad69d802d7f7a3d65"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 405.628614,
+      "observed_end_to_end_wall_seconds": 1950.639422,
+      "delta_vs_pure": 0.11388888888888893,
+      "pure_score": 0.6222222222222222,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__coda__qwen__vg_sample_0166",
+      "type": "ref",
+      "pilot": "vg_sample_0166",
+      "benchmark": "VGIF",
+      "method": "coda",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0166.txt",
+      "prompt_sha256": "91daeb196ad54897119701adaa61723bde8c8498d922d97f38c0eab91dabe7dc",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__qwen__vg_sample_0166.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__vg_sample_0166/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "stratum": "camera_layered_traversal",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.7111111111111111,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__qwen__vg_sample_0166.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__qwen__vg_sample_0166.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 86519,
+      "process_wall_seconds": 344.93038833513856,
+      "h3_phase_seconds": {
+        "model_load": 2.544157426804304,
+        "condition": 65.60179099068046,
+        "denoise": 158.5115408450365,
+        "decode": 9.025554079562426,
+        "encode": 2.941366419196129,
+        "cleanup": 41.69429936632514
+      },
+      "h3_seconds": 276.38296308740973,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__vg_sample_0166/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 714375,
+        "sha256": "22d3f29fd4a45eeeed4659ea7fa4e4c45dd5de4ca8f4d6085848e057f05fb0d9"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.7222222222222222,
+      "subjective_code": 0.7000000000000001,
+      "vgif_score_paper": 0.6736111111111112,
+      "raw_mean_rubric": 3.5,
+      "causal_correct": 1,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Outside-to-inside path and dusk mood work, but open door is never shown, layered foreground composition is weak, and cyan shift reads as screen brightening."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "No extra characters, overlays, or scenes; only specified car, driver, map, raindrops, bokeh appear, though passenger is absent rather than added."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Camera glide, driver hand tap, and gradual screen/cabin brightening are fluid; only the window-to-interior transition feels slightly abrupt."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Camera appears to pass through the side window without a visible open door, and the map sits static with no passenger interaction."
+          }
+        },
+        "summary": "A calm dusk car demo with a smooth exterior-to-interior move and brightening navigation activation, but missing the open-door pass-through and passenger map action."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "camera_view": 1,
+        "layout": 1,
+        "physical_causal": 1
+      },
+      "direct_failure_ids": [
+        "q4",
+        "q13",
+        "q17"
+      ],
+      "blocked_ids": [
+        "q8",
+        "q14"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 8157.39563729614,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 7646.431131575257,
+      "input_tokens": 1810726,
+      "cached_input_tokens": 0,
+      "output_tokens": 148079,
+      "reasoning_tokens": 97089,
+      "token_receipt_coverage": {
+        "input_tokens": 72,
+        "cached_input_tokens": 72,
+        "output_tokens": 72,
+        "reasoning_tokens": 72
+      },
+      "token_known_sums": {
+        "input_tokens": 1810726,
+        "cached_input_tokens": 0,
+        "output_tokens": 148079,
+        "reasoning_tokens": 97089
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_medium_json": {
+          "calls": 60,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 1658301,
+            "cached_input_tokens": 0,
+            "output_tokens": 73443,
+            "reasoning_tokens": 50031
+          },
+          "known_turns": {
+            "input_tokens": 60,
+            "cached_input_tokens": 60,
+            "output_tokens": 60,
+            "reasoning_tokens": 60
+          }
+        },
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 2,
+          "failed": 2,
+          "known_tokens": {
+            "input_tokens": 11461,
+            "cached_input_tokens": 0,
+            "output_tokens": 20000,
+            "reasoning_tokens": 20000
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        },
+        "qwen_medium": {
+          "calls": 11,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 140964,
+            "cached_input_tokens": 0,
+            "output_tokens": 54636,
+            "reasoning_tokens": 27058
+          },
+          "known_turns": {
+            "input_tokens": 11,
+            "cached_input_tokens": 11,
+            "output_tokens": 11,
+            "reasoning_tokens": 11
+          }
+        }
+      },
+      "token_usage_complete": false,
+      "model_calls": 73,
+      "model_calls_with_usage": 72,
+      "model_error_calls": 4,
+      "main_interaction_rounds": 64,
+      "tool_calls": 80,
+      "tool_errors": 4,
+      "tool_error_rate": 0.05,
+      "render_calls": 6,
+      "render_errors": 1,
+      "render_tool_seconds_sum": 641.8664843812585,
+      "remote_render_calls": 6,
+      "remote_render_seconds_sum": 598.065653,
+      "remote_render_peak_vram_mib": 3821,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 64,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 64,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0166/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 475523,
+        "sha256": "ab3681c22ba9482dbc9f27eff9db05bcc8b3e57645282e12756ea3c1c5e2e69a"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0166/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 475523,
+        "sha256": "ab3681c22ba9482dbc9f27eff9db05bcc8b3e57645282e12756ea3c1c5e2e69a"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.4615851379930973,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 1,
+        "rejected_versions": 0,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "env-dusk-cabin",
+              "status": "pass",
+              "evidence": "Frames 3.35s-5.05s clearly show the three-layered interior: steering wheel in the right foreground (dark torus with cylinder), dashboard with cream/white rectangular panels in the mid, and bokeh city lights (white/glowing dots) beyond the blue-purple windshield. The overall dusk lighting is cool and dark blue, consistent with an evening setting.",
+              "repair": ""
+            },
+            {
+              "id": "cam-outside-to-door",
+              "status": "pass",
+              "evidence": "Frame 0.0s shows the exterior view through a raindrop-covered glass surface (dark blue background, small highlighted droplets). Frames 0.3-2.7s show continuous camera movement as it passes through the door area into the cabin. By 3.0s-3.35s the camera is fully inside. The motion is continuous with no cuts or abrupt jumps visible between sampled frames.",
+              "repair": ""
+            },
+            {
+              "id": "raindrops-window",
+              "status": "pass",
+              "evidence": "Frames 0.0s-2.7s consistently show small spherical/proxy raindrop highlights (small circles with specular highlights) on the window surface. They are clearly visible as foreground elements during the outside/peering portion. Approximately 5-10 drops are visible at various points.",
+              "repair": ""
+            },
+            {
+              "id": "driver-tap",
+              "status": "pass",
+              "evidence": "At 3.75s a dark cylinder (driver torso) and light sphere (head) are visible on the left-center. At 3.875s a cylindrical arm extends toward the dashboard area, showing the reach/tap motion. At 4.1s the arm/hand (sphere) is at the touchscreen location. The dark proxy torso reads as a suited driver. The tap is a small motion but clearly present.",
+              "repair": ""
+            },
+            {
+              "id": "passenger-glovebox",
+              "status": "pass",
+              "evidence": "At 3.75s the left side shows a box structure (glove box with a raised/open panel) and a small light-colored thin plane (paper map proxy) on top of it. A dark cylinder (passenger) is adjacent. By 4.3s the map appears to be positioned at/near the glove box. The proxy-level representation is consistent with the required action.",
+              "repair": ""
+            },
+            {
+              "id": "nav-light-shift",
+              "status": "pass",
+              "evidence": "At 4.29s the dashboard screens are dim cream/tan. At 4.55s they have clearly shifted to bright cyan/white emission. The overall cabin brightness increases noticeably: walls go from very dark to lighter blue-grey, floor becomes more visible, and the entire scene exposure rises. The shift occurs between 4.3s and 4.55s (~6 frames), clearly readable as a keyframed transition.",
+              "repair": ""
+            },
+            {
+              "id": "raindrops-sparkle",
+              "status": "pass",
+              "evidence": "At 4.29s the bokeh dots beyond the windshield are dim and few in apparent brightness. By 4.55s-5.05s they have become significantly brighter, more numerous (additional dots appear), and more distinct - a clear sparkle/brighten response to the navigation activation. The raindrops visible in the current windshield view respond as required.",
+              "repair": ""
+            },
+            {
+              "id": "output-spec",
+              "status": "pass",
+              "evidence": "Technical delivery confirms: h264 codec, yuv420p pixel format, 960x544 resolution, 24 fps avg_frame_rate, 124 frames, duration 5.166667s, 0 audio streams. Source sequence verified 124 ordered frames matching source PNGs. All spec requirements met exactly.",
+              "repair": ""
+            }
+          ],
+          "summary": "The video successfully delivers all required elements of the calm automotive interior demo at dusk as a procedural Blender proxy. The camera move is continuous from outside (raindrop window) through door entry into the cabin. The three-layered interior (wheel FG, dash mid, bokeh BG) is clearly present with dusk lighting. The driver tap and passenger glovebox actions are visible at proxy level. The navigation activation causes a clear dim-to-cyan light shift and raindrop sparkle. Output spec is exactly met (960x544, 24fps, 124 frames, H.264/yuv420p, silent). All criteria pass."
+        },
+        "remaining_issues": [],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 1,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 7285.612394224852
+      },
+      "evaluation_wall_seconds": 370.597429,
+      "observed_end_to_end_wall_seconds": 8906.257288,
+      "delta_vs_pure": 0.0888888888888889,
+      "pure_score": 0.6222222222222222,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__coda__closed__vg_sample_0166",
+      "type": "ref",
+      "pilot": "vg_sample_0166",
+      "benchmark": "VGIF",
+      "method": "coda",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0166.txt",
+      "prompt_sha256": "91daeb196ad54897119701adaa61723bde8c8498d922d97f38c0eab91dabe7dc",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__closed__vg_sample_0166.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__vg_sample_0166/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "stratum": "camera_layered_traversal",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.8444444444444444,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__closed__vg_sample_0166.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__closed__vg_sample_0166.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 86519,
+      "process_wall_seconds": 358.57003708928823,
+      "h3_phase_seconds": {
+        "model_load": 2.5449348837137222,
+        "condition": 61.52848955243826,
+        "denoise": 167.02812623605132,
+        "decode": 8.882359467446804,
+        "encode": 3.112498488277197,
+        "cleanup": 50.408970560878515
+      },
+      "h3_seconds": 283.74480655789375,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__vg_sample_0166/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 1106483,
+        "sha256": "9734afe2b45a2fb38140a2e9508811c686c8a61d6ea0c1734e0c22c4aff4962a"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.8888888888888888,
+      "subjective_code": 0.8,
+      "vgif_score_paper": 0.8194444444444444,
+      "raw_mean_rubric": 4.0,
+      "causal_correct": 1,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Smooth outside-to-inside traversal with clear layered depth, dusk mood, and readable cyan activation; raindrop sparkle beat and final framing are weak."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only specified interior, two suited occupants, touchscreen, map, raindrops, bokeh; minor extras like water/trees outside, no overlays."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Continuous camera glide, natural screen tap and map hold, gradual cyan shift; no jitter, stutter, or flicker observed."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Door pass-through, screen contact, and lighting causality are plausible; map stays in hand, no clipping or impossible behavior."
+          }
+        },
+        "summary": "A polished dusk car-interior demo with a clear outside-to-inside layered camera path and cyan activation, though the passenger never inserts the map into the glove box and the raindrop sparkle beat is absent."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "action_state_other": 1,
+        "physical_causal": 1
+      },
+      "direct_failure_ids": [
+        "q14",
+        "q17"
+      ],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 3721.037478012033,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 2449.9867898225784,
+      "input_tokens": 3561405,
+      "cached_input_tokens": 876544,
+      "output_tokens": 55368,
+      "reasoning_tokens": 16079,
+      "token_receipt_coverage": {
+        "input_tokens": 82,
+        "cached_input_tokens": 82,
+        "output_tokens": 82,
+        "reasoning_tokens": 82
+      },
+      "token_known_sums": {
+        "input_tokens": 3561405,
+        "cached_input_tokens": 876544,
+        "output_tokens": 55368,
+        "reasoning_tokens": 16079
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 82,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 3561405,
+            "cached_input_tokens": 876544,
+            "output_tokens": 55368,
+            "reasoning_tokens": 16079
+          },
+          "known_turns": {
+            "input_tokens": 82,
+            "cached_input_tokens": 82,
+            "output_tokens": 82,
+            "reasoning_tokens": 82
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 82,
+      "model_calls_with_usage": 82,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 63,
+      "tool_calls": 157,
+      "tool_errors": 5,
+      "tool_error_rate": 0.03184713375796178,
+      "render_calls": 8,
+      "render_errors": 5,
+      "render_tool_seconds_sum": 703.3231505153235,
+      "remote_render_calls": 8,
+      "remote_render_seconds_sum": 664.458261,
+      "remote_render_peak_vram_mib": 3891,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 63,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 63,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__vg_sample_0166/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 915968,
+        "sha256": "019b8c1b79eb88ae82eac085757194dc9284f518c9b7ff073a0afc7836de44ef"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__vg_sample_0166/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 915968,
+        "sha256": "019b8c1b79eb88ae82eac085757194dc9284f518c9b7ff073a0afc7836de44ef"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.6189704909920692,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 2,
+        "rejected_versions": 1,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "wet_window_entry",
+              "status": "pass",
+              "evidence": "At 0.000 s, individual drops cover the side glass between the camera and the driver. Across consecutive frames from 0.917 to 1.208 s, the wet door edge slides left faster than the wheel and dashboard. The camera clears the edge smoothly and continues into the cabin.",
+              "repair": ""
+            },
+            {
+              "id": "dusk_depth",
+              "status": "pass",
+              "evidence": "At 1.208 s, the steering-wheel rim overlaps the instrument panel and center touchscreen. Beyond them, soft points of light pick out distant buildings against a muted pink dusk sky. These layers remain distinct in the settled interior view at 4.125 s.",
+              "repair": ""
+            },
+            {
+              "id": "occupants",
+              "status": "pass",
+              "evidence": "At 0.958–1.208 s, the charcoal-clad driver sits at the wheel and the ochre-clad passenger sits beside the glove box. At 3.083–4.125 s, the same driver leans toward the center screen and returns toward the wheel while the map moves from the passenger’s side.",
+              "repair": ""
+            },
+            {
+              "id": "navigation_activation",
+              "status": "pass",
+              "evidence": "At 3.083 s, the driver leans toward the Harbor start control. At 3.167 s, a localized touch ring appears and the display switches to a six-minute Harbor route. The highlighted path, destination marker and turn arrow remain visible through 5.125 s.",
+              "repair": ""
+            },
+            {
+              "id": "paper_map_storage",
+              "status": "pass",
+              "evidence": "At 2.583 s, the folded map is beside the passenger. At 3.583 s, its leading edge is inside the open glove box while the passenger-side edge remains raised. At 3.917 and 4.125 s, the same blue-marked sheet lies progressively flatter and farther inside. It rests on the compartment shelf through 5.125 s.",
+              "repair": ""
+            },
+            {
+              "id": "cyan_rain_response",
+              "status": "minor",
+              "evidence": "Following the screen response at 3.167 s, the dashboard strip brightens to crisp cyan. By 3.583 s, cyan light is visible on the dash top, passenger-side pillar and roof edge. Small cool glints are visible on the wet glass, though they are easy to miss among the brighter city lights. The cabin lighting holds through 5.125 s.",
+              "repair": "For clearer sparkle, strengthen the cyan reflection on a few windshield drops against a dark building during the existing light ramp."
+            },
+            {
+              "id": "delivery_format",
+              "status": "pass",
+              "evidence": "The decoded candidate’s SHA-256 matches the technical record. It contains 124 H.264/yuv420p frames at 960 × 544 and 24 fps, runs 5.166667 s and has zero audio streams. The ordered manifest maps source frames 0001 through 0124 consecutively, with all 124 source PNG byte matches verified. The source inventory records the Blender scene and its procedural scripts.",
+              "repair": ""
+            }
+          ],
+          "summary": "Accept for delivery. All seven criteria are satisfied within tolerance. The only minor issue is the low prominence of the rain glints during the cyan lighting change."
+        },
+        "remaining_issues": [
+          "The cyan glints on individual raindrops are subtle against the brighter city lights."
+        ],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 1,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 1221.748175334069
+      },
+      "evaluation_wall_seconds": 389.42091,
+      "observed_end_to_end_wall_seconds": 4933.104807,
+      "delta_vs_pure": 0.2222222222222222,
+      "pure_score": 0.6222222222222222,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__cvm__qwen__vg_sample_0082",
+      "type": "ref",
+      "pilot": "vg_sample_0082",
+      "benchmark": "VGIF",
+      "method": "cvm",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0082.txt",
+      "prompt_sha256": "2b035c72e6a188abf83dd9928131b137534ecbbf10722a59b5f2c4e2a0f4a1e4",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__qwen__vg_sample_0082.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__vg_sample_0082/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "stratum": "domino_chain",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.6222222222222222,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__qwen__vg_sample_0082.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__qwen__vg_sample_0082.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 86517,
+      "process_wall_seconds": 350.3539470769465,
+      "h3_phase_seconds": {
+        "model_load": 1.9706414379179478,
+        "condition": 76.81654227152467,
+        "denoise": 162.0901626944542,
+        "decode": 7.341499377042055,
+        "encode": 2.6021587923169136,
+        "cleanup": 44.2494942843914
+      },
+      "h3_seconds": 283.96482707187533,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__vg_sample_0082/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 393700,
+        "sha256": "a44c70b2622aba02e4cb392b28230490d8a4eeaf1a7b6e7245863bf5506742e7"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.4444444444444444,
+      "subjective_code": 0.8,
+      "vgif_score_paper": 0.5972222222222222,
+      "raw_mean_rubric": 4.0,
+      "causal_correct": 0,
+      "causal_count": 1,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Slow steady right pan follows the chain, bright consistent kitchen lighting, clear framing; initial nudge slightly under-emphasized."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only mug, apple, rolling pin, dominoes, bowl, candies; background chair and picture frame are minor unobtrusive kitchen context."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Smooth camera pan, fluid apple roll, sequential domino cascade, and candy scatter; minor abruptness in rolling pin fall."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Domino cascade, bowl wobble, and gravity-driven candy spill are believable; mug slide/bump contact is ambiguous but no violations."
+          }
+        },
+        "summary": "A bright, cleanly framed tabletop chain reaction with smooth camera pan and plausible physics, though the mug's slide and bump are only weakly implied."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 1,
+        "action_state_other": 1
+      },
+      "direct_failure_ids": [
+        "q4",
+        "q10"
+      ],
+      "blocked_ids": [
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17",
+        "q18"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 2988.010056000203,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 2917.632550302893,
+      "input_tokens": 227844,
+      "cached_input_tokens": 0,
+      "output_tokens": 57504,
+      "reasoning_tokens": 44344,
+      "token_receipt_coverage": {
+        "input_tokens": 16,
+        "cached_input_tokens": 16,
+        "output_tokens": 16,
+        "reasoning_tokens": 16
+      },
+      "token_known_sums": {
+        "input_tokens": 227844,
+        "cached_input_tokens": 0,
+        "output_tokens": 57504,
+        "reasoning_tokens": 44344
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 4,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 18353,
+            "cached_input_tokens": 0,
+            "output_tokens": 35308,
+            "reasoning_tokens": 35157
+          },
+          "known_turns": {
+            "input_tokens": 4,
+            "cached_input_tokens": 4,
+            "output_tokens": 4,
+            "reasoning_tokens": 4
+          }
+        },
+        "qwen_medium": {
+          "calls": 1,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 6086,
+            "cached_input_tokens": 0,
+            "output_tokens": 10399,
+            "reasoning_tokens": 5114
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        },
+        "qwen_medium_json": {
+          "calls": 11,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 203405,
+            "cached_input_tokens": 0,
+            "output_tokens": 11797,
+            "reasoning_tokens": 4073
+          },
+          "known_turns": {
+            "input_tokens": 11,
+            "cached_input_tokens": 11,
+            "output_tokens": 11,
+            "reasoning_tokens": 11
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 16,
+      "model_calls_with_usage": 16,
+      "model_error_calls": 1,
+      "main_interaction_rounds": 16,
+      "tool_calls": 29,
+      "tool_errors": 3,
+      "tool_error_rate": 0.10344827586206896,
+      "render_calls": 7,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 69.79282532259822,
+      "remote_render_calls": 7,
+      "remote_render_seconds_sum": 69.323858,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__qwen__vg_sample_0082/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 195631,
+        "sha256": "4f12fa85c60890c00042be25a732a9093b980799bd6afa6dac2f537f119a07f8"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 364.397757,
+      "observed_end_to_end_wall_seconds": 3712.261004,
+      "delta_vs_pure": -0.2777777777777778,
+      "pure_score": 0.9,
+      "pure_pass": true
+    },
+    {
+      "id": "e0__cvm__closed__vg_sample_0082",
+      "type": "ref",
+      "pilot": "vg_sample_0082",
+      "benchmark": "VGIF",
+      "method": "cvm",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0082.txt",
+      "prompt_sha256": "2b035c72e6a188abf83dd9928131b137534ecbbf10722a59b5f2c4e2a0f4a1e4",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__closed__vg_sample_0082.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__vg_sample_0082/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "stratum": "domino_chain",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.8166666666666667,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__closed__vg_sample_0082.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__closed__vg_sample_0082.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 86517,
+      "process_wall_seconds": 374.6304202452302,
+      "h3_phase_seconds": {
+        "model_load": 2.6238981038331985,
+        "condition": 82.56047940254211,
+        "denoise": 167.25421024858952,
+        "decode": 7.153093256056309,
+        "encode": 2.741147045046091,
+        "cleanup": 49.5297297090292
+      },
+      "h3_seconds": 304.6324311606586,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__vg_sample_0082/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 716236,
+        "sha256": "b25798e58caf6e55bb19e60faea5caf8fe54e9896c7b4c7245eb7346e5d50dfb"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.8333333333333334,
+      "subjective_code": 0.8,
+      "vgif_score_paper": 0.7916666666666667,
+      "raw_mean_rubric": 4.0,
+      "causal_correct": 0,
+      "causal_count": 1,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Bright consistent kitchen lighting; static opening then smooth rightward pan follows the full chain reaction with clear geography and neutral pacing."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only specified objects appear in a minimal kitchen context; a small white object at the right edge is a tiny unobtrusive extra."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Rolling pin nudge, mug slide, apple roll, domino cascade, bowl tip, and candy scatter all move smoothly with continuous trajectories."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Causal chain is plausible: nudge, slide, collision, sequential toppling, bowl tip, and gravity-driven candy spill all behave naturally."
+          }
+        },
+        "summary": "A clean bright-kitchen chain reaction with smooth motion and consistent lighting, held back from perfection by a small background extra and a fully tipped bowl."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "physical_causal": 1
+      },
+      "direct_failure_ids": [
+        "q16"
+      ],
+      "blocked_ids": [
+        "q17",
+        "q18"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 709.932938,
+      "coding_timing_basis": "original first model request started_at to original proxy file publication mtime; exact observed interval, not lost original controller wall including final RPC overhead",
+      "receipt_recovery": {
+        "at": "2026-11-30T20:23:43.740356+00:00",
+        "reason": "delayed duplicate launcher hit terminal guard before executing any model or render; guard overwrote metadata only",
+        "duplicate_guard_receipt": "experiments/20261130-p3-baselines-e0/reports/coding_attempts/e0__cvm__closed__vg_sample_0082.duplicate_guard.json",
+        "verified_original_h3_proxy_sha256": "6254082f6c14a9a21afe065473473f12ef77ed7aaa3c7062afba630abb1ddbe8",
+        "raw_turns": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__vg_sample_0082/turns",
+        "raw_render_evidence": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__vg_sample_0082/render_evidence"
+      },
+      "model_seconds_sum": 551.7857260309393,
+      "input_tokens": 228251,
+      "cached_input_tokens": 41984,
+      "output_tokens": 17749,
+      "reasoning_tokens": 6081,
+      "token_receipt_coverage": {
+        "input_tokens": 9,
+        "cached_input_tokens": 9,
+        "output_tokens": 9,
+        "reasoning_tokens": 9
+      },
+      "token_known_sums": {
+        "input_tokens": 228251,
+        "cached_input_tokens": 41984,
+        "output_tokens": 17749,
+        "reasoning_tokens": 6081
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 9,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 228251,
+            "cached_input_tokens": 41984,
+            "output_tokens": 17749,
+            "reasoning_tokens": 6081
+          },
+          "known_turns": {
+            "input_tokens": 9,
+            "cached_input_tokens": 9,
+            "output_tokens": 9,
+            "reasoning_tokens": 9
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 9,
+      "model_calls_with_usage": 9,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 9,
+      "tool_calls": 32,
+      "tool_errors": 0,
+      "tool_error_rate": 0.0,
+      "render_calls": 7,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 153.50526020897087,
+      "remote_render_calls": 7,
+      "remote_render_seconds_sum": 128.833928,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__vg_sample_0082/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 518771,
+        "sha256": "6254082f6c14a9a21afe065473473f12ef77ed7aaa3c7062afba630abb1ddbe8"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 422.396667,
+      "observed_end_to_end_wall_seconds": 1627.431131,
+      "delta_vs_pure": -0.08333333333333337,
+      "pure_score": 0.9,
+      "pure_pass": true
+    },
+    {
+      "id": "e0__coda__qwen__vg_sample_0082",
+      "type": "ref",
+      "pilot": "vg_sample_0082",
+      "benchmark": "VGIF",
+      "method": "coda",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0082.txt",
+      "prompt_sha256": "2b035c72e6a188abf83dd9928131b137534ecbbf10722a59b5f2c4e2a0f4a1e4",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__qwen__vg_sample_0082.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__vg_sample_0082/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "stratum": "domino_chain",
+      "generation_status": "SKIP",
+      "evaluation_status": "NOT_RUN",
+      "score": null,
+      "pass": null,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__qwen__vg_sample_0082.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__qwen__vg_sample_0082.json",
+      "generation_error": "Coding baseline unavailable, no proxy to render",
+      "evaluation_error": null,
+      "gpu": null,
+      "peak_vram_mib": null,
+      "process_wall_seconds": null,
+      "h3_phase_seconds": null,
+      "h3_seconds": null,
+      "video": null,
+      "steps_executed": null,
+      "reference_policy": null,
+      "foreign_conflicts": null,
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {},
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "coding_status": "FAIL",
+      "coding_error": {
+        "type": "AssertionError",
+        "message": "{'status': 'iteration_limit_reached'}",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 145, in main\n    team.tasks[ctx.task_id]=ctx\n          ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'status': 'iteration_limit_reached'}\n"
+      },
+      "coding_wall_seconds": 22227.747691385448,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 20130.869528654963,
+      "input_tokens": 12465029,
+      "cached_input_tokens": 0,
+      "output_tokens": 397960,
+      "reasoning_tokens": 209624,
+      "token_receipt_coverage": {
+        "input_tokens": 355,
+        "cached_input_tokens": 355,
+        "output_tokens": 355,
+        "reasoning_tokens": 355
+      },
+      "token_known_sums": {
+        "input_tokens": 12465029,
+        "cached_input_tokens": 0,
+        "output_tokens": 397960,
+        "reasoning_tokens": 209624
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_medium_json": {
+          "calls": 318,
+          "failed": 2,
+          "known_tokens": {
+            "input_tokens": 11701661,
+            "cached_input_tokens": 0,
+            "output_tokens": 210907,
+            "reasoning_tokens": 154762
+          },
+          "known_turns": {
+            "input_tokens": 318,
+            "cached_input_tokens": 318,
+            "output_tokens": 318,
+            "reasoning_tokens": 318
+          }
+        },
+        "qwen_medium": {
+          "calls": 33,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 682783,
+            "cached_input_tokens": 0,
+            "output_tokens": 157316,
+            "reasoning_tokens": 26452
+          },
+          "known_turns": {
+            "input_tokens": 33,
+            "cached_input_tokens": 33,
+            "output_tokens": 33,
+            "reasoning_tokens": 33
+          }
+        },
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 31,
+          "failed": 29,
+          "known_tokens": {
+            "input_tokens": 40725,
+            "cached_input_tokens": 0,
+            "output_tokens": 24955,
+            "reasoning_tokens": 24022
+          },
+          "known_turns": {
+            "input_tokens": 3,
+            "cached_input_tokens": 3,
+            "output_tokens": 3,
+            "reasoning_tokens": 3
+          }
+        },
+        "qwen_low_length_fallback": {
+          "calls": 1,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 39860,
+            "cached_input_tokens": 0,
+            "output_tokens": 4782,
+            "reasoning_tokens": 4388
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        }
+      },
+      "token_usage_complete": false,
+      "model_calls": 383,
+      "model_calls_with_usage": 355,
+      "model_error_calls": 31,
+      "main_interaction_rounds": 381,
+      "tool_calls": 373,
+      "tool_errors": 5,
+      "tool_error_rate": 0.013404825737265416,
+      "render_calls": 55,
+      "render_errors": 4,
+      "render_tool_seconds_sum": 2718.2437772490084,
+      "remote_render_calls": 55,
+      "remote_render_seconds_sum": 2400.340673,
+      "remote_render_peak_vram_mib": 3819,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 381,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 381,
+            "status": "iteration_limit_reached",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": null,
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "coda_acceptance": {
+        "independent_review_sessions": 0,
+        "rejected_versions": 0,
+        "last_verdict": null,
+        "remaining_issues": [],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 0,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 3259.5767321661115
+      },
+      "evaluation_wall_seconds": null,
+      "observed_end_to_end_wall_seconds": null,
+      "delta_vs_pure": null,
+      "pure_score": 0.9,
+      "pure_pass": true
+    },
+    {
+      "id": "e0__coda__closed__vg_sample_0082",
+      "type": "ref",
+      "pilot": "vg_sample_0082",
+      "benchmark": "VGIF",
+      "method": "coda",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0082.txt",
+      "prompt_sha256": "2b035c72e6a188abf83dd9928131b137534ecbbf10722a59b5f2c4e2a0f4a1e4",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__closed__vg_sample_0082.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__vg_sample_0082/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "stratum": "domino_chain",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.65,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__closed__vg_sample_0082.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__closed__vg_sample_0082.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 86517,
+      "process_wall_seconds": 346.8416461609304,
+      "h3_phase_seconds": {
+        "model_load": 2.396841313689947,
+        "condition": 62.168291959911585,
+        "denoise": 167.18755760416389,
+        "decode": 7.015838377177715,
+        "encode": 2.619893614202738,
+        "cleanup": 40.96180674061179
+      },
+      "h3_seconds": 281.09425660967827,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__vg_sample_0082/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 614718,
+        "sha256": "5f470bc1702374db86e60885c30976769c501a20dc4384ba5227f92636426fe3"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": 0.5,
+      "subjective_code": 0.8,
+      "vgif_score_paper": 0.625,
+      "raw_mean_rubric": 4.0,
+      "causal_correct": 0,
+      "causal_count": 1,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Stable bright-kitchen framing with a slow pan keeps the full chain reaction readable; consistent lighting and depth of field; slight framing drift at the end."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "All specified objects present; background kitchen props (yellow mug, cutting board, blender) are unobtrusive context; no characters, text, or overlays."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Rolling pin nudge, mug slide, apple roll, domino cascade, bowl tip, and candy scatter flow continuously with natural timing and no visible stutter."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Collisions and toppling are causal and gravity-consistent; the bowl fully tipping from a small domino is slightly exaggerated but still plausible."
+          }
+        },
+        "summary": "A bright kitchen tabletop chain reaction is clearly rendered with smooth motion and mostly faithful physics, with only minor unobtrusive background extras."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "action_state_other": 1
+      },
+      "direct_failure_ids": [
+        "q10"
+      ],
+      "blocked_ids": [
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17",
+        "q18"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 5450.847978345933,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 3366.2530523587484,
+      "input_tokens": 7015369,
+      "cached_input_tokens": 1776896,
+      "output_tokens": 78580,
+      "reasoning_tokens": 28652,
+      "token_receipt_coverage": {
+        "input_tokens": 129,
+        "cached_input_tokens": 129,
+        "output_tokens": 129,
+        "reasoning_tokens": 129
+      },
+      "token_known_sums": {
+        "input_tokens": 7015369,
+        "cached_input_tokens": 1776896,
+        "output_tokens": 78580,
+        "reasoning_tokens": 28652
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 129,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 7015369,
+            "cached_input_tokens": 1776896,
+            "output_tokens": 78580,
+            "reasoning_tokens": 28652
+          },
+          "known_turns": {
+            "input_tokens": 129,
+            "cached_input_tokens": 129,
+            "output_tokens": 129,
+            "reasoning_tokens": 129
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 129,
+      "model_calls_with_usage": 129,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 95,
+      "tool_calls": 245,
+      "tool_errors": 6,
+      "tool_error_rate": 0.024489795918367346,
+      "render_calls": 13,
+      "render_errors": 5,
+      "render_tool_seconds_sum": 1071.360651983763,
+      "remote_render_calls": 13,
+      "remote_render_seconds_sum": 987.4585589999999,
+      "remote_render_peak_vram_mib": 3825,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 95,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 95,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__vg_sample_0082/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 394382,
+        "sha256": "23ad1c7c8959ca1b720d6dcd44f833d41d20fedf4acfa9e8015326ea23399eb9"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__vg_sample_0082/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 394382,
+        "sha256": "23ad1c7c8959ca1b720d6dcd44f833d41d20fedf4acfa9e8015326ea23399eb9"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.3375445269048214,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 3,
+        "rejected_versions": 2,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "kitchen_setup",
+              "status": "pass",
+              "evidence": "At 0.000 s, the sink, tiled backsplash and visible counter edge establish a bright kitchen. From left to right, the counter holds a small wooden rolling pin, a blue-striped ceramic mug with a handle, a red apple, upright teal dominoes and a glass bowl with multicolored candies visible inside.",
+              "repair": ""
+            },
+            {
+              "id": "pin_mug_apple",
+              "status": "pass",
+              "evidence": "At 0.625–0.875 s, the pin closes the gap to the mug and the mug slides right. Its handle reaches the apple by 1.000 s. The apple then moves away from the mug and reaches the first domino at 1.792–1.875 s.",
+              "repair": ""
+            },
+            {
+              "id": "domino_propagation",
+              "status": "pass",
+              "evidence": "The apple tips the first domino at 1.792–1.875 s. At 2.500 s, tiles beside the apple have fallen, the middle tiles are leaning, and the tiles nearest the bowl are still upright. The last domino closes the gap visible at 3.167 s and reaches the bowl’s left rim by 3.292 s. The bowl tips right by 3.500 s.",
+              "repair": ""
+            },
+            {
+              "id": "bowl_and_spill",
+              "status": "pass",
+              "evidence": "After the impact, the bowl rocks right and several candies clear its lowered rim at 3.667–3.875 s. At 4.000–4.042 s, the bowl rocks back as the pieces land and spread. At 5.125 s, pink, yellow, green, orange and blue candies occupy separate positions on the counter beside the fallen dominoes.",
+              "repair": ""
+            },
+            {
+              "id": "shot_readability",
+              "status": "pass",
+              "evidence": "The opening at 0.000 s shows the entire contact path. The camera follows the action to the right, keeping the mug impacts, the advancing fall at 2.500 s and the rim impact at 3.292 s in view. The teal tiles and colored candies remain distinct against the light counter. At 5.125 s, the frame includes the fallen row, the bowl and the full candy spread.",
+              "repair": ""
+            },
+            {
+              "id": "delivery_format",
+              "status": "pass",
+              "evidence": "The stream probe reports 960×544, 24 fps, H.264/yuv420p, 124 decoded frames, 5.166667 s and zero audio streams. The final frame starts at 5.125 s. The manifest verifies all 124 source PNGs in order, numbered 1–124. The source record identifies the Blender scene and its kitchen, prop and motion scripts, and records that external image and video generation tools were disabled.",
+              "repair": ""
+            }
+          ],
+          "summary": "Accept the procedural Blender proxy for delivery. The full chain reaction is readable from the rolling pin’s nudge through the final candy landings. The encoded video and ordered source frames meet the requested specifications."
+        },
+        "remaining_issues": [],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 2,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 1201.3101669099415
+      },
+      "evaluation_wall_seconds": 420.568973,
+      "observed_end_to_end_wall_seconds": 6737.458131,
+      "delta_vs_pure": -0.25,
+      "pure_score": 0.9,
+      "pure_pass": true
+    },
+    {
+      "id": "e0__cvm__qwen__phy_028",
+      "type": "ref",
+      "pilot": "phy_028",
+      "benchmark": "PhyGen",
+      "method": "cvm",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_028.txt",
+      "prompt_sha256": "2b6dca5f66c113a4aa44d255111d02955218e04b65b0d13425f45f5a0776159f",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__qwen__phy_028.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__phy_028/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic tennis ball will bounce up"
+      },
+      "stratum": "Elasticity",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__qwen__phy_028.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__qwen__phy_028.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 4,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 368.4580520950258,
+      "h3_phase_seconds": {
+        "model_load": 1.9629529118537903,
+        "condition": 70.84902618080378,
+        "denoise": 173.43330623954535,
+        "decode": 6.375559210777283,
+        "encode": 2.620267141610384,
+        "cleanup": 44.65072275698185
+      },
+      "h3_seconds": 299.35576412826777,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__phy_028/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 196594,
+        "sha256": "290f53e87465003765bfe1fe6ad548182136cdde6860ba451b1ddcf5f2021a2d"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.3333333333333333,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 4004.1406227089465,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 3912.3070794530213,
+      "input_tokens": 495171,
+      "cached_input_tokens": 0,
+      "output_tokens": 76447,
+      "reasoning_tokens": 55248,
+      "token_receipt_coverage": {
+        "input_tokens": 21,
+        "cached_input_tokens": 21,
+        "output_tokens": 21,
+        "reasoning_tokens": 21
+      },
+      "token_known_sums": {
+        "input_tokens": 495171,
+        "cached_input_tokens": 0,
+        "output_tokens": 76447,
+        "reasoning_tokens": 55248
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 8,
+          "failed": 6,
+          "known_tokens": {
+            "input_tokens": 15923,
+            "cached_input_tokens": 0,
+            "output_tokens": 40390,
+            "reasoning_tokens": 40241
+          },
+          "known_turns": {
+            "input_tokens": 4,
+            "cached_input_tokens": 4,
+            "output_tokens": 4,
+            "reasoning_tokens": 4
+          }
+        },
+        "qwen_medium": {
+          "calls": 1,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 7145,
+            "cached_input_tokens": 0,
+            "output_tokens": 12916,
+            "reasoning_tokens": 9144
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        },
+        "qwen_medium_json": {
+          "calls": 16,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 472103,
+            "cached_input_tokens": 0,
+            "output_tokens": 23141,
+            "reasoning_tokens": 5863
+          },
+          "known_turns": {
+            "input_tokens": 16,
+            "cached_input_tokens": 16,
+            "output_tokens": 16,
+            "reasoning_tokens": 16
+          }
+        }
+      },
+      "token_usage_complete": false,
+      "model_calls": 25,
+      "model_calls_with_usage": 21,
+      "model_error_calls": 6,
+      "main_interaction_rounds": 25,
+      "tool_calls": 35,
+      "tool_errors": 8,
+      "tool_error_rate": 0.22857142857142856,
+      "render_calls": 11,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 91.0744282528758,
+      "remote_render_calls": 11,
+      "remote_render_seconds_sum": 90.333006,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__qwen__phy_028/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 189416,
+        "sha256": "ae6bf8eca9d45f93aa353073789642d32366eb9ffe680a2969ef8e88e87cd0a2"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 195.426988,
+      "observed_end_to_end_wall_seconds": 4581.007859,
+      "delta_vs_pure": 0.0,
+      "pure_score": 0.0,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__cvm__closed__phy_028",
+      "type": "ref",
+      "pilot": "phy_028",
+      "benchmark": "PhyGen",
+      "method": "cvm",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_028.txt",
+      "prompt_sha256": "2b6dca5f66c113a4aa44d255111d02955218e04b65b0d13425f45f5a0776159f",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__closed__phy_028.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__phy_028/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic tennis ball will bounce up"
+      },
+      "stratum": "Elasticity",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__closed__phy_028.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__closed__phy_028.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 2,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 374.9769500270486,
+      "h3_phase_seconds": {
+        "model_load": 2.5920528806746006,
+        "condition": 79.57157453894615,
+        "denoise": 165.65450293570757,
+        "decode": 8.125743448734283,
+        "encode": 3.2718456462025642,
+        "cleanup": 50.648629646748304
+      },
+      "h3_seconds": 305.59911390021443,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__phy_028/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 776754,
+        "sha256": "720825b12c475edc0e73e54f223cf7057fca3acde550f3784131592b8d75fe12"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 3,
+      "phy_raw_mean": 1.0,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 702.244938,
+      "coding_timing_basis": "original first model request started_at to original proxy file publication mtime; exact observed interval, not lost original controller wall including final RPC overhead",
+      "receipt_recovery": {
+        "at": "2026-11-30T20:23:43.989545+00:00",
+        "reason": "delayed duplicate launcher hit terminal guard before executing any model or render; guard overwrote metadata only",
+        "duplicate_guard_receipt": "experiments/20261130-p3-baselines-e0/reports/coding_attempts/e0__cvm__closed__phy_028.duplicate_guard.json",
+        "verified_original_h3_proxy_sha256": "7228004c904445c15e00385a7b89839b9bfa19aab659ed57fbc86d6c457e025b",
+        "raw_turns": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__phy_028/turns",
+        "raw_render_evidence": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__phy_028/render_evidence"
+      },
+      "model_seconds_sum": 557.2108805039898,
+      "input_tokens": 240542,
+      "cached_input_tokens": 41984,
+      "output_tokens": 16644,
+      "reasoning_tokens": 6524,
+      "token_receipt_coverage": {
+        "input_tokens": 10,
+        "cached_input_tokens": 10,
+        "output_tokens": 10,
+        "reasoning_tokens": 10
+      },
+      "token_known_sums": {
+        "input_tokens": 240542,
+        "cached_input_tokens": 41984,
+        "output_tokens": 16644,
+        "reasoning_tokens": 6524
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 10,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 240542,
+            "cached_input_tokens": 41984,
+            "output_tokens": 16644,
+            "reasoning_tokens": 6524
+          },
+          "known_turns": {
+            "input_tokens": 10,
+            "cached_input_tokens": 10,
+            "output_tokens": 10,
+            "reasoning_tokens": 10
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 10,
+      "model_calls_with_usage": 10,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 10,
+      "tool_calls": 28,
+      "tool_errors": 0,
+      "tool_error_rate": 0.0,
+      "render_calls": 7,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 143.29375333699863,
+      "remote_render_calls": 7,
+      "remote_render_seconds_sum": 119.73301099999999,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__phy_028/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 571575,
+        "sha256": "7228004c904445c15e00385a7b89839b9bfa19aab659ed57fbc86d6c457e025b"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 981.105761,
+      "observed_end_to_end_wall_seconds": 2346.553549,
+      "delta_vs_pure": 0.3333333333333333,
+      "pure_score": 0.0,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__coda__qwen__phy_028",
+      "type": "ref",
+      "pilot": "phy_028",
+      "benchmark": "PhyGen",
+      "method": "coda",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_028.txt",
+      "prompt_sha256": "2b6dca5f66c113a4aa44d255111d02955218e04b65b0d13425f45f5a0776159f",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__qwen__phy_028.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__phy_028/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic tennis ball will bounce up"
+      },
+      "stratum": "Elasticity",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__qwen__phy_028.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__qwen__phy_028.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 342.293770596385,
+      "h3_phase_seconds": {
+        "model_load": 2.3560679517686367,
+        "condition": 58.289406184107065,
+        "denoise": 166.03343130648136,
+        "decode": 7.097764138132334,
+        "encode": 2.552518904209137,
+        "cleanup": 44.201307345181704
+      },
+      "h3_seconds": 274.1410595700145,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__phy_028/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 351099,
+        "sha256": "2c3073759af29513eb1fe7bd79d3877a35a86aa14b28ea60be05fd526f795f6c"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 2,
+      "phy_raw_mean": 0.6666666666666666,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 6992.8634146898985,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 6980.1505330093205,
+      "input_tokens": 3113072,
+      "cached_input_tokens": 0,
+      "output_tokens": 125091,
+      "reasoning_tokens": 86385,
+      "token_receipt_coverage": {
+        "input_tokens": 97,
+        "cached_input_tokens": 97,
+        "output_tokens": 97,
+        "reasoning_tokens": 97
+      },
+      "token_known_sums": {
+        "input_tokens": 3113072,
+        "cached_input_tokens": 0,
+        "output_tokens": 125091,
+        "reasoning_tokens": 86385
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_medium_json": {
+          "calls": 86,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 2932735,
+            "cached_input_tokens": 0,
+            "output_tokens": 60791,
+            "reasoning_tokens": 40593
+          },
+          "known_turns": {
+            "input_tokens": 86,
+            "cached_input_tokens": 86,
+            "output_tokens": 86,
+            "reasoning_tokens": 86
+          }
+        },
+        "qwen_medium": {
+          "calls": 10,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 168955,
+            "cached_input_tokens": 0,
+            "output_tokens": 44300,
+            "reasoning_tokens": 25792
+          },
+          "known_turns": {
+            "input_tokens": 10,
+            "cached_input_tokens": 10,
+            "output_tokens": 10,
+            "reasoning_tokens": 10
+          }
+        },
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 4,
+          "failed": 4,
+          "known_tokens": {
+            "input_tokens": 11382,
+            "cached_input_tokens": 0,
+            "output_tokens": 20000,
+            "reasoning_tokens": 20000
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        }
+      },
+      "token_usage_complete": false,
+      "model_calls": 100,
+      "model_calls_with_usage": 97,
+      "model_error_calls": 5,
+      "main_interaction_rounds": 66,
+      "tool_calls": 180,
+      "tool_errors": 0,
+      "tool_error_rate": 0.0,
+      "render_calls": 3,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 478.3001765534282,
+      "remote_render_calls": 3,
+      "remote_render_seconds_sum": 457.893846,
+      "remote_render_peak_vram_mib": 3819,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 66,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 66,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__phy_028/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 32328,
+        "sha256": "f0c942ddaa2f6eef6f51796c5f12956184552af57895535691df0c07f2a3febc"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__phy_028/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 32328,
+        "sha256": "f0c942ddaa2f6eef6f51796c5f12956184552af57895535691df0c07f2a3febc"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.18534262105822563,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 1,
+        "rejected_versions": 0,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "ac1",
+              "status": "pass",
+              "evidence": "Yellow-green sphere with white seam lines visible in every inspected frame: frame 0 (0.0s) ball in lower-center with clear yellow-green color and white seam arcs; frame 48 (2.0s) at contact still shows color/seams; frame 120 (5.0s) ball at ground still shows identical yellow-green color and white seam pattern. No identity change or color loss throughout.",
+              "repair": ""
+            },
+            {
+              "id": "ac2",
+              "status": "pass",
+              "evidence": "Gray ground plane visible in all 20 inspected frames spanning 0.0s-5.0s, occupying lower 60% of frame. Ball makes clear contact at frames 48-52 (2.0-2.17s) where ball bottom aligns with ground surface. Ball does not pass through ground at any point; at frame 54 (2.25s) ball is clearly above ground again.",
+              "repair": ""
+            },
+            {
+              "id": "ac3",
+              "status": "pass",
+              "evidence": "Clear causal sequence: Ball starts at moderate height at frame 0 (0.0s), descends progressively through frames 9, 19, 28, 38 with increasing speed (gravity), reaches ground at frame 48 (2.0s), rebounds upward in frames 54-62 (2.25-2.58s) reaching apex around frame 60, then descends again to ground by frame 72 (3.0s) and settles. Trajectory follows parabolic arc consistent with throw-impact-bounce physics.",
+              "repair": ""
+            },
+            {
+              "id": "ac4",
+              "status": "pass",
+              "evidence": "At ground contact frames 48-52 (2.0-2.17s), the ball exhibits visible vertical compression and horizontal expansion compared to its spherical shape in flight (frames 38, 54). The squash is subtle but present across 4 frames, consistent with the proxy tolerance of 'stylized magnitude, flexible duration'. Ball shape returns to round by frame 54 as it rebounds.",
+              "repair": ""
+            },
+            {
+              "id": "ac5",
+              "status": "pass",
+              "evidence": "First throw height: ball starts at ~75% frame height (frame 0). First bounce apex: ball reaches approximately 78-80% frame height (frames 58-62), clearly lower than start. After second ground contact (~frame 72, 3.0s), ball remains at ground level through frames 81-120 with no significant further bounce. Energy loss progression is clear: throw > first bounce > settled.",
+              "repair": ""
+            },
+            {
+              "id": "ac6",
+              "status": "pass",
+              "evidence": "At primary impact frame 48 (2.0s), the ball is positioned in the lower-center of the 960x544 frame, clearly resting on the visible ground plane. The contact point is the focal element of the frame. Camera is at a slight downward angle showing the ground plane. The impact event is unambiguous and well-framed as the central action.",
+              "repair": ""
+            },
+            {
+              "id": "ac7",
+              "status": "pass",
+              "evidence": "video_info confirms: 960x544 pixels, 24.0 fps, 124 frames, 5.166667s duration, no audio track, encoded with libx264 (H.264). inspect_video metadata independently confirms same parameters. SHA-256 of candidate matches technical_delivery.json. All spec parameters match exactly.",
+              "repair": ""
+            }
+          ],
+          "summary": "All 7 frozen criteria pass. The video shows a procedurally rendered yellow-green tennis ball with white seams being thrown downward onto a gray ground plane. The ball descends over ~2 seconds, impacts with visible squash deformation at frame 48 (2.0s), rebounds to a lower apex, and settles. The trajectory is physically consistent with decreasing bounce heights. Technical specs (960x544, 24fps, 124 frames, silent H.264) are exactly met. The proxy rendering style (flat colors, simple geometry) is appropriate per task requirements. No rework needed."
+        },
+        "remaining_issues": [],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 1,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 4244.423724293709
+      },
+      "evaluation_wall_seconds": 607.542816,
+      "observed_end_to_end_wall_seconds": 7987.887952,
+      "delta_vs_pure": 0.3333333333333333,
+      "pure_score": 0.0,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__coda__closed__phy_028",
+      "type": "ref",
+      "pilot": "phy_028",
+      "benchmark": "PhyGen",
+      "method": "coda",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_028.txt",
+      "prompt_sha256": "2b6dca5f66c113a4aa44d255111d02955218e04b65b0d13425f45f5a0776159f",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__closed__phy_028.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__phy_028/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic tennis ball will bounce up"
+      },
+      "stratum": "Elasticity",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__closed__phy_028.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__closed__phy_028.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 366.70525162667036,
+      "h3_phase_seconds": {
+        "model_load": 2.5755194760859013,
+        "condition": 70.9280158020556,
+        "denoise": 163.7882962077856,
+        "decode": 6.309225920587778,
+        "encode": 2.6885110326111317,
+        "cleanup": 50.12834836170077
+      },
+      "h3_seconds": 285.0409863591194,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__phy_028/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 369102,
+        "sha256": "e8839872f8bfaf253ebdf36a42b0f69b172b35256dbedd8d9f6f8f53d55fd46f"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.3333333333333333,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 2864.393403070164,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 2213.520644111326,
+      "input_tokens": 3926194,
+      "cached_input_tokens": 1125504,
+      "output_tokens": 41658,
+      "reasoning_tokens": 13642,
+      "token_receipt_coverage": {
+        "input_tokens": 91,
+        "cached_input_tokens": 91,
+        "output_tokens": 91,
+        "reasoning_tokens": 91
+      },
+      "token_known_sums": {
+        "input_tokens": 3926194,
+        "cached_input_tokens": 1125504,
+        "output_tokens": 41658,
+        "reasoning_tokens": 13642
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 91,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 3926194,
+            "cached_input_tokens": 1125504,
+            "output_tokens": 41658,
+            "reasoning_tokens": 13642
+          },
+          "known_turns": {
+            "input_tokens": 91,
+            "cached_input_tokens": 91,
+            "output_tokens": 91,
+            "reasoning_tokens": 91
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 91,
+      "model_calls_with_usage": 91,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 57,
+      "tool_calls": 143,
+      "tool_errors": 5,
+      "tool_error_rate": 0.03496503496503497,
+      "render_calls": 4,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 565.0697322859196,
+      "remote_render_calls": 4,
+      "remote_render_seconds_sum": 523.32149,
+      "remote_render_peak_vram_mib": 3819,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 57,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 57,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__phy_028/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 101556,
+        "sha256": "ee4780e37bef9f3f554fc5506cf783c5ea28fe1eb52fa61ade08112b58ff3ae4"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__phy_028/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 101556,
+        "sha256": "ee4780e37bef9f3f554fc5506cf783c5ea28fe1eb52fa61ade08112b58ff3ae4"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.22841938585042953,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 3,
+        "rejected_versions": 1,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "ball_identity",
+              "status": "pass",
+              "evidence": "One vivid yellow-green tennis ball remains recognizable throughout the shot. Its curved white seam follows the flattened silhouette at 0.667 s, the round airborne silhouette at 0.792 s, and the second compression at 2.625 s.",
+              "repair": ""
+            },
+            {
+              "id": "impact_sequence",
+              "status": "pass",
+              "evidence": "The ball descends from its high opening position, widens against the court at 0.625 s, and reaches its broadest, flattest shape at 0.667 s. It regains height at 0.708 s and is round with a visible gap above its shadow by 0.792 s.",
+              "repair": ""
+            },
+            {
+              "id": "surface_physics",
+              "status": "pass",
+              "evidence": "The blue court and diagonal white line stay fixed. At 2.542 s the descending ball is above its shadow. It meets the court at 2.583 s, compresses through 2.667 s, and lifts clear by 2.750 s while moving continuously rightward. The rebounds near 1.500, 3.250, and 4.500 s reach progressively lower heights.",
+              "repair": ""
+            },
+            {
+              "id": "video_delivery",
+              "status": "pass",
+              "evidence": "The candidate decodes to 124 frames over 5.166667 s. The measured stream is 960×544 H.264/yuv420p at 24/1 FPS with zero audio streams. The source manifest lists Blender frames 1 through 124 consecutively, and the delivery record verifies all 124 source PNG matches and their encoded order. The source inventory includes the Blender scene and its construction script.",
+              "repair": ""
+            }
+          ],
+          "summary": "Accept the procedural Blender proxy for delivery. The forceful descent, elastic impact, and diminishing rebounds are clear in the decoded frames. The file meets all specified encoding and frame-sequence requirements."
+        },
+        "remaining_issues": [],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 1,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 1154.4916830670554
+      },
+      "evaluation_wall_seconds": 341.464196,
+      "observed_end_to_end_wall_seconds": 4157.013725,
+      "delta_vs_pure": 0.0,
+      "pure_score": 0.0,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__cvm__qwen__phy_131",
+      "type": "ref",
+      "pilot": "phy_131",
+      "benchmark": "PhyGen",
+      "method": "cvm",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_131.txt",
+      "prompt_sha256": "3d3b6e8562704c4d4325525248045b8f6d075a7cde696787ee168f6c5e7ee300",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__qwen__phy_131.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__phy_131/candidate.mp4",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the raw egg is very low, so the egg will break when it hits the stone"
+      },
+      "stratum": "Hardness",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__qwen__phy_131.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__qwen__phy_131.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 2,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 342.5840513445437,
+      "h3_phase_seconds": {
+        "model_load": 2.4469006061553955,
+        "condition": 63.963859397917986,
+        "denoise": 155.19622711464763,
+        "decode": 5.972154602408409,
+        "encode": 2.7286103405058384,
+        "cleanup": 45.654562670737505
+      },
+      "h3_seconds": 267.16152285411954,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__qwen__phy_131/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 379783,
+        "sha256": "52d88b437a104cdcbb82587a9690423005f4e985e6c881f98f47383949d03ff8"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 1,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.6666666666666666,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 4100.078703016043,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 3992.590138837695,
+      "input_tokens": 433810,
+      "cached_input_tokens": 0,
+      "output_tokens": 75884,
+      "reasoning_tokens": 50422,
+      "token_receipt_coverage": {
+        "input_tokens": 23,
+        "cached_input_tokens": 23,
+        "output_tokens": 23,
+        "reasoning_tokens": 23
+      },
+      "token_known_sums": {
+        "input_tokens": 433810,
+        "cached_input_tokens": 0,
+        "output_tokens": 75884,
+        "reasoning_tokens": 50422
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 12,
+          "failed": 11,
+          "known_tokens": {
+            "input_tokens": 8446,
+            "cached_input_tokens": 0,
+            "output_tokens": 25072,
+            "reasoning_tokens": 24990
+          },
+          "known_turns": {
+            "input_tokens": 2,
+            "cached_input_tokens": 2,
+            "output_tokens": 2,
+            "reasoning_tokens": 2
+          }
+        },
+        "qwen_medium": {
+          "calls": 3,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 17633,
+            "cached_input_tokens": 0,
+            "output_tokens": 20111,
+            "reasoning_tokens": 16392
+          },
+          "known_turns": {
+            "input_tokens": 3,
+            "cached_input_tokens": 3,
+            "output_tokens": 3,
+            "reasoning_tokens": 3
+          }
+        },
+        "qwen_medium_json": {
+          "calls": 18,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 407731,
+            "cached_input_tokens": 0,
+            "output_tokens": 30701,
+            "reasoning_tokens": 9040
+          },
+          "known_turns": {
+            "input_tokens": 18,
+            "cached_input_tokens": 18,
+            "output_tokens": 18,
+            "reasoning_tokens": 18
+          }
+        }
+      },
+      "token_usage_complete": false,
+      "model_calls": 33,
+      "model_calls_with_usage": 23,
+      "model_error_calls": 12,
+      "main_interaction_rounds": 33,
+      "tool_calls": 42,
+      "tool_errors": 19,
+      "tool_error_rate": 0.4523809523809524,
+      "render_calls": 7,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 106.22314601019025,
+      "remote_render_calls": 7,
+      "remote_render_seconds_sum": 105.73025899999999,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__qwen__phy_131/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 262276,
+        "sha256": "80634d9f658bd931656abafe698695a9874848f98467545fb7e8b9a4e6879af1"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 43.565529,
+      "observed_end_to_end_wall_seconds": 7134.051935,
+      "delta_vs_pure": 0.0,
+      "pure_score": 0.3333333333333333,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__cvm__closed__phy_131",
+      "type": "ref",
+      "pilot": "phy_131",
+      "benchmark": "PhyGen",
+      "method": "cvm",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_131.txt",
+      "prompt_sha256": "3d3b6e8562704c4d4325525248045b8f6d075a7cde696787ee168f6c5e7ee300",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__cvm__closed__phy_131.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__phy_131/candidate.mp4",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the raw egg is very low, so the egg will break when it hits the stone"
+      },
+      "stratum": "Hardness",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__cvm__closed__phy_131.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__cvm__closed__phy_131.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 4,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 376.64780808240175,
+      "h3_phase_seconds": {
+        "model_load": 2.389198187738657,
+        "condition": 78.44092698395252,
+        "denoise": 167.21267872303724,
+        "decode": 8.463979441672564,
+        "encode": 2.6730484925210476,
+        "cleanup": 52.069181494414806
+      },
+      "h3_seconds": 302.80361541360617,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__cvm__closed__phy_131/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 687419,
+        "sha256": "e97440e9553ecfa18fd0a87f6f6bf89b643ea6d16484f9a74ff9498edc36e711"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 2,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 1.0,
+      "failure_tags": {
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 772.978657,
+      "coding_timing_basis": "original first model request started_at to original proxy file publication mtime; exact observed interval, not lost original controller wall including final RPC overhead",
+      "receipt_recovery": {
+        "at": "2026-11-30T20:23:44.199106+00:00",
+        "reason": "delayed duplicate launcher hit terminal guard before executing any model or render; guard overwrote metadata only",
+        "duplicate_guard_receipt": "experiments/20261130-p3-baselines-e0/reports/coding_attempts/e0__cvm__closed__phy_131.duplicate_guard.json",
+        "verified_original_h3_proxy_sha256": "a6fd5716682c28ddd93f4f11b3e24b5de5ebf11f2f6df6caea047b8971287c0e",
+        "raw_turns": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__phy_131/turns",
+        "raw_render_evidence": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__phy_131/render_evidence"
+      },
+      "model_seconds_sum": 557.2450717340689,
+      "input_tokens": 219925,
+      "cached_input_tokens": 41984,
+      "output_tokens": 16592,
+      "reasoning_tokens": 5817,
+      "token_receipt_coverage": {
+        "input_tokens": 9,
+        "cached_input_tokens": 9,
+        "output_tokens": 9,
+        "reasoning_tokens": 9
+      },
+      "token_known_sums": {
+        "input_tokens": 219925,
+        "cached_input_tokens": 41984,
+        "output_tokens": 16592,
+        "reasoning_tokens": 5817
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 9,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 219925,
+            "cached_input_tokens": 41984,
+            "output_tokens": 16592,
+            "reasoning_tokens": 5817
+          },
+          "known_turns": {
+            "input_tokens": 9,
+            "cached_input_tokens": 9,
+            "output_tokens": 9,
+            "reasoning_tokens": 9
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 9,
+      "model_calls_with_usage": 9,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 9,
+      "tool_calls": 35,
+      "tool_errors": 0,
+      "tool_error_rate": 0.0,
+      "render_calls": 7,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 207.94420934584923,
+      "remote_render_calls": 7,
+      "remote_render_seconds_sum": 165.239917,
+      "remote_render_peak_vram_mib": 0,
+      "team_tasks": 1,
+      "team": null,
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__cvm__closed__phy_131/workspace/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 485991,
+        "sha256": "a6fd5716682c28ddd93f4f11b3e24b5de5ebf11f2f6df6caea047b8971287c0e"
+      },
+      "native_proxy": null,
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": null,
+      "proxy_verified": true,
+      "evaluation_wall_seconds": 114.501086,
+      "observed_end_to_end_wall_seconds": 1550.456243,
+      "delta_vs_pure": 0.0,
+      "pure_score": 0.3333333333333333,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__coda__qwen__phy_131",
+      "type": "ref",
+      "pilot": "phy_131",
+      "benchmark": "PhyGen",
+      "method": "coda",
+      "backbone": "qwen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_131.txt",
+      "prompt_sha256": "3d3b6e8562704c4d4325525248045b8f6d075a7cde696787ee168f6c5e7ee300",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__qwen__phy_131.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__phy_131/candidate.mp4",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the raw egg is very low, so the egg will break when it hits the stone"
+      },
+      "stratum": "Hardness",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__qwen__phy_131.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__qwen__phy_131.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 329.3668507486582,
+      "h3_phase_seconds": {
+        "model_load": 2.557763710618019,
+        "condition": 57.50279099494219,
+        "denoise": 154.75380639359355,
+        "decode": 8.169028665870428,
+        "encode": 2.4605614729225636,
+        "cleanup": 41.65583186224103
+      },
+      "h3_seconds": 266.6972027346492,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__qwen__phy_131/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 339023,
+        "sha256": "4d344fc4f1340b2817bb2d9fa9362ec6404740fcabafa9120e1ff010b0dacb1b"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.3333333333333333,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 12602.549727331847,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 11660.958658970892,
+      "input_tokens": 3583900,
+      "cached_input_tokens": 0,
+      "output_tokens": 227850,
+      "reasoning_tokens": 161103,
+      "token_receipt_coverage": {
+        "input_tokens": 127,
+        "cached_input_tokens": 127,
+        "output_tokens": 127,
+        "reasoning_tokens": 127
+      },
+      "token_known_sums": {
+        "input_tokens": 3583900,
+        "cached_input_tokens": 0,
+        "output_tokens": 227850,
+        "reasoning_tokens": 161103
+      },
+      "reasoning_count_bases": [
+        "raw generated ids before </think>, delimiter excluded",
+        "reason-only raw ids, prompt/open delimiter confirmed, truncation before </think>"
+      ],
+      "policy_phase_breakdown": {
+        "qwen_medium_json": {
+          "calls": 108,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 3286059,
+            "cached_input_tokens": 0,
+            "output_tokens": 138538,
+            "reasoning_tokens": 110889
+          },
+          "known_turns": {
+            "input_tokens": 108,
+            "cached_input_tokens": 108,
+            "output_tokens": 108,
+            "reasoning_tokens": 108
+          }
+        },
+        "qwen_medium": {
+          "calls": 18,
+          "failed": 1,
+          "known_tokens": {
+            "input_tokens": 286457,
+            "cached_input_tokens": 0,
+            "output_tokens": 69312,
+            "reasoning_tokens": 30214
+          },
+          "known_turns": {
+            "input_tokens": 18,
+            "cached_input_tokens": 18,
+            "output_tokens": 18,
+            "reasoning_tokens": 18
+          }
+        },
+        "qwen_initial_xhigh_or_unknown": {
+          "calls": 6,
+          "failed": 6,
+          "known_tokens": {
+            "input_tokens": 11384,
+            "cached_input_tokens": 0,
+            "output_tokens": 20000,
+            "reasoning_tokens": 20000
+          },
+          "known_turns": {
+            "input_tokens": 1,
+            "cached_input_tokens": 1,
+            "output_tokens": 1,
+            "reasoning_tokens": 1
+          }
+        }
+      },
+      "token_usage_complete": false,
+      "model_calls": 132,
+      "model_calls_with_usage": 127,
+      "model_error_calls": 8,
+      "main_interaction_rounds": 116,
+      "tool_calls": 150,
+      "tool_errors": 7,
+      "tool_error_rate": 0.04666666666666667,
+      "render_calls": 10,
+      "render_errors": 4,
+      "render_tool_seconds_sum": 1301.0635099932551,
+      "remote_render_calls": 10,
+      "remote_render_seconds_sum": 1227.25695,
+      "remote_render_peak_vram_mib": 4101,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 116,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 116,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__phy_131/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 172649,
+        "sha256": "82e2102d6688e0fe09b3357f0c2fb5cdce59d2ee69ba06000b79ab44f99aeb91"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__phy_131/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 172649,
+        "sha256": "82e2102d6688e0fe09b3357f0c2fb5cdce59d2ee69ba06000b79ab44f99aeb91"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.3068734221160412,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 2,
+        "rejected_versions": 1,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "cr01-subject-egg",
+              "status": "pass",
+              "evidence": "A single white ovoid egg is the clear protagonist: visible as one intact egg from ~1.5s (entering upper-left) through ~3.66s; the gray mottled pebble on the ground is rock, not the egg. After impact (>=3.70s) only white shell fragments remain - no intact egg.",
+              "repair": ""
+            },
+            {
+              "id": "cr02-rock-surface",
+              "status": "pass",
+              "evidence": "A large rugged, bumpy, irregular rock mass occupies the right side of every sampled frame (0.0s-5.1s), reading as a solid hard surface; the egg's trajectory terminates at its front face around 3.66s.",
+              "repair": ""
+            },
+            {
+              "id": "cr03-hurl-motion",
+              "status": "pass",
+              "evidence": "Egg enters from upper-left at ~1.5s and travels a smooth, fast diagonal path to the rock by ~3.6s, covering a large portion of frame in ~2s; positions at 1.5,1.6,1.7,3.4,3.5,3.55,3.6,3.65s form a continuous curve with no teleport or jerk.",
+              "repair": ""
+            },
+            {
+              "id": "cr04-impact-event",
+              "status": "pass",
+              "evidence": "At 3.66s (frame 88) the egg is at the rock's front surface; at 3.70s (frame 89) it is replaced by a burst of white shell fragments originating at the contact point. ~1 frame gap, within tolerance.",
+              "repair": ""
+            },
+            {
+              "id": "cr05-shatter-physics",
+              "status": "pass",
+              "evidence": "Frames 3.70s-5.1s show ~8-10 white shell fragments scattering outward from the impact point, first spreading upward/outward then falling under gravity; later frames (4.6-5.1s) show fragments lower and slower, resting near the rock. No teleporting or floating.",
+              "repair": ""
+            },
+            {
+              "id": "cr06-deliverable-specs",
+              "status": "pass",
+              "evidence": "video_info/ffprobe: width=960, height=544, avg_frame_rate=24/1, nb_read_frames=124, duration=5.166667s; technical_delivery.json confirms h264, yuv420p, 0 audio streams, 124 ordered source frames.",
+              "repair": ""
+            },
+            {
+              "id": "cr07-camera-framing",
+              "status": "pass",
+              "evidence": "Rock stays in frame in all sampled frames 0.0s-5.1s; egg flight, impact (~3.66s) and shatter remain within the visible frame. Camera has a slow controlled drift; no mid-shot cut/reframe. No key event is clipped.",
+              "repair": ""
+            }
+          ],
+          "summary": "Candidate satisfies all frozen criteria: a single white egg is hurled on a smooth fast diagonal path, impacts the rugged rock at ~3.66s, and shatters into ~10 shell fragments scattering with plausible gravity-driven motion. Rock, impact zone and shatter remain framed. Specs (960x544, 24fps, 124 frames, silent h264 yuv420p) verified. Accepted."
+        },
+        "remaining_issues": [
+          "scene_check.blend at repo root is stale from a prior broken build (non-blocking)",
+          "Old rejected render directory renders/812975306f424260b7d8930b94a28c47/ remains on disk (non-blocking)"
+        ],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 2,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 7220.815456073731
+      },
+      "evaluation_wall_seconds": 940.100472,
+      "observed_end_to_end_wall_seconds": 13894.150327,
+      "delta_vs_pure": -0.3333333333333333,
+      "pure_score": 0.3333333333333333,
+      "pure_pass": false
+    },
+    {
+      "id": "e0__coda__closed__phy_131",
+      "type": "ref",
+      "pilot": "phy_131",
+      "benchmark": "PhyGen",
+      "method": "coda",
+      "backbone": "closed",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_131.txt",
+      "prompt_sha256": "3d3b6e8562704c4d4325525248045b8f6d075a7cde696787ee168f6c5e7ee300",
+      "seed": 42,
+      "steps": 20,
+      "keep": 5,
+      "coding_receipt": "experiments/20261130-p3-baselines-e0/reports/coding/e0__coda__closed__phy_131.json",
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__phy_131/candidate.mp4",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the raw egg is very low, so the egg will break when it hits the stone"
+      },
+      "stratum": "Hardness",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/e0__coda__closed__phy_131.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/e0__coda__closed__phy_131.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 2,
+      "peak_vram_mib": 87041,
+      "process_wall_seconds": 373.3244061805308,
+      "h3_phase_seconds": {
+        "model_load": 2.4144573509693146,
+        "condition": 72.39706297591329,
+        "denoise": 166.3816859163344,
+        "decode": 7.518691297620535,
+        "encode": 2.8669092282652855,
+        "cleanup": 48.87834107875824
+      },
+      "h3_seconds": 297.98977402970195,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/e0__coda__closed__phy_131/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 485819,
+        "sha256": "eb315931b5a3b2eb84ef08a3f3dd2c90ba531060f145aee517c9fee72a33b05b"
+      },
+      "steps_executed": 20,
+      "reference_policy": {
+        "base": [],
+        "full": [
+          "video"
+        ]
+      },
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 2,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 1.0,
+      "failure_tags": {
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true,
+      "coding_status": "PASS",
+      "coding_error": null,
+      "coding_wall_seconds": 3137.1086211329093,
+      "coding_timing_basis": "original runner measured wall",
+      "receipt_recovery": null,
+      "model_seconds_sum": 2396.6811763197184,
+      "input_tokens": 4231115,
+      "cached_input_tokens": 940032,
+      "output_tokens": 46607,
+      "reasoning_tokens": 17977,
+      "token_receipt_coverage": {
+        "input_tokens": 90,
+        "cached_input_tokens": 90,
+        "output_tokens": 90,
+        "reasoning_tokens": 90
+      },
+      "token_known_sums": {
+        "input_tokens": 4231115,
+        "cached_input_tokens": 940032,
+        "output_tokens": 46607,
+        "reasoning_tokens": 17977
+      },
+      "reasoning_count_bases": [
+        "raw codex turn.completed event"
+      ],
+      "policy_phase_breakdown": {
+        "codex_xhigh": {
+          "calls": 90,
+          "failed": 0,
+          "known_tokens": {
+            "input_tokens": 4231115,
+            "cached_input_tokens": 940032,
+            "output_tokens": 46607,
+            "reasoning_tokens": 17977
+          },
+          "known_turns": {
+            "input_tokens": 90,
+            "cached_input_tokens": 90,
+            "output_tokens": 90,
+            "reasoning_tokens": 90
+          }
+        }
+      },
+      "token_usage_complete": true,
+      "model_calls": 90,
+      "model_calls_with_usage": 90,
+      "model_error_calls": 0,
+      "main_interaction_rounds": 62,
+      "tool_calls": 137,
+      "tool_errors": 1,
+      "tool_error_rate": 0.0072992700729927005,
+      "render_calls": 4,
+      "render_errors": 0,
+      "render_tool_seconds_sum": 318.98695357202087,
+      "remote_render_calls": 5,
+      "remote_render_seconds_sum": 650.84452,
+      "remote_render_peak_vram_mib": 3819,
+      "team_tasks": 1,
+      "team": {
+        "max_turns_per_agent": 300,
+        "model_requests": 62,
+        "tasks": [
+          {
+            "task_id": "root",
+            "parent_id": null,
+            "kind": "scene",
+            "depth": 0,
+            "model_requests": 62,
+            "status": "completed",
+            "state": "idle",
+            "activations": 2
+          }
+        ]
+      },
+      "proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__phy_131/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 378477,
+        "sha256": "83882739ed184c8475a9c2ebd7d6aa05967ccdfa560d0404f4431fafe1ed6519"
+      },
+      "native_proxy": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__closed__phy_131/episode/scene/Final View/video.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 378477,
+        "sha256": "83882739ed184c8475a9c2ebd7d6aa05967ccdfa560d0404f4431fafe1ed6519"
+      },
+      "proxy_normalization": null,
+      "proxy_normalization_seconds": 0.407105665653944,
+      "proxy_verified": true,
+      "coda_acceptance": {
+        "independent_review_sessions": 3,
+        "rejected_versions": 1,
+        "last_verdict": {
+          "accepted": true,
+          "checks": [
+            {
+              "id": "egg_and_rock",
+              "status": "pass",
+              "evidence": "At 0.000 s, one pale egg with a smooth, tapered outline is airborne to the left of a large gray boulder. A clear gap separates them. At 0.958 s, the intact shell remains distinct against the mottled, angular stone face.",
+              "repair": ""
+            },
+            {
+              "id": "hurled_approach",
+              "status": "pass",
+              "evidence": "The egg closes the opening gap in under one second. From 0.750 to 0.958 s, its center advances roughly 22 pixels rightward per frame while descending slightly. It maintains that speed into contact, making the throw read as forceful.",
+              "repair": ""
+            },
+            {
+              "id": "contact_and_breakage",
+              "status": "pass",
+              "evidence": "At 0.958 s, the intact shell meets the slope with a tight shadow beneath it. At 1.000 s, its forward travel stops and cracks appear. From 1.042 to 1.250 s, the gaps widen and expose the yolk. At 2.500 s, shell pieces are airborne around the impact site. At 5.125 s, the yolk and white remain on the rock, with fragments scattered across the slope and ground. The rock shows no displacement relative to the surrounding pebbles.",
+              "repair": ""
+            },
+            {
+              "id": "proxy_delivery",
+              "status": "pass",
+              "evidence": "The measured stream is H.264/yuv420p at 960 × 544 and 24 FPS, with 124 frames, a duration of 5.166667 s, and zero audio streams. The source manifest lists Blender frames 1 through 124 consecutively, and the delivery record verifies all 124 source PNGs in encoded order. Decoded frames show continuous motion across the frame 87–88 render boundary.",
+              "repair": ""
+            }
+          ],
+          "summary": "Accept the procedural Blender proxy. The throw, contact, shell fracture, and final debris are readable in sequence. The encoded video meets every specified delivery setting."
+        },
+        "remaining_issues": [],
+        "delegated_coding_children": 0,
+        "technical_evidence_receipts": 1,
+        "resumed_after_context_failure": true,
+        "previous_attempt_wall_seconds": 1420.7839177019196
+      },
+      "evaluation_wall_seconds": 536.396176,
+      "observed_end_to_end_wall_seconds": 4372.981642,
+      "delta_vs_pure": 0.0,
+      "pure_score": 0.3333333333333333,
+      "pure_pass": false
+    }
+  ],
+  "cleanup": {
+    "started_at": "2026-12-01T01:30:55.520317+00:00",
+    "checks": {
+      "upstream_repos_clean": true,
+      "pilot_entries_unchanged": true,
+      "all_own_qwen_services_stopped": true,
+      "private_endpoints_unlinked": true,
+      "own_gpu_released": true,
+      "no_active_p3_reservation": true,
+      "jobs_terminal": true,
+      "generation_controller_terminated": true,
+      "closed_isolation_audit_pass": true
+    },
+    "repositories": {
+      "CodeVideoModel": {
+        "commit": "404e03d67c2977b441622ce94411470bb84984a8",
+        "status_porcelain": "",
+        "diff_clean": true
+      },
+      "EdenLive": {
+        "commit": "2ea01626e6eaa32592a3b466d99d9739ceca35b0",
+        "status_porcelain": "",
+        "diff_clean": true
+      },
+      "MiniMax-H3": {
+        "commit": "199b7d0e1fd95e7b3eafa8c15eca692534142427",
+        "status_porcelain": "",
+        "diff_clean": true
+      },
+      "Coda": {
+        "commit": "757ccb0fb1afbff7fb73d8199f8b84b68d5885d9",
+        "status_porcelain": "",
+        "diff_clean": true
+      }
+    },
+    "final_snapshot": {
+      "at": "2026-12-01T01:30:57.298432+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 0,
+          "util_pct": 0
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        }
+      ]
+    },
+    "services": {
+      "qwen_service": {
+        "status": "PASS",
+        "port": 41385,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding_service": {
+        "status": "PASS",
+        "port": 43133,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding2_service": {
+        "status": "PASS",
+        "port": 60963,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_dispatch": {
+        "status": "PASS",
+        "port": 34231,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding_policy": {
+        "status": "PASS",
+        "port": 39091,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding_policy_v2": {
+        "status": "PASS",
+        "port": 37383,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding_policy_v3": {
+        "status": "PASS",
+        "port": 42795,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding_policy_v4": {
+        "status": "PASS",
+        "port": 34753,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      },
+      "qwen_coding_policy_v5": {
+        "status": "PASS",
+        "port": 37177,
+        "listening": false,
+        "remaining_own_compute": [],
+        "foreign_conflicts": []
+      }
+    },
+    "own_remaining_gpu_processes": [],
+    "active_reservations": [],
+    "experiment_states": {
+      "pure": {
+        "PASS": 20
+      },
+      "ref": {
+        "PASS": 15,
+        "SKIP": 1
+      },
+      "evaluation": {
+        "PASS": 35,
+        "NOT_RUN": 1
+      },
+      "coding": {
+        "PASS": 15,
+        "FAIL": 1
+      }
+    },
+    "closed_session_audit": {
+      "calls": 429,
+      "all_turns_distinct": true,
+      "unexpected_native_count": 0,
+      "closed_model_context_counts": {
+        "gpt-6.2-astra": 429
+      }
+    },
+    "finished_at": "2026-12-01T01:30:57.399875+00:00",
+    "status": "PASS"
+  },
+  "qwen_service": {
+    "status": "PASS",
+    "gpu_id": 3,
+    "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+    "started_at": "2026-11-30T18:51:54.155068+00:00",
+    "preflight": {
+      "at": "2026-11-30T18:51:54.155011+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 133315,
+          "util_pct": 6
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 133315,
+          "util_pct": 7
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 133315,
+          "util_pct": 100
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 133315,
+          "util_pct": 100
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 133507,
+          "util_pct": 100
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 133507,
+          "util_pct": 100
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "pid": 562140,
+          "used_mib": 133304
+        },
+        {
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "pid": 561222,
+          "used_mib": 133304
+        },
+        {
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "pid": 562162,
+          "used_mib": 133304
+        },
+        {
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "pid": 562188,
+          "used_mib": 133304
+        },
+        {
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "pid": 562839,
+          "used_mib": 133496
+        },
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        },
+        {
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "pid": 563589,
+          "used_mib": 133496
+        }
+      ]
+    },
+    "peak_vram_mib": 128377,
+    "foreign_conflicts": [],
+    "port": 41385,
+    "server_pid": 567676,
+    "command": [
+      "bash",
+      "experiments/20261130-p3-baselines-e0/scripts/p3_env.sh",
+      "qwen",
+      "python",
+      "experiments/20261130-p3-baselines-e0/scripts/vllm_cli.py",
+      "serve",
+      "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "41385",
+      "--served-model-name",
+      "qwen/qwen3.8-27b",
+      "--tensor-parallel-size",
+      "1",
+      "--gpu-memory-utilization",
+      "0.88",
+      "--max-model-len",
+      "65536",
+      "--max-num-seqs",
+      "12",
+      "--max-num-batched-tokens",
+      "16384",
+      "--enforce-eager",
+      "--reasoning-parser",
+      "qwen3",
+      "--gdn-prefill-backend",
+      "triton",
+      "--skip-mm-profiling",
+      "--limit-mm-per-prompt",
+      "{\"image\": 40, \"video\": 2}",
+      "--media-io-kwargs",
+      "{\"video\": {\"num_frames\": -1}}",
+      "--mm-processor-cache-gb",
+      "2",
+      "--enable-prompt-tokens-details",
+      "--enable-auto-tool-choice",
+      "--tool-call-parser",
+      "qwen3_xml"
+    ],
+    "ready_at": "2026-11-30T18:53:56.465626+00:00",
+    "startup_seconds": 122.30861243233085,
+    "finished_at": "2026-12-01T01:30:47.668834+00:00",
+    "wall_seconds": 23933.511810611933,
+    "remaining_own_compute": [],
+    "port_listening": false,
+    "postflight": {
+      "at": "2026-12-01T01:30:47.668678+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 0,
+          "util_pct": 0
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        }
+      ]
+    }
+  },
+  "qwen_coding_service": {
+    "status": "PASS",
+    "gpu_id": 7,
+    "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+    "started_at": "2026-11-30T19:20:04.833191+00:00",
+    "preflight": {
+      "at": "2026-11-30T19:20:04.833129+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 127991,
+          "util_pct": 63
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 0,
+          "util_pct": 0
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "pid": 568537,
+          "used_mib": 127978
+        },
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        }
+      ]
+    },
+    "peak_vram_mib": 128563,
+    "foreign_conflicts": [],
+    "port": 43133,
+    "server_pid": 650321,
+    "command": [
+      "bash",
+      "experiments/20261130-p3-baselines-e0/scripts/p3_env.sh",
+      "qwen",
+      "python",
+      "experiments/20261130-p3-baselines-e0/scripts/vllm_cli.py",
+      "serve",
+      "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "43133",
+      "--served-model-name",
+      "qwen/qwen3.8-27b",
+      "--tensor-parallel-size",
+      "1",
+      "--gpu-memory-utilization",
+      "0.88",
+      "--max-model-len",
+      "65536",
+      "--max-num-seqs",
+      "12",
+      "--max-num-batched-tokens",
+      "16384",
+      "--enforce-eager",
+      "--reasoning-parser",
+      "qwen3",
+      "--gdn-prefill-backend",
+      "triton",
+      "--skip-mm-profiling",
+      "--limit-mm-per-prompt",
+      "{\"image\": 40, \"video\": 2}",
+      "--media-io-kwargs",
+      "{\"video\": {\"num_frames\": -1}}",
+      "--mm-processor-cache-gb",
+      "2",
+      "--enable-prompt-tokens-details",
+      "--enable-auto-tool-choice",
+      "--tool-call-parser",
+      "qwen3_xml"
+    ],
+    "ready_at": "2026-11-30T19:21:55.292491+00:00",
+    "startup_seconds": 110.45754126831889,
+    "finished_at": "2026-12-01T01:30:47.649548+00:00",
+    "wall_seconds": 22242.81454659626,
+    "remaining_own_compute": [],
+    "port_listening": false,
+    "postflight": {
+      "at": "2026-12-01T01:30:47.649356+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 0,
+          "util_pct": 0
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        }
+      ]
+    }
+  },
+  "dispatch": {
+    "status": "PASS",
+    "started_at": "2026-11-30T19:21:55.460757+00:00",
+    "eval_base_url": "http://127.0.0.1:41385/v1",
+    "coding_base_url": "http://127.0.0.1:43133/v1",
+    "routing": "temperature=0.2 coding uses replica; otherwise original evaluation model; all other payload fields forwarded verbatim",
+    "port": 34231,
+    "counts": {
+      "evaluation": 729,
+      "coding": 8,
+      "failed": 20,
+      "coding_fallback": 0
+    },
+    "finished_at": "2026-12-01T01:30:37.438794+00:00"
+  },
+  "qwen_coding_policy_amendment": {
+    "status": "PASS",
+    "started_at": "2026-11-30T19:31:57.895444+00:00",
+    "reason": "observed multiple 20000-token length-truncated xhigh/temperature0.2 coding requests with zero tool content; local model README recommends thinking-mode temperature1.0/top_p0.95/top_k20 and medium effort for balanced speed; change future coding requests only for both methods",
+    "effective_qwen_coding": {
+      "reasoning_effort": "medium",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0
+    },
+    "evaluation_unchanged": true,
+    "model_readme_sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+    "port": 39091,
+    "counts": {
+      "eval": 650,
+      "coding": 21,
+      "failed": 20
+    },
+    "finished_at": "2026-12-01T01:30:36.417974+00:00"
+  },
+  "qwen_coding_policy_v2": {
+    "status": "PASS",
+    "started_at": "2026-11-30T19:47:46.029967+00:00",
+    "reason": "observed multiple 20000-token length-truncated xhigh/temperature0.2 coding requests with zero tool content; local model README recommends thinking-mode temperature1.0/top_p0.95/top_k20 and medium effort for balanced speed; change future coding requests only for both methods; additionally observed malformed JSON in generated code tool calls, so request native JSON-object syntax for the released prompt-tool protocol (not plain-text compaction summaries)",
+    "effective_qwen_coding": {
+      "reasoning_effort": "medium",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0
+    },
+    "evaluation_unchanged": true,
+    "model_readme_sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+    "port": 37383,
+    "counts": {
+      "eval": 539,
+      "coding": 35,
+      "failed": 20
+    },
+    "finished_at": "2026-12-01T01:30:35.391961+00:00"
+  },
+  "qwen_coding_policy_v3": {
+    "status": "PASS",
+    "started_at": "2026-11-30T20:00:35.835644+00:00",
+    "reason": "observed multiple 20000-token length-truncated xhigh/temperature0.2 coding requests with zero tool content; local model README recommends thinking-mode temperature1.0/top_p0.95/top_k20 and medium effort for balanced speed; change future coding requests only for both methods; additionally observed malformed JSON in generated code tool calls, so request native JSON-object syntax for the released prompt-tool protocol (not plain-text compaction summaries)",
+    "effective_qwen_coding": {
+      "reasoning_effort": "medium",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0
+    },
+    "evaluation_unchanged": true,
+    "routing": "use otherwise-idle already-loaded scoring replica for at most three concurrent coding requests when no score is waiting; prioritize scoring as soon as a final video is ready",
+    "model_readme_sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+    "port": 42795,
+    "counts": {
+      "eval": 511,
+      "coding": 47,
+      "failed": 20,
+      "coding_primary": 15,
+      "coding_replica": 32
+    },
+    "active": {
+      "primary": 0,
+      "replica": 0
+    },
+    "finished_at": "2026-12-01T01:30:34.365300+00:00"
+  },
+  "qwen_coding_policy_v4": {
+    "status": "PASS",
+    "started_at": "2026-11-30T20:11:20.936549+00:00",
+    "reason": "observed multiple 20000-token length-truncated xhigh/temperature0.2 coding requests with zero tool content; local model README recommends thinking-mode temperature1.0/top_p0.95/top_k20 and medium effort for balanced speed; change future coding requests only for both methods; additionally observed malformed JSON in generated code tool calls, so request native JSON-object syntax for the released prompt-tool protocol (not plain-text compaction summaries)",
+    "effective_qwen_coding": {
+      "reasoning_effort": "medium",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0
+    },
+    "evaluation_unchanged": true,
+    "routing": "two identical coding replicas; opportunistic primary scoring replica for at most three coding requests only when no scoring work waits; no evaluator policy change",
+    "model_readme_sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+    "port": 34753,
+    "counts": {
+      "eval": 489,
+      "coding": 229,
+      "failed": 39,
+      "coding_primary": 13,
+      "coding_replica": 114,
+      "coding_replica2": 102
+    },
+    "active": {
+      "primary": 0,
+      "replica": 0,
+      "replica2": 0
+    },
+    "finished_at": "2026-12-01T01:30:33.344263+00:00"
+  },
+  "qwen_coding_policy_v5": {
+    "status": "PASS",
+    "started_at": "2026-11-30T21:05:19.657952+00:00",
+    "reason": "observed multiple 20000-token length-truncated xhigh/temperature0.2 coding requests with zero tool content; local model README recommends thinking-mode temperature1.0/top_p0.95/top_k20 and medium effort for balanced speed; change future coding requests only for both methods; additionally observed malformed JSON in generated code tool calls, so request native JSON-object syntax for the released prompt-tool protocol (not plain-text compaction summaries)",
+    "effective_qwen_coding": {
+      "reasoning_effort": "medium",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0
+    },
+    "evaluation_unchanged": true,
+    "exact_request_length_fallback": "low reasoning only for identical previously truncated coding request; no valid responses resampled",
+    "routing": "two identical coding replicas; opportunistic primary scoring replica for at most three coding requests only when no scoring work waits; no evaluator policy change",
+    "model_readme_sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+    "port": 37177,
+    "counts": {
+      "eval": 95,
+      "coding": 433,
+      "failed": 32,
+      "coding_primary": 257,
+      "coding_replica": 103,
+      "coding_replica2": 73
+    },
+    "active": {
+      "primary": 0,
+      "replica": 0,
+      "replica2": 0
+    },
+    "finished_at": "2026-12-01T01:30:32.307079+00:00"
+  },
+  "qwen_coding2_service": {
+    "status": "PASS",
+    "gpu_id": 5,
+    "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+    "started_at": "2026-11-30T20:08:20.874178+00:00",
+    "preflight": {
+      "at": "2026-11-30T20:08:20.874107+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 127993,
+          "util_pct": 56
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 127989,
+          "util_pct": 58
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "pid": 568537,
+          "used_mib": 127980
+        },
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        },
+        {
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "pid": 652781,
+          "used_mib": 127978
+        }
+      ]
+    },
+    "peak_vram_mib": 127995,
+    "foreign_conflicts": [],
+    "port": 60963,
+    "server_pid": 787036,
+    "command": [
+      "bash",
+      "experiments/20261130-p3-baselines-e0/scripts/p3_env.sh",
+      "qwen",
+      "python",
+      "experiments/20261130-p3-baselines-e0/scripts/vllm_cli.py",
+      "serve",
+      "/path/to/BAM4D_WORKSPACE/models/Qwen3.8-27B",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "60963",
+      "--served-model-name",
+      "qwen/qwen3.8-27b",
+      "--tensor-parallel-size",
+      "1",
+      "--gpu-memory-utilization",
+      "0.88",
+      "--max-model-len",
+      "65536",
+      "--max-num-seqs",
+      "12",
+      "--max-num-batched-tokens",
+      "16384",
+      "--enforce-eager",
+      "--reasoning-parser",
+      "qwen3",
+      "--gdn-prefill-backend",
+      "triton",
+      "--skip-mm-profiling",
+      "--limit-mm-per-prompt",
+      "{\"image\": 40, \"video\": 2}",
+      "--media-io-kwargs",
+      "{\"video\": {\"num_frames\": -1}}",
+      "--mm-processor-cache-gb",
+      "2",
+      "--enable-prompt-tokens-details",
+      "--enable-auto-tool-choice",
+      "--tool-call-parser",
+      "qwen3_xml"
+    ],
+    "ready_at": "2026-11-30T20:11:19.702930+00:00",
+    "startup_seconds": 178.82682256028056,
+    "finished_at": "2026-12-01T01:30:47.660657+00:00",
+    "wall_seconds": 19346.7845428288,
+    "remaining_own_compute": [],
+    "port_listening": false,
+    "postflight": {
+      "at": "2026-12-01T01:30:47.660321+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 0,
+          "util_pct": 0
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        }
+      ]
+    }
+  },
+  "closed_session_audit": "experiments/20261130-p3-baselines-e0/reports/closed_session_audit.json",
+  "engineering_conclusions": {
+    "all_e0_scored": 15,
+    "e0_semantic_passes": 0,
+    "paired_coda_vs_cvm": {
+      "qwen": {
+        "paired_ids": [
+          "vg_sample_0166",
+          "phy_028",
+          "phy_131"
+        ],
+        "paired_n": 3,
+        "means": {
+          "input_tokens": {
+            "paired_n": 3,
+            "cvm": 520906.3333333333,
+            "coda": 2835899.3333333335
+          },
+          "cached_input_tokens": {
+            "paired_n": 3,
+            "cvm": 0,
+            "coda": 0
+          },
+          "output_tokens": {
+            "paired_n": 3,
+            "cvm": 75984.66666666667,
+            "coda": 167006.66666666666
+          },
+          "reasoning_tokens": {
+            "paired_n": 3,
+            "cvm": 52472.666666666664,
+            "coda": 114859
+          },
+          "coding_wall_seconds": {
+            "paired_n": 3,
+            "cvm": 4072.0350591602423,
+            "coda": 9250.936259772629
+          },
+          "remote_render_seconds_sum": {
+            "paired_n": 3,
+            "cvm": 113.66692766666667,
+            "coda": 761.0721496666666
+          },
+          "render_tool_seconds_sum": {
+            "paired_n": 3,
+            "cvm": 114.28415673722823,
+            "coda": 807.0767236426473
+          },
+          "process_wall_seconds": {
+            "paired_n": 3,
+            "cvm": 352.8207564937572,
+            "coda": 338.86366989339393
+          },
+          "score": {
+            "paired_n": 3,
+            "cvm": 0.3472222222222222,
+            "coda": 0.34814814814814815
+          }
+        },
+        "coda_div_cvm": {
+          "input_tokens": 5.444163666020571,
+          "cached_input_tokens": null,
+          "output_tokens": 2.197899576230292,
+          "reasoning_tokens": 2.1889301096443865,
+          "coding_wall_seconds": 2.271821368276826,
+          "remote_render_seconds_sum": 6.695634036124779,
+          "render_tool_seconds_sum": 7.062017576927536,
+          "process_wall_seconds": 0.9604414243111283,
+          "score": 1.0026666666666668
+        },
+        "paired_score_delta_coda_minus_cvm": 0.0009259259259259597
+      },
+      "closed": {
+        "paired_ids": [
+          "vg_sample_0166",
+          "vg_sample_0082",
+          "phy_028",
+          "phy_131"
+        ],
+        "paired_n": 4,
+        "means": {
+          "input_tokens": {
+            "paired_n": 4,
+            "cvm": 236412.25,
+            "coda": 4683520.75
+          },
+          "cached_input_tokens": {
+            "paired_n": 4,
+            "cvm": 44608,
+            "coda": 1179744
+          },
+          "output_tokens": {
+            "paired_n": 4,
+            "cvm": 18859.25,
+            "coda": 55553.25
+          },
+          "reasoning_tokens": {
+            "paired_n": 4,
+            "cvm": 6348.5,
+            "coda": 19087.5
+          },
+          "coding_wall_seconds": {
+            "paired_n": 4,
+            "cvm": 767.09886125,
+            "coda": 3793.34687014026
+          },
+          "remote_render_seconds_sum": {
+            "paired_n": 4,
+            "cvm": 141.6122005,
+            "coda": 706.5207075
+          },
+          "render_tool_seconds_sum": {
+            "paired_n": 4,
+            "cvm": 178.67650193194277,
+            "coda": 664.6851220892568
+          },
+          "process_wall_seconds": {
+            "paired_n": 4,
+            "cvm": 368.3462219424546,
+            "coda": 361.36033526435494
+          },
+          "score": {
+            "paired_n": 4,
+            "cvm": 0.5548611111111111,
+            "coda": 0.45694444444444443
+          }
+        },
+        "coda_div_cvm": {
+          "input_tokens": 19.81082092827254,
+          "cached_input_tokens": 26.446915351506455,
+          "output_tokens": 2.9456765247822685,
+          "reasoning_tokens": 3.0066157360006303,
+          "coding_wall_seconds": 4.945056056997581,
+          "remote_render_seconds_sum": 4.989123147620321,
+          "render_tool_seconds_sum": 3.7200477673467827,
+          "process_wall_seconds": 0.9810344554607893,
+          "score": 0.8235294117647058
+        },
+        "paired_score_delta_coda_minus_cvm": -0.09791666666666667
+      }
+    },
+    "group_details": {
+      "cvm__qwen": {
+        "model_attempts": 97,
+        "usage_reported": 83,
+        "model_errors": 21,
+        "model_error_rate": 0.21649484536082475,
+        "tool_calls": 141,
+        "tool_errors": 34,
+        "tool_error_rate": 0.24113475177304963,
+        "mean_remote_render_seconds": 102.58116025,
+        "mean_h3_process_seconds": 352.2040541395545,
+        "mean_h3_peak_mib": 86779.5,
+        "mean_end_to_end_wall_seconds": 5079.7208362500005,
+        "known_token_totals": {
+          "input_tokens": 1790563,
+          "cached_input_tokens": 0,
+          "output_tokens": 285458,
+          "reasoning_tokens": 201762
+        },
+        "token_receipt_counts": {
+          "input_tokens": 83,
+          "cached_input_tokens": 83,
+          "output_tokens": 83,
+          "reasoning_tokens": 83
+        },
+        "matching_pure_mean_for_scored_cells": 0.4638888888888889
+      },
+      "cvm__closed": {
+        "model_attempts": 37,
+        "usage_reported": 37,
+        "model_errors": 0,
+        "model_error_rate": 0.0,
+        "tool_calls": 138,
+        "tool_errors": 0,
+        "tool_error_rate": 0.0,
+        "mean_remote_render_seconds": 141.6122005,
+        "mean_h3_process_seconds": 368.3462219424546,
+        "mean_h3_peak_mib": 86779.5,
+        "mean_end_to_end_wall_seconds": 1868.77008625,
+        "known_token_totals": {
+          "input_tokens": 945649,
+          "cached_input_tokens": 178432,
+          "output_tokens": 75437,
+          "reasoning_tokens": 25394
+        },
+        "token_receipt_counts": {
+          "input_tokens": 37,
+          "cached_input_tokens": 37,
+          "output_tokens": 37,
+          "reasoning_tokens": 37
+        },
+        "matching_pure_mean_for_scored_cells": 0.4638888888888889
+      },
+      "coda__qwen": {
+        "model_attempts": 688,
+        "usage_reported": 651,
+        "model_errors": 48,
+        "model_error_rate": 0.06976744186046512,
+        "tool_calls": 783,
+        "tool_errors": 16,
+        "tool_error_rate": 0.020434227330779056,
+        "mean_remote_render_seconds": 1170.8892805,
+        "mean_h3_process_seconds": 338.86366989339393,
+        "mean_h3_peak_mib": 86867,
+        "mean_end_to_end_wall_seconds": 10262.765189,
+        "known_token_totals": {
+          "input_tokens": 20972727,
+          "cached_input_tokens": 0,
+          "output_tokens": 898980,
+          "reasoning_tokens": 554201
+        },
+        "token_receipt_counts": {
+          "input_tokens": 651,
+          "cached_input_tokens": 651,
+          "output_tokens": 651,
+          "reasoning_tokens": 651
+        },
+        "matching_pure_mean_for_scored_cells": 0.31851851851851853
+      },
+      "coda__closed": {
+        "model_attempts": 392,
+        "usage_reported": 392,
+        "model_errors": 0,
+        "model_error_rate": 0.0,
+        "tool_calls": 682,
+        "tool_errors": 17,
+        "tool_error_rate": 0.024926686217008796,
+        "mean_remote_render_seconds": 706.5207075,
+        "mean_h3_process_seconds": 361.36033526435494,
+        "mean_h3_peak_mib": 86779.5,
+        "mean_end_to_end_wall_seconds": 5050.13957625,
+        "known_token_totals": {
+          "input_tokens": 18734083,
+          "cached_input_tokens": 4718976,
+          "output_tokens": 222213,
+          "reasoning_tokens": 76350
+        },
+        "token_receipt_counts": {
+          "input_tokens": 392,
+          "cached_input_tokens": 392,
+          "output_tokens": 392,
+          "reasoning_tokens": 392
+        },
+        "matching_pure_mean_for_scored_cells": 0.4638888888888889
+      }
+    },
+    "four_frozen_pure_score_mean_descriptive": 0.4638888888888889,
+    "four_frozen_pure_semantic_passes": 1,
+    "final_score_vs_pure_counts": {
+      "improved": 6,
+      "tied": 5,
+      "worse": 4
+    },
+    "individual_cell_denominators": {
+      "planned": 16,
+      "coding_success": 15,
+      "h3_success": 15,
+      "valid_evaluations": 15
+    },
+    "closed_isolation": {
+      "calls": 429,
+      "unique_thread_ids": 429,
+      "unexpected_native_tool_events": 0,
+      "model_context_counts": {
+        "gpt-6.2-astra": 429
+      }
+    },
+    "coda_actual_coding_children": 0,
+    "coda_actual_review_sessions": 15,
+    "coda_actual_rejected_versions": 6,
+    "coda_context_amendments": {
+      "at": "2026-11-30T21:23:24.162529+00:00",
+      "initial_context_estimate": {
+        "tokens": 42000,
+        "per_image": 4096
+      },
+      "first_resume": {
+        "estimated_tokens": 120000,
+        "reason": "actual released harness cannot preserve fresh unseen images under generic initial budget"
+      },
+      "local_qwen_recalibration": {
+        "observed_returned_responses": 152,
+        "image_tokens_per_image_min": 510,
+        "median": 510,
+        "max": 510,
+        "new_conservative_estimate": 600,
+        "estimated_context_limit": 45000,
+        "provider_actual_limit": 65536,
+        "note": "applies only if another saved Qwen Coda activation needs recovery; preserves original prompt, roles, assets, frozen criteria and actual cost"
+      },
+      "technical_acceptance_adapter": "actual ffprobe metadata, byte-level ordered source-frame manifest, own-case provenance inventory; review-copy task note only, original criteria list unchanged",
+      "no_upstream_source_edits": true
+    },
+    "evaluation_transport_amendments": {
+      "at": "2026-11-30T19:28:59.177670+00:00",
+      "reason": "observed finish_reason=length in PhyGen frame retrieval; preserve valid scores and retry only terminal failed requests with a larger output cap up to remaining model context",
+      "unchanged": [
+        "frozen pilot",
+        "all rubric questions and thresholds",
+        "judge checkpoint",
+        "input media",
+        "seed",
+        "temperature"
+      ],
+      "script_sha256": "ba8365c7055a449b1cac3378641050b138260d8d77b8a0054b322c1ea181b41c",
+      "targeted_effort_fallback": {
+        "at": "2026-11-30T21:09:53.159426+00:00",
+        "rule": "only after at least three length-truncated responses to identical frozen visual question, use low effort, then nonthinking if low also truncates; same Qwen checkpoint, media, prompt, temperature, seed and scoring arithmetic; retain all successful prior requests; no valid score replaced"
+      }
+    },
+    "recovered_closed_cvm_receipts": [
+      "e0__cvm__closed__vg_sample_0166",
+      "e0__cvm__closed__vg_sample_0082",
+      "e0__cvm__closed__phy_028",
+      "e0__cvm__closed__phy_131"
+    ],
+    "note": "Comparisons are paired only over successful common cells, with per-field denominators; combined normalized benchmark means are descriptive, not official unified metrics. Costs are measured under concurrent scheduling and documented recovery, not isolated steady-state throughput.",
+    "direct_first_cost_lower_bound": {
+      "assumption": "Approximate serialized mean wall for a pure-first gate followed by the same full coding+proxy+H3 route on failure; ignore additional verifier cost and assume no quality/cost changes. Not a measured P4 throughput estimate.",
+      "p_pass": 0.1,
+      "mean_pure_h3_seconds": 265.2903155161068,
+      "min_full_coding_plus_h3_seconds_for_break_even_without_extra_verifier": 2652.9031551610674,
+      "groups": {
+        "cvm__qwen": {
+          "mean_coding_plus_h3_seconds_complete_cells": 4153.232862509787,
+          "optimistic_required_p_pass": 0.06387561793387925,
+          "optimistic_delta_seconds_vs_always_code": -150.03297073487198,
+          "complete_cells": 4,
+          "mean_observed_route_seconds_all_attempts": 4153.232862509787,
+          "attempts": 4
+        },
+        "cvm__closed": {
+          "mean_coding_plus_h3_seconds_complete_cells": 1135.4450831924546,
+          "optimistic_required_p_pass": 0.23364433863257203,
+          "optimistic_delta_seconds_vs_always_code": 151.7458071968613,
+          "complete_cells": 4,
+          "mean_observed_route_seconds_all_attempts": 1135.4450831924546,
+          "attempts": 4
+        },
+        "coda__qwen": {
+          "mean_coding_plus_h3_seconds_complete_cells": 9589.799929666022,
+          "optimistic_required_p_pass": 0.027663800857349676,
+          "optimistic_delta_seconds_vs_always_code": -693.6896774504955,
+          "complete_cells": 3,
+          "mean_observed_route_seconds_all_attempts": 12749.286870095879,
+          "attempts": 4
+        },
+        "coda__closed": {
+          "mean_coding_plus_h3_seconds_complete_cells": 4154.707205404615,
+          "optimistic_required_p_pass": 0.06385295097835202,
+          "optimistic_delta_seconds_vs_always_code": -150.18040502435474,
+          "complete_cells": 4,
+          "mean_observed_route_seconds_all_attempts": 4154.707205404615,
+          "attempts": 4
+        }
+      }
+    },
+    "terminal_baseline_failures": [
+      {
+        "id": "e0__coda__qwen__vg_sample_0082",
+        "status": "FAIL",
+        "error": {
+          "type": "AssertionError",
+          "message": "{'status': 'iteration_limit_reached'}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 145, in main\n    team.tasks[ctx.task_id]=ctx\n          ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'status': 'iteration_limit_reached'}\n"
+        },
+        "harness_result": {
+          "status": "iteration_limit_reached"
+        },
+        "coding_wall_seconds": 22227.747691385448,
+        "known_token_sums": {
+          "input_tokens": 12465029,
+          "cached_input_tokens": 0,
+          "output_tokens": 397960,
+          "reasoning_tokens": 209624
+        },
+        "model_attempts": 383,
+        "usage_reported_calls": 355,
+        "final_video_status": "SKIP",
+        "evaluation_status": "NOT_RUN",
+        "score": null,
+        "prior_attempt": {
+          "type": "ContextBudgetError",
+          "message": "Context still exceeds budget after compaction. Original instructions/goals and unseen images were preserved. Use smaller image batches/previews, shorter tool output or explicitly raise HARNESS_CONTEXT_* limits; audit: experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0082/episode/scene/.harness/context/event_0003_8971316e",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 104, in main\n    prepare(workspace)\n           ^^^^^^^^^^^^\n  File \"experiments/20261130-p3-baselines-e0/scripts/coda_coding.py\", line 100, in runner\n    raise last\n           ^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/chat_agent.py\", line 187, in run_chat_agent\n    return run_prompt_tool_agent(client, settings, workspace, goal, tools, schemas)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/chat_agent.py\", line 415, in run_prompt_tool_agent\n    response = request_with_retry(\n               ^^^^^^^^^^^^^^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/providers/api_retry.py\", line 154, in request_with_retry\n    response = call()\n               ^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/chat_agent.py\", line 407, in call_model\n    return compressor.call(\n           ^^^^^^^^^^^^^^^^\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/context_compaction.py\", line 548, in call\n    self.prepare(request, turn_dir, summarize)\n  File \"/path/to/BAM4D_WORKSPACE/envs/coda/lib/python3.12/site-packages/coda_davinci/agents/context_compaction.py\", line 490, in prepare\n    raise ContextBudgetError(\ncoda_davinci.agents.context_compaction.ContextBudgetError: Context still exceeds budget after compaction. Original instructions/goals and unseen images were preserved. Use smaller image batches/previews, shorter tool output or explicitly raise HARNESS_CONTEXT_* limits; audit: experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0082/episode/scene/.harness/context/event_0003_8971316e\n"
+        },
+        "resume_root_iterations": 300,
+        "resume_audit_range": [
+          23,
+          322
+        ],
+        "released_max_turns_per_activation": 300,
+        "team_model_requests": 381,
+        "resume_log": "experiments/20261130-p3-baselines-e0/logs/e0__coda__qwen__vg_sample_0082.resume1.log",
+        "full_candidate_frames": "experiments/20261130-p3-baselines-e0/artifacts/coding/e0__coda__qwen__vg_sample_0082/episode/scene/renders/f7977e13ceb64fb9b65a8e6fe495fcfb/frames",
+        "full_candidate_frame_count": 124,
+        "full_candidate_fps": 24.0,
+        "sequence_manifest_sha256": "cc2fc1c5b6c6ab22d0681eafb97d49c4a09690719de538805fce6f57b0c83417",
+        "self_rejection_observation": "Root model log 2026-12-01 00:08:35 UTC: apple visibly above table in frames 0/11/14/43, washed-out scene; domino cascade present. It subsequently revised the scene, never produced an accepted MP4; 25th preview rebuild was interrupted by the native loop ending.",
+        "accepted_proxy": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAM-4D · frozen scene replay</title>
+<style>
+*{box-sizing:border-box}body{font:15px system-ui,sans-serif;background:#f0f4f7;color:#203447;margin:0}
+main{max-width:1180px;margin:auto;padding:28px 24px 48px}
+h1{font-size:29px;margin:0 0 8px}p{color:#52687b;line-height:1.55}
+.panel{background:white;border:1px solid #d5e0e8;border-radius:16px;padding:18px;margin-top:18px;box-shadow:0 6px 16px #2034470b}
+.toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:10px 0}
+button,select{font:inherit;padding:8px 13px;border:1px solid #c9d6e0;border-radius:7px;background:white;color:#203447}
+button.primary{background:#176e79;color:white;border-color:#176e79}button:hover{cursor:pointer;background:#e9f2f4;color:#203447}
+select{max-width:100%;min-width:270px}canvas{width:100%;display:block;aspect-ratio:960 / 544;background:#d4d8dc;border-radius:9px}
+#frame{flex:1;min-width:160px;accent-color:#176e79}#time{font-variant-numeric:tabular-nums;min-width:130px}
+a{color:#176e79}small{color:#718394}.badge{display:inline-block;padding:4px 9px;background:#e7f2f2;color:#13616c;border-radius:20px}
+#status{white-space:pre-wrap;overflow-wrap:anywhere}#metadata{line-height:1.6}
+</style>
+<script type="importmap">{"imports":{"/three.module.js":"../third_party/three.module.js"}}</script>
+</head>
+<body>
+<main>
+<a href="../README.md">← Research snapshot</a>
+<h1>Frozen 4D scene replay</h1>
+<p>Actual P15/P16 fitted JSON and the exact frozen Three.js runtime. The original camera reproduces the procedural input view. Orbit changes only a temporary camera clone for geometric inspection; it is not an evaluation rendering.</p>
+<div class="panel">
+  <div class="toolbar"><label for="scene">Scene</label><select id="scene" aria-label="frozen scene"></select><span id="badge" class="badge">Loading</span></div>
+  <div id="viewport"><canvas width="960" height="544" aria-label="Rendering of the real procedural 3D scene"></canvas></div>
+  <div class="toolbar">
+    <button id="play" class="primary">Play</button><input id="frame" type="range" min="0" max="123" step="1" value="0" aria-label="Video time">
+    <span id="time">0.00 s · 0/123</span>
+  </div>
+  <div class="toolbar">
+    <button id="original">Original camera</button><button id="left">Orbit −15°</button><button id="right">Orbit +15°</button>
+    <small id="cameraNotice">Original fitted camera and animation</small>
+  </div>
+  <p id="metadata"></p><p id="status" role="status"></p>
+</div>
+<p>Source scene data: <a href="frozen_scenes.json">SHA256-linked scene index</a>. Frozen compiler and runtime remain unchanged.</p>
+</main>
+<script type="module">
+import "../experiments/20261207-p15-v42-beat-cvm/scripts/bam4d_v42_runtime.js";
+const el=id=>document.getElementById(id);
+const root=new URL("../",window.location.href);
+const scenes=(await (await fetch("frozen_scenes.json")).json()).scenes;
+const select=el("scene"),slider=el("frame"),status=el("status"),badge=el("badge");
+let source=null,active=null,index=0,angle=0,playing=false,frame=0,last=0,serial=0;
+function pause(){playing=false;el("play").textContent="Play";}
+function draw(){
+  if(!source)return;
+  try{BAM4.frames([frame]);slider.value=frame;el("time").textContent=(frame/24).toFixed(2)+" s · "+frame+"/123";}
+  catch(e){pause();status.textContent=String(e);}
+}
+function compile(){
+  const ir=structuredClone(source);
+  if(angle!==0){
+    const c=ir.camera;const t=c.target,dx=c.pos[0]-t[0],dz=c.pos[2]-t[2];
+    c.pos=[t[0]+Math.cos(angle)*dx+Math.sin(angle)*dz,c.pos[1],t[2]-Math.sin(angle)*dx+Math.cos(angle)*dz];
+    delete c.keyframes;delete c.track;
+  }
+  const z=BAM.compile(ir);
+  if(!z.ok)throw new Error(JSON.stringify(z.errors));
+  BAM4.initEvents();
+  status.textContent="Compiled · "+z.meshes+" meshes · "+z.subjects+" subjects · No model call";
+  el("cameraNotice").textContent=angle===0?"Original fitted camera and animation":"Inspection camera only · "+Math.round(angle*180/Math.PI)+"°";
+  draw();
+}
+async function load(i){
+  const run=++serial;pause();index=i;source=null;angle=0;frame=0;status.textContent="Loading frozen IR…";
+  const row=scenes[i],response=await fetch(new URL(row.final_ir.path, root));
+  if(!response.ok)throw new Error("Missing IR: "+response.status);
+  const ir=await response.json();if(run!==serial)return;
+  source=ir;active=row;badge.textContent=row.cohort+" · "+(row.gate_pass?"gate accepted":"executable / budget exhausted");
+  const m=el("metadata");m.replaceChildren(document.createTextNode(row.task+" · "+row.delivery+" · "));
+  for(const [text,key] of [["inventory","final_inventory"],["plan","final_plan"],["fitted IR","final_ir"],["frozen proxy MP4","proxy"]]){
+    const a=document.createElement("a");a.textContent=text;a.href=new URL(row[key].path,root);m.appendChild(a);m.appendChild(document.createTextNode("  "));
+  }
+  compile();
+}
+for(const [i,s] of scenes.entries()){
+ const opt=document.createElement("option");opt.value=i;opt.textContent=s.cohort+" · "+s.task;select.appendChild(opt);
+}
+const requested=new URLSearchParams(location.search).get("task")||"tc_motion_0067";
+const chosen=Math.max(0,scenes.findIndex(x=>x.task===requested));select.value=chosen;
+function handle(fn){return async()=>{try{await fn()}catch(e){pause();status.textContent=String(e);console.error(e);}}}
+select.onchange=handle(()=>load(+select.value));
+slider.oninput=()=>{pause();frame=+slider.value;draw()};
+el("play").onclick=()=>{if(!source)return;playing=!playing;el("play").textContent=playing?"Pause":"Play";last=performance.now();};
+el("left").onclick=handle(()=>{if(!source)return;pause();angle-=Math.PI/12;compile()});
+el("right").onclick=handle(()=>{if(!source)return;pause();angle+=Math.PI/12;compile()});
+el("original").onclick=handle(()=>{if(!source)return;pause();angle=0;compile()});
+function tick(t){if(playing&&t-last>=1000/24){frame=(frame+1)%124;last=t;draw()}requestAnimationFrame(tick)}
+await handle(()=>load(chosen))();requestAnimationFrame(tick);
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4909c0b6f5ac8ec1c56777f964f08d92e0537237161aabe26dd29b0725747f13",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "39920c23aba1de164396c763ec78ab61bb057b3e79afeda01be51154e8ccbe4a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "39920c23aba1de164396c763ec78ab61bb057b3e79afeda01be51154e8ccbe4a",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.841437481343746,
+      "finished_at": "2026-12-08T21:24:14.632818+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:05.791269+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows only one red chair, one campfire, and one person, with three separate colored cylinders floating in the air. The prompt explicitly requires two chairs, three people, and the action of roasting marshmallows. None of these essential elements are present or correctly depicted. The scene is static with no movement or interaction.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.843012470752,
+  "wall_seconds": 9.082521758973598,
+  "finished_at": "2026-12-08T21:24:14.634310+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_count_0170/candidate.mp4"
+}

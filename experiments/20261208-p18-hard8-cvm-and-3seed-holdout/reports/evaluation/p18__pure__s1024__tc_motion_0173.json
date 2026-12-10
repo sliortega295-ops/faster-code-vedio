@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "3a8d5a966a60627858ee1375d6a9d97f0475c2ecd3abae2a4b87a754f0659246",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "01108e65ec927d108a072099daebd0ce860303f09b2c2cf291c235ef8cf1baaa",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "01108e65ec927d108a072099daebd0ce860303f09b2c2cf291c235ef8cf1baaa",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 120,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.723894834518433,
+      "finished_at": "2026-12-08T09:53:41.288686+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:32.564667+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single blue balloon with a string starting high in a clear sky (mid-air) and progressively descending until it rests on a sandy beach with ocean waves behind it. Subject, count, color, and setting match the prompt; the descent and final resting state are clearly depicted in order with stable identity and natural motion.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.725252658128738,
+  "wall_seconds": 9.00261989235878,
+  "finished_at": "2026-12-08T09:53:41.289953+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_motion_0173/candidate.mp4"
+}

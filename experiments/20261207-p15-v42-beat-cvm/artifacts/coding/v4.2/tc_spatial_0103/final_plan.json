@@ -1,0 +1,50 @@
+{
+  "placements": [
+    {
+      "id": "sheep",
+      "pos": [
+        0,
+        3,
+        0
+      ],
+      "support": "free"
+    },
+    {
+      "id": "balloon",
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [],
+  "layout": [
+    {
+      "relation": "below",
+      "subjects": [
+        "balloon",
+        "sheep"
+      ],
+      "requirement": "under"
+    }
+  ],
+  "events": [
+    {
+      "id": "under",
+      "kind": "hold",
+      "subjects": [
+        "balloon",
+        "sheep"
+      ],
+      "requirement": "under",
+      "start": 0,
+      "end": 5.16
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

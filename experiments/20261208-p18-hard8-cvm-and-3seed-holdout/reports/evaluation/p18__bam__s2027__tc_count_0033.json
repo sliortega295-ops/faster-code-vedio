@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s2027__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "df412f620c9dc28f4b81ac143347d60af36250941cd6e9a69ae52ef03c4b6907",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "48443593b08e22370b8043a4ba495f0ae674406ea3868ec166139cbce6ccca1a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "48443593b08e22370b8043a4ba495f0ae674406ea3868ec166139cbce6ccca1a",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.015474554151297,
+      "finished_at": "2026-12-08T09:56:40.686300+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:56:30.670720+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible evidence shows exactly two motorcycles with riders on a multi-lane highway, moving forward in parallel across all frames. The spatial arrangement (left bike slightly ahead, right bike in adjacent lane) and identities (distinct helmets/bike colors) remain consistent. The motion is smooth and continuous, with the camera tracking the pair, and no flicker, warping, or temporal instability is observed. All explicit prompt requirements are satisfied.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 10.016404889523983,
+  "wall_seconds": 10.304286811500788,
+  "finished_at": "2026-12-08T09:56:40.687152+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s2027__tc_count_0033/candidate.mp4"
+}

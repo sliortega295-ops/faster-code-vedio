@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0ca4f847f9bda070a86b192f18ffc473be5adcef6475fec3666a8ffce976e8d6",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "34bc9a3f6fab8d5bbd813122054318616a504dba0ad0f776fbd89df3115d294a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "34bc9a3f6fab8d5bbd813122054318616a504dba0ad0f776fbd89df3115d294a",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.127101965248585,
+      "finished_at": "2026-12-08T04:26:11.060424+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:59.933193+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a black humanoid figure being lowered by a crane and a blue vase being lifted. The prompt explicitly requires a 'statue' to be lowered and a 'ceramic vase' to be lifted. While the vase is present, the object being lowered is a generic humanoid figure, not a statue, which is a critical content mismatch. The action of lowering and lifting is present, but the subject is incorrect.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 11.12848649546504,
+  "wall_seconds": 11.30347377806902,
+  "finished_at": "2026-12-08T04:26:11.061718+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_motion_0194/candidate.mp4"
+}

@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "at": "2026-12-04T05:21:10.540960+00:00",
+  "issues": [],
+  "coverage": {
+    "videos": 40,
+    "evaluation": 40,
+    "style_eval": 40,
+    "objective": 20,
+    "objective_calibrated": 20
+  },
+  "expected": {
+    "videos": 40,
+    "evaluation": 40,
+    "style_eval": 40,
+    "objective": 20,
+    "objective_calibrated": 20
+  },
+  "strict_preflight_checks": 39,
+  "used_physical_cards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "permanent_excluded_gpu": 6,
+  "remaining_own_compute": [],
+  "qwen_services": [
+    {
+      "gpu": 4,
+      "status": "PASS",
+      "port_listening": false,
+      "remaining_own_compute": []
+    },
+    {
+      "gpu": 5,
+      "status": "PASS",
+      "port_listening": false,
+      "remaining_own_compute": []
+    }
+  ],
+  "live_gpu_snapshot": {
+    "at": "2026-12-04T05:21:10.419625+00:00",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+        "used_mib": 6851,
+        "util_pct": 0
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "used_mib": 22189,
+        "util_pct": 0
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+        "used_mib": 0,
+        "util_pct": 0
+      }
+    ],
+    "compute_apps": [
+      {
+        "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+        "pid": 1809812,
+        "used_mib": 6840
+      },
+      {
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "pid": 236924,
+        "used_mib": 22178
+      }
+    ]
+  },
+  "upstream_git_status": {
+    "CodeVideoModel": {
+      "head": "404e03d67c2977b441622ce94411470bb84984a8",
+      "status": []
+    },
+    "EdenLive": {
+      "head": "2ea01626e6eaa32592a3b466d99d9739ceca35b0",
+      "status": []
+    },
+    "MiniMax-H3": {
+      "head": "199b7d0e1fd95e7b3eafa8c15eca692534142427",
+      "status": []
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4b9c27dc7df9b24d92d7d78a81160f27828b8d4477614e6b1c543011ccaeaede",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "6bc42064f3290eaaf3c4670c9a3c62d4289e95fa77bd8ff03816d85a07a80acd",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6bc42064f3290eaaf3c4670c9a3c62d4289e95fa77bd8ff03816d85a07a80acd",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 136,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.89974120259285,
+      "finished_at": "2026-12-08T21:23:21.516008+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:09.616199+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a static 3D scene of a red sphere on a brown box with a green object above it. The prompt requires a hot air balloon floating under a sheep. The required subjects (hot air balloon, sheep) are absent, the spatial relationship (balloon under sheep) is not depicted, and there is no floating motion. The visible objects and their arrangement contradict the prompt's essential requirements.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 11.90102532505989,
+  "wall_seconds": 12.114105433225632,
+  "finished_at": "2026-12-08T21:23:21.517246+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 136,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_spatial_0103/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_count_0109",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "86087459bd93d36b4ceab4fbd471951948a4b3e11cd9332027bd71e76a65cd81",
+  "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+  "request_sha256": "be5a3f03900e199cd86e5950af51bf898914c6d18cca3300a06e544d21e756d0",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "be5a3f03900e199cd86e5950af51bf898914c6d18cca3300a06e544d21e756d0",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 97,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.229260057210922,
+      "finished_at": "2026-12-08T21:24:30.997263+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:22.767870+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "Four figures and a large red canvas are present, but no painting action, tools, or collaborative interaction occur; the figures remain static around the canvas throughout. The core requested action (painting together) is absent.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.230507336556911,
+  "wall_seconds": 8.424124762415886,
+  "finished_at": "2026-12-08T21:24:30.998399+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 97,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0109",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_count_0109/candidate.mp4"
+}

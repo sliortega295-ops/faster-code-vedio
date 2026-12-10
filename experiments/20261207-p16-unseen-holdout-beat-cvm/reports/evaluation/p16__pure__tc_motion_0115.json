@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7f80e524d260297a7864c4e09bd521ad423ce98d078f79a8f0fb43c80c9a022c",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "e7815d7055cac6e353d9099ae1d2b8548b7ca81136ad8b378047b1813fff21b4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e7815d7055cac6e353d9099ae1d2b8548b7ca81136ad8b378047b1813fff21b4",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.289640765637159,
+      "finished_at": "2026-12-08T01:03:12.536808+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:05.247077+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a tractor that is completely stationary. The prompt explicitly requires the tractor to 'move left across the field' and 'leave deep defined tracks'. In the provided frames, the tractor's position relative to the background and the soil does not change, and no new tracks are formed. The core action of the prompt is absent.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 7.290600396692753,
+  "wall_seconds": 7.6123611479997635,
+  "finished_at": "2026-12-08T01:03:12.537701+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_motion_0115/candidate.mp4"
+}

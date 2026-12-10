@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "51bc08d62d20b4a499f1ac0996d86bc21d4bb364b6efe2de84489e58bd33741a",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "1a0b60d5cf180c5d3dd04f698ea344ce94477fa5e6c484ac118cc9900b33198f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1a0b60d5cf180c5d3dd04f698ea344ce94477fa5e6c484ac118cc9900b33198f",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.100548043847084,
+      "finished_at": "2026-12-08T01:03:27.984963+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:21.884320+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible evidence shows exactly two motorcycles (one blue/black, one red) with riders moving forward along a multi-lane highway. The two subjects maintain consistent identity, relative positions, and scale across all frames, and the camera tracks them smoothly with no temporal glitches or contradictions to the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 6.101456221193075,
+  "wall_seconds": 6.417078699916601,
+  "finished_at": "2026-12-08T01:03:27.985803+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_count_0033/candidate.mp4"
+}

@@ -1,0 +1,109 @@
+{
+  "placements": [
+    {
+      "id": "beach",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "balloon",
+      "pos": [
+        0,
+        3,
+        0
+      ],
+      "support": "free",
+      "inside": "beach"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "balloon",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "t": 4,
+          "pos": [
+            0,
+            0.375,
+            0
+          ]
+        },
+        {
+          "t": 4.3,
+          "pos": [
+            0,
+            0.55,
+            0
+          ]
+        },
+        {
+          "t": 4.8,
+          "pos": [
+            0,
+            0.375,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            0,
+            0.375,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "descend",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "actors": [
+        "balloon"
+      ],
+      "requirement": "descend",
+      "start": 0,
+      "end": 4,
+      "direction": "down",
+      "after": "beach",
+      "frame_exit": false
+    },
+    {
+      "id": "rest",
+      "kind": "contact",
+      "subjects": [
+        "balloon",
+        "beach"
+      ],
+      "requirement": "rest",
+      "start": 4,
+      "end": 5.168,
+      "after": "descend"
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "environment": {
+    "ground_color_requested": true,
+    "background_color_requested": false
+  }
+}

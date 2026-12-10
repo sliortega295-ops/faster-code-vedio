@@ -1,0 +1,319 @@
+{
+  "status": "PASS",
+  "gpu_used": false,
+  "mandatory_tests": 9,
+  "tests": [
+    {
+      "test": "1_optional_temporal_predecessor",
+      "status": "PASS",
+      "absence_variants": [
+        "none",
+        "null",
+        "",
+        null
+      ],
+      "real_named_event_preserved": true
+    },
+    {
+      "test": "2_unbound_foreground_ghost",
+      "status": "PASS",
+      "diagnostic": {
+        "code": "unbound_foreground_actor",
+        "id": "unused",
+        "want": "explicitly place/reference a real actor, or declare a reusable template rather than rendering a ghost actor"
+      }
+    },
+    {
+      "test": "3_ambiguous_plane",
+      "status": "PASS",
+      "diagnostic": {
+        "code": "ambiguous_planarity",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "want": "flat surface must declare a unique thin normal axis; use a volumetric primitive/composite for a 3D actor"
+      }
+    },
+    {
+      "test": "4_containment_contract",
+      "status": "PASS",
+      "diagnostic": {
+        "code": "ambiguous_containment_changed",
+        "ids": [
+          "b",
+          "a"
+        ],
+        "want": "declare inside/rest-on/contact relation; automatic layout must not silently destroy centered nesting"
+      },
+      "explicit_inside_positions": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "test": "5_actual_three_axis_plane_extent",
+      "status": "PASS",
+      "extents": [
+        {
+          "size": [
+            3,
+            2,
+            0.05
+          ],
+          "extent": [
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "size": [
+            3,
+            0.05,
+            2
+          ],
+          "extent": [
+            3,
+            1.2246468525851679e-16,
+            2
+          ]
+        },
+        {
+          "size": [
+            0.05,
+            2,
+            3
+          ],
+          "extent": [
+            1.8369701465288538e-16,
+            2,
+            3
+          ]
+        },
+        {
+          "size": [
+            1,
+            1,
+            1
+          ],
+          "error": "Page.evaluate: Error: ambiguous_planarity: declare a unique thin normal axis\n    at geometry (http://127.0.0.1:39343/runtime.js:236:34)\n    at Object.bounds (http://127.0.0.1:39343/runtime.js:1234:15)"
+        }
+      ]
+    },
+    {
+      "test": "6_foreground_only_microtexture",
+      "status": "PASS",
+      "materials": [
+        {
+          "id": "a",
+          "texture": true,
+          "role": "hero"
+        },
+        {
+          "id": "b",
+          "texture": true,
+          "role": "hero"
+        },
+        {
+          "id": "panel",
+          "texture": false,
+          "role": "prop_or_portal"
+        }
+      ],
+      "floor": {
+        "nx": 10,
+        "nz": 12,
+        "world_extent": [
+          -5.663742686220184,
+          5.6379388272509345,
+          -3.2783569971688395,
+          12.109864910153721
+        ],
+        "reference": "finite neutral panel seams"
+      },
+      "same_pose_id_masks": true,
+      "mask_hashes": [
+        "0eaf3a2bf8ca7e71f47edf8d8e3bfa8fdb85df2388dc1f5ab1aaec1741f14dce",
+        "870fae6ccf13e9911f4160e4e5f6ed76b56715229d97b69be68f5831958ccce2",
+        "d9a8323789d88cb9e949b5721aaffb2bf95ff19048a6e95f29c7fe32f3410505"
+      ]
+    },
+    {
+      "test": "7_airborne_ground_disabled",
+      "status": "PASS",
+      "hasGround": false,
+      "neutral_rgb": [
+        212,
+        216,
+        220
+      ],
+      "background_exact_fraction": 0.9992015616334314,
+      "environment": {
+        "all_foreground_free": true,
+        "ground_required": false,
+        "grounded_foreground": false,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {
+          "ground": true,
+          "background": "gray",
+          "ground_color": "tan"
+        },
+        "resolved": {
+          "ground": false,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      }
+    },
+    {
+      "test": "8_grounded_static_lower_reference",
+      "status": "PASS",
+      "upper_neutral_fraction": 1.0,
+      "common_background_mean_max_rgb_change": 0.0,
+      "floor_pixels": 177275,
+      "corner_features": 83,
+      "lower_gradient_gt1_fraction": 0.041567017770013176,
+      "floor_luma_spread_p01_p99": 14.0,
+      "reference_geometry": {
+        "nx": 10,
+        "nz": 12,
+        "world_extent": [
+          -5.663742686220184,
+          5.6379388272509345,
+          -3.2783569971688395,
+          12.109864910153721
+        ],
+        "reference": "finite neutral panel seams"
+      },
+      "cotracker_downstream_guarantee": false
+    },
+    {
+      "test": "9_trajectory_border_076",
+      "status": "PASS",
+      "measured_margins": [
+        {
+          "id": "a",
+          "f": 0,
+          "border_margin": 0.1200000000000001,
+          "bbox_px": [
+            115.2000000000001,
+            209.68182628357098,
+            282.29307329935847,
+            364.2519905549578
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "b",
+          "f": 0,
+          "border_margin": 0.31078514550590275,
+          "bbox_px": [
+            449.70447292888093,
+            169.0671191552111,
+            583.3789335602723,
+            345.2493783556887
+          ],
+          "want": 0.08
+        }
+      ],
+      "all_frame_count": 124,
+      "spatial": [
+        {
+          "id": "a",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "a"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 131.3387,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 55,
+          "safe_margin": 1
+        },
+        {
+          "id": "b",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "b"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 117.2646,
+          "max_occlusion": 0.5236,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 53,
+          "safe_margin": 1
+        }
+      ],
+      "directional": [
+        {
+          "id": "move",
+          "kind": "motion",
+          "targets": [
+            "a"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 501.1068,
+          "raw_signed_px": 501.1068,
+          "direction": "right",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "a",
+              "end_frame": 123,
+              "net_px": 501.1068,
+              "raw_px": 501.1068
+            }
+          ],
+          "net_peak_px": 501.6213,
+          "net_vector": [
+            501.10679999999996,
+            22.713899999999967
+          ],
+          "world_move": 3.9729,
+          "rotation_deg": 0,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion"
+        }
+      ],
+      "semantic_palette": {
+        "a": "black",
+        "b": "gray"
+      },
+      "fixed_camera": true
+    }
+  ],
+  "extra_regressions": {
+    "achromatic_semantic_color": true,
+    "unknown_shape_rejected": true,
+    "unsubstantiated_exit_does_not_bypass_border": true,
+    "real_declared_exit_preserved": true
+  },
+  "compiler_sha256": "ae834fe94305d72584ff4edbbac62d641ce33a9723851f20b445498ea7f516ea",
+  "runtime_sha256": "31c938959014016f8d31ade6f917092e88de6bfa0ddef618d29793dcc784a921",
+  "prompt_sha256": "32be7c417aa4dd98e0b1b0cc5d0380654fd3146592e603e41bfed6588497f2f3",
+  "at": "2026-12-07T16:29:06.610288+00:00"
+}

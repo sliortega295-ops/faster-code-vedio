@@ -1,0 +1,107 @@
+{
+  "job": "p13__direct_8step_s12__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "fa9d3b2ddbfaaa80e4f6b30e50400a8931ea029ad7146d480e301b27417d2c47",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.0,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "ball": [
+        {
+          "box": [
+            285.0439147949219,
+            119.3941879272461,
+            463.08831787109375,
+            301.6347351074219
+          ],
+          "confidence": 0.691454291343689
+        }
+      ],
+      "puppy": [
+        {
+          "box": [
+            463.7027587890625,
+            69.03012084960938,
+            727.5302124023438,
+            293.328369140625
+          ],
+          "confidence": 0.5462251901626587
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 6,
+      "delta": [
+        47.86222839355469,
+        37.593414306640625
+      ]
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": false,
+        "net_xy_px": null,
+        "signed_fraction": -0.0,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 125,
+          "delta": [
+            38.63360595703125,
+            24.926834106445312
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": false,
+        "net_xy_px": null,
+        "signed_fraction": 0.0,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 0,
+          "delta": null
+        }
+      }
+    ],
+    "failure_diff": "ball: insufficient visible foreground/background tracks for the requested left motion. puppy: insufficient visible foreground/background tracks for the requested right motion.",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.6791369095444679,
+  "reused_source": {
+    "path": "experiments/20261206-p11-fork-jump-pilot/reports/objective/p11__direct_8step_s12__tc_motion_0007.json",
+    "sha256": "3fddda69192d38ddc319f1f16c432e5c7fbb0f6fcc2bfaf78f3ab2eb095f6f24"
+  }
+}

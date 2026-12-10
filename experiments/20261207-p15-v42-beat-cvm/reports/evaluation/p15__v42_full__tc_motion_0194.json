@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "cdd168391a6871a14c64a3d4a66d52adcc64e856fcd24df3ab449f81e8c95a5c",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "8f884dcd927601d0528311d891382f0c65caf983e47724d04fbdba245b015a05",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8f884dcd927601d0528311d891382f0c65caf983e47724d04fbdba245b015a05",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 133,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.893109317868948,
+      "finished_at": "2026-12-07T18:31:40.187364+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:31:32.294139+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows the opposite of the prompt. The black statue is lowered by the crane and lands on the green pedestal, while the blue ceramic vase is lifted upwards off the ground. The prompt required the statue to be lowered from the pedestal and the vase to be lifted, which is not what happens. The scene is visually stable and the objects are clearly identifiable, but the core actions are reversed.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 7.894322518259287,
+  "wall_seconds": 8.064942631870508,
+  "finished_at": "2026-12-07T18:31:40.188489+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_motion_0194/candidate.mp4"
+}

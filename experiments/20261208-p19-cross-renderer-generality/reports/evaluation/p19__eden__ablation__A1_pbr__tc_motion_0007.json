@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e593c5d8e7df980be4df6122f6483be58faa2377381f2e21498438eb210cf603",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "2a1da382868cb87a252f093f887cfc6cdd3ddb1213eb9b04b13b20382a8f8e48",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2a1da382868cb87a252f093f887cfc6cdd3ddb1213eb9b04b13b20382a8f8e48",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 102,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.483310714364052,
+      "finished_at": "2026-12-08T21:24:01.905504+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:53.422087+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a red ball moving steadily left and a green puppy moving steadily right across a flat gray plane. Subjects, counts, attributes, spatial separation, and motion directions all match the prompt with stable, natural rendering and no temporal glitches.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.484527982771397,
+  "wall_seconds": 8.716562308371067,
+  "finished_at": "2026-12-08T21:24:01.906642+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_motion_0007/candidate.mp4"
+}

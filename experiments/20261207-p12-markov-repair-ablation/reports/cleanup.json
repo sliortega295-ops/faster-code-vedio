@@ -1,0 +1,45 @@
+{
+  "status": "FOREIGN_OR_NONZERO_AFTER_OWN_RELEASE",
+  "at": "2026-12-07T10:17:34.755265+00:00",
+  "leased_cards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "strict_zero_all_leased": false,
+  "all_own_processes_gone": true,
+  "own_live": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "owned_gpu_apps": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "per_card_nvidia_smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 6
+  },
+  "zero_by_card": {
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": false,
+    "5": true,
+    "7": false
+  },
+  "permanent_excluded": [
+    0,
+    6
+  ],
+  "foreign_processes_never_signaled": true,
+  "previous_launch_cleanup": "PASS",
+  "previous_launch_owned_processes_gone": true,
+  "owned_release_status": "PASS",
+  "strict_physical_zero_status": "NOT_OBSERVED_FOREIGN_REOCCUPATION",
+  "post_release_audit": "reports/cleanup_owned_audit.json",
+  "note": "External users occupied some devices immediately after release. PASS refers only to all own allocations/process identities being gone. Literal global 0 MiB/0% was not observed at controller seal and cannot be enforced without interfering with other users."
+}

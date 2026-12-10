@@ -1,0 +1,83 @@
+{
+  "placements": [
+    {
+      "id": "a",
+      "pos": [
+        -2,
+        0.5,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "b",
+      "pos": [
+        0,
+        0.6,
+        -1.6
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "a",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -2,
+            0.5,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            2,
+            0.5,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "move",
+      "kind": "motion",
+      "subjects": [
+        "a"
+      ],
+      "actors": [
+        "a"
+      ],
+      "requirement": "move",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "signal": "translate",
+      "after": "none"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "b"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "environment": {
+    "ground": true,
+    "background": "gray",
+    "ground_color": "tan"
+  }
+}

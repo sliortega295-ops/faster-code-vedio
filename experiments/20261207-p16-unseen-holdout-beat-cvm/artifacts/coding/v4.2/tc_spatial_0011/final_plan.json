@@ -1,0 +1,57 @@
+{
+  "placements": [
+    {
+      "id": "gorilla",
+      "pos": [
+        0.3,
+        0.4,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "vending",
+      "pos": [
+        1,
+        0.5,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [],
+  "layout": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "gap": 0,
+      "requirement": "left_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "environment": {
+    "ground_required": true,
+    "background": "neutral_sky",
+    "ground_color_requested": false,
+    "background_color_requested": false
+  }
+}

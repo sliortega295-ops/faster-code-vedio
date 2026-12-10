@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7c7811ff94ba04a58e169f636da079d7ba075fb0407e0c08d5f4579da6ba2f1a",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "35039b7782e1cb55887e81580ac2549d538d4828b3079dff21003ed471b008d4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "35039b7782e1cb55887e81580ac2549d538d4828b3079dff21003ed471b008d4",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.077561788260937,
+      "finished_at": "2026-12-08T21:21:37.143801+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:29.066161+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The tractor is present in a field, but it moves to the right (away from the camera) rather than left across the field. The tires do not leave deep, defined tracks in the soil; instead, they roll over a grassy strip and kick up dust. The core directional and track-formation requirements are contradicted by the visible evidence.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.078356456011534,
+  "wall_seconds": 8.55800523236394,
+  "finished_at": "2026-12-08T21:21:37.144535+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_motion_0115/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c9b1c8106f2555ba7cf11cefb4efabad262ba5dab583d9a7d47441a3efc1fe05",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "7c67c3c20d882a52bb012d499e5ccc79d92e980098fb779f400ec63c188af670",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7c67c3c20d882a52bb012d499e5ccc79d92e980098fb779f400ec63c188af670",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.614422086626291,
+      "finished_at": "2026-12-08T21:23:47.641273+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:39.026733+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a black humanoid figure descending from the air to land on a green block, not a statue being lowered by a crane from a pedestal. The blue cylinder (vase) remains stationary on the ground and is never lifted. The red crane structure is present but does not interact with any object. All core actions and subject attributes from the prompt are absent or contradicted.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.615754500031471,
+  "wall_seconds": 8.864414047449827,
+  "finished_at": "2026-12-08T21:23:47.642517+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_motion_0194/candidate.mp4"
+}

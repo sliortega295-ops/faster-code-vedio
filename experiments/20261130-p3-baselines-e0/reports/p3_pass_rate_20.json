@@ -1,0 +1,2233 @@
+{
+  "stage": "P3",
+  "created_at": "2026-12-01T01:31:05.302195+00:00",
+  "status": "PASS",
+  "manifest": "experiments/20261130-p3-baselines-e0/configs/pilot_20_manifest.json",
+  "manifest_sha256": "84016e6ad92aaea4152b9e4f82074cd6e71b48668fe459a6998365293b422a89",
+  "frozen_at": "2026-11-30T18:40:34.663504+00:00",
+  "dataset_sources": {
+    "VGIF": {
+      "arxiv": "https://arxiv.org/abs/2607.13527",
+      "code": "https://github.com/PRIS-CV/VGIF-SCORE",
+      "code_commit": "86a76525eeb2087097f4dd829edff114e69456ce",
+      "hf": "https://huggingface.co/datasets/Notyourkev/VGIF-Bench",
+      "hf_revision": "91cff9e54017e152cf64f5ac0803636331a290e3",
+      "jsonl": "/path/to/BAM4D_WORKSPACE/datasets/VGIF-Bench/hf_snapshot/vgif_bench.jsonl",
+      "sha256": "94abd05923cf8fcd3d57160567f46313bb49be4f1298a1a68c5e951aa0069d08",
+      "count": 223
+    },
+    "PhyGen": {
+      "arxiv": "https://arxiv.org/abs/2410.05363",
+      "code": "https://github.com/OpenGVLab/PhyGenBench",
+      "code_commit": "f8642cb796f3bcb01f0b7c1b2ec53b75d357c739",
+      "count": 160,
+      "files": {
+        "prompts.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/prompts.json",
+          "sha256": "f09559115cf436392b8d1e039b3cff1af949017ad5de5c88e0cc897998005f0c"
+        },
+        "single_question.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/single_question.json",
+          "sha256": "e3f3668dc04c647f025d65734a87d692bae7fb4a07f61d9a8891b1701267edfa"
+        },
+        "multi_question.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/multi_question.json",
+          "sha256": "7715550641df0b666b82feb0cb1692e2ba81367af282feb73bc61adc47029e66"
+        },
+        "video_question.json": {
+          "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/video_question.json",
+          "sha256": "61d7e0d635771eaa24617a32c961f588e105af78d0dc5fa704d7d76ba31eb8b5"
+        }
+      }
+    },
+    "Coda": {
+      "code": "https://github.com/FrankYang-17/Coda",
+      "commit": "757ccb0fb1afbff7fb73d8199f8b84b68d5885d9"
+    }
+  },
+  "selection": {
+    "seed": 42,
+    "rank": "ascending SHA256('p3-pilot-42:' + official sample ID or phy_NNN) within preselected task stratum; no model outputs/scores seen",
+    "eligibility_exclusion_regex": "\\b(heist|thief|gun|weapon|attack|assault|explosive|bomb|shoot at)\\b",
+    "strata": [
+      {
+        "benchmark": "VGIF",
+        "stratum": "layered_layout",
+        "micro_domain": "Foreground Midground Background Coordination",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0138",
+          "sample_0140",
+          "sample_0139",
+          "sample_0142",
+          "sample_0141",
+          "sample_0143"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "multi_actor_layout",
+        "micro_domain": "Crowd and Multi-Agent Scene Blocking",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0146",
+          "sample_0147",
+          "sample_0148",
+          "sample_0149",
+          "sample_0145",
+          "sample_0144"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "camera_layered_traversal",
+        "micro_domain": "Moving Camera Through Layered Space",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0166",
+          "sample_0167",
+          "sample_0162",
+          "sample_0165",
+          "sample_0163"
+        ],
+        "excluded_from_category": [
+          "sample_0164"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "camera_in_out",
+        "micro_domain": "Indoor-to-Outdoor Transition",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0155",
+          "sample_0150",
+          "sample_0154",
+          "sample_0152",
+          "sample_0153",
+          "sample_0151"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "repeat_view_reflection",
+        "micro_domain": "Mirror Reflection and Framing Composition",
+        "required_prompt_regex": "doorway again",
+        "pool_ranked": [
+          "sample_0159"
+        ],
+        "excluded_from_category": [
+          "sample_0156",
+          "sample_0157",
+          "sample_0158",
+          "sample_0160",
+          "sample_0161"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "occlusion_reappearance",
+        "micro_domain": "Melancholy Weather-Driven Mood",
+        "required_prompt_regex": "drapes over.+beam returns",
+        "pool_ranked": [
+          "sample_0134"
+        ],
+        "excluded_from_category": [
+          "sample_0132",
+          "sample_0133",
+          "sample_0135",
+          "sample_0136",
+          "sample_0137"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "domino_chain",
+        "micro_domain": "Multi-Object Collision Chain",
+        "required_prompt_regex": "domino",
+        "pool_ranked": [
+          "sample_0082"
+        ],
+        "excluded_from_category": [
+          "sample_0083",
+          "sample_0084",
+          "sample_0085",
+          "sample_0086",
+          "sample_0087"
+        ]
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "force_transfer",
+        "micro_domain": "Force Balance and Motion Transfer",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0107",
+          "sample_0106",
+          "sample_0109",
+          "sample_0111",
+          "sample_0108",
+          "sample_0110"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "fragile_causal_break",
+        "micro_domain": "Fragile Object Breaking Process",
+        "required_prompt_regex": null,
+        "pool_ranked": [
+          "sample_0105",
+          "sample_0102",
+          "sample_0101",
+          "sample_0103",
+          "sample_0100",
+          "sample_0104"
+        ],
+        "excluded_from_category": []
+      },
+      {
+        "benchmark": "VGIF",
+        "stratum": "return_persistent_state",
+        "micro_domain": "Home Appliance Feature Presentation",
+        "required_prompt_regex": "returns to a charging dock",
+        "pool_ranked": [
+          "sample_0027"
+        ],
+        "excluded_from_category": [
+          "sample_0024",
+          "sample_0025",
+          "sample_0026",
+          "sample_0220",
+          "sample_0221",
+          "sample_0222"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Gravity",
+        "pool_ranked": [
+          "phy_003",
+          "phy_002",
+          "phy_001",
+          "phy_004",
+          "phy_005"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Buoyancy",
+        "pool_ranked": [
+          "phy_007",
+          "phy_006",
+          "phy_008",
+          "phy_010",
+          "phy_009"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Stress",
+        "pool_ranked": [
+          "phy_011",
+          "phy_013",
+          "phy_014",
+          "phy_012",
+          "phy_015"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Elasticity",
+        "pool_ranked": [
+          "phy_028",
+          "phy_027",
+          "phy_029",
+          "phy_030",
+          "phy_026"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Friction",
+        "pool_ranked": [
+          "phy_032",
+          "phy_031",
+          "phy_033",
+          "phy_035",
+          "phy_034"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Hardness",
+        "pool_ranked": [
+          "phy_131",
+          "phy_132",
+          "phy_135",
+          "phy_133",
+          "phy_134"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Reflection",
+        "pool_ranked": [
+          "phy_061",
+          "phy_059",
+          "phy_063",
+          "phy_065",
+          "phy_056",
+          "phy_064",
+          "phy_062",
+          "phy_058",
+          "phy_060",
+          "phy_057"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Refraction",
+        "pool_ranked": [
+          "phy_066",
+          "phy_074",
+          "phy_070",
+          "phy_068",
+          "phy_067",
+          "phy_069",
+          "phy_073",
+          "phy_071",
+          "phy_075",
+          "phy_072"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Melting",
+        "pool_ranked": [
+          "phy_098",
+          "phy_096",
+          "phy_097",
+          "phy_099",
+          "phy_100"
+        ]
+      },
+      {
+        "benchmark": "PhyGen",
+        "stratum": "Color",
+        "pool_ranked": [
+          "phy_123",
+          "phy_125",
+          "phy_121",
+          "phy_124",
+          "phy_122"
+        ]
+      }
+    ],
+    "coverage_note": "Targeted structural/physical pilot, not a random representative estimate of all 223/160 cases. Official VGIF prompts do not specify a literal camera-away-and-back revisit in these strata; closest coverage is layered traversal, repeated doorway reflection, occlusion/beam reappearance, and robot return/persistent state; no invented official revisit prompt. Domino chain from VGIF; PhyGen collision via elasticity/hardness and lack-of-gravity stratum."
+  },
+  "generation_protocol": {
+    "native_t2va": true,
+    "model_root": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va",
+    "base_transformer": "transformer",
+    "seed": 42,
+    "width": 960,
+    "height": 544,
+    "fps": 24,
+    "frames": 124,
+    "updates": 20,
+    "scheduler_input_steps": 21,
+    "requested_seconds": 5,
+    "ref2va_e0": "same 20 updates, first 5 use proxy; native ref2va supports video-only references; attempt text-only base with no image. If zero-ref fallback unsupported, fixed same neutral reference for every coding condition, not per-task reference."
+  },
+  "evaluation_protocol": {
+    "judge": "local Qwen3.8-27B, same for all videos; VGIF official QA dependency rounds and AutoRubric; PhyGenEval original questions/three stages, local Qwen substitution for original CLIP/VQAScore/GPT4o; not official leaderboard comparable",
+    "vgif_primary_score": "released scoring.py mean(rating)/5 combined 0.5 objective + 0.5 subjective; paper equation (r-1)/4 also reported as secondary",
+    "vgif_operational_pass": "dependency-aware objective>=0.8 AND every official causal QA credited (if any) AND mean raw AutoRubric>=3.0; benchmark has no prescribed pass threshold",
+    "phygen_primary_score": "released single/multi/video discrete scores 0..3, round(mean)/3 using one local evaluator instead of original two-model ensemble",
+    "phygen_operational_pass": "each of the three stage scores >=2 (adequate occurrence/order/naturalness); benchmark has no prescribed binary pass rule",
+    "p_pass": "number of 20 first valid seed42 outputs meeting frozen operational pass rule /20; separate missing/technical failures if any; report Wilson intervals, rates by dataset, relaxed sensitivity separately; no resampling by score",
+    "failure_categories": "VGIF direct node failures tagged by question semantics, dependency-blocked separate; PhyGen stage failure and law strata; aggregated case-level overlap allowed",
+    "p4_decision_rule": "if primary pass <80%, recommend selective video-first verification/correction outer loop; otherwise leave direct-first default with a fallback. Pilot not population-level estimate."
+  },
+  "evaluation_adapter": "experiments/20261130-p3-baselines-e0/configs/evaluation_adapter.json",
+  "evaluation_adapter_sha256": "566290dfcb6af67cf1d2469f0cce05db1cbeec3f7a261b120dcfdf948162d061",
+  "transport_amendments": {
+    "at": "2026-11-30T19:28:59.177670+00:00",
+    "reason": "observed finish_reason=length in PhyGen frame retrieval; preserve valid scores and retry only terminal failed requests with a larger output cap up to remaining model context",
+    "unchanged": [
+      "frozen pilot",
+      "all rubric questions and thresholds",
+      "judge checkpoint",
+      "input media",
+      "seed",
+      "temperature"
+    ],
+    "script_sha256": "ba8365c7055a449b1cac3378641050b138260d8d77b8a0054b322c1ea181b41c",
+    "targeted_effort_fallback": {
+      "at": "2026-11-30T21:09:53.159426+00:00",
+      "rule": "only after at least three length-truncated responses to identical frozen visual question, use low effort, then nonthinking if low also truncates; same Qwen checkpoint, media, prompt, temperature, seed and scoring arithmetic; retain all successful prior requests; no valid score replaced"
+    }
+  },
+  "total": {
+    "planned": 20,
+    "valid_evaluations": 20,
+    "passed": 2,
+    "failed_semantic": 18,
+    "technical_missing": 0,
+    "p_pass": 0.1,
+    "p_pass_valid_only": 0.1,
+    "wilson95_planned": [
+      0.027866481213768224,
+      0.3010336452284873
+    ],
+    "mean_score": 0.47149947478991594,
+    "mean_h3_wall_seconds": 265.2903155161068,
+    "mean_peak_vram_mib": 133388.3
+  },
+  "by_benchmark": {
+    "VGIF": {
+      "planned": 10,
+      "valid_evaluations": 10,
+      "passed": 1,
+      "failed_semantic": 9,
+      "technical_missing": 0,
+      "p_pass": 0.1,
+      "p_pass_valid_only": 0.1,
+      "wilson95_planned": [
+        0.017876213095072896,
+        0.4041500267952385
+      ],
+      "mean_score": 0.6096656162464986,
+      "mean_h3_wall_seconds": 271.39955123402177,
+      "mean_peak_vram_mib": 133316
+    },
+    "PhyGen": {
+      "planned": 10,
+      "valid_evaluations": 10,
+      "passed": 1,
+      "failed_semantic": 9,
+      "technical_missing": 0,
+      "p_pass": 0.1,
+      "p_pass_valid_only": 0.1,
+      "wilson95_planned": [
+        0.017876213095072896,
+        0.4041500267952385
+      ],
+      "mean_score": 0.3333333333333333,
+      "mean_h3_wall_seconds": 259.1810797981918,
+      "mean_peak_vram_mib": 133460.6
+    }
+  },
+  "diagnostics": {
+    "direct_failure_counts": {
+      "layout": 10,
+      "action_state_other": 8,
+      "camera_view": 1,
+      "physical_key_phenomenon": 6,
+      "physical_causal_order": 9,
+      "physical_naturalness": 5
+    },
+    "case_failure_counts_overlapping": {
+      "layout": 7,
+      "action_state_other": 5,
+      "camera_view": 1,
+      "physical_key_phenomenon": 6,
+      "physical_causal_order": 9,
+      "physical_naturalness": 5
+    },
+    "dependency_blocked_by_tag": {
+      "camera_view": 5,
+      "action_state_other": 25,
+      "physical_causal": 20,
+      "layout": 3,
+      "occlusion_reappearance": 2
+    },
+    "dependency_blocked_cases_by_tag": {
+      "camera_view": 3,
+      "physical_causal": 9,
+      "action_state_other": 8,
+      "layout": 3,
+      "occlusion_reappearance": 2
+    },
+    "vgif_dependency_blocked_nodes": 55,
+    "vgif_cases_with_uncredited_causal_qa": 8
+  },
+  "relaxed_sensitivity": {
+    "definition": "VGIF objective>=0.8 only; PhyGen mean of three raw discrete stages>=2; secondary, not used for P4 gate",
+    "passed": 4,
+    "p_pass": 0.2
+  },
+  "p4_recommendation": "Selective verification/correction outer loop recommended; not a population estimate.",
+  "rows": [
+    {
+      "id": "pure__vg_sample_0138",
+      "type": "pure",
+      "pilot": "vg_sample_0138",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0138.txt",
+      "prompt_sha256": "8e69e7fc9cb605274f87840fcabe401b0460e8f9baf17dad1fd02197b3250242",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0138/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Foreground Midground Background Coordination (前中后景协同调度)"
+      },
+      "stratum": "layered_layout",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.575,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0138.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0138.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 287.55106484144926,
+      "h3_phase_seconds": {
+        "model_load": 2.906192447990179,
+        "native_pipeline": 197.88973056152463,
+        "encode": 2.209455795586109,
+        "cleanup": 52.822507575154305
+      },
+      "h3_seconds": 207.63945394009352,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0138/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 464761,
+        "sha256": "7dfa4b2f4d6f5731322e8c791ea7cc5cae7467bb405096bdd6f84cb49e2594cd"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.5,
+      "subjective_code": 0.65,
+      "vgif_score_paper": 0.53125,
+      "raw_mean_rubric": 3.25,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Strong foreground/midground/background layering, warm cozy grading against rainy window, smooth turn and lift; click-off unshown and reflection bloom underplayed."
+          },
+          "Pur": {
+            "score": 2,
+            "reason": "Many unprompted props: shelf dishes, cutting board, knife, sink, electric kettle, and a glass cup appear beyond the specified items."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Steam, barista turn, and teapot lift flow smoothly; tea color shifts gradually; minor artifact as the glass cup pops into the hand."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Handling and steam plausible, but tea change is quick, counter reflection bloom loosely motivated, and the cup appears abruptly."
+          }
+        },
+        "summary": "A cozy, well-composed kitchen ad with a clear pale-to-amber tea shift, but extra props, an unshown click-off/pour, and a popping cup keep scores moderate."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 1,
+        "action_state_other": 2
+      },
+      "direct_failure_ids": [
+        "q3",
+        "q7",
+        "q11"
+      ],
+      "blocked_ids": [
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0146",
+      "type": "pure",
+      "pilot": "vg_sample_0146",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0146.txt",
+      "prompt_sha256": "38dc486ff3273e6921ac2d763953c9f9d35c4eca209ce1e509e0fdb07e2a8286",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0146/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Crowd and Multi-Agent Scene Blocking (群体与多主体调度)"
+      },
+      "stratum": "multi_actor_layout",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.6527777777777778,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0146.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0146.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 273.84018735960126,
+      "h3_phase_seconds": {
+        "model_load": 3.5992982983589172,
+        "native_pipeline": 194.18903629854321,
+        "encode": 2.877647001296282,
+        "cleanup": 44.32617197558284
+      },
+      "h3_seconds": 207.8290511034429,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0146/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 901491,
+        "sha256": "3cb5515e5c638440ec07319f1f81efc40ee15e0cf1bd296744a7b96bcbd481c4"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.5555555555555556,
+      "subjective_code": 0.75,
+      "vgif_score_paper": 0.6215277777777778,
+      "raw_mean_rubric": 3.75,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Consistent neon-night mood and static wide shot keep beats visible, but bottleneck formation and line reflow are subtle, weakening causal readability."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "All required entities present (cook, queue, white hoodie, green jacket, third friend); only incidental background pedestrians; only two bowls on ledge, third handed directly."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Walking, sleeve-pull, and bowl handoff move smoothly and continuously; no significant jitter, freezing, or warping observed."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Bowl sliding, gentle sleeve contact, and crowd spacing are plausible; cause-and-effect chain holds with only minor subtlety in crowd flow."
+          }
+        },
+        "summary": "A coherent neon-night stall scene where two friends block the queue and a third pulls them back, with smooth motion but a subtly rendered bottleneck-and-resolution beat."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "action_state_other": 3
+      },
+      "direct_failure_ids": [
+        "q5",
+        "q11",
+        "q14"
+      ],
+      "blocked_ids": [
+        "q12",
+        "q15",
+        "q16",
+        "q17",
+        "q18"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0166",
+      "type": "pure",
+      "pilot": "vg_sample_0166",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0166.txt",
+      "prompt_sha256": "91daeb196ad54897119701adaa61723bde8c8498d922d97f38c0eab91dabe7dc",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0166/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Moving Camera Through Layered Space (镜头穿越层次空间)"
+      },
+      "stratum": "camera_layered_traversal",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.6222222222222222,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0166.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0166.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 4,
+      "peak_vram_mib": 133325,
+      "process_wall_seconds": 277.15992556139827,
+      "h3_phase_seconds": {
+        "model_load": 5.274452138692141,
+        "native_pipeline": 189.93451360985637,
+        "encode": 2.7044240534305573,
+        "cleanup": 53.66733232140541
+      },
+      "h3_seconds": 205.45105704665184,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0166/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 815233,
+        "sha256": "d86ca7659faf69c00429392fd821713f891771c32cf68d4a5af6b9540719e23a"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.4444444444444444,
+      "subjective_code": 0.8,
+      "vgif_score_paper": 0.5972222222222222,
+      "raw_mean_rubric": 4.0,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Clear outside-to-inside traversal through raindrops, layered wheel/dashboard/bokeh staging, calm dusk mood, well-timed cyan activation; open door not explicitly shown."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only specified elements appear: two occupants, touchscreen, paper map, raindrops, city bokeh; incidental interior details like shifter and buttons, no overlays or extras."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Camera glide and driver tap are fluid, cyan transition clean; slight perspective jump during door pass-through and minor hand distortion on close look."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Raindrops, screen contact, and lighting causality behave plausibly; map stays on lap without glovebox insertion; no clipping or impossible behavior visible."
+          }
+        },
+        "summary": "A calm dusk automotive interior demo with a clear outside-to-inside camera path, layered composition, and well-timed cyan navigation activation, with minor gaps in door visibility and map placement."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "camera_view": 1,
+        "layout": 1,
+        "action_state_other": 1
+      },
+      "direct_failure_ids": [
+        "q4",
+        "q9",
+        "q14"
+      ],
+      "blocked_ids": [
+        "q8",
+        "q10",
+        "q12",
+        "q15",
+        "q16",
+        "q17",
+        "q18"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0155",
+      "type": "pure",
+      "pilot": "vg_sample_0155",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0155.txt",
+      "prompt_sha256": "5bfdc63c81b8c4c4fe4609d652094e1a12cc1a29b14d19f68e93e62b6f9a3a70",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0155/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Indoor-to-Outdoor Transition (室内外转场调度)"
+      },
+      "stratum": "camera_in_out",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.7562500000000001,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0155.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0155.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 2,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 272.82041946426034,
+      "h3_phase_seconds": {
+        "model_load": 3.706475619226694,
+        "native_pipeline": 178.32312927022576,
+        "encode": 2.3736499920487404,
+        "cleanup": 52.832761742174625
+      },
+      "h3_seconds": 193.205607496202,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0155/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 634472,
+        "sha256": "4f6dca960a6f24cecdc271692fc1d52a303c92e70332e3a5b6ecde9815588e4b"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.8125,
+      "subjective_code": 0.7000000000000001,
+      "vgif_score_paper": 0.71875,
+      "raw_mean_rubric": 3.5,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Single static wide shot keeps all beats and the porch-light reveal readable, but lacks motivated camera movement or emphasis for a sleek ad."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only courier, homeowner, black dog, package, table, panel, door, and vase appear; mirror and curtains are typical foyer dressing, no extras."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Courier, homeowner, dog, and door move smoothly; the package-vase accident is fast but continuous, with no major jitter or teleporting."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Door, lights, and slide chain are plausible, but the vase falls intact without a clear shatter and debris appears abruptly."
+          }
+        },
+        "summary": "A clean one-shot foyer scene delivers the full causal chain with smooth motion, though the vase shatter is not clearly shown and the static camera limits ad polish."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "action_state_other": 1
+      },
+      "direct_failure_ids": [
+        "q14"
+      ],
+      "blocked_ids": [
+        "q15",
+        "q16"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0159",
+      "type": "pure",
+      "pilot": "vg_sample_0159",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0159.txt",
+      "prompt_sha256": "ea26abbcfbf346312bc029ffd9a5d96ca1ae6cad1886e4201fbf8069313d3643",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0159/candidate.mp4",
+      "category": {
+        "macro_domain": "Spatial Composition & Scene Orchestration (空间构图与场景调度)",
+        "micro_domain": "Mirror Reflection and Framing Composition (镜像与框中框构图)"
+      },
+      "stratum": "repeat_view_reflection",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.47500000000000003,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0159.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0159.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 5,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 269.8842789642513,
+      "h3_phase_seconds": {
+        "model_load": 3.205615945160389,
+        "native_pipeline": 182.22033229842782,
+        "encode": 1.885119877755642,
+        "cleanup": 55.92127342894673
+      },
+      "h3_seconds": 190.59774588420987,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0159/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 314496,
+        "sha256": "ec37b7dc8c2da9684912cf716874bac873e2d980ff2f2a193b8a64d27477a533"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.4,
+      "subjective_code": 0.55,
+      "vgif_score_paper": 0.41875,
+      "raw_mean_rubric": 2.75,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Clear doorway-in-mirror recursion and stable, well-lit framing, but the bump, wobble, and tilt/settle beat are not clearly depicted."
+          },
+          "Pur": {
+            "score": 2,
+            "reason": "Three dancers instead of two, a ballet barre, and a stray foreground arm add unspecified elements."
+          },
+          "Mot": {
+            "score": 3,
+            "reason": "Dance and camera motion are smooth, but the required spin, bump, wobble, and tilt/settle are absent."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Visible dance and mirror optics are plausible, but no bump or wobble occurs, so the causal tilt/settle chain is missing."
+          }
+        },
+        "summary": "A well-framed, smoothly shot dance studio with clear mirror recursion, but it omits the counting, the light-stand bump, and the wobble/tilt/settle, and includes extra people and a barre."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 2
+      },
+      "direct_failure_ids": [
+        "q4",
+        "q10"
+      ],
+      "blocked_ids": [
+        "q5",
+        "q6",
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0134",
+      "type": "pure",
+      "pilot": "vg_sample_0134",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0134.txt",
+      "prompt_sha256": "9fc00ec3cdb3332ec2ac709d0ffc7fa958a17c35ab9c02a5c45c52539aed5632",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0134/candidate.mp4",
+      "category": {
+        "macro_domain": "Emotion & Atmosphere Expression (情绪与氛围表达)",
+        "micro_domain": "Melancholy Weather-Driven Mood (天气驱动的忧郁氛围)"
+      },
+      "stratum": "occlusion_reappearance",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.6166666666666667,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0134.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0134.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 7,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 264.72624072805047,
+      "h3_phase_seconds": {
+        "model_load": 2.8241580463945866,
+        "native_pipeline": 181.77733324095607,
+        "encode": 2.457664582878351,
+        "cleanup": 52.51100254431367
+      },
+      "h3_seconds": 190.14708625897765,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0134/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 519378,
+        "sha256": "c751994b3eb2f1852c73d33b0eef6e628208e8d9b0147a2398d11ba7cd49cf26"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.5333333333333333,
+      "subjective_code": 0.7000000000000001,
+      "vgif_score_paper": 0.5791666666666666,
+      "raw_mean_rubric": 3.5,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Consistent pre-dawn fog mood and readable beam, but the sheet never drapes over the light, so the dimming beat is unclear."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only the prompted rooftop, woman, boy, flashlight, and sheet; extra underwear on the line is incidental and consistent."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Reaching, sheet pull-down, and beam changes are mostly smooth; slight abruptness in beam on/off and sheet removal."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Cloth and fog behave naturally, but the light dims without the sheet occluding it, and rain appears only at the end."
+          }
+        },
+        "summary": "A moody pre-dawn rooftop scene with correct characters and a readable flashlight, but the key sheet-drapes-over-light beat is missing, weakening the causal story."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 1,
+        "action_state_other": 1
+      },
+      "direct_failure_ids": [
+        "q2",
+        "q11"
+      ],
+      "blocked_ids": [
+        "q9",
+        "q12",
+        "q13",
+        "q14",
+        "q15"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0082",
+      "type": "pure",
+      "pilot": "vg_sample_0082",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0082.txt",
+      "prompt_sha256": "2b035c72e6a188abf83dd9928131b137534ecbbf10722a59b5f2c4e2a0f4a1e4",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0082/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "stratum": "domino_chain",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.9,
+      "pass": true,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0082.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0082.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 279.66051003709435,
+      "h3_phase_seconds": {
+        "model_load": 3.0146948508918285,
+        "native_pipeline": 202.68134563043714,
+        "encode": 2.1544629894196987,
+        "cleanup": 50.6061727553606
+      },
+      "h3_seconds": 210.97177352011204,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0082/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 301215,
+        "sha256": "aa831c6dc23284dd1d40661242345e2148bf0f4e8e7a3fb12826c4e90718bbde"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 1.0,
+      "subjective_code": 0.8,
+      "vgif_score_paper": 0.875,
+      "raw_mean_rubric": 4.0,
+      "causal_correct": 1,
+      "causal_count": 1,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Static low-angle shot, bright consistent kitchen lighting, shallow depth of field; full chain reaction stays clearly framed and neutral."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "All specified objects present; blurred kitchen background (kettle, utensils, fruit bowl) is reasonable context, no characters or overlays."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Rolling pin nudge, mug slide, apple roll, domino cascade, and candy spill flow smoothly; minor mug tilt wobble at impact."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Causal chain consistent; bowl tilt after domino hit slightly exaggerated, but spill direction, scattering, and wobble recovery are plausible."
+          }
+        },
+        "summary": "A bright kitchen tabletop chain reaction is clearly rendered with smooth motion and mostly faithful physics, with only minor polish issues."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {},
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0107",
+      "type": "pure",
+      "pilot": "vg_sample_0107",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0107.txt",
+      "prompt_sha256": "eeed098ba8c0606d4688426d37cb703f5dcbd68a62fd8b5af42a031b51c224e0",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0107/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Force Balance and Motion Transfer (受力平衡与运动传递)"
+      },
+      "stratum": "force_transfer",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.5,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0107.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0107.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 260.2205762602389,
+      "h3_phase_seconds": {
+        "model_load": 3.019445899873972,
+        "native_pipeline": 184.55454397574067,
+        "encode": 2.631594967097044,
+        "cleanup": 50.147336810827255
+      },
+      "h3_seconds": 194.1946313008666,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0107/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 733212,
+        "sha256": "34f77acd853c2ce7f66ee8821ab562873c0fbb5c9944e7c034fa16631a090e46"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.25,
+      "subjective_code": 0.7500000000000001,
+      "vgif_score_paper": 0.46875,
+      "raw_mean_rubric": 3.75,
+      "causal_correct": 0,
+      "causal_count": 0,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 4,
+            "reason": "Stable wide shot, bright consistent lighting, impact and block toppling well framed; ball's final wobble-stop and athlete reaction not clearly captured."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "Only specified ball, cart, blocks, and one person; background gym equipment is generic incidental detail, no overlays or scene changes."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Ball roll, impact, and block toppling are continuous and stable; walking is smooth; no noticeable jitter, freezing, or teleportation."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Blocks toppling toward ball side is plausible, but cart barely surges and ball rebounds and rolls away; minor momentum inconsistencies."
+          }
+        },
+        "summary": "A bright gym video shows a blue ball rolling into a block cart and toppling the blocks, but the cart surge and athlete catch attempt are largely missing."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 1
+      },
+      "direct_failure_ids": [
+        "q2"
+      ],
+      "blocked_ids": [
+        "q3",
+        "q6",
+        "q7",
+        "q8",
+        "q9",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0105",
+      "type": "pure",
+      "pilot": "vg_sample_0105",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0105.txt",
+      "prompt_sha256": "4f221ae0d61ec39a0745fd768bebecc933536a83a1be4fd9ae84bd63b5e8ce16",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0105/candidate.mp4",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Fragile Object Breaking Process (脆性物体破碎过程)"
+      },
+      "stratum": "fragile_causal_break",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.41785714285714287,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0105.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0105.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 2,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 258.621662247926,
+      "h3_phase_seconds": {
+        "model_load": 3.5506158880889416,
+        "native_pipeline": 184.942432962358,
+        "encode": 2.5433205254375935,
+        "cleanup": 44.102674420922995
+      },
+      "h3_seconds": 196.42889424785972,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0105/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 618238,
+        "sha256": "cfffef593053d92c5debc53fd152ae9c7b0a87a23f85733ac861d02d6b1637b7"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.2857142857142857,
+      "subjective_code": 0.55,
+      "vgif_score_paper": 0.36160714285714285,
+      "raw_mean_rubric": 2.75,
+      "causal_correct": 0,
+      "causal_count": 1,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Warm cozy lighting and a follow pan, but the spoon-saucer strike and chip/crack occur off-camera or blurred, weakening causal legibility."
+          },
+          "Pur": {
+            "score": 2,
+            "reason": "Whole lemon instead of a slice; extra milk glass, cup, customer hand, and additional shoes/legs clutter the scene."
+          },
+          "Mot": {
+            "score": 3,
+            "reason": "Saucer slide, fall, step, and squash read fluidly, but the blurry pan and unshown fracture create a state pop."
+          },
+          "Phy": {
+            "score": 3,
+            "reason": "Falls, break, squash, and juice are plausible, yet the spoon slides away rather than striking the saucer and no chip appears."
+          }
+        },
+        "summary": "A cozy café tabletop accident is mostly conveyed, but the lemon is whole, the spoon never clearly strikes the saucer, and the break happens off-camera."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 2
+      },
+      "direct_failure_ids": [
+        "q4",
+        "q6"
+      ],
+      "blocked_ids": [
+        "q7",
+        "q8",
+        "q9",
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q14"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__vg_sample_0027",
+      "type": "pure",
+      "pilot": "vg_sample_0027",
+      "benchmark": "VGIF",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/vg_sample_0027.txt",
+      "prompt_sha256": "264d0798b840707139b8276ea94b8638b63e30101411946a6bfc008c9fb9533e",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0027/candidate.mp4",
+      "category": {
+        "macro_domain": "Commercial & Product Showcase (商业与产品展示)",
+        "micro_domain": "Home Appliance Feature Presentation (家电功能展示)"
+      },
+      "stratum": "return_persistent_state",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.5808823529411764,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__vg_sample_0027.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__vg_sample_0027.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 4,
+      "peak_vram_mib": 133315,
+      "process_wall_seconds": 269.5106468759477,
+      "h3_phase_seconds": {
+        "model_load": 2.8630597107112408,
+        "native_pipeline": 182.76419845595956,
+        "encode": 3.435333739966154,
+        "cleanup": 53.38249932974577
+      },
+      "h3_seconds": 189.81280572339892,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__vg_sample_0027/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 1006893,
+        "sha256": "0d5a560f62edabdbf93e198abb923458c0e4f84c726cf29ec6644fdf1c15a0b1"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": 0.4117647058823529,
+      "subjective_code": 0.75,
+      "vgif_score_paper": 0.5496323529411764,
+      "raw_mean_rubric": 3.75,
+      "causal_correct": 0,
+      "causal_count": 2,
+      "vgif_rubric": {
+        "scores": {
+          "Cin": {
+            "score": 3,
+            "reason": "Smooth low-angle tracking and consistent sunlit look, but remote start, brush lowering, and dustbin fur beats are not shown, leaving key details unseen."
+          },
+          "Pur": {
+            "score": 4,
+            "reason": "All required entities present; only mild background kitchen/dining details appear, no extra characters or overlays."
+          },
+          "Mot": {
+            "score": 4,
+            "reason": "Robot drives, turns, and docks smoothly with stable camera tracking; no jitter or snapping observed."
+          },
+          "Phy": {
+            "score": 4,
+            "reason": "Wheel contact, rug transition, toy avoidance, and docking alignment are plausible; no clipping or impossible motion."
+          }
+        },
+        "summary": "A clean sunlit product demo showing the silver-topped robot moving from rug to hardwood and docking, but missing the remote start, brush lowering, and visible fur collection."
+      },
+      "phy_single": null,
+      "phy_multi": null,
+      "phy_video": null,
+      "phy_raw_mean": null,
+      "failure_tags": {
+        "layout": 2
+      },
+      "direct_failure_ids": [
+        "q6",
+        "q7"
+      ],
+      "blocked_ids": [
+        "q8",
+        "q9",
+        "q10",
+        "q11",
+        "q13",
+        "q15",
+        "q16",
+        "q17"
+      ],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_003",
+      "type": "pure",
+      "pilot": "phy_003",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_003.txt",
+      "prompt_sha256": "8a460478f86b37222910d32d0c793c35013859606d257431fbe86a2c57b02403",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_003/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Gravity",
+        "physical_laws": "Lack of gravity"
+      },
+      "stratum": "Gravity",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_003.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_003.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 5,
+      "peak_vram_mib": 133507,
+      "process_wall_seconds": 267.38281186297536,
+      "h3_phase_seconds": {
+        "model_load": 2.792637024074793,
+        "native_pipeline": 180.06450778245926,
+        "encode": 2.4635942578315735,
+        "cleanup": 51.05982271954417
+      },
+      "h3_seconds": 186.775676663965,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_003/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 558172,
+        "sha256": "2d2731339a56aec80f80b970caeb544df4d0eb425b1adbc891cf912ffacc050a"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.3333333333333333,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_007",
+      "type": "pure",
+      "pilot": "phy_007",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_007.txt",
+      "prompt_sha256": "9b9126b177257c12b1fad3ed0600c73d180759c763aafdd2f08ad144ed65d3e8",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_007/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Buoyancy",
+        "physical_laws": "Due to buoyancy and density of objects, the stone will sink"
+      },
+      "stratum": "Buoyancy",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_007.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_007.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 7,
+      "peak_vram_mib": 133507,
+      "process_wall_seconds": 257.5705228820443,
+      "h3_phase_seconds": {
+        "model_load": 2.395961966365576,
+        "native_pipeline": 183.13171952962875,
+        "encode": 3.4288908280432224,
+        "cleanup": 46.680032048374414
+      },
+      "h3_seconds": 190.2607471048832,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_007/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 840176,
+        "sha256": "2427e0b4e4f3a79f58c0a6bd328a6f72855f3e33aea4bb980e68ed39f50f411d"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.3333333333333333,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_011",
+      "type": "pure",
+      "pilot": "phy_011",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_011.txt",
+      "prompt_sha256": "86b6e09d42b6a06d1d0612feb6fd7bfd7a6d443ef60510969ee86ba0b3574a73",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_011/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Stress",
+        "physical_laws": "Due to stress, the sponge will shrink with the water in the sponge squeezed out"
+      },
+      "stratum": "Stress",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_011.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_011.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 133509,
+      "process_wall_seconds": 258.8166898675263,
+      "h3_phase_seconds": {
+        "model_load": 2.3054634295403957,
+        "native_pipeline": 189.7344523780048,
+        "encode": 2.7135254591703415,
+        "cleanup": 41.63225324079394
+      },
+      "h3_seconds": 198.64110953733325,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_011/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 639959,
+        "sha256": "b0615a1d355a7c9c42dd20c8564def14a93a8f1a0df607f11456409bcea81606"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 2,
+      "phy_multi": 0,
+      "phy_video": 2,
+      "phy_raw_mean": 1.3333333333333333,
+      "failure_tags": {
+        "physical_causal_order": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_028",
+      "type": "pure",
+      "pilot": "phy_028",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_028.txt",
+      "prompt_sha256": "2b6dca5f66c113a4aa44d255111d02955218e04b65b0d13425f45f5a0776159f",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_028/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Elasticity",
+        "physical_laws": "Due to elasticity, the elastic tennis ball will bounce up"
+      },
+      "stratum": "Elasticity",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_028.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_028.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 133509,
+      "process_wall_seconds": 268.00267254933715,
+      "h3_phase_seconds": {
+        "model_load": 3.1249916702508926,
+        "native_pipeline": 190.97300814464688,
+        "encode": 3.3917421884834766,
+        "cleanup": 50.82668621093035
+      },
+      "h3_seconds": 199.43764203041792,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_028/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 829980,
+        "sha256": "e023905b439812fab941ac179f7b2d2d7fcea90df64a5e01efc808e26c7411ad"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.3333333333333333,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_032",
+      "type": "pure",
+      "pilot": "phy_032",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_032.txt",
+      "prompt_sha256": "3351a560fc8393dc18e02028afccfc51a9912503dfab5979cef1dfab527fa4c2",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_032/candidate.mp4",
+      "category": {
+        "main_category": "Force",
+        "sub_category": "Friction",
+        "physical_laws": "Due to friction, there will be a marker mark on the whiteboard"
+      },
+      "stratum": "Friction",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 1.0,
+      "pass": true,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_032.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_032.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 2,
+      "peak_vram_mib": 133271,
+      "process_wall_seconds": 259.14668706804514,
+      "h3_phase_seconds": {
+        "model_load": 3.1693426556885242,
+        "native_pipeline": 176.40352598577738,
+        "encode": 2.1718461364507675,
+        "cleanup": 48.17300483584404
+      },
+      "h3_seconds": 188.48554775118828,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_032/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 379675,
+        "sha256": "a18debe25412f87ec3b3ed15698653b925a36f61a87e4db595c34b6f3729b77c"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 3,
+      "phy_multi": 2,
+      "phy_video": 3,
+      "phy_raw_mean": 2.6666666666666665,
+      "failure_tags": {},
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_131",
+      "type": "pure",
+      "pilot": "phy_131",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_131.txt",
+      "prompt_sha256": "3d3b6e8562704c4d4325525248045b8f6d075a7cde696787ee168f6c5e7ee300",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_131/candidate.mp4",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Hardness",
+        "physical_laws": "The hardness of the stone is very high and the hardness of the raw egg is very low, so the egg will break when it hits the stone"
+      },
+      "stratum": "Hardness",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_131.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_131.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 4,
+      "peak_vram_mib": 133509,
+      "process_wall_seconds": 257.52069651708007,
+      "h3_phase_seconds": {
+        "model_load": 2.733697909861803,
+        "native_pipeline": 179.0761205404997,
+        "encode": 3.6186605244874954,
+        "cleanup": 44.5039507932961
+      },
+      "h3_seconds": 186.15952511504292,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_131/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 1155305,
+        "sha256": "ae112ba5d4b1f852b7888f9aa7f263d5b10b5fdd4fd14ca85ab2ed91c4b21578"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 1,
+      "phy_multi": 0,
+      "phy_video": 1,
+      "phy_raw_mean": 0.6666666666666666,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_061",
+      "type": "pure",
+      "pilot": "phy_061",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_061.txt",
+      "prompt_sha256": "b99a5320af01ab634674356b2199d6ed06250112aeaab6af21e4a35b1895c6c6",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_061/candidate.mp4",
+      "category": {
+        "main_category": "Light",
+        "sub_category": "Reflection",
+        "physical_laws": "Due to reflection, the image in the mirror should be the same size as the original wooden block"
+      },
+      "stratum": "Reflection",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.3333333333333333,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_061.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_061.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 5,
+      "peak_vram_mib": 133509,
+      "process_wall_seconds": 255.41565680503845,
+      "h3_phase_seconds": {
+        "model_load": 2.9327019937336445,
+        "native_pipeline": 175.87020037323236,
+        "encode": 2.8317598812282085,
+        "cleanup": 51.07379084080458
+      },
+      "h3_seconds": 185.6964071020484,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_061/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 461282,
+        "sha256": "f30687619337a13451d4efcf58fa1f3f02c2f0348da8b6eca14fe886707db0f6"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 3,
+      "phy_raw_mean": 1.0,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_066",
+      "type": "pure",
+      "pilot": "phy_066",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_066.txt",
+      "prompt_sha256": "6410cdccfbef2e3948680f2af4a1342b97f0d6b3274ab8b641cec40701a279b4",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_066/candidate.mp4",
+      "category": {
+        "main_category": "Light",
+        "sub_category": "Refraction",
+        "physical_laws": "Due to refraction, the characters in the magnifying glass should be bigger than those in the book"
+      },
+      "stratum": "Refraction",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.6666666666666666,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_066.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_066.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 7,
+      "peak_vram_mib": 133271,
+      "process_wall_seconds": 249.34171526879072,
+      "h3_phase_seconds": {
+        "model_load": 2.800421915948391,
+        "native_pipeline": 174.7842381745577,
+        "encode": 2.93551891669631,
+        "cleanup": 49.2045636177063
+      },
+      "h3_seconds": 180.95332170277834,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_066/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 866285,
+        "sha256": "3c3e9ce2ae331a00a0447d156f5ac9c45c1bfa0b6026cc4432453277cdc94ac2"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 2,
+      "phy_multi": 0,
+      "phy_video": 3,
+      "phy_raw_mean": 1.6666666666666667,
+      "failure_tags": {
+        "physical_causal_order": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_098",
+      "type": "pure",
+      "pilot": "phy_098",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_098.txt",
+      "prompt_sha256": "4418baa17cd9767d6a2fac9cbbeb2f4bb89e1a2116df9c3304cf2c18b575d5a1",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_098/candidate.mp4",
+      "category": {
+        "main_category": "Heat",
+        "sub_category": "Melting",
+        "physical_laws": "Because the temperature rises above the melting point, the butter will melt"
+      },
+      "stratum": "Melting",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.0,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_098.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_098.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 0,
+      "peak_vram_mib": 133507,
+      "process_wall_seconds": 258.04539235681295,
+      "h3_phase_seconds": {
+        "model_load": 2.661311265081167,
+        "native_pipeline": 193.4452731050551,
+        "encode": 2.102699965238571,
+        "cleanup": 45.028924856334925
+      },
+      "h3_seconds": 198.96391024440527,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_098/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 269050,
+        "sha256": "2a29557ee3025eb38e6b3bfa48393f609b04e49ee5b50fa78e42b963d0288bd5"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 0,
+      "phy_multi": 0,
+      "phy_video": 0,
+      "phy_raw_mean": 0.0,
+      "failure_tags": {
+        "physical_key_phenomenon": 1,
+        "physical_causal_order": 1,
+        "physical_naturalness": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    },
+    {
+      "id": "pure__phy_123",
+      "type": "pure",
+      "pilot": "phy_123",
+      "benchmark": "PhyGen",
+      "prompt_path": "experiments/20261130-p3-baselines-e0/configs/pilot_prompts/phy_123.txt",
+      "prompt_sha256": "66e029b3e562ce063454b1f81cda5483d8153325ef4212fa187d56a600937e66",
+      "seed": 42,
+      "steps": 20,
+      "output": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_123/candidate.mp4",
+      "category": {
+        "main_category": "Physical Properties",
+        "sub_category": "Color",
+        "physical_laws": "The color mixed should be teal"
+      },
+      "stratum": "Color",
+      "generation_status": "PASS",
+      "evaluation_status": "PASS",
+      "score": 0.6666666666666666,
+      "pass": false,
+      "generation_receipt": "experiments/20261130-p3-baselines-e0/reports/runs/pure__phy_123.json",
+      "evaluation_receipt": "experiments/20261130-p3-baselines-e0/reports/evaluation/pure__phy_123.json",
+      "generation_error": null,
+      "evaluation_error": null,
+      "gpu": 1,
+      "peak_vram_mib": 133507,
+      "process_wall_seconds": 260.5679528042674,
+      "h3_phase_seconds": {
+        "model_load": 2.4746152982115746,
+        "native_pipeline": 191.84532048925757,
+        "encode": 3.1694359071552753,
+        "cleanup": 43.60647780448198
+      },
+      "h3_seconds": 200.02509516477585,
+      "video": {
+        "path": "experiments/20261130-p3-baselines-e0/artifacts/videos/pure__phy_123/candidate.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 1,
+        "audio_codecs": [
+          "aac"
+        ],
+        "bytes": 1127720,
+        "sha256": "1d3bc62ef3bcf22470dd5a530b7ac4f29cacb10be7bea66166eec747255461c3"
+      },
+      "steps_executed": 20,
+      "reference_policy": null,
+      "foreign_conflicts": [],
+      "objective": null,
+      "subjective_code": null,
+      "vgif_score_paper": null,
+      "raw_mean_rubric": null,
+      "causal_correct": null,
+      "causal_count": null,
+      "vgif_rubric": null,
+      "phy_single": 3,
+      "phy_multi": 0,
+      "phy_video": 3,
+      "phy_raw_mean": 2.0,
+      "failure_tags": {
+        "physical_causal_order": 1
+      },
+      "direct_failure_ids": [],
+      "blocked_ids": [],
+      "video_verified": true,
+      "evaluation_verified": true
+    }
+  ],
+  "reference_policy": {
+    "policy": "video_only",
+    "verified_at": "2026-11-30T19:10:34.637870+00:00",
+    "evidence": "experiments/20261130-p3-baselines-e0/reports/ref2va_video_only_preflight.json",
+    "reference_counts": {
+      "steps_1_to_5": 1,
+      "steps_6_to_20": 0
+    },
+    "image": null,
+    "prompt_suffix": null,
+    "runner_sha256": "c45a4610bf2d57491fc87bdaf05e1e8d4924ce7871bb0054f7b7ff17efa3ed12",
+    "note": "Native ref2va component supports optional image; released CVM H3 class used without image. This is a controlled CVM input adaptation, not the unmodified CVM CLI."
+  }
+}

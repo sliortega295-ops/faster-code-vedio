@@ -1,0 +1,606 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "pillar",
+      "label": "mirrored pillar",
+      "pos": [
+        -3.099441528431335e-07,
+        1.25,
+        -1.0
+      ],
+      "color_id": "blue",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.6,
+        2.5,
+        0.6
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 3.5,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 3.8,
+          "scale": [
+            1.05,
+            1.02,
+            1.05
+          ]
+        },
+        {
+          "t_sec": 4.2,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "courier",
+      "label": "delivery courier",
+      "pos": [
+        -2.5,
+        0.9,
+        2.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.135,
+            0.378,
+            0.09
+          ],
+          "pos": [
+            0.0,
+            0.7020000000000001,
+            0.0
+          ],
+          "id": "head"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.195,
+            0.7020000000000001,
+            0.11399999999999999
+          ],
+          "pos": [
+            0.0,
+            0.162,
+            0.0
+          ],
+          "id": "torso"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.065,
+            0.666,
+            0.042
+          ],
+          "pos": [
+            -0.1425,
+            0.135,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -16
+          ],
+          "id": "arm_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.065,
+            0.666,
+            0.042
+          ],
+          "pos": [
+            0.1425,
+            0.135,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            16
+          ],
+          "id": "arm_r",
+          "keyframes": [
+            {
+              "t_sec": 0.0,
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "t_sec": 2.0,
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "t_sec": 3.0,
+              "rot": [
+                -70,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "t_sec": 5.16,
+              "rot": [
+                -70,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.075,
+            0.666,
+            0.051000000000000004
+          ],
+          "pos": [
+            -0.06,
+            -0.54,
+            0.0
+          ],
+          "id": "leg_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.075,
+            0.666,
+            0.051000000000000004
+          ],
+          "pos": [
+            0.06,
+            -0.54,
+            0.0
+          ],
+          "id": "leg_r"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.135,
+            0.078
+          ],
+          "pos": [
+            -0.06,
+            -0.8316,
+            0.018
+          ],
+          "id": "foot_l"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.08,
+            0.135,
+            0.078
+          ],
+          "pos": [
+            0.06,
+            -0.8316,
+            0.018
+          ],
+          "id": "foot_r"
+        }
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -2.5,
+            0.9,
+            2
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "pos": [
+            -0.3,
+            0.9,
+            0.5
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            -0.3,
+            0.9,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woman",
+      "label": "woman with suitcase",
+      "pos": [
+        2.5,
+        0.85,
+        1.5
+      ],
+      "color_id": "yellow",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.12150000000000001,
+            0.357,
+            0.075
+          ],
+          "pos": [
+            0.0,
+            0.663,
+            0.0
+          ],
+          "id": "head"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.17550000000000002,
+            0.663,
+            0.095
+          ],
+          "pos": [
+            0.0,
+            0.153,
+            0.0
+          ],
+          "id": "torso"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.0585,
+            0.629,
+            0.035
+          ],
+          "pos": [
+            -0.12825,
+            0.1275,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            -16
+          ],
+          "id": "arm_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.0585,
+            0.629,
+            0.035
+          ],
+          "pos": [
+            0.12825,
+            0.1275,
+            0.0
+          ],
+          "rot": [
+            0,
+            0,
+            16
+          ],
+          "id": "arm_r"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.0675,
+            0.629,
+            0.0425
+          ],
+          "pos": [
+            -0.054,
+            -0.51,
+            0.0
+          ],
+          "id": "leg_l"
+        },
+        {
+          "type": "capsule",
+          "size": [
+            0.0675,
+            0.629,
+            0.0425
+          ],
+          "pos": [
+            0.054,
+            -0.51,
+            0.0
+          ],
+          "id": "leg_r"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07200000000000001,
+            0.1275,
+            0.065
+          ],
+          "pos": [
+            -0.054,
+            -0.7854,
+            0.015
+          ],
+          "id": "foot_l"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07200000000000001,
+            0.1275,
+            0.065
+          ],
+          "pos": [
+            0.054,
+            -0.7854,
+            0.015
+          ],
+          "id": "foot_r"
+        }
+      ],
+      "grounded": true
+    },
+    {
+      "id": "door_l",
+      "label": "left elevator door",
+      "pos": [
+        -0.8249993801116943,
+        1.1,
+        -1.0
+      ],
+      "color_id": "green",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        0.05,
+        2.2,
+        1.0
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -0.8249993801116943,
+            1.1,
+            -1.0
+          ]
+        },
+        {
+          "t_sec": 4.0,
+          "pos": [
+            -0.8249993801116943,
+            1.1,
+            -1.0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            -0.3449993801116943,
+            1.1,
+            -1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "door_r",
+      "label": "right elevator door",
+      "pos": [
+        0.8249996900558471,
+        1.1,
+        -1.0
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        0.05,
+        2.2,
+        1.0
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            0.8249996900558471,
+            1.1,
+            -1.0
+          ]
+        },
+        {
+          "t_sec": 4.0,
+          "pos": [
+            0.8249996900558471,
+            1.1,
+            -1.0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            0.34499969005584713,
+            1.1,
+            -1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      3.2179606205937645,
+      2.7429434971184588,
+      10.216947418172012
+    ],
+    "target": [
+      -0.011236695414671871,
+      1.2743055436346264,
+      0.27850000040233125
+    ],
+    "span": 4.7258115837651085
+  },
+  "events": [
+    {
+      "id": "approach",
+      "type": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "start_sec": 0,
+      "end_sec": 2.5,
+      "evidence": [
+        "courier"
+      ]
+    },
+    {
+      "id": "raise",
+      "type": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "start_sec": 2,
+      "end_sec": 3,
+      "evidence": [
+        "courier"
+      ]
+    },
+    {
+      "id": "scan",
+      "type": "contact",
+      "subjects": [
+        "courier",
+        "pillar"
+      ],
+      "start_sec": 3,
+      "end_sec": 3.5,
+      "evidence": [
+        "courier",
+        "pillar"
+      ]
+    },
+    {
+      "id": "glow",
+      "type": "deform",
+      "subjects": [
+        "pillar"
+      ],
+      "start_sec": 3.5,
+      "end_sec": 4.2,
+      "evidence": [
+        "pillar"
+      ]
+    },
+    {
+      "id": "shut",
+      "type": "motion",
+      "subjects": [
+        "door_l",
+        "door_r"
+      ],
+      "start_sec": 4,
+      "end_sec": 5.16,
+      "evidence": [
+        "door_l",
+        "door_r"
+      ]
+    },
+    {
+      "id": "stand",
+      "type": "hold",
+      "subjects": [
+        "woman"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "woman"
+      ]
+    }
+  ]
+}

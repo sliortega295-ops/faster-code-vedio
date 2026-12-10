@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "384f409456780a76164d88771898d11be44afe3da61b723e1f42aecb1f59011b",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "e1f999590b409379ecf6d15bdef351c3c8c69a80127abfb96f4deb1f35bcf526",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e1f999590b409379ecf6d15bdef351c3c8c69a80127abfb96f4deb1f35bcf526",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 159,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.767923217266798,
+      "finished_at": "2026-12-08T21:23:51.503695+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:39.735654+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a black humanoid figure being lowered by a red crane onto a green block, and a blue cylinder (not a ceramic vase) that remains stationary on the ground. The prompt requires a statue to be lowered and a ceramic vase to be lifted upwards. The statue is present and lowered, but the vase is absent (replaced by a static cylinder) and no upward lifting action occurs. The spatial layout is consistent, and the visual rendering is stable, but the core actions and object identities do not match the prompt.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 11.769588124006987,
+  "wall_seconds": 12.040528569370508,
+  "finished_at": "2026-12-08T21:23:51.505273+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 159,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_motion_0194/candidate.mp4"
+}

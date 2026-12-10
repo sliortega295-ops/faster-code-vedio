@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "101e65b43a7b96906510d18e7bbb7cc001645deef3418098d166243d5dbbb195",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "e9856c32d2679d538302365bd4811e72cfc546bb3fe27a3e27aae6f720407165",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e9856c32d2679d538302365bd4811e72cfc546bb3fe27a3e27aae6f720407165",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.394373711198568,
+      "finished_at": "2026-12-08T04:27:01.065196+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:53.670712+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a girl walking on the left of an elephant. The video shows a green humanoid figure and a red, four-legged robot-like object. A real elephant only appears in the far background in the final two frames, and the green figure is not positioned to its left. The core subjects and their spatial relationship are entirely incorrect.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 7.395841147750616,
+  "wall_seconds": 7.639942936599255,
+  "finished_at": "2026-12-08T04:27:01.066583+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_spatial_0088/candidate.mp4"
+}

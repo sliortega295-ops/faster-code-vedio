@@ -1,0 +1,122 @@
+{
+  "inventory_ids": [
+    "tractor",
+    "field"
+  ],
+  "requirements": [
+    {
+      "id": "move",
+      "kind": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "description": "tractor moves left across field",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "tracks",
+      "kind": "contact",
+      "subjects": [
+        "tractor",
+        "field"
+      ],
+      "description": "large rear tires press into soil leaving deep defined tracks",
+      "signal": "contact"
+    }
+  ],
+  "covered_requirements": [
+    "move",
+    "tracks"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "move",
+      "kind": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "actors": [
+        "tractor"
+      ],
+      "requirement": "move",
+      "start": 0,
+      "end": 5.168,
+      "direction": "left",
+      "after": "tracks",
+      "frame_exit": false,
+      "evidence": [
+        "tractor"
+      ]
+    },
+    {
+      "id": "tracks",
+      "kind": "contact",
+      "subjects": [
+        "tractor",
+        "field"
+      ],
+      "actors": [
+        "tractor"
+      ],
+      "requirement": "tracks",
+      "start": 0,
+      "end": 5.168,
+      "signal": "contact",
+      "evidence": [
+        "tractor",
+        "field"
+      ]
+    }
+  ],
+  "palette": {
+    "field": "red",
+    "tractor": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "tractor",
+    "field"
+  ],
+  "directional_events": [
+    "move"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

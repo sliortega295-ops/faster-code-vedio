@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "at": "2026-12-08T01:04:00.357903+00:00",
+  "leased_cards": [
+    4,
+    7
+  ],
+  "phases": {
+    "bam_gate": {
+      "status": "PASS",
+      "sha256": "b6148caa6b39c8b6652336379574d42e48e75db8935862a4494bc6ac2d1a46db",
+      "leased": [
+        4,
+        7
+      ]
+    },
+    "cvm_coding": {
+      "status": "PASS",
+      "sha256": "d132073477503a07dd2d12c1d57b96dbf8848398fbc5f5031c10d2d12910b6ef",
+      "leased": [
+        4,
+        7
+      ]
+    },
+    "cvm_cpu": {
+      "status": "PASS",
+      "sha256": "f8a39cd88b22366aae972bd08b44314233904a9480aab8ebe0a50727d5f0544b",
+      "leased": []
+    },
+    "eval": {
+      "status": "PASS",
+      "sha256": "60ef6aa5f9c00e0355625c3bf324bb42631557608318d3e8ab1444105193e078",
+      "leased": [
+        4,
+        7
+      ]
+    },
+    "native": {
+      "status": "PASS",
+      "sha256": "0974015dbea276e3ee6617ca1660d6738a4ec755fa64607bfc28d3e15405f7c5",
+      "leased": [
+        4,
+        7
+      ]
+    },
+    "native_parity": {
+      "status": "PASS",
+      "sha256": "28493dc3cf978b508a232c2a52d62b763740d96a74b3ea4f5f93e7c739fd3f1c",
+      "leased": [
+        4
+      ]
+    },
+    "phase2_render": {
+      "status": "PASS",
+      "sha256": "61467f84cce247f683052a77ee15ea44d996a655e906a9e70c4aa0df0619c3a6",
+      "leased": [
+        4,
+        7
+      ]
+    },
+    "recovery_eval_import_legacy_manifest/eval_cleanup.json": {
+      "status": "PASS",
+      "sha256": "7a205c903bf8c2d6cd33affab61a416e47a6f34ba5ce1e9508ccebb0bbe65242",
+      "leased": [
+        4,
+        7
+      ]
+    },
+    "recovery_1796691646_eval/eval_cleanup.json": {
+      "status": "PASS",
+      "sha256": "7a205c903bf8c2d6cd33affab61a416e47a6f34ba5ce1e9508ccebb0bbe65242",
+      "leased": [
+        4,
+        7
+      ]
+    }
+  },
+  "all_own_processes_gone": true,
+  "live_own": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "owned_compute_apps": [],
+  "foreign_processes_never_signaled": true,
+  "foreign_compute_apps_observed": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "physical_zero_by_card": {
+    "4": true,
+    "7": true
+  },
+  "strict_all_leased_zero": true,
+  "physical_zero_release_evidence_by_card": {
+    "4": [
+      {
+        "phase": "bam_gate",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/bam_gate_cleanup.json",
+        "sha256": "b6148caa6b39c8b6652336379574d42e48e75db8935862a4494bc6ac2d1a46db",
+        "at": "2026-12-07T21:06:32.847504+00:00"
+      },
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/eval_cleanup.json",
+        "sha256": "60ef6aa5f9c00e0355625c3bf324bb42631557608318d3e8ab1444105193e078",
+        "at": "2026-12-08T01:03:55.148496+00:00"
+      },
+      {
+        "phase": "native",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/native_cleanup.json",
+        "sha256": "0974015dbea276e3ee6617ca1660d6738a4ec755fa64607bfc28d3e15405f7c5",
+        "at": "2026-12-07T20:15:12.382792+00:00"
+      },
+      {
+        "phase": "native_parity",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/native_parity_cleanup.json",
+        "sha256": "28493dc3cf978b508a232c2a52d62b763740d96a74b3ea4f5f93e7c739fd3f1c",
+        "at": "2026-12-07T19:56:45.194851+00:00"
+      },
+      {
+        "phase": "phase2_render",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/phase2_render_cleanup.json",
+        "sha256": "61467f84cce247f683052a77ee15ea44d996a655e906a9e70c4aa0df0619c3a6",
+        "at": "2026-12-08T00:26:55.254259+00:00"
+      },
+      {
+        "phase": "recovery_eval_import_legacy_manifest/eval_cleanup.json",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/recovery_eval_import_legacy_manifest/eval_cleanup.json",
+        "sha256": "7a205c903bf8c2d6cd33affab61a416e47a6f34ba5ce1e9508ccebb0bbe65242",
+        "at": "2026-12-08T00:43:21.753885+00:00"
+      },
+      {
+        "phase": "recovery_1796691646_eval/eval_cleanup.json",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/recovery_1796691646_eval/eval_cleanup.json",
+        "sha256": "7a205c903bf8c2d6cd33affab61a416e47a6f34ba5ce1e9508ccebb0bbe65242",
+        "at": "2026-12-08T00:43:21.753885+00:00"
+      }
+    ],
+    "7": [
+      {
+        "phase": "bam_gate",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/bam_gate_cleanup.json",
+        "sha256": "b6148caa6b39c8b6652336379574d42e48e75db8935862a4494bc6ac2d1a46db",
+        "at": "2026-12-07T21:06:32.847504+00:00"
+      },
+      {
+        "phase": "cvm_coding",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/cvm_coding_cleanup.json",
+        "sha256": "d132073477503a07dd2d12c1d57b96dbf8848398fbc5f5031c10d2d12910b6ef",
+        "at": "2026-12-07T22:28:37.547396+00:00"
+      },
+      {
+        "phase": "eval",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/eval_cleanup.json",
+        "sha256": "60ef6aa5f9c00e0355625c3bf324bb42631557608318d3e8ab1444105193e078",
+        "at": "2026-12-08T01:03:55.148496+00:00"
+      },
+      {
+        "phase": "native",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/native_cleanup.json",
+        "sha256": "0974015dbea276e3ee6617ca1660d6738a4ec755fa64607bfc28d3e15405f7c5",
+        "at": "2026-12-07T20:15:12.382792+00:00"
+      },
+      {
+        "phase": "phase2_render",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/phase2_render_cleanup.json",
+        "sha256": "61467f84cce247f683052a77ee15ea44d996a655e906a9e70c4aa0df0619c3a6",
+        "at": "2026-12-08T00:26:55.254259+00:00"
+      },
+      {
+        "phase": "recovery_eval_import_legacy_manifest/eval_cleanup.json",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/recovery_eval_import_legacy_manifest/eval_cleanup.json",
+        "sha256": "7a205c903bf8c2d6cd33affab61a416e47a6f34ba5ce1e9508ccebb0bbe65242",
+        "at": "2026-12-08T00:43:21.753885+00:00"
+      },
+      {
+        "phase": "recovery_1796691646_eval/eval_cleanup.json",
+        "receipt": "experiments/20261207-p16-unseen-holdout-beat-cvm/reports/recovery_1796691646_eval/eval_cleanup.json",
+        "sha256": "7a205c903bf8c2d6cd33affab61a416e47a6f34ba5ce1e9508ccebb0bbe65242",
+        "at": "2026-12-08T00:43:21.753885+00:00"
+      }
+    ]
+  },
+  "smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 2
+  },
+  "unreadable": {},
+  "recorded_identity_count": 2097,
+  "permanent_excluded": [
+    0,
+    6
+  ],
+  "note": "PASS means all P16 identities/context gone and zero MiB/0% on leased cards without external compute applications. Occupancy by others after release is not disturbed."
+}

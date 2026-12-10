@@ -1,0 +1,139 @@
+{
+  "stage": "P2 E1",
+  "at": "2026-11-30T15:56:30.266978+00:00",
+  "p1_summary_sha256": "5263d1363d6b3971cf3009f24ece97a8611fe7b24ebe1b1c9bd9fb7fae4ae328",
+  "p15_summary_sha256": "b915fd80548101221b1eab3f29b5fd8617bd845e80e9e987f5c60b2fd529facc",
+  "p1_eval_script_sha256": "f21badec198943f1432f6711e92194100d99ea58b14bbe452886ff2c284a000c",
+  "cases": [
+    "product_cinematography_01",
+    "scene_world_editing_01_a",
+    "physical_grounding_01",
+    "robotics_simulation_01_a"
+  ],
+  "planned_new": 54,
+  "planned_reuse": 6,
+  "new_h3": 31,
+  "new_edenlive": 23,
+  "new_axes": 216,
+  "seed": 42,
+  "h3": {
+    "steps": 20,
+    "keep": 5,
+    "pure_keep": 0,
+    "single_gpu": true,
+    "shape": [
+      960,
+      544,
+      124,
+      24
+    ]
+  },
+  "eden": {
+    "steps_per_chunk": 4,
+    "native_shape": [
+      1280,
+      704,
+      121,
+      24
+    ],
+    "effective_proxy_fps": 6,
+    "cover_semantics": "first-frame reference"
+  },
+  "render": {
+    "level0": "official original proxy for model/eval; rerender same source for geometry/time census",
+    "l1": "unlit solid semantic colors, no maps/PBR/shadows",
+    "l2": "L1 + frozen secondary hide mask; bbox<2.5% scene diagonal, projected salience<48px, protect independent motion/primary mesh per moving group; repeated static instanced micro detail handled per instance size; protect collectively primary moving assemblies made of individually micro meshes, and retain nonmesh lines/sprites/points at L2",
+    "l3": "L2 retained mesh replaced by local AABB BoxGeometry at same transform; nonmesh decorative renderables omitted",
+    "note": "runtime changes reverted after draw; source/camera/pose invariance audit; geometry stats per frame and renderer draw stats; speedup measured within same CPU workload, not file/token bitrate.",
+    "amendments": [
+      {
+        "at": "2026-11-30T16:14:10.443492+00:00",
+        "reason": "Source-only visual QA found that a tiled moving primary surface could vanish under a per-mesh threshold. General hierarchy/collective extent correction applied to every case before affected L2/L3 generation, without candidate or evaluation feedback. Only physical-grounding mask changed; preserve event-carrying lines at L2.",
+        "cases": [
+          {
+            "case": "physical_grounding_01",
+            "before_hide_count": 120,
+            "after_hide_count": 96,
+            "groups": [
+              {
+                "group": "r.148",
+                "mesh_count": 25,
+                "recovered_mesh_count": 24,
+                "estimated_collective_extent": 1.8091690869558588
+              }
+            ],
+            "rerender_levels": [
+              2,
+              3
+            ]
+          },
+          {
+            "case": "product_cinematography_01",
+            "before_hide_count": 2,
+            "after_hide_count": 2,
+            "groups": [],
+            "rerender_levels": []
+          },
+          {
+            "case": "robotics_simulation_01_a",
+            "before_hide_count": 543,
+            "after_hide_count": 543,
+            "groups": [],
+            "rerender_levels": []
+          },
+          {
+            "case": "scene_world_editing_01_a",
+            "before_hide_count": 189,
+            "after_hide_count": 189,
+            "groups": [],
+            "rerender_levels": []
+          }
+        ],
+        "archived": "experiments/20261130-p2-e1-bandwidth/artifacts/render_qa/pre_refinement"
+      }
+    ]
+  },
+  "style_test": {
+    "cases": [
+      "product_cinematography_01",
+      "scene_world_editing_01_a"
+    ],
+    "levels": [
+      "L0",
+      "L1",
+      "L3"
+    ],
+    "reference_generation": "deranged 8x8 blurred patch-shuffle",
+    "evaluation_reference": "original canonical reference to keep scoring target fixed"
+  },
+  "synthetic": {
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24,
+    "camera": "orthographic static",
+    "target": "saturated magenta sphere; spatial sizes 16/32/64/96/160 px, temporal at 160px switches cyan at source frame 60 for 2/4/8/16 frames",
+    "reference": "empty floor first frame shared, no swept size/duration leaked; prompts fixed within sweep",
+    "spatial_pass": "active target color presence >=0.8, projected position match rate >=0.7, median diameter ratio in [0.5,2.0]",
+    "temporal_pass": "event target cyan position matched; event frame recall>=0.5, precision>=0.5, interval IoU>=0.3; total target tracking>=0.7",
+    "threshold_definition": "minimum tested bin satisfying frozen objective rule, report nonmonotonicity and unresolved >largest-bin if none; no interpolation beyond tested bins",
+    "trajectory": "fixed projected center in both x and y across all nine bins, common constant velocity x world from -7.3 to +7.3; adjust ground-contact z by 2*(radius-1) under fixed orthographic camera to cancel projected Y change. First/last target offscreen for max-size 160px, shared blank reference.",
+    "source_only_amendment": {
+      "at": "2026-11-30T16:27:02.979253+00:00",
+      "reason": "Before any B model dispatch, source-only protocol review isolated target screen diameter from center velocity/height; previous radius-dependent path extent would change velocity and projected Y. Freeze a common exact screen center trajectory, archive previous 9 source renders and rerender nine. No candidate results used.",
+      "archived": "experiments/20261130-p2-e1-bandwidth/artifacts/render_qa/pre_fixed_synthetic_trajectory"
+    }
+  },
+  "evaluation": {
+    "model": "local Qwen3.8-27B",
+    "original_rubric": "same P1 payload/score weights/seed42/xhigh, nominal 2fps video loader + official stills",
+    "official_structure": "all A L1/2/3 and style-shuffle compared to same original L0 official proxy; B compared to its own synthetic canonical parameter proxy",
+    "prompt_anchored": "candidate+original prompt only",
+    "overall": "mean 3 official axes"
+  },
+  "source_repos": {
+    "CodeVideoModel": "404e03d67c2977b441622ce94411470bb84984a8",
+    "EdenLive": "2ea01626e6eaa32592a3b466d99d9739ceca35b0",
+    "MiniMax-H3": "199b7d0e1fd95e7b3eafa8c15eca692534142427"
+  }
+}

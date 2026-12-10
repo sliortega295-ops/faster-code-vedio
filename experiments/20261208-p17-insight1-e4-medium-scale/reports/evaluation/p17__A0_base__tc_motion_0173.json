@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "78636d3605a840dc3f414b00ec87bcfd1b369db88cd7699b85cfc73fd5da02bb",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "cb25516d4a71cea9623a6cc06829838348962970b7404da5e2189fc3e10dfa06",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "cb25516d4a71cea9623a6cc06829838348962970b7404da5e2189fc3e10dfa06",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.139167699962854,
+      "finished_at": "2026-12-08T04:27:15.984353+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:07.845132+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red balloon descending from mid-air and coming to rest, but it lands on a flat green patch, not a sandy beach. The core setting required by the prompt (sandy beach) is absent and contradicted by the visible green surface. The descent motion and final resting state are present and temporally consistent, but the environment mismatch is a critical failure.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 8.14041530713439,
+  "wall_seconds": 8.283171702176332,
+  "finished_at": "2026-12-08T04:27:15.985562+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_motion_0173/candidate.mp4"
+}

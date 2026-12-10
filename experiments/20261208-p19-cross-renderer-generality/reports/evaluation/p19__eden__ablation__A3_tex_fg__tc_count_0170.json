@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "fa320eb188e8331fd64fd1615adc1c528b50d6331eb8416edfeb952ec4cab18e",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "c79bc6b3675fb92afddd9a13be02f7539141aa5679508c647b765bc0bee8e9a6",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c79bc6b3675fb92afddd9a13be02f7539141aa5679508c647b765bc0bee8e9a6",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 151,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.484785165637732,
+      "finished_at": "2026-12-08T21:24:26.371136+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:14.886222+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows only one red chair, one campfire, and one teal figure, with three small colored cylinders floating nearby. The prompt explicitly requires two chairs and three people roasting marshmallows; both the chair count and the people count are wrong, and no roasting action or marshmallow interaction is visible. The scene is static across all frames, so the requested action is absent. Persistent identity and spatial stability are fine, but the core content and action requirements are unmet.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 11.48605090379715,
+  "wall_seconds": 11.726381286978722,
+  "finished_at": "2026-12-08T21:24:26.372304+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 151,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_count_0170/candidate.mp4"
+}

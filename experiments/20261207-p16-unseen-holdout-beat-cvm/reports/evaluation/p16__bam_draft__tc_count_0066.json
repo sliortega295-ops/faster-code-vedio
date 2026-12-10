@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_draft__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c3236529da0d607291b1f6eb58c0264af50d888b580391b4d50c43e93890e154",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "f828f190d11c1a79f842dda929acaef1aa9e843b2f6f04e39861cbc3f4132ab5",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "f828f190d11c1a79f842dda929acaef1aa9e843b2f6f04e39861cbc3f4132ab5",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.094367571175098,
+      "finished_at": "2026-12-08T01:03:42.063021+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:35.968529+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows exactly three red apples on a grassy surface. The apples are in continuous motion, rolling and shifting positions across the frames, which aligns perfectly with the prompt. The lighting, shadows, and texture of the grass and apples remain stable and natural throughout the sequence, with no visible artifacts or identity swaps.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 6.095616903156042,
+  "wall_seconds": 6.4193494245409966,
+  "finished_at": "2026-12-08T01:03:42.064172+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_draft__tc_count_0066/candidate.mp4"
+}

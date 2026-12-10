@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0b174dd33eac22a42f2c609e8f8d8b55063b8f1ce809a18fbd883b79a13b8f66",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "9bce203e582f1aa0bc2a9fcf0a0932208e19156d1b59aac0dc8ee5b9eda49997",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "9bce203e582f1aa0bc2a9fcf0a0932208e19156d1b59aac0dc8ee5b9eda49997",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 150,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.715432669967413,
+      "finished_at": "2026-12-08T04:25:59.115923+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:50.400380+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A red figure and a tripod are present, but the figure is not positioned to the left of the tree in the final composition; it is on the right side of the frame with the tree on the left. The 'setting up' action is not clearly shown; the tripod appears already assembled and the figure is mostly static, leaning on it. The scene is visually stable and coherent, but the key spatial requirement (photographer on the left of the tree) is not met.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.71647471934557,
+  "wall_seconds": 8.950044069439173,
+  "finished_at": "2026-12-08T04:25:59.116886+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 150,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_spatial_0006/candidate.mp4"
+}

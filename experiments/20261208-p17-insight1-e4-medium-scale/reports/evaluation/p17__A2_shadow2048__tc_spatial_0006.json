@@ -1,0 +1,48 @@
+{
+  "job": "p17__A2_shadow2048__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "01cf089768c99293b24db4a1e93f7a0414d6328681fa417f3499f745954987c5",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "86edd65e9294558092d5286ba27030acef2fb66b239aaabb9ed3b1ab03b893ce",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "86edd65e9294558092d5286ba27030acef2fb66b239aaabb9ed3b1ab03b893ce",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.324476301670074,
+      "finished_at": "2026-12-08T04:25:52.656579+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:44.331998+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "Visible evidence shows a red figure and a tripod already fully assembled on the left of a tree, with the figure holding a camera and standing still. The prompt's essential action, 'setting up a tripod,' is absent; no assembly, adjustment, or setup motion occurs across the frames. Subjects and spatial layout (photographer, tripod, tree on the left) are present and stable, but the core requested action is not performed.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.325913269072771,
+  "wall_seconds": 8.51315326616168,
+  "finished_at": "2026-12-08T04:25:52.657939+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A2_shadow2048__tc_spatial_0006/candidate.mp4"
+}

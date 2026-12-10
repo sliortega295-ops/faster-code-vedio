@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "de2728df55e0d2b6c33548e8303fcadef87edef9465308e8ec4d98988ac6013b",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "d624f0841c8a9250abdaec8a0587000c3691f7dfd8523ad397b675adeb74247b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d624f0841c8a9250abdaec8a0587000c3691f7dfd8523ad397b675adeb74247b",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.415195669978857,
+      "finished_at": "2026-12-08T21:23:19.706919+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:10.291643+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The scene shows a red sphere on a brown cube with a green object above it, not a hot air balloon and a sheep. No balloon envelope, basket, or sheep features are present, and there is no floating motion or interaction. The composition is static and does not match the requested subjects or spatial relationship.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 9.41589292883873,
+  "wall_seconds": 9.628759033977985,
+  "finished_at": "2026-12-08T21:23:19.707556+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_spatial_0103/candidate.mp4"
+}

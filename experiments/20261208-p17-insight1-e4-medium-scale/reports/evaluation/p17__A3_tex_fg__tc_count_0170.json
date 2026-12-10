@@ -1,0 +1,48 @@
+{
+  "job": "p17__A3_tex_fg__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "545b246aa769d5f7c30afbba16267da57187ae1adb2a4fbf99c3895403bc11ef",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "be934c33198fe854606dd95c864fd3f0950a769e9c2e807cc8470fc9e2cb450f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "be934c33198fe854606dd95c864fd3f0950a769e9c2e807cc8470fc9e2cb450f",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 104,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.878713734447956,
+      "finished_at": "2026-12-08T04:26:23.524079+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:16.645257+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows only two people sitting on two chairs roasting marshmallows, not three people as required. The campfire and marshmallow-roasting action are present and consistent, but the explicit count of three people is absent/contradicted.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.879865817725658,
+  "wall_seconds": 7.125530283898115,
+  "finished_at": "2026-12-08T04:26:23.525152+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A3_tex_fg__tc_count_0170/candidate.mp4"
+}

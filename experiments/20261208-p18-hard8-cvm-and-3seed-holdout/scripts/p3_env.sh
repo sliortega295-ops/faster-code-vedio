@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -e
+P3_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+P3_PROJECT="$(cd "$P3_ROOT/../.." && pwd)"
+source "$P3_PROJECT/scripts/activate.sh" "$1"
+shift
+export P3_ROOT P3_PROJECT
+export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1
+export TMPDIR="$P3_ROOT/artifacts/tmp" XDG_CACHE_HOME="$P3_ROOT/artifacts/cache"
+export HF_HOME="$XDG_CACHE_HOME/hf" TORCH_HOME="$XDG_CACHE_HOME/torch" TRITON_CACHE_DIR="$XDG_CACHE_HOME/triton"
+export TORCHINDUCTOR_CACHE_DIR="$XDG_CACHE_HOME/inductor" TORCH_EXTENSIONS_DIR="$XDG_CACHE_HOME/torch_extensions"
+export VLLM_CACHE_ROOT="$XDG_CACHE_HOME/vllm" FLASHINFER_WORKSPACE_BASE="$XDG_CACHE_HOME/flashinfer"
+export CUDA_CACHE_PATH="$XDG_CACHE_HOME/cuda" MPLCONFIGDIR="$XDG_CACHE_HOME/matplotlib" NUMBA_CACHE_DIR="$XDG_CACHE_HOME/numba"
+export PYTHONPATH="$P3_ROOT/scripts:$P3_PROJECT/repos/CodeVideoModel:$P3_PROJECT/repos/EdenLive"
+export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$CUDA_CACHE_PATH" "$HF_HOME"
+cd "$P3_ROOT"
+exec "$@"
+

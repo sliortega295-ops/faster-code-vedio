@@ -1,0 +1,160 @@
+{
+  "entities": [
+    {
+      "id": "tractor",
+      "label": "tractor",
+      "shape": "custom",
+      "size": [
+        2.5250000000000004,
+        1.725,
+        2.0
+      ],
+      "parts": [
+        {
+          "id": "rearL",
+          "shape": "cylinder",
+          "size": [
+            0.9,
+            0.9,
+            0.35
+          ],
+          "pos": [
+            -0.9,
+            -0.45,
+            0.55
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "rearR",
+          "shape": "cylinder",
+          "size": [
+            0.9,
+            0.9,
+            0.35
+          ],
+          "pos": [
+            -0.9,
+            -0.45,
+            -0.55
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "frontL",
+          "shape": "cylinder",
+          "size": [
+            0.55,
+            0.55,
+            0.3
+          ],
+          "pos": [
+            0.9,
+            -0.27,
+            0.5
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "frontR",
+          "shape": "cylinder",
+          "size": [
+            0.55,
+            0.55,
+            0.3
+          ],
+          "pos": [
+            0.9,
+            -0.27,
+            -0.5
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "color": "black"
+        },
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            1.8,
+            0.7,
+            1.3
+          ],
+          "pos": [
+            0.1,
+            0.15,
+            0
+          ],
+          "color": "green"
+        },
+        {
+          "id": "cab",
+          "shape": "box",
+          "size": [
+            0.9,
+            0.7,
+            1.1
+          ],
+          "pos": [
+            -0.4,
+            0.75,
+            0
+          ],
+          "color": "green"
+        }
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "field",
+      "label": "soil field",
+      "shape": "plane",
+      "size": [
+        10,
+        0.1,
+        6
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "move",
+      "kind": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "description": "tractor moves left across field",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "tracks",
+      "kind": "contact",
+      "subjects": [
+        "tractor",
+        "field"
+      ],
+      "description": "large rear tires press into soil leaving deep defined tracks",
+      "signal": "contact"
+    }
+  ]
+}

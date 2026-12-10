@@ -1,0 +1,47 @@
+{
+  "entities": [
+    {
+      "id": "balloon",
+      "label": "balloon",
+      "shape": "sphere",
+      "size": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "beach",
+      "label": "sandy beach",
+      "shape": "plane",
+      "size": [
+        8,
+        0.05,
+        8
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "descend",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "description": "balloon descends downward from mid-air",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "rest",
+      "kind": "contact",
+      "subjects": [
+        "balloon",
+        "beach"
+      ],
+      "description": "balloon comes to rest on beach"
+    }
+  ]
+}

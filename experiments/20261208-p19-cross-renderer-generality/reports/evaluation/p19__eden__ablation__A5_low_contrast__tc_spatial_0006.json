@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "3356e6f1b119fdcbc1865c4ee3f84c520b44c944e30d1c1dc13e008a8f3f74f0",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "ceabab1356f54fcefc77fc86c9da26a98188ca198a0bbbf7a30b5de9a6fd266f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ceabab1356f54fcefc77fc86c9da26a98188ca198a0bbbf7a30b5de9a6fd266f",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.789732459932566,
+      "finished_at": "2026-12-08T21:23:39.217376+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:30.427537+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "Visible evidence shows a static, low-contrast scene with a figure on the left, a tripod-like object in the middle, and a tree on the right. The figure never moves or performs any setup action, and the tripod remains unchanged, so the core action is absent. Spatial placement roughly matches (photographer left of tree), but the required interaction is not shown.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.791028879582882,
+  "wall_seconds": 9.018943708389997,
+  "finished_at": "2026-12-08T21:23:39.218596+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_spatial_0006/candidate.mp4"
+}

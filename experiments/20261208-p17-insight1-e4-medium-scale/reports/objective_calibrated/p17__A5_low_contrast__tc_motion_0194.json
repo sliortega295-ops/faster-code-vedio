@@ -1,0 +1,108 @@
+{
+  "job": "p17__A5_low_contrast__tc_motion_0194",
+  "status": "PASS",
+  "video_sha256": "4913c116522022ead2c18201cbde9cea45412e5b8465fc840ec1b860decd200f",
+  "protocol": "frozen P6.5 NMS=.5 / exclusive identities / late detection",
+  "result": {
+    "score": 0.20761191844940186,
+    "strict_pass": true,
+    "tracking_valid": true,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "statue": {
+        "box": [
+          421.7916259765625,
+          134.8396453857422,
+          471.0971984863281,
+          246.43994140625
+        ],
+        "confidence": 0.8167528510093689
+      },
+      "ceramic vase": {
+        "box": [
+          680.9505615234375,
+          296.5066833496094,
+          744.6500244140625,
+          395.64984130859375
+        ],
+        "confidence": 0.8989278078079224
+      }
+    },
+    "objects": [
+      {
+        "object": "statue",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          0.164276123046875,
+          72.81890106201172
+        ],
+        "signed_fraction": 0.1517060438791911,
+        "strict_correct": true,
+        "score": 0.1517060438791911,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.0728607177734375,
+            72.85445404052734
+          ]
+        }
+      },
+      {
+        "object": "ceramic vase",
+        "required_direction": "up",
+        "tracking_valid": true,
+        "net_xy_px": [
+          0.4053802490234375,
+          -126.48854064941406
+        ],
+        "signed_fraction": 0.26351779301961265,
+        "strict_correct": true,
+        "score": 0.26351779301961265,
+        "tracks": {
+          "sampled": 128,
+          "visible": 127,
+          "delta": [
+            0.31396484375,
+            -126.45298767089844
+          ]
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 262,
+      "delta": [
+        -0.0914154052734375,
+        0.035552978515625
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 2.6051641926169395
+}

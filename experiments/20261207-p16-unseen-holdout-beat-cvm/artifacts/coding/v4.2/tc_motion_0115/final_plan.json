@@ -1,0 +1,113 @@
+{
+  "placements": [
+    {
+      "id": "field",
+      "pos": [
+        0,
+        -0.05,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "tractor",
+      "pos": [
+        3,
+        0.9,
+        0
+      ],
+      "support": "field"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "tractor",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            3,
+            0.9,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -3,
+            0.9,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "rearL",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": -148
+          }
+        },
+        {
+          "id": "rearR",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": -148
+          }
+        },
+        {
+          "id": "frontL",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": -242
+          }
+        },
+        {
+          "id": "frontR",
+          "spin": {
+            "axis": "y",
+            "deg_per_sec": -242
+          }
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "move",
+      "kind": "motion",
+      "subjects": [
+        "tractor"
+      ],
+      "actors": [
+        "tractor"
+      ],
+      "requirement": "move",
+      "start": 0,
+      "end": 5.168,
+      "direction": "left",
+      "after": "tracks",
+      "frame_exit": false
+    },
+    {
+      "id": "tracks",
+      "kind": "contact",
+      "subjects": [
+        "tractor",
+        "field"
+      ],
+      "actors": [
+        "tractor"
+      ],
+      "requirement": "tracks",
+      "start": 0,
+      "end": 5.168,
+      "signal": "contact"
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

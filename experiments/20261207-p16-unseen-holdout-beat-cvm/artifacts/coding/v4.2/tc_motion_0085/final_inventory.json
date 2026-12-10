@@ -1,0 +1,149 @@
+{
+  "entities": [
+    {
+      "id": "car",
+      "label": "toy car",
+      "shape": "wheeled",
+      "size": [
+        0.6,
+        0.3,
+        0.35
+      ],
+      "role": "hero"
+    },
+    {
+      "shape": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.4
+      ],
+      "id": "b1",
+      "label": "building 1",
+      "color": "gray",
+      "role": "hero"
+    },
+    {
+      "shape": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.4
+      ],
+      "id": "b2",
+      "label": "building 2",
+      "color": "tan",
+      "role": "hero"
+    },
+    {
+      "shape": "custom",
+      "size": [
+        0.35,
+        0.5700000000000001,
+        0.35
+      ],
+      "parts": [
+        {
+          "id": "trunk",
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.25,
+            0.08
+          ],
+          "pos": [
+            0,
+            -0.15,
+            0
+          ],
+          "color": "brown"
+        },
+        {
+          "id": "canopy",
+          "shape": "sphere",
+          "size": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "pos": [
+            0,
+            0.12,
+            0
+          ],
+          "color": "green"
+        }
+      ],
+      "id": "t1",
+      "label": "tree 1",
+      "role": "hero"
+    },
+    {
+      "shape": "custom",
+      "size": [
+        0.35,
+        0.5700000000000001,
+        0.35
+      ],
+      "parts": [
+        {
+          "id": "trunk",
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.25,
+            0.08
+          ],
+          "pos": [
+            0,
+            -0.15,
+            0
+          ],
+          "color": "brown"
+        },
+        {
+          "id": "canopy",
+          "shape": "sphere",
+          "size": [
+            0.35,
+            0.35,
+            0.35
+          ],
+          "pos": [
+            0,
+            0.12,
+            0
+          ],
+          "color": "green"
+        }
+      ],
+      "id": "t2",
+      "label": "tree 2",
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "drive",
+      "kind": "motion",
+      "subjects": [
+        "car"
+      ],
+      "description": "car drives from left to right",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "pass",
+      "kind": "split",
+      "subjects": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "description": "car passes buildings and trees"
+    }
+  ]
+}

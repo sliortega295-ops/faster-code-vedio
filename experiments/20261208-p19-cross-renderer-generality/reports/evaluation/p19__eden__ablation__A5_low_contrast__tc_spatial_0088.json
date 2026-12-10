@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "71b13f0f92973d0f2f2522b802016e35552c94c53a622c4aaa5462a44da1313a",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "0ee70485a8caeb68f9821ea68de8a8218da786457da43be162698ec8ecd1ad15",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0ee70485a8caeb68f9821ea68de8a8218da786457da43be162698ec8ecd1ad15",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.273389529436827,
+      "finished_at": "2026-12-08T21:25:20.827993+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:10.554493+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows a humanoid figure and a four-legged animal (resembling a dog or bear) in a low-contrast, abstract style. The animal is not an elephant, which is a critical failure of the prompt's subject requirement. The figure is on the left, but the 'walking' action is a static, jittery animation rather than a clear walk. The overall visual quality is extremely poor, appearing as a placeholder or a failed render.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 10.274701833724976,
+  "wall_seconds": 10.490953851491213,
+  "finished_at": "2026-12-08T21:25:20.829223+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_spatial_0088/candidate.mp4"
+}

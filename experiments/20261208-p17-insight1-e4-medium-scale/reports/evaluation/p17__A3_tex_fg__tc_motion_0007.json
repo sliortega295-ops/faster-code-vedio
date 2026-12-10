@@ -1,0 +1,48 @@
+{
+  "job": "p17__A3_tex_fg__tc_motion_0007",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "85e37fea64a15309fb8e4ad6961d5abb41efd72f8d33101844a2a125a8fe4ac3",
+  "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+  "request_sha256": "af93289009cc0e5e56bcb551f9c49b7a696aa6b527fbc2452eb713f9c1f29974",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "af93289009cc0e5e56bcb551f9c49b7a696aa6b527fbc2452eb713f9c1f29974",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.030080143362284,
+      "finished_at": "2026-12-08T04:26:14.700576+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:06.670374+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows a red ball moving left and a green dinosaur-like creature moving right. The ball's motion and the creature's rightward dash are correct, but the subject is not a puppy; it is a stylized green dinosaur, which contradicts an explicit prompt requirement. Spatial layout, identity persistence, and temporal stability are otherwise clean and consistent.",
+    "score": 0.75,
+    "pass": false
+  },
+  "api_wall_seconds": 8.031459596008062,
+  "wall_seconds": 8.207324553281069,
+  "finished_at": "2026-12-08T04:26:14.701867+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0007",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A3_tex_fg__tc_motion_0007/candidate.mp4"
+}

@@ -1,0 +1,97 @@
+{
+  "all_pose_equal": true,
+  "all_id_mask_equal": true,
+  "frames": [
+    {
+      "f": 0,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "field",
+          "samples": 356,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "tractor",
+          "samples": 82,
+          "median_rgb_l2": 265.4167
+        }
+      ]
+    },
+    {
+      "f": 41,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "field",
+          "samples": 368,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "tractor",
+          "samples": 124,
+          "median_rgb_l2": 265.4167
+        }
+      ]
+    },
+    {
+      "f": 82,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "field",
+          "samples": 368,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "tractor",
+          "samples": 126,
+          "median_rgb_l2": 265.083
+        }
+      ]
+    },
+    {
+      "f": 123,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "field",
+          "samples": 379,
+          "median_rgb_l2": 1
+        },
+        {
+          "id": "tractor",
+          "samples": 153,
+          "median_rgb_l2": 265.4167
+        }
+      ]
+    }
+  ],
+  "actual_rgb_contrast": [
+    {
+      "id": "field",
+      "median_rgb_l2": 0.0,
+      "sampled_frames": 4
+    },
+    {
+      "id": "tractor",
+      "median_rgb_l2": 265.4167,
+      "sampled_frames": 4
+    }
+  ],
+  "contrast_issues": [
+    {
+      "code": "rgb_contrast:field",
+      "id": "field",
+      "median_rgb_l2": 0.0,
+      "sampled_frames": 4,
+      "want": 55,
+      "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+    }
+  ],
+  "mode": "unchanged Color-ID + neutral finite ground reference + foreground-only Lambert procedural texture/no shadows/PBR"
+}

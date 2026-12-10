@@ -1,0 +1,127 @@
+{
+  "inventory_ids": [
+    "crane",
+    "statue",
+    "pedestal",
+    "vase"
+  ],
+  "requirements": [
+    {
+      "id": "lower",
+      "kind": "motion",
+      "subjects": [
+        "statue"
+      ],
+      "description": "statue lowered downward by crane",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "lift",
+      "kind": "motion",
+      "subjects": [
+        "vase"
+      ],
+      "description": "vase lifted upwards",
+      "direction": "up",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "lift",
+    "lower"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "lower",
+      "kind": "motion",
+      "subjects": [
+        "statue"
+      ],
+      "actors": [
+        "statue"
+      ],
+      "requirement": "lower",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "frame_exit": false,
+      "evidence": [
+        "statue"
+      ]
+    },
+    {
+      "id": "lift",
+      "kind": "motion",
+      "subjects": [
+        "vase"
+      ],
+      "actors": [
+        "vase"
+      ],
+      "requirement": "lift",
+      "start": 0,
+      "end": 5.168,
+      "direction": "up",
+      "frame_exit": false,
+      "evidence": [
+        "vase"
+      ]
+    }
+  ],
+  "palette": {
+    "crane": "red",
+    "pedestal": "green",
+    "statue": "black",
+    "vase": "blue"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "crane",
+    "statue",
+    "pedestal",
+    "vase"
+  ],
+  "directional_events": [
+    "lower",
+    "lift"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

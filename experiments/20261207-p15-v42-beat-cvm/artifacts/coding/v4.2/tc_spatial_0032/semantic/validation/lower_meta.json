@@ -1,0 +1,141 @@
+{
+  "inventory_ids": [
+    "balloon",
+    "sheep"
+  ],
+  "requirements": [
+    {
+      "id": "above",
+      "kind": "split",
+      "subjects": [
+        "balloon",
+        "sheep"
+      ],
+      "description": "balloon floats above sheep"
+    },
+    {
+      "id": "float",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "description": "balloon bobs gently",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "sheep"
+      ],
+      "description": "sheep stands still"
+    }
+  ],
+  "covered_requirements": [
+    "float",
+    "still"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "above"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "above",
+      "description": "balloon floats above sheep"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "above",
+      "subjects": [
+        "balloon",
+        "sheep"
+      ],
+      "requirement": "above"
+    }
+  ],
+  "events": [
+    {
+      "id": "float",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "requirement": "float",
+      "start": 0,
+      "end": 5.16,
+      "direction": "up",
+      "after": "still",
+      "evidence": [
+        "balloon"
+      ],
+      "actors": [
+        "balloon"
+      ]
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "sheep"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "sheep"
+      ]
+    }
+  ],
+  "palette": {
+    "balloon": "red",
+    "sheep": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "balloon",
+    "sheep"
+  ],
+  "directional_events": [
+    "float"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "at": "2026-12-04T13:43:10.346760+00:00",
+  "unit_tests_exit": 0,
+  "unit_tests_seconds": 7.988882634788752,
+  "log": "experiments/20261204-p7_5-h3-fullframe-ref/logs/cpu_unit_tests.log",
+  "reference_images": 8,
+  "old_videos_verified": 24,
+  "frozen_source_files": 222,
+  "frozen_local_files": 31,
+  "unit_tests_log_sha256": "d99c6f9449a41e99342762ff7537e85128dce06c0c33b3eac9bf2af43851e82a",
+  "qwen_import_exit": 0,
+  "qwen_import": "vllm 0.24.0 torch 2.11.0+cu130 CPU_ONLY",
+  "visible_gpu_count": 0,
+  "excluded_cards": [
+    6
+  ],
+  "validated_script_hashes": {
+    "scripts/build_report.py": "51280378a58974aa7391939c26b0b6ca7e0eaf0a4c2d24d1e93b1b9a75d70ab9",
+    "scripts/calibrated_matching.py": "d415fad1475c04f19157a9fbdc33f25bca67d9b4802c431350bd18c1a20e73d5",
+    "scripts/coding_model.py": "bd28c0952668c9cc3d87eab54a78a630dcf1c03a0263fb9d213054653b2deac9",
+    "scripts/common.py": "6e6ce3c521341e67a59d643bd6a82e1adcdcc9d19de6c9a010abd274b4041026",
+    "scripts/controller.py": "e50c056b37840177565db7c9fbeed016005bc79a64536f6e1253bfa0c51d857a",
+    "scripts/eval_worker.py": "74e17f47f003959ed620ce1894d2fb56eace4a9ec1797a52100600fd6d4aa83f",
+    "scripts/evaluate_p3.py": "e77787a342466aa85243c7f2701155985f6160e8c809b10e9d5dd1ed48e35ab0",
+    "scripts/freeze_inputs.py": "e53a117190a8925bab83e9931656045002cf56acb74dd5097b0cfd6008af5564",
+    "scripts/gpu_helpers.py": "21f825eba50ae33150df0001d456d764cd429ab7a04881440cb3d61fd139fb31",
+    "scripts/h3_conditioning.py": "8f841490e78d46c255a973a453bdc993701c3884e3404dca48027932ffc63685",
+    "scripts/objective_worker.py": "dc710d2f86ad8c59f3d4f97616eeb5afb17627c80356f5439db05ecb4f880c1f",
+    "scripts/owned_process.py": "082f8e2b559b847740e8db0dd61ac27ea12e8442cd39db038fc75ecf864e9aeb",
+    "scripts/p5_eval_common.py": "2e66fb084be4b68ec74c1cad1966b79ec894860bfee6efc8fa17a6fc5aa7e90f",
+    "scripts/p6_model.py": "f8ffee9befa9214632ee4642842764263b5a74191eff32b9314f9f0e10f3e7da",
+    "scripts/p6_objective_eval.py": "d41986569fb9206b6a23575db7a0c9eee2439a1059fc7483991de8430ff938d7",
+    "scripts/p6_vlm_eval.py": "bdb594a8a537411939cc8542d1031e4816b95fcd1f4f2dd4eb9fc2e99377e40a",
+    "scripts/preflight.py": "3963f68c2d034b8ea93a96e8da4293f1bafc278cc34c19c46eea996550edfd50",
+    "scripts/qwen_api.py": "600482ccaf114cd9f77107ca78adff3799599d712d85f5d4c28d161b23a52b49",
+    "scripts/qwen_entry.py": "791a331a3aa1368b2c4a1825ef9bd79845b71046e10509c3ce0063fd9b2f9c9f",
+    "scripts/receipts.py": "2bed354df4585883d022b2542461833234cbf024cb136c4cab47d19334f53de5",
+    "scripts/resident_h3.py": "4cd2d5615fdef6eec29e52367539fd3c9dd2496014488d55252fa8e7e0e9b6f0",
+    "scripts/sensitivity.py": "154af14e5a90db6a8aefcd10904e1cdcafdf6b5d7c9fcf88532ec8534cbe6e0b",
+    "scripts/vllm_cli.py": "4d2fb48064524207c97a6987c90cd3373c72ad4ec9c0f0d5641e8af84d6ccd67",
+    "scripts/vlm_follow.py": "d0a855e2cb146d29dcd0fdcd366d62288ac07369c7a65b3e12619a54e5165937",
+    "scripts/p4_env.sh": "72759958fea6cc74ac8ea38bc8e378e8cb25593639d0080ac648d9a2118a43ff",
+    "tests/test_cpu.py": "316e1e608649369602e8b86f39d372df73651312b5ad0a1e871045d9eb7491e0"
+  },
+  "initial_report_sha256": "b397ef31bd72a69a308b1055e44da82e7fc4b182e5bfdab6664868a39ed0639f",
+  "guard_fix": {
+    "status": "PASS",
+    "previous_cpu_preflight_sha256": "42037ffb5ec13eef43254f8dc608477b1c4756a16e4f880f5024e7ee3d2b123b",
+    "prior_tiny_no_pid_yields": 1018,
+    "tests": 13,
+    "test_log_sha256": "787a9a1834b13c400fbfb351458d4c724fe85a5e45fd2f6231f4ad50c70a6cf0",
+    "preserved_delivered": 7,
+    "pending": [
+      "tc_motion_0007"
+    ],
+    "policy": "strict 0 admission; <=16MiB+0util and no PID tolerated after own launch; explicit foreign/device mismatch immediate; other unattributed usage 3 consecutive, cooldown and 5-yield circuit breaker"
+  },
+  "qwen_ipc_fix": {
+    "status": "PASS",
+    "test_log_sha256": "e9f1518f0ba96dd6b2d97102772fb387e170fd143487531bff72b1321c96da50",
+    "tests": 14,
+    "preserved_generation": 8,
+    "preserved_objective": 8,
+    "rpc": "short relative stage-local path; <=107 bytes including UUID",
+    "new_attempt_budget_for_fixed_service_only": true
+  }
+}

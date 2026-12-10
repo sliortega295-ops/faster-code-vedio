@@ -1,0 +1,1906 @@
+{
+  "status": "PASS",
+  "pilot": "tc_motion_0067",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:52:31.673245+00:00",
+        "inventory_sha256": "3f4aa13c6833b64711ac75e94b2557898cfe9a1c90995bbf9e517cf67270ce4c",
+        "plan_sha256": "651833f7d3dd8c65db3c1f0f5eb202d81ff46dda99bcdc8e532564130904ccfa",
+        "lower_seconds": 0.0013411268591880798,
+        "compile": {
+          "ok": true,
+          "seconds": 0.7632000007629395,
+          "meshes": 2,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04320305585861206,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.019200000762939453,
+        "projection_seconds": 1.9282999992370606,
+        "extended_seconds": 0.02439999771118164,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [
+          {
+            "code": "primitive_local_spin",
+            "id": "egg"
+          }
+        ],
+        "observed_event_onsets": {
+          "roll": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "still",
+              "resolved_event": "still",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          },
+          "still": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "egg",
+            "f": 3,
+            "border_margin": 0.18418859014614802,
+            "bbox_px": [
+              176.8210465403021,
+              182.78506941652446,
+              291.65973573222885,
+              308.5280840092197
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "table",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.2000000000001,
+              280.45490037428124,
+              844.8,
+              379.2124890155
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "egg",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "egg"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 78.2415,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 19,
+            "safe_margin": 1
+          },
+          {
+            "id": "table",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "table"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 249.5428,
+            "max_occlusion": 0.0239,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 216,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "roll",
+            "type": "motion",
+            "targets": [
+              "egg"
+            ],
+            "unit_targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "table"
+            ],
+            "unit_targets": [
+              "table"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.514312524008835,
+              1.0217785769322218,
+              4.6605747252802985
+            ],
+            "target": [
+              0,
+              0.3330697033152023,
+              0
+            ],
+            "span": 2.403852160824478
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.5,
+              0,
+              -0.6000000238418579
+            ],
+            "max": [
+              1.5,
+              0.6661394066304046,
+              0.6000000238418579
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "egg",
+            "table"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll",
+            "kind": "motion",
+            "targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 513.0579,
+            "raw_signed_px": 513.0579,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "egg",
+                "end_frame": 123,
+                "net_px": 513.0579,
+                "raw_px": 513.0579
+              }
+            ],
+            "net_peak_px": 513.4257,
+            "net_vector": [
+              513.0579,
+              19.42920000000001
+            ],
+            "world_move": 2.3838,
+            "rotation_deg": 907.125,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "still",
+              "resolved_event": "still",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "c6fcbc9da5f2575895a3d632370fc8e1d278780673628befbf3ffc1d0a1ad8fb"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/preview.png",
+          "sha256": "1e3591eb6f89d7108ff8163600155d5e99cdbb70a215e53652c07ffaf794aee7"
+        },
+        "wall_seconds": 5.571772202849388,
+        "finished_at": "2026-12-07T20:52:37.245026+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:52:05.475227+00:00",
+        "inventory_sha256": "c5507d2828aac00a5fd416857098d9e428ba0af4818b6065f27d780a144ae4d0",
+        "plan_sha256": "ac75ad600f5a7d205034e639567f83486223655daefc8e8942bf40f8d56a1e20",
+        "lower_seconds": 0.001692008227109909,
+        "compile": {
+          "ok": true,
+          "seconds": 2.0031000022888183,
+          "meshes": 2,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.0425475612282753,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.02010000228881836,
+        "projection_seconds": 2.0272999992370604,
+        "extended_seconds": 0.027299999237060547,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [
+          {
+            "code": "absent_temporal_predecessor",
+            "event": "roll"
+          }
+        ],
+        "observed_event_onsets": {
+          "roll": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "spin": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "egg",
+            "f": 123,
+            "border_margin": 0.1735020181233993,
+            "bbox_px": [
+              661.8580643124633,
+              228.9962236091617,
+              793.4380626015367,
+              339.75402286546347
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "table",
+            "f": 0,
+            "border_margin": 0.1200000000000001,
+            "bbox_px": [
+              115.2000000000001,
+              284.9945504560335,
+              844.7999999999998,
+              383.19162717701454
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "egg",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "egg"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 85.7568,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 24,
+            "safe_margin": 1
+          },
+          {
+            "id": "table",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "table"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 247.9458,
+            "max_occlusion": 0.0209,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 217,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "roll",
+            "type": "motion",
+            "targets": [
+              "egg"
+            ],
+            "unit_targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "spin",
+            "type": "motion",
+            "targets": [
+              "egg"
+            ],
+            "unit_targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.5718294474310357,
+              1.0599110928041864,
+              4.837593613605774
+            ],
+            "target": [
+              0,
+              0.34504353997400533,
+              0
+            ],
+            "span": 2.472974372263772
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.5,
+              0,
+              -0.75
+            ],
+            "max": [
+              1.5,
+              0.6900870799480107,
+              0.75
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "egg",
+            "table"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll",
+            "kind": "motion",
+            "targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 498.73,
+            "raw_signed_px": 498.73,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "egg",
+                "end_frame": 123,
+                "net_px": 498.73,
+                "raw_px": 498.73
+              }
+            ],
+            "net_peak_px": 499.2966,
+            "net_vector": [
+              498.73,
+              23.780299999999954
+            ],
+            "world_move": 2.3837,
+            "rotation_deg": 77.4709,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "94e7c984d152fec2a2f0c90d623a206dd1e251c08285b2677683feef73424903"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "d0515e15d8c1ace29cccb06503c878d20f8c4efebb9e29e48833d3f90e1fa5e5"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:spin",
+              "id": "spin"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_01/validation_0/preview.png",
+          "sha256": "6871fab7b5a7dfe198451c2b7aa7ebbcf4c42b0adf37fa5d6d208015d2384f7b"
+        },
+        "wall_seconds": 6.876338120549917,
+        "finished_at": "2026-12-07T20:52:12.351568+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:52:23.577344+00:00",
+        "inventory_sha256": "062ed5a750cb84ca552049c7f9cfd0403fa965b32f471c28d2131533ff36c8db",
+        "plan_sha256": "5df4c9551831b48d9e1c7d7be136a44c173a76e3d8ad925ae92dff5e15ace64d",
+        "lower_seconds": 0.0019104480743408203,
+        "compile": {
+          "ok": true,
+          "seconds": 0.9137000007629394,
+          "meshes": 3,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.0492517426609993,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 2,
+        "rgb_failed": 0,
+        "world_seconds": 0.021799999237060545,
+        "projection_seconds": 1.9153999977111817,
+        "extended_seconds": 0.026,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "contact"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "roll": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "contact",
+              "resolved_event": "contact",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "spin": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "contact": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "egg",
+            "f": 123,
+            "border_margin": 0.15989364073479376,
+            "bbox_px": [
+              639.9835030371005,
+              131.76514889921194,
+              806.502104894598,
+              278.25912076835783
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "table",
+            "f": 0,
+            "border_margin": 0.1200000000000001,
+            "bbox_px": [
+              115.2000000000001,
+              372.21917828027324,
+              844.7999999999998,
+              460.61358152929654
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "egg",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "egg"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 93.866,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 29,
+            "safe_margin": 1
+          },
+          {
+            "id": "table",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "table"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 231.7,
+            "max_occlusion": 0.0006,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 193,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "roll",
+            "type": "motion",
+            "targets": [
+              "egg"
+            ],
+            "unit_targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "spin",
+            "type": "motion",
+            "targets": [
+              "egg"
+            ],
+            "unit_targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "contact",
+            "type": "contact",
+            "targets": [
+              "egg",
+              "table"
+            ],
+            "unit_targets": [
+              "egg",
+              "table"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.1123167845123705,
+              0.972851684627873,
+              3.423359055817437
+            ],
+            "target": [
+              0,
+              0.4669703506091694,
+              0
+            ],
+            "span": 1.6486495815091813
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1,
+              -3.725290284584126e-10,
+              -0.5
+            ],
+            "max": [
+              1,
+              0.9339407015908678,
+              0.5
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "egg",
+            "table"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "roll",
+            "kind": "motion",
+            "targets": [
+              "egg"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 489.1937,
+            "raw_signed_px": 489.1937,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "egg",
+                "end_frame": 123,
+                "net_px": 489.1937,
+                "raw_px": 489.1937
+              }
+            ],
+            "net_peak_px": 489.4931,
+            "net_vector": [
+              489.1937,
+              17.116899999999987
+            ],
+            "world_move": 1.5867,
+            "rotation_deg": 604.75,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "contact",
+              "resolved_event": "contact",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "8df0b6150955ff7652ef89525986354da9a932a646c5351915593237c3b2e084"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "e983db2716a5ac94ecc0125829ee58865e0a3177d52f24a1a2eb05b7fdc7f867"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:contact",
+              "id": "contact"
+            },
+            {
+              "code": "event_order:roll",
+              "id": "roll",
+              "event": "roll",
+              "reason": "unobserved event onset"
+            },
+            {
+              "code": "contact:contact",
+              "event": "contact",
+              "subjects": [
+                "egg",
+                "table"
+              ]
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_02/validation_0/preview.png",
+          "sha256": "bca2772ac1974d79164b25a4fa066f00c2be2718ffb904e0497b6e17e2b93678"
+        },
+        "wall_seconds": 5.742711752653122,
+        "finished_at": "2026-12-07T20:52:29.320064+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_03",
+      "error": {
+        "type": "ValueError",
+        "message": "requirement has invalid/duplicate subjects: roll",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/ir_v42.py\", line 202, in expand\n    if not set(r[\"subjects\"])<=ids or len(set(r[\"subjects\"]))!=len(r[\"subjects\"]):raise ValueError(\"requirement has invalid/duplicate subjects: \"+r[\"id\"])\nValueError: requirement has invalid/duplicate subjects: roll\n"
+      }
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:52:31.673245+00:00",
+    "inventory_sha256": "3f4aa13c6833b64711ac75e94b2557898cfe9a1c90995bbf9e517cf67270ce4c",
+    "plan_sha256": "651833f7d3dd8c65db3c1f0f5eb202d81ff46dda99bcdc8e532564130904ccfa",
+    "lower_seconds": 0.0013411268591880798,
+    "compile": {
+      "ok": true,
+      "seconds": 0.7632000007629395,
+      "meshes": 2,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04320305585861206,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.019200000762939453,
+    "projection_seconds": 1.9282999992370606,
+    "extended_seconds": 0.02439999771118164,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [
+      {
+        "code": "primitive_local_spin",
+        "id": "egg"
+      }
+    ],
+    "observed_event_onsets": {
+      "roll": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "still",
+          "resolved_event": "still",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      },
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "egg",
+        "f": 3,
+        "border_margin": 0.18418859014614802,
+        "bbox_px": [
+          176.8210465403021,
+          182.78506941652446,
+          291.65973573222885,
+          308.5280840092197
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "table",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.2000000000001,
+          280.45490037428124,
+          844.8,
+          379.2124890155
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "egg",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "egg"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 78.2415,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "table",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "table"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 249.5428,
+        "max_occlusion": 0.0239,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 216,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "roll",
+        "type": "motion",
+        "targets": [
+          "egg"
+        ],
+        "unit_targets": [
+          "egg"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "table"
+        ],
+        "unit_targets": [
+          "table"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          1.514312524008835,
+          1.0217785769322218,
+          4.6605747252802985
+        ],
+        "target": [
+          0,
+          0.3330697033152023,
+          0
+        ],
+        "span": 2.403852160824478
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.5,
+          0,
+          -0.6000000238418579
+        ],
+        "max": [
+          1.5,
+          0.6661394066304046,
+          0.6000000238418579
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "egg",
+        "table"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "roll",
+        "kind": "motion",
+        "targets": [
+          "egg"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 513.0579,
+        "raw_signed_px": 513.0579,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "egg",
+            "end_frame": 123,
+            "net_px": 513.0579,
+            "raw_px": 513.0579
+          }
+        ],
+        "net_peak_px": 513.4257,
+        "net_vector": [
+          513.0579,
+          19.42920000000001
+        ],
+        "world_move": 2.3838,
+        "rotation_deg": 907.125,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "still",
+          "resolved_event": "still",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "c6fcbc9da5f2575895a3d632370fc8e1d278780673628befbf3ffc1d0a1ad8fb"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/preview.png",
+      "sha256": "1e3591eb6f89d7108ff8163600155d5e99cdbb70a215e53652c07ffaf794aee7"
+    },
+    "wall_seconds": 5.571772202849388,
+    "finished_at": "2026-12-07T20:52:37.245026+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:52:31.673245+00:00",
+    "inventory_sha256": "3f4aa13c6833b64711ac75e94b2557898cfe9a1c90995bbf9e517cf67270ce4c",
+    "plan_sha256": "651833f7d3dd8c65db3c1f0f5eb202d81ff46dda99bcdc8e532564130904ccfa",
+    "lower_seconds": 0.0013411268591880798,
+    "compile": {
+      "ok": true,
+      "seconds": 0.7632000007629395,
+      "meshes": 2,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04320305585861206,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.019200000762939453,
+    "projection_seconds": 1.9282999992370606,
+    "extended_seconds": 0.02439999771118164,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [
+      {
+        "code": "primitive_local_spin",
+        "id": "egg"
+      }
+    ],
+    "observed_event_onsets": {
+      "roll": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "still",
+          "resolved_event": "still",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      },
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "egg",
+        "f": 3,
+        "border_margin": 0.18418859014614802,
+        "bbox_px": [
+          176.8210465403021,
+          182.78506941652446,
+          291.65973573222885,
+          308.5280840092197
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "table",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.2000000000001,
+          280.45490037428124,
+          844.8,
+          379.2124890155
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "egg",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "egg"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 78.2415,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "table",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "table"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 249.5428,
+        "max_occlusion": 0.0239,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 216,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "roll",
+        "type": "motion",
+        "targets": [
+          "egg"
+        ],
+        "unit_targets": [
+          "egg"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "table"
+        ],
+        "unit_targets": [
+          "table"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          1.514312524008835,
+          1.0217785769322218,
+          4.6605747252802985
+        ],
+        "target": [
+          0,
+          0.3330697033152023,
+          0
+        ],
+        "span": 2.403852160824478
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.5,
+          0,
+          -0.6000000238418579
+        ],
+        "max": [
+          1.5,
+          0.6661394066304046,
+          0.6000000238418579
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "egg",
+        "table"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "roll",
+        "kind": "motion",
+        "targets": [
+          "egg"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 513.0579,
+        "raw_signed_px": 513.0579,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "egg",
+            "end_frame": 123,
+            "net_px": 513.0579,
+            "raw_px": 513.0579
+          }
+        ],
+        "net_peak_px": 513.4257,
+        "net_vector": [
+          513.0579,
+          19.42920000000001
+        ],
+        "world_move": 2.3838,
+        "rotation_deg": 907.125,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "still",
+          "resolved_event": "still",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "c6fcbc9da5f2575895a3d632370fc8e1d278780673628befbf3ffc1d0a1ad8fb"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/preview.png",
+      "sha256": "1e3591eb6f89d7108ff8163600155d5e99cdbb70a215e53652c07ffaf794aee7"
+    },
+    "wall_seconds": 5.571772202849388,
+    "finished_at": "2026-12-07T20:52:37.245026+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:52:31.673245+00:00",
+    "inventory_sha256": "3f4aa13c6833b64711ac75e94b2557898cfe9a1c90995bbf9e517cf67270ce4c",
+    "plan_sha256": "651833f7d3dd8c65db3c1f0f5eb202d81ff46dda99bcdc8e532564130904ccfa",
+    "lower_seconds": 0.0013411268591880798,
+    "compile": {
+      "ok": true,
+      "seconds": 0.7632000007629395,
+      "meshes": 2,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04320305585861206,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.019200000762939453,
+    "projection_seconds": 1.9282999992370606,
+    "extended_seconds": 0.02439999771118164,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [
+      {
+        "code": "primitive_local_spin",
+        "id": "egg"
+      }
+    ],
+    "observed_event_onsets": {
+      "roll": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "still",
+          "resolved_event": "still",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      },
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "egg",
+        "f": 3,
+        "border_margin": 0.18418859014614802,
+        "bbox_px": [
+          176.8210465403021,
+          182.78506941652446,
+          291.65973573222885,
+          308.5280840092197
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "table",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.2000000000001,
+          280.45490037428124,
+          844.8,
+          379.2124890155
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "egg",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "egg"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 78.2415,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "table",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "table"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 249.5428,
+        "max_occlusion": 0.0239,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 216,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "roll",
+        "type": "motion",
+        "targets": [
+          "egg"
+        ],
+        "unit_targets": [
+          "egg"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "table"
+        ],
+        "unit_targets": [
+          "table"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          1.514312524008835,
+          1.0217785769322218,
+          4.6605747252802985
+        ],
+        "target": [
+          0,
+          0.3330697033152023,
+          0
+        ],
+        "span": 2.403852160824478
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.5,
+          0,
+          -0.6000000238418579
+        ],
+        "max": [
+          1.5,
+          0.6661394066304046,
+          0.6000000238418579
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "egg",
+        "table"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "roll",
+        "kind": "motion",
+        "targets": [
+          "egg"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 513.0579,
+        "raw_signed_px": 513.0579,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "egg",
+            "end_frame": 123,
+            "net_px": 513.0579,
+            "raw_px": 513.0579
+          }
+        ],
+        "net_peak_px": 513.4257,
+        "net_vector": [
+          513.0579,
+          19.42920000000001
+        ],
+        "world_move": 2.3838,
+        "rotation_deg": 907.125,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "still",
+          "resolved_event": "still",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "c6fcbc9da5f2575895a3d632370fc8e1d278780673628befbf3ffc1d0a1ad8fb"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/preview.png",
+      "sha256": "1e3591eb6f89d7108ff8163600155d5e99cdbb70a215e53652c07ffaf794aee7"
+    },
+    "wall_seconds": 5.571772202849388,
+    "finished_at": "2026-12-07T20:52:37.245026+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T20:52:37.326436+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 0,
+    "accepted": false,
+    "audit": {
+      "pass": true,
+      "critical_issue": "None"
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T20:52:39.209692+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 67575,
+    "sha256": "5acf6c70b1889f8f301ba4d18a5f3e29470584da8adc6a093315dccc892e2f0c"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/render_prompt.txt",
+    "sha256": "dca9b58d1bccda9769dd3ab7432f9947a33ef2d79ff7d6332a86174b579fa605"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/lowered_ir.json",
+    "sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/candidates/sample_00/validation_0/preview.png",
+    "sha256": "1e3591eb6f89d7108ff8163600155d5e99cdbb70a215e53652c07ffaf794aee7"
+  },
+  "render_seconds": 6.173202894628048,
+  "proxy_cpu_wall_s": 9.522703543305397,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 9347,
+    "cached_input_tokens": 0,
+    "output_tokens": 7985,
+    "reasoning_tokens": 6013,
+    "total_tokens": 17332,
+    "coverage": {
+      "input_tokens": 8,
+      "cached_input_tokens": 8,
+      "output_tokens": 8,
+      "reasoning_tokens": 8,
+      "total_tokens": 8
+    },
+    "calls": 8,
+    "successful_calls": 8,
+    "images_sent_total": 1,
+    "model_seconds_sum": 385.196545753628,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 9347,
+    "cached_input_tokens": 0,
+    "output_tokens": 7985,
+    "reasoning_tokens": 6013,
+    "total_tokens": 17332,
+    "coverage": {
+      "input_tokens": 8,
+      "cached_input_tokens": 8,
+      "output_tokens": 8,
+      "reasoning_tokens": 8,
+      "total_tokens": 8
+    },
+    "calls": 8,
+    "successful_calls": 8,
+    "images_sent_total": 1,
+    "model_seconds_sum": 385.196545753628,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 9347,
+    "cached_input_tokens": 0,
+    "output_tokens": 7985,
+    "reasoning_tokens": 6013,
+    "total_tokens": 17332,
+    "coverage": {
+      "input_tokens": 8,
+      "cached_input_tokens": 8,
+      "output_tokens": 8,
+      "reasoning_tokens": 8,
+      "total_tokens": 8
+    },
+    "calls": 8,
+    "successful_calls": 8,
+    "images_sent_total": 1,
+    "model_seconds_sum": 385.196545753628,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 126.71595692634583,
+    "cpu_union_s": 27.713471174240112,
+    "llm_cpu_union_s": 141.81036710739136,
+    "overlap_s": 12.61906099319458,
+    "llm_calls_sum_s": 385.20210099220276,
+    "cpu_calls_sum_s": 27.713471174240112
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 142.28395525366068,
+  "finished_at": "2026-12-07T20:52:57.694134+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70",
+      "started_at": "2026-12-07T20:52:49.113810+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f000.png",
+          "sha256": "ddc953ecfc72e01e14550f383bf4cdaa54410d088cb0d9c2291fa2732f869505"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f018.png",
+          "sha256": "8387fe7b74dd3d71821e5be4aa70b10c972daccc9991064cb687f60bcbe8e9c7"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f035.png",
+          "sha256": "64869a0a04e3d4981ab9f80a540c8b9ed0874d5747be4d38a5478ff70c56ed85"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f053.png",
+          "sha256": "f75465dea19f497aee1f1a0d3846586b6c83f57f26e2630fded96bd95eea9b1a"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f070.png",
+          "sha256": "277bfe065802d5445d2f781336648fb209b14f59bedc77b7dd82adc2572426ad"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f088.png",
+          "sha256": "268e04dac47b5bc02120d52955d7d41edf1d2609898dc323550e34e717dcf698"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f105.png",
+          "sha256": "1d51b04c9dae4eec7c82015a61ff79360f0a62539483c6df446e491574afe12b"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0067/blind/f123.png",
+          "sha256": "a70e3682e9e6c6d15bfa73d993ab0f7190a8e33a8f1282ffd888473d2ea93a3d"
+        }
+      ],
+      "fitted_ir_sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70",
+      "deterministic_seek": true,
+      "wall_seconds": 3.5267035476863384,
+      "finished_at": "2026-12-07T20:52:52.640437+00:00"
+    },
+    "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+    "fitted_ir_sha256": "8ade897e73970ddda2488f955b8155ed6a46839d8c38e3cbf4ec30d882483d70",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 4,
+      "layout": 4,
+      "action": 4,
+      "reason": "The video clearly shows a red egg-shaped object and a green table. The camera angle remains static throughout the sequence. The egg moves continuously from the left side of the table to the right side, matching the prompt's description of rolling from left to right.",
+      "score": 1.0,
+      "strict_pass": true
+    },
+    "cost": {
+      "input_tokens": 4202,
+      "cached_input_tokens": 0,
+      "output_tokens": 85,
+      "reasoning_tokens": 0,
+      "total_tokens": 4287,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 4.9704285599291325,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

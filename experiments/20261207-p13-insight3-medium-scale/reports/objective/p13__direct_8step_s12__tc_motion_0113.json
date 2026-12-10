@@ -1,0 +1,81 @@
+{
+  "job": "p13__direct_8step_s12__tc_motion_0113",
+  "status": "PASS",
+  "video_sha256": "05fa7b1196076b0983ab5ba74473f9ffe956437d65e56bff39f99b516f9dc3ac",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.0,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "suitcase": [
+        {
+          "box": [
+            0.7986152172088623,
+            0.05576133728027344,
+            463.3589782714844,
+            319.1684265136719
+          ],
+          "confidence": 0.6302849054336548
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 21,
+      "delta": [
+        50.693145751953125,
+        -10.88909912109375
+      ]
+    },
+    "objects": [
+      {
+        "object": "suitcase",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          3.44305419921875,
+          13.408721923828125
+        ],
+        "signed_fraction": -0.004022259578526577,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 125,
+          "delta": [
+            54.136199951171875,
+            2.519622802734375
+          ]
+        }
+      }
+    ],
+    "failure_diff": "suitcase: requested left; background-corrected signed displacement -0.4% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 512,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.5645385384559631
+}

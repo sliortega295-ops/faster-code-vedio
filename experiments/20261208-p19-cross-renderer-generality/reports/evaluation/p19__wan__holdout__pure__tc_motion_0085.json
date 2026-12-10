@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4ccb2126636dd2665bcd97ba5b5d5d66b397ffdfb7eef8190f9a1b0b3ed7c7c5",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "e9a9db0f278c6d842fb91e459ed921bd8e1db6c8fa803dd5b58d347dec3c6c66",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e9a9db0f278c6d842fb91e459ed921bd8e1db6c8fa803dd5b58d347dec3c6c66",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.053482078015804,
+      "finished_at": "2026-12-08T21:21:58.573805+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:48.520226+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a toy car to drive from left to right. In the video, the primary moving vehicle (a yellow car) enters from the right and drives to the left, which is the opposite of the requested direction. The red car on the left remains largely stationary. The background elements (buildings, trees) are present, but the core action is reversed.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 10.054497938603163,
+  "wall_seconds": 10.311748903244734,
+  "finished_at": "2026-12-08T21:21:58.574747+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_motion_0085/candidate.mp4"
+}

@@ -1,0 +1,2457 @@
+{
+  "status": "PASS",
+  "pilot": "phy_004",
+  "version": "v4.2-frozen",
+  "seed": 42,
+  "selected_sample": 2,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:51:12.872024+00:00",
+        "inventory_sha256": "f6bdd6a955bd5fb6acfdbf2d89a13ee1b0c19a2d54e7addf4b3ecf52e0fb040a",
+        "plan_sha256": "03de0c2613784f721b23447ae9173117bcc643bd216148fec3554e4ea55d713f",
+        "lower_seconds": 0.001705862581729889,
+        "compile": {
+          "ok": true,
+          "seconds": 1.363099998474121,
+          "meshes": 4,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04059353470802307,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 1,
+        "extended_failed": 2,
+        "rgb_failed": 0,
+        "world_seconds": 0.016900001525878908,
+        "projection_seconds": 2.215699996948242,
+        "extended_seconds": 0.021700000762939452,
+        "safe_margin": 0.8628,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "squeeze": {
+            "frame": 28,
+            "basis": "observed readable state change",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "release": {
+            "frame": 12,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "squeeze",
+              "resolved_event": "squeeze",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 28,
+              "successor_onset_frame": 12
+            }
+          },
+          "spread": {
+            "frame": 109,
+            "basis": "observed readable state change",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "release",
+              "resolved_event": "release",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 12,
+              "successor_onset_frame": 109
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.11999999999999995,
+            "bbox_px": [
+              425.131532682951,
+              65.27999999999997,
+              534.868467317049,
+              287.5288908460083
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "honey",
+            "f": 123,
+            "border_margin": 0.12125994117107448,
+            "bbox_px": [
+              430.0563923888589,
+              425.79686091162364,
+              529.943607611141,
+              478.0345920029355
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 117.0255,
+            "max_occlusion": 0.0019,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 45,
+            "safe_margin": 1
+          },
+          {
+            "id": "honey",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "honey"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 93,
+            "longest_clear_frames": 93,
+            "min_diam_px": 23.8833,
+            "max_occlusion": 0.0175,
+            "safe_fraction": 0.121,
+            "min_grid_cells_25pct": 2,
+            "safe_margin": 0.3138
+          }
+        ],
+        "events": [
+          {
+            "id": "squeeze",
+            "type": "deform",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 72,
+            "longest_valid_frames": 72,
+            "latent_cells_any": 18,
+            "latent_cells_full": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "release",
+            "type": "motion",
+            "targets": [
+              "honey"
+            ],
+            "unit_targets": [
+              "honey"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 53,
+            "longest_valid_frames": 53,
+            "latent_cells_any": 14,
+            "latent_cells_full": 13,
+            "safe_margin": 1
+          },
+          {
+            "id": "spread",
+            "type": "deform",
+            "targets": [
+              "honey"
+            ],
+            "unit_targets": [
+              "honey"
+            ],
+            "declared_frames": 64,
+            "valid_frames": 64,
+            "longest_valid_frames": 64,
+            "latent_cells_any": 16,
+            "latent_cells_full": 16,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.4336342238160336,
+              0.4477762487158792,
+              4.41227244896963
+            ],
+            "target": [
+              0,
+              -0.20424015860361133,
+              0
+            ],
+            "span": 3.1232874878916976
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.28,
+              -1.3584803052862937,
+              -0.28
+            ],
+            "max": [
+              0.28,
+              0.949999988079071,
+              0.28
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "honey"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "release",
+            "kind": "motion",
+            "targets": [
+              "honey"
+            ],
+            "declared_frames": 72,
+            "old_visible_evidence": 53,
+            "signed_px": 117.8574,
+            "raw_signed_px": 117.8574,
+            "direction": "down",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "honey",
+                "end_frame": 83,
+                "net_px": 117.8574,
+                "raw_px": 117.8574
+              }
+            ],
+            "net_peak_px": 117.8574,
+            "net_vector": [
+              0.013899999999978263,
+              117.85739999999998
+            ],
+            "world_move": 0.6778,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 12,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "squeeze",
+              "resolved_event": "squeeze",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 28,
+              "successor_onset_frame": 12
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "489949b18ef4aff6fc3cd94a190e304b39ff340415d2f5f83647475f6f32e93c"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "144407d90256dbf984a3c23dc95a861db2f13a36c0f8e2ad21b2d972cff112a3"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "diameter:honey",
+              "id": "honey",
+              "f": 0,
+              "d": 23.8833,
+              "want": 32
+            },
+            {
+              "code": "framing48:honey",
+              "id": "honey",
+              "diameter": 23.8833,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:release",
+              "id": "release",
+              "event": "release",
+              "reason": "observed successor begins before predecessor"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_00/validation_0/preview.png",
+          "sha256": "01f29e5d0ee5b39a81e5cbcdf8c37ee1cf7778596eead96143ea20487721693d"
+        },
+        "wall_seconds": 6.1883658692240715,
+        "finished_at": "2026-12-07T16:51:19.060397+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:49:42.752384+00:00",
+        "inventory_sha256": "60fc2896eb5e9494e06aba5c6471cb1c7ffe812cafef79b27301ea5a117bfc9b",
+        "plan_sha256": "a6f0f2d8516d9f568351ffe4a0ae3b5cade8bbeca7cdea94c897f74e65a4adc9",
+        "lower_seconds": 0.0015064068138599396,
+        "compile": {
+          "ok": true,
+          "seconds": 0.972,
+          "meshes": 11,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.030802153050899506,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 4,
+        "extended_failed": 4,
+        "rgb_failed": 0,
+        "world_seconds": 0.011900001525878907,
+        "projection_seconds": 1.9767999992370606,
+        "extended_seconds": 0.031,
+        "safe_margin": 0.5709,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "squeeze": {
+            "frame": 53,
+            "basis": "observed readable state change",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "release": {
+            "frame": 37,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "squeeze",
+              "resolved_event": "squeeze",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 53,
+              "successor_onset_frame": 37
+            }
+          },
+          "spread": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 72,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              451.8605895729032,
+              296.5009779413409,
+              508.1394104270967,
+              478.7199999999999
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "blob",
+            "f": 123,
+            "border_margin": 0.12118727194861434,
+            "bbox_px": [
+              456.50139972652295,
+              65.9258759400462,
+              503.498600273477,
+              109.40083731002328
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {
+            "ground_required": false
+          },
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 103.2205,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 40,
+            "safe_margin": 1
+          },
+          {
+            "id": "blob",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "blob"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 7,
+            "longest_clear_frames": 7,
+            "min_diam_px": 7.8176,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0.0411
+          }
+        ],
+        "events": [
+          {
+            "id": "squeeze",
+            "type": "deform",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 100,
+            "valid_frames": 100,
+            "longest_valid_frames": 100,
+            "latent_cells_any": 25,
+            "latent_cells_full": 25,
+            "safe_margin": 1
+          },
+          {
+            "id": "release",
+            "type": "motion",
+            "targets": [
+              "blob"
+            ],
+            "unit_targets": [
+              "blob"
+            ],
+            "declared_frames": 88,
+            "valid_frames": 7,
+            "longest_valid_frames": 7,
+            "latent_cells_any": 2,
+            "latent_cells_full": 1,
+            "safe_margin": 0.4067
+          },
+          {
+            "id": "spread",
+            "type": "deform",
+            "targets": [
+              "blob"
+            ],
+            "unit_targets": [
+              "blob"
+            ],
+            "declared_frames": 88,
+            "valid_frames": 7,
+            "longest_valid_frames": 7,
+            "latent_cells_any": 2,
+            "latent_cells_full": 1,
+            "safe_margin": 0.4067
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.0428471808798676,
+              0.999749320170547,
+              4.132858661536169
+            ],
+            "target": [
+              -0.3,
+              0.38902283226218454,
+              0
+            ],
+            "span": 2.925500611326731
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.460124999769032,
+              -0.7123250001370908,
+              -0.160124999769032
+            ],
+            "max": [
+              -0.139875000230968,
+              1.4903706646614598,
+              0.160124999769032
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "blob"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "release",
+            "kind": "motion",
+            "targets": [
+              "blob"
+            ],
+            "declared_frames": 88,
+            "old_visible_evidence": 7,
+            "signed_px": 180.1786,
+            "raw_signed_px": 180.1786,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "blob",
+                "end_frame": 123,
+                "net_px": 180.1786,
+                "raw_px": 180.1786
+              }
+            ],
+            "net_peak_px": 180.1786,
+            "net_vector": [
+              0,
+              -180.17860000000002
+            ],
+            "world_move": 0.9901,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 37,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "squeeze",
+              "resolved_event": "squeeze",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 53,
+              "successor_onset_frame": 37
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "f3c73b211c70c553cba9c1409ce81000d0cdcaf5ec621d5357677d4701f3c107"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "c34be96bc280dc4748c11c0c57eed04bc6383ce36769a9f733d7f1d4574a83e3"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:release",
+              "id": "release",
+              "signed_px": 180.1786,
+              "raw_signed_px": 180.1786,
+              "direction": "up"
+            },
+            {
+              "code": "event_signal:spread",
+              "id": "spread",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "diameter:blob",
+              "id": "blob",
+              "f": 0,
+              "d": 7.8176,
+              "want": 32
+            },
+            {
+              "code": "event_bandwidth:release",
+              "event": "release",
+              "want": 8
+            },
+            {
+              "code": "event_bandwidth:spread",
+              "event": "spread",
+              "want": 8
+            },
+            {
+              "code": "framing48:blob",
+              "id": "blob",
+              "diameter": 7.8176,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:release",
+              "id": "release",
+              "event": "release",
+              "reason": "observed successor begins before predecessor"
+            },
+            {
+              "code": "subject_presence:blob",
+              "id": "blob",
+              "want": 8
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_01/validation_0/preview.png",
+          "sha256": "670a99fe37d957399feb65f187f610b8f719756d17d6ea6f9566c9fae30f7b4a"
+        },
+        "wall_seconds": 5.589182235300541,
+        "finished_at": "2026-12-07T16:49:48.341574+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:48:52.447332+00:00",
+        "inventory_sha256": "751c8e4314594885cf1f4624e1ad9045beceb7bb08a5911d0be2818c649c01d5",
+        "plan_sha256": "df2c546ad07e681ff0fbbaa4c4c1eacd1197393aafd016e04f6bb71c7b2ed4fd",
+        "lower_seconds": 0.0008564218878746033,
+        "compile": {
+          "ok": true,
+          "seconds": 8.59809999847412,
+          "meshes": 2,
+          "subjects": 1,
+          "bandwidth_units": 1
+        },
+        "camera_seconds": 0.032411105930805206,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.013,
+        "projection_seconds": 1.7027000007629394,
+        "extended_seconds": 0.018400001525878906,
+        "safe_margin": 1,
+        "requirement_coverage": 0,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "spread",
+            "event": "spread"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "spread",
+            "description": "honey slowly spreads outward into surrounding area"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "spread": {
+            "frame": 8,
+            "basis": "observed readable state change",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "honey",
+            "f": 123,
+            "border_margin": 0.11999999999999984,
+            "bbox_px": [
+              343.2902339653098,
+              65.28000000000009,
+              616.7097660346902,
+              478.7200000000001
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "honey",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "honey"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 89.0205,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 30,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "spread",
+            "type": "deform",
+            "targets": [
+              "honey"
+            ],
+            "unit_targets": [
+              "honey"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              0,
+              0.5454671742164491,
+              2.5662212388548418
+            ],
+            "target": [
+              0,
+              1.1200879446171541e-08,
+              0
+            ],
+            "span": 1.7490347652574205
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.4395406866633846,
+              -0.5860542438219685,
+              -0.4395406866633846
+            ],
+            "max": [
+              0.4395406866633846,
+              0.5860542662237274,
+              0.4395406866633846
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "front",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "honey"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "15f8496a73fad5dddc4a535c0b5e4d41c3616d67aca25003d72283fd7e7410a9"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "07e7c5a19fc572e00851c7042ad01641e54b3e9fd829d0cdedafc86aa4ec9c93"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/preview.png",
+          "sha256": "02e7ead61266d7092fadb752c6d25725f2b80f8a0fa6212a09d10567a5b7f013"
+        },
+        "wall_seconds": 12.8736616037786,
+        "finished_at": "2026-12-07T16:49:05.320995+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:55:31.563582+00:00",
+        "inventory_sha256": "55a7ce1459dd54406528bc9d645d589ce0645bbd4883d8b720de423bca41d3ed",
+        "plan_sha256": "677c096e5cee399350560b9465fea897e786d2ce485e86f1f383cde84a3d81de",
+        "lower_seconds": 0.0021750330924987793,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5828999977111816,
+          "meshes": 5,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.02183469757437706,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.00660000228881836,
+        "projection_seconds": 2.1007999992370605,
+        "extended_seconds": 0.03,
+        "safe_margin": 0.9108,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "squeeze": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "release": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "squeeze",
+              "resolved_event": "squeeze",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "spread": {
+            "frame": 36,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "bottle",
+            "f": 0,
+            "border_margin": 0.13026361746167048,
+            "bbox_px": [
+              404.14225966671086,
+              262.39178687776604,
+              500.705039924645,
+              473.13659210085126
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "honey",
+            "f": 123,
+            "border_margin": 0.1199999999999999,
+            "bbox_px": [
+              406.3169136888599,
+              65.27999999999994,
+              570.7377859715946,
+              114.45932668516107
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "bottle",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "bottle"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 124.7153,
+            "max_occlusion": 0.0456,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 55,
+            "safe_margin": 1
+          },
+          {
+            "id": "honey",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "honey"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 34.2998,
+            "max_occlusion": 0.0742,
+            "safe_fraction": 0.3548,
+            "min_grid_cells_25pct": 5,
+            "safe_margin": 0.5538
+          }
+        ],
+        "events": [
+          {
+            "id": "squeeze",
+            "type": "motion",
+            "targets": [
+              "bottle"
+            ],
+            "unit_targets": [
+              "bottle"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "release",
+            "type": "motion",
+            "targets": [
+              "honey"
+            ],
+            "unit_targets": [
+              "honey"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "spread",
+            "type": "motion",
+            "targets": [
+              "honey"
+            ],
+            "unit_targets": [
+              "honey"
+            ],
+            "declared_frames": 88,
+            "valid_frames": 88,
+            "longest_valid_frames": 88,
+            "latent_cells_any": 22,
+            "latent_cells_full": 22,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              0.49104681773488934,
+              0.9180927984282197,
+              3.0085459714417064
+            ],
+            "target": [
+              -0.4864890254086839,
+              0.4735097953969736,
+              0
+            ],
+            "span": 2.1296404739342814
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.777000007033348,
+              -0.30000001192092896,
+              -0.2554103325997441
+            ],
+            "max": [
+              -0.19597804378401973,
+              1.247019602714876,
+              0.2554103325997441
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "bottle",
+            "honey"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "release",
+            "kind": "motion",
+            "targets": [
+              "honey"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 187.9399,
+            "raw_signed_px": 187.9399,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "honey",
+                "end_frame": 123,
+                "net_px": 187.9399,
+                "raw_px": 187.9399
+              }
+            ],
+            "net_peak_px": 191.4035,
+            "net_vector": [
+              36.24759999999998,
+              -187.9399
+            ],
+            "world_move": 0.7597,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "squeeze",
+              "resolved_event": "squeeze",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "16ba9611cd909db583378a39d4986a49287fc1b692a3829c2920314a78df451b"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "b6370a3023dc0f2ee8d7766ed8116708f36c99c20db19e5bf82781ea00e6e687"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:squeeze",
+              "id": "squeeze"
+            },
+            {
+              "code": "event_effect:squeeze",
+              "event": "squeeze",
+              "subjects": [
+                "bottle"
+              ]
+            },
+            {
+              "code": "framing48:honey",
+              "id": "honey",
+              "diameter": 34.2998,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:release",
+              "id": "release",
+              "event": "release",
+              "reason": "unobserved event onset"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_03/validation_0/preview.png",
+          "sha256": "69bd98f9d80cfa92724ae31fc90c2ea7c27e3924a5321366d27e564c8e43eb59"
+        },
+        "wall_seconds": 5.383093722164631,
+        "finished_at": "2026-12-07T16:55:36.946680+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:48:52.447332+00:00",
+    "inventory_sha256": "751c8e4314594885cf1f4624e1ad9045beceb7bb08a5911d0be2818c649c01d5",
+    "plan_sha256": "df2c546ad07e681ff0fbbaa4c4c1eacd1197393aafd016e04f6bb71c7b2ed4fd",
+    "lower_seconds": 0.0008564218878746033,
+    "compile": {
+      "ok": true,
+      "seconds": 8.59809999847412,
+      "meshes": 2,
+      "subjects": 1,
+      "bandwidth_units": 1
+    },
+    "camera_seconds": 0.032411105930805206,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.013,
+    "projection_seconds": 1.7027000007629394,
+    "extended_seconds": 0.018400001525878906,
+    "safe_margin": 1,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "spread",
+        "event": "spread"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "spread",
+        "description": "honey slowly spreads outward into surrounding area"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "spread": {
+        "frame": 8,
+        "basis": "observed readable state change",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "honey",
+        "f": 123,
+        "border_margin": 0.11999999999999984,
+        "bbox_px": [
+          343.2902339653098,
+          65.28000000000009,
+          616.7097660346902,
+          478.7200000000001
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": true,
+      "ground_required": false,
+      "grounded_foreground": false,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": false,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "honey",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "honey"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 89.0205,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 30,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "spread",
+        "type": "deform",
+        "targets": [
+          "honey"
+        ],
+        "unit_targets": [
+          "honey"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          0,
+          0.5454671742164491,
+          2.5662212388548418
+        ],
+        "target": [
+          0,
+          1.1200879446171541e-08,
+          0
+        ],
+        "span": 1.7490347652574205
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.4395406866633846,
+          -0.5860542438219685,
+          -0.4395406866633846
+        ],
+        "max": [
+          0.4395406866633846,
+          0.5860542662237274,
+          0.4395406866633846
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "front",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "honey"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/lowered_ir.json",
+      "sha256": "15f8496a73fad5dddc4a535c0b5e4d41c3616d67aca25003d72283fd7e7410a9"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/rgb_qa.json",
+      "sha256": "07e7c5a19fc572e00851c7042ad01641e54b3e9fd829d0cdedafc86aa4ec9c93"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/preview.png",
+      "sha256": "02e7ead61266d7092fadb752c6d25725f2b80f8a0fa6212a09d10567a5b7f013"
+    },
+    "wall_seconds": 12.8736616037786,
+    "finished_at": "2026-12-07T16:49:05.320995+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T17:19:13.765508+00:00",
+    "inventory_sha256": "ccfc13eb8957f790b088411744023db0ec9b3489db8d470b7167b6d6fd665607",
+    "plan_sha256": "ec88692a75daf354c00cd56b7227b6a26e7df8cf472ae577dfb19275ad0bf5ae",
+    "lower_seconds": 0.0008447356522083282,
+    "compile": {
+      "ok": true,
+      "seconds": 7.843799999237061,
+      "meshes": 2,
+      "subjects": 1,
+      "bandwidth_units": 1
+    },
+    "camera_seconds": 0.03387152776122093,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.005799999237060547,
+    "projection_seconds": 1.856,
+    "extended_seconds": 0.019299999237060547,
+    "safe_margin": 1,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "spread",
+        "event": "spread"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "spread",
+        "description": "honey slowly spreads outward into surrounding area"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "spread": {
+        "frame": 11,
+        "basis": "observed readable state change",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "honey",
+        "f": 123,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          276.3580543472881,
+          65.28000000000009,
+          683.6419456527119,
+          478.7199999999999
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": true,
+      "ground_required": false,
+      "grounded_foreground": false,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": false,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "honey",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "honey"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 125.245,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 54,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "spread",
+        "type": "deform",
+        "targets": [
+          "honey"
+        ],
+        "unit_targets": [
+          "honey"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          0,
+          0.3273816734496621,
+          2.241226260755747
+        ],
+        "target": [
+          0,
+          -0.14900567446113983,
+          0
+        ],
+        "span": 1.2460688476481137
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.46645567013289435,
+          -0.5339420324862003,
+          -0.46645567013289435
+        ],
+        "max": [
+          0.46645567013289435,
+          0.23593068356392066,
+          0.46645567013289435
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "front",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "honey"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/phy_004/validation_uniform/lowered_ir.json",
+      "sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/phy_004/validation_uniform/rgb_qa.json",
+      "sha256": "6b960e35b8b32e0e3042efc52932c4ac1abe6a555a4fba268913f20efc598f80"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/phy_004/validation_uniform/preview.png",
+      "sha256": "d8f2c9260556318b8a5a58a8ead68dd8cea7fc7a12c4f691027f01bc0cff2faa"
+    },
+    "wall_seconds": 12.253751631826162,
+    "finished_at": "2026-12-07T17:19:26.019267+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:48:52.447332+00:00",
+    "inventory_sha256": "751c8e4314594885cf1f4624e1ad9045beceb7bb08a5911d0be2818c649c01d5",
+    "plan_sha256": "df2c546ad07e681ff0fbbaa4c4c1eacd1197393aafd016e04f6bb71c7b2ed4fd",
+    "lower_seconds": 0.0008564218878746033,
+    "compile": {
+      "ok": true,
+      "seconds": 8.59809999847412,
+      "meshes": 2,
+      "subjects": 1,
+      "bandwidth_units": 1
+    },
+    "camera_seconds": 0.032411105930805206,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.013,
+    "projection_seconds": 1.7027000007629394,
+    "extended_seconds": 0.018400001525878906,
+    "safe_margin": 1,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "spread",
+        "event": "spread"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "spread",
+        "description": "honey slowly spreads outward into surrounding area"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "spread": {
+        "frame": 8,
+        "basis": "observed readable state change",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "honey",
+        "f": 123,
+        "border_margin": 0.11999999999999984,
+        "bbox_px": [
+          343.2902339653098,
+          65.28000000000009,
+          616.7097660346902,
+          478.7200000000001
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": true,
+      "ground_required": false,
+      "grounded_foreground": false,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": false,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "honey",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "honey"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 89.0205,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 30,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "spread",
+        "type": "deform",
+        "targets": [
+          "honey"
+        ],
+        "unit_targets": [
+          "honey"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          0,
+          0.5454671742164491,
+          2.5662212388548418
+        ],
+        "target": [
+          0,
+          1.1200879446171541e-08,
+          0
+        ],
+        "span": 1.7490347652574205
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.4395406866633846,
+          -0.5860542438219685,
+          -0.4395406866633846
+        ],
+        "max": [
+          0.4395406866633846,
+          0.5860542662237274,
+          0.4395406866633846
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "front",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "honey"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/lowered_ir.json",
+      "sha256": "15f8496a73fad5dddc4a535c0b5e4d41c3616d67aca25003d72283fd7e7410a9"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/rgb_qa.json",
+      "sha256": "07e7c5a19fc572e00851c7042ad01641e54b3e9fd829d0cdedafc86aa4ec9c93"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/candidates/sample_02/validation_0/preview.png",
+      "sha256": "02e7ead61266d7092fadb752c6d25725f2b80f8a0fa6212a09d10567a5b7f013"
+    },
+    "wall_seconds": 12.8736616037786,
+    "finished_at": "2026-12-07T16:49:05.320995+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T16:55:37.033894+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": true,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Wrong identity and missing action: the object is a solid red sphere (incorrect hue/finish for honey) that merely scales up, rather than a liquid being released and spreading into the surrounding area as requested."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T16:56:24.777404+00:00",
+      "inventory_sha256": "ccfc13eb8957f790b088411744023db0ec9b3489db8d470b7167b6d6fd665607",
+      "plan_sha256": "ec88692a75daf354c00cd56b7227b6a26e7df8cf472ae577dfb19275ad0bf5ae",
+      "lower_seconds": 0.0008833371102809906,
+      "compile": {
+        "ok": true,
+        "seconds": 2.698199996948242,
+        "meshes": 2,
+        "subjects": 1,
+        "bandwidth_units": 1
+      },
+      "camera_seconds": 0.02198733389377594,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.007399997711181641,
+      "projection_seconds": 1.780400001525879,
+      "extended_seconds": 0.016700000762939454,
+      "safe_margin": 1,
+      "requirement_coverage": 0,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "spread",
+          "event": "spread"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "spread",
+          "description": "honey slowly spreads outward into surrounding area"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "spread": {
+          "frame": 11,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "honey",
+          "f": 123,
+          "border_margin": 0.12000000000000016,
+          "bbox_px": [
+            276.3580543472881,
+            65.28000000000009,
+            683.6419456527119,
+            478.7199999999999
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": true,
+        "ground_required": false,
+        "grounded_foreground": false,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": false,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "honey",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "honey"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 125.245,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 54,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "spread",
+          "type": "deform",
+          "targets": [
+            "honey"
+          ],
+          "unit_targets": [
+            "honey"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            0,
+            0.3273816734496621,
+            2.241226260755747
+          ],
+          "target": [
+            0,
+            -0.14900567446113983,
+            0
+          ],
+          "span": 1.2460688476481137
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -0.46645567013289435,
+            -0.5339420324862003,
+            -0.46645567013289435
+          ],
+          "max": [
+            0.46645567013289435,
+            0.23593068356392066,
+            0.46645567013289435
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "front",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "honey"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/lowered_ir.json",
+        "sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/rgb_qa.json",
+        "sha256": "6b960e35b8b32e0e3042efc52932c4ac1abe6a555a4fba268913f20efc598f80"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/preview.png",
+        "sha256": "d8f2c9260556318b8a5a58a8ead68dd8cea7fc7a12c4f691027f01bc0cff2faa"
+      },
+      "wall_seconds": 7.079534489661455,
+      "finished_at": "2026-12-07T16:56:31.856946+00:00"
+    },
+    "nonregression_pass": true,
+    "rejection_reasons": [],
+    "state": {
+      "inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/inventory.json",
+      "plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/plan.json",
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:56:24.777404+00:00",
+        "inventory_sha256": "ccfc13eb8957f790b088411744023db0ec9b3489db8d470b7167b6d6fd665607",
+        "plan_sha256": "ec88692a75daf354c00cd56b7227b6a26e7df8cf472ae577dfb19275ad0bf5ae",
+        "lower_seconds": 0.0008833371102809906,
+        "compile": {
+          "ok": true,
+          "seconds": 2.698199996948242,
+          "meshes": 2,
+          "subjects": 1,
+          "bandwidth_units": 1
+        },
+        "camera_seconds": 0.02198733389377594,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.007399997711181641,
+        "projection_seconds": 1.780400001525879,
+        "extended_seconds": 0.016700000762939454,
+        "safe_margin": 1,
+        "requirement_coverage": 0,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "spread",
+            "event": "spread"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "spread",
+            "description": "honey slowly spreads outward into surrounding area"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "spread": {
+            "frame": 11,
+            "basis": "observed readable state change",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "honey",
+            "f": 123,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              276.3580543472881,
+              65.28000000000009,
+              683.6419456527119,
+              478.7199999999999
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "honey",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "honey"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 125.245,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 54,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "spread",
+            "type": "deform",
+            "targets": [
+              "honey"
+            ],
+            "unit_targets": [
+              "honey"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              0,
+              0.3273816734496621,
+              2.241226260755747
+            ],
+            "target": [
+              0,
+              -0.14900567446113983,
+              0
+            ],
+            "span": 1.2460688476481137
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.46645567013289435,
+              -0.5339420324862003,
+              -0.46645567013289435
+            ],
+            "max": [
+              0.46645567013289435,
+              0.23593068356392066,
+              0.46645567013289435
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "front",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "honey"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/lowered_ir.json",
+          "sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/rgb_qa.json",
+          "sha256": "6b960e35b8b32e0e3042efc52932c4ac1abe6a555a4fba268913f20efc598f80"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/preview.png",
+          "sha256": "d8f2c9260556318b8a5a58a8ead68dd8cea7fc7a12c4f691027f01bc0cff2faa"
+        },
+        "wall_seconds": 7.079534489661455,
+        "finished_at": "2026-12-07T16:56:31.856946+00:00"
+      }
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T16:56:31.947195+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "b58406c1c524f1353b88e85c75938d8f9859a4673b87a2109298a246f4befb82",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 92390,
+    "sha256": "f21eb2104641a76e08e4bc714787bbebb744c8d7af6daed53e21022a8dce4243"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/render_prompt.txt",
+    "sha256": "16133d424b05ce32cbe3533bfd9666fa0e61df6f5132ea493d47d5299ac0e4bd"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/lowered_ir.json",
+    "sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/semantic/validation/preview.png",
+    "sha256": "d8f2c9260556318b8a5a58a8ead68dd8cea7fc7a12c4f691027f01bc0cff2faa"
+  },
+  "render_seconds": 5.616723604500294,
+  "proxy_cpu_wall_s": 11.035796638578176,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 12758,
+    "cached_input_tokens": 0,
+    "output_tokens": 18729,
+    "reasoning_tokens": 15518,
+    "total_tokens": 31487,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 871.138047862798,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 12758,
+    "cached_input_tokens": 0,
+    "output_tokens": 18729,
+    "reasoning_tokens": 15518,
+    "total_tokens": 31487,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 871.138047862798,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 12758,
+    "cached_input_tokens": 0,
+    "output_tokens": 18729,
+    "reasoning_tokens": 15518,
+    "total_tokens": 31487,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 871.138047862798,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 505.11963987350464,
+    "cpu_union_s": 48.14962410926819,
+    "llm_cpu_union_s": 528.6180379390717,
+    "overlap_s": 24.651226043701172,
+    "llm_calls_sum_s": 871.1411929130554,
+    "cpu_calls_sum_s": 48.14962410926819
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 529.3727561533451,
+  "finished_at": "2026-12-07T16:56:57.820364+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17",
+      "started_at": "2026-12-07T16:56:43.375280+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f000.png",
+          "sha256": "0d4b551d9be402bff9a762943d5e4d764f04fb97c67bbba142d49afe3c6b737c"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f018.png",
+          "sha256": "f0cc89f6d61e56ac9b780a70d85ab6ec35d96a485af41b1b7db856c0d6a37586"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f035.png",
+          "sha256": "818ea0159fff559cb8b8bb4ae1546b3869b8cf8d5284403d3c84dfa7fa422c49"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f053.png",
+          "sha256": "6de4820d8347995cf07633b5f4f154e0b9b05d64b1d6c1abdf1ab558a9a9f3cd"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f070.png",
+          "sha256": "0984f7be64c83d49255688e32750edf1056b0a7297ae440550afe150e7eb91be"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f088.png",
+          "sha256": "39117740d0b370dadccbde19abf6c56e41a8d0069ed543855f73384d0b4ed3fc"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f105.png",
+          "sha256": "d4896fe77e28b4c0ccf0e8b52b1745c5248e077b1b2898a7c8f5501c0ce42105"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/phy_004/blind/f123.png",
+          "sha256": "3c783e2d58016a626ec1b97bb1401b2136df90a96ebdeb071db3afd9b77fd65d"
+        }
+      ],
+      "fitted_ir_sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17",
+      "deterministic_seek": true,
+      "wall_seconds": 6.51007341966033,
+      "finished_at": "2026-12-07T16:56:49.885270+00:00"
+    },
+    "prompt_sha256": "b58406c1c524f1353b88e85c75938d8f9859a4673b87a2109298a246f4befb82",
+    "fitted_ir_sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 1,
+      "layout": 2,
+      "action": 1,
+      "reason": "Content: A single green blob is present, but it lacks the specific 'honey' entity (color/texture) and the 'space station' context, making it a poor match for the requested entities. Layout: The object is centered in a void, which is a neutral but acceptable arrangement for a single object, though it lacks any environmental context. Action: The sequence shows the blob growing larger, which loosely aligns with 'spreading', but it completely fails to depict the 'squeeze' or 'release' action, as there is no source or motion of release visible.",
+      "score": 0.3333333333333333,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4210,
+      "cached_input_tokens": 0,
+      "output_tokens": 151,
+      "reasoning_tokens": 0,
+      "total_tokens": 4361,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 7.848108932375908,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  },
+  "compiler_reconciliation": {
+    "task": "phy_004",
+    "prior_status": "PASS",
+    "prior_coding_sha256": "ede9eef6ad97311966e9c9978fa20fe859e5f1dbb35bb195e13f8bab2b376a03",
+    "status": "UNCHANGED",
+    "at": "2026-12-07T17:19:13.607898+00:00",
+    "compiler_sha256": "ae834fe94305d72584ff4edbbac62d641ce33a9723851f20b445498ea7f516ea",
+    "lowered_pre_camera_exact": true,
+    "lowered_sha256": "33e10c1221e13bc45e5818322dafbacc843ed3999b49d6ac18d6618a6b7e13e6",
+    "reused_proxy_sha256": "f21eb2104641a76e08e4bc714787bbebb744c8d7af6daed53e21022a8dce4243",
+    "validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T17:19:13.765508+00:00",
+      "inventory_sha256": "ccfc13eb8957f790b088411744023db0ec9b3489db8d470b7167b6d6fd665607",
+      "plan_sha256": "ec88692a75daf354c00cd56b7227b6a26e7df8cf472ae577dfb19275ad0bf5ae",
+      "lower_seconds": 0.0008447356522083282,
+      "compile": {
+        "ok": true,
+        "seconds": 7.843799999237061,
+        "meshes": 2,
+        "subjects": 1,
+        "bandwidth_units": 1
+      },
+      "camera_seconds": 0.03387152776122093,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.005799999237060547,
+      "projection_seconds": 1.856,
+      "extended_seconds": 0.019299999237060547,
+      "safe_margin": 1,
+      "requirement_coverage": 0,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "spread",
+          "event": "spread"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "spread",
+          "description": "honey slowly spreads outward into surrounding area"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "spread": {
+          "frame": 11,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "honey",
+          "f": 123,
+          "border_margin": 0.12000000000000016,
+          "bbox_px": [
+            276.3580543472881,
+            65.28000000000009,
+            683.6419456527119,
+            478.7199999999999
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": true,
+        "ground_required": false,
+        "grounded_foreground": false,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": false,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "honey",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "honey"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 125.245,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 54,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "spread",
+          "type": "deform",
+          "targets": [
+            "honey"
+          ],
+          "unit_targets": [
+            "honey"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            0,
+            0.3273816734496621,
+            2.241226260755747
+          ],
+          "target": [
+            0,
+            -0.14900567446113983,
+            0
+          ],
+          "span": 1.2460688476481137
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -0.46645567013289435,
+            -0.5339420324862003,
+            -0.46645567013289435
+          ],
+          "max": [
+            0.46645567013289435,
+            0.23593068356392066,
+            0.46645567013289435
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "front",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "honey"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/phy_004/validation_uniform/lowered_ir.json",
+        "sha256": "fd904ac6f8823251600dc76f32eddeb7851f59540996866cfb0fe5ee845f9a17"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/phy_004/validation_uniform/rgb_qa.json",
+        "sha256": "6b960e35b8b32e0e3042efc52932c4ac1abe6a555a4fba268913f20efc598f80"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/phy_004/validation_uniform/preview.png",
+        "sha256": "d8f2c9260556318b8a5a58a8ead68dd8cea7fc7a12c4f691027f01bc0cff2faa"
+      },
+      "wall_seconds": 12.253751631826162,
+      "finished_at": "2026-12-07T17:19:26.019267+00:00"
+    },
+    "old_gate": true,
+    "new_gate": true,
+    "cpu_validation_wall_s": 12.253751631826162,
+    "cpu_seconds": 12.488050151616335
+  },
+  "source_initial_receipt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2/phy_004.json",
+    "sha256": "ede9eef6ad97311966e9c9978fa20fe859e5f1dbb35bb195e13f8bab2b376a03"
+  }
+}

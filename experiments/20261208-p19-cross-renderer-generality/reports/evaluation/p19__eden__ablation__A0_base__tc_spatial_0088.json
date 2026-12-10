@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "f08624291899e54ba0da06d2749c4dfb5e760c52e816358d2855844960dcf998",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "2c851eaa71f6065c2f0add30f89ba83d9e0c9f637c3e6373411e8235590104b4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2c851eaa71f6065c2f0add30f89ba83d9e0c9f637c3e6373411e8235590104b4",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.89000267162919,
+      "finished_at": "2026-12-08T21:25:03.730468+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:53.840405+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a green humanoid figure walking on the left and a red, four-legged creature on the right. While the spatial layout (girl on the left) and the walking action are present, the subject on the right is clearly not an elephant. It has a flat, disc-like body and lacks the defining features of an elephant (trunk, large ears, grey color). This is a critical mismatch of a core subject.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 9.891106311231852,
+  "wall_seconds": 10.101373810321093,
+  "finished_at": "2026-12-08T21:25:03.731527+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_spatial_0088/candidate.mp4"
+}

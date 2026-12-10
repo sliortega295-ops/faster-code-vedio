@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_count_0190",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "f4abdb4d071afefb3e6dcd20cfd38bf85454e8aab0a28f9e14b0a294e3db1f24",
+  "prompt_sha256": "5123fe34bceaa4e66d77efd495baee4e11487990609f6e064b2567f93cce8a10",
+  "request_sha256": "6ec563409d86fc71e5296dbadd43f558086f4e0b0c3cebf0c1c7cab29c2da4c3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6ec563409d86fc71e5296dbadd43f558086f4e0b0c3cebf0c1c7cab29c2da4c3",
+      "usage": {
+        "input_tokens": 2362,
+        "cached_input_tokens": 0,
+        "output_tokens": 107,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.058045703917742,
+      "finished_at": "2026-12-07T18:31:10.609706+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:31:04.551565+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows only one kite (the green diamond shape) and one balloon (the teal sphere). The prompt explicitly requires 'Two kites', which is absent. The single kite and balloon do drift in the sky, but the count of kites is incorrect.",
+    "score": 0.6875,
+    "pass": false
+  },
+  "api_wall_seconds": 6.059405788779259,
+  "wall_seconds": 6.211684443056583,
+  "finished_at": "2026-12-07T18:31:10.610996+00:00",
+  "usage": {
+    "input_tokens": 2362,
+    "cached_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0190",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_count_0190/candidate.mp4"
+}

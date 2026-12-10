@@ -1,0 +1,79 @@
+{
+  "job": "p16__cvm__qwen__tc_motion_0173",
+  "status": "PASS",
+  "video_sha256": "0c7465026612ec41989e097dc37eb53a451b42a16a76dbdab6d0266a559d5532",
+  "protocol": "frozen P6.5 NMS=.5 / exclusive identities / late detection",
+  "result": {
+    "score": 0.31761048634847006,
+    "strict_pass": true,
+    "tracking_valid": true,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "balloon": {
+        "box": [
+          381.7610168457031,
+          46.13093948364258,
+          485.4177551269531,
+          193.3111114501953
+        ],
+        "confidence": 0.9388617873191833
+      }
+    },
+    "objects": [
+      {
+        "object": "balloon",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -26.011199951171875,
+          152.45303344726562
+        ],
+        "signed_fraction": 0.31761048634847006,
+        "strict_correct": true,
+        "score": 0.31761048634847006,
+        "tracks": {
+          "sampled": 128,
+          "visible": 127,
+          "delta": [
+            -25.678497314453125,
+            99.75567626953125
+          ]
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 97,
+      "delta": [
+        0.33270263671875,
+        -52.697357177734375
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 1.7054028809070587
+}

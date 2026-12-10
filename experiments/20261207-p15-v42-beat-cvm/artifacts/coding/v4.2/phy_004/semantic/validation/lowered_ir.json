@@ -1,0 +1,139 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": false,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "honey",
+      "label": "honey squeeze",
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color_id": "green",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.276,
+            0.288,
+            0.276
+          ],
+          "pos": [
+            0.0,
+            -0.04000000000000001,
+            0.0
+          ],
+          "id": "part_0"
+        },
+        {
+          "type": "cone",
+          "size": [
+            0.198,
+            0.192,
+            0.198
+          ],
+          "pos": [
+            0.0,
+            0.08800000000000001,
+            0.0
+          ],
+          "id": "part_1"
+        }
+      ],
+      "support": "free",
+      "non_solid": "liquid",
+      "collision": "none",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 1.7,
+          "pos": [
+            0,
+            -0.05,
+            0
+          ],
+          "scale": [
+            1.6,
+            1.25,
+            1.6
+          ]
+        },
+        {
+          "t_sec": 3.4,
+          "pos": [
+            0,
+            -0.1,
+            0
+          ],
+          "scale": [
+            2.4,
+            1.7,
+            2.4
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            0,
+            -0.15,
+            0
+          ],
+          "scale": [
+            3.4,
+            2.1,
+            3.4
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      0,
+      0.3273816734496621,
+      2.241226260755747
+    ],
+    "target": [
+      0,
+      -0.14900567446113983,
+      0
+    ],
+    "span": 1.2460688476481137
+  },
+  "events": [
+    {
+      "id": "spread",
+      "type": "deform",
+      "subjects": [
+        "honey"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "honey"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "placements": [
+    {
+      "id": "fire",
+      "pos": [
+        0,
+        0.47,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "chairs",
+      "pos": [
+        -1.3,
+        0.4,
+        0.5
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "people",
+      "pos": [
+        1.2,
+        0.8,
+        -0.3
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "marsh1",
+      "pos": [
+        0.4,
+        0.9,
+        -0.3
+      ],
+      "support": "free"
+    },
+    {
+      "id": "marsh2",
+      "pos": [
+        0.4,
+        0.9,
+        0
+      ],
+      "support": "free"
+    },
+    {
+      "id": "marsh3",
+      "pos": [
+        0.4,
+        0.9,
+        0.3
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [],
+  "layout": [
+    {
+      "relation": "separated",
+      "subjects": [
+        "chairs",
+        "fire"
+      ],
+      "gap": 0.7,
+      "requirement": "around_fire"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "people",
+        "fire"
+      ],
+      "gap": 0.7,
+      "requirement": "around_fire"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "marsh1",
+        "fire"
+      ],
+      "gap": 0.35,
+      "requirement": "roast"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "marsh2",
+        "fire"
+      ],
+      "gap": 0.4,
+      "requirement": "roast"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "marsh3",
+        "fire"
+      ],
+      "gap": 0.45,
+      "requirement": "roast"
+    }
+  ],
+  "events": [
+    {
+      "id": "around_fire",
+      "kind": "hold",
+      "subjects": [
+        "chairs",
+        "people",
+        "fire"
+      ],
+      "requirement": "around_fire",
+      "start": 0,
+      "end": 5.16,
+      "signal": "contact"
+    },
+    {
+      "id": "roast",
+      "kind": "hold",
+      "subjects": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ],
+      "requirement": "roast",
+      "start": 0,
+      "end": 5.16,
+      "signal": "hold"
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

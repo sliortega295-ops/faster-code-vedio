@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ca0567946caf403b8a2ec00798169c92875354f2fc6a67d967e3afb71f53801f",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "956d91ce875beab3dd09e38a39507dd40579a4e2e89071fd67412902a1ff7248",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "956d91ce875beab3dd09e38a39507dd40579a4e2e89071fd67412902a1ff7248",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.630101069808006,
+      "finished_at": "2026-12-08T04:25:58.614073+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:49.983877+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a person in a red vest setting up a tripod, but the explicit requirement 'on the left of a tree' is not met. In all frames, the tripod is set up in an open field with no tree immediately to its right (from the viewer's perspective) or left (from the subject's perspective). The trees are in the background, not adjacent to the tripod setup location. This is a critical spatial mismatch.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.631034955382347,
+  "wall_seconds": 8.934473924338818,
+  "finished_at": "2026-12-08T04:25:58.614934+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_spatial_0006/candidate.mp4"
+}

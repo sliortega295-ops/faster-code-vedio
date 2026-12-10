@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__cvm__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "421eeb861a16b034cc591d9f07286e6aef97d72ea910e530aedcc5b5b622ba4d",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "aa6fb7d28745eb04d41b61ad6b755f2a725acd4854534c2a23cf98a3b1b153ad",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "aa6fb7d28745eb04d41b61ad6b755f2a725acd4854534c2a23cf98a3b1b153ad",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.008892852813005,
+      "finished_at": "2026-12-08T21:20:55.405008+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:47.396016+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a low-poly gorilla sitting on the ground to the left of a vending machine, set within a forest environment. The spatial relationship (gorilla on the left, machine on the right) and the setting (forest) are maintained across all frames. The scene is static, which is appropriate for the prompt, and the visual style is coherent.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.009832423180342,
+  "wall_seconds": 8.307909809052944,
+  "finished_at": "2026-12-08T21:20:55.405872+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__cvm__tc_spatial_0011/candidate.mp4"
+}

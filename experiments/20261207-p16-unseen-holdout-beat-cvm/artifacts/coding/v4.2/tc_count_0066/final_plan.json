@@ -1,0 +1,160 @@
+{
+  "placements": [
+    {
+      "id": "a1",
+      "pos": [
+        -1.5,
+        0.2,
+        0.3
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "a2",
+      "pos": [
+        -1.5,
+        0.2,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "a3",
+      "pos": [
+        -1.5,
+        0.2,
+        -0.3
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "a1",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1.5,
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            1.5,
+            0.2,
+            0.3
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "root",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -160
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1.5,
+            0.2,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            1.5,
+            0.2,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "root",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -160
+          }
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1.5,
+            0.2,
+            -0.3
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            1.5,
+            0.2,
+            -0.3
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "root",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -160
+          }
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "row",
+      "subjects": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "gap": 0.3
+    }
+  ],
+  "events": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "requirement": "roll",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "after": "roll",
+      "frame_exit": false
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "environment": {
+    "ground_required": true,
+    "ground_color_requested": true,
+    "background_color_requested": false
+  }
+}

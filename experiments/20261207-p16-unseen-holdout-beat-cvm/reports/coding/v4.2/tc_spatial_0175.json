@@ -1,0 +1,2503 @@
+{
+  "status": "PASS",
+  "pilot": "tc_spatial_0175",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:35:53.120994+00:00",
+        "inventory_sha256": "6f6a5fbdb92463ab637d79e4026935ab5045679bac51a9e04885d9e3b3c4eb06",
+        "plan_sha256": "115415853d617289b93613116cb9198579f30ff391edc882e86a71f2981df5ff",
+        "lower_seconds": 0.0020389482378959656,
+        "compile": {
+          "ok": true,
+          "seconds": 1.1709000015258788,
+          "meshes": 8,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05238970369100571,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.021700000762939452,
+        "projection_seconds": 2.024,
+        "extended_seconds": 0.03010000228881836,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "tractor is on the right of the farmhouse"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "plow",
+            "after": "right_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "plow": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 0,
+            "border_margin": 0.1337764798174523,
+            "bbox_px": [
+              672.8368496505478,
+              270.3555660094959,
+              831.5745793752458,
+              420.11057544721996
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "farmhouse",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              118.22457006353768,
+              371.6199732457604,
+              404.37819047363047
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 128.5758,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 54,
+            "safe_margin": 1
+          },
+          {
+            "id": "farmhouse",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "farmhouse"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 251.3628,
+            "max_occlusion": 0.0001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 202,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "plow",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.1522218881668977,
+              2.7132194943706707,
+              10.240136038912638
+            ],
+            "target": [
+              -0.17500000298023233,
+              1.1999999940395356,
+              0
+            ],
+            "span": 5.084307080835321
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.5,
+              0,
+              -0.800000011920929
+            ],
+            "max": [
+              3.1499999940395353,
+              2.3999999880790712,
+              0.800000011920929
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "farmhouse"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "plow",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 303.3161,
+            "raw_signed_px": 303.3161,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 303.3161,
+                "raw_px": 303.3161
+              }
+            ],
+            "net_peak_px": 303.9953,
+            "net_vector": [
+              -303.31609999999995,
+              -20.309499999999957
+            ],
+            "world_move": 2.9803,
+            "rotation_deg": 820,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "2c87e4e1664eb687c6f451a420b6c4dd3b0767df4bf4402d76745f312ae842a4"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "c8b09365664552ed84dff97096fac967236de73967aa46c7424af2bffd3fcca4"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/preview.png",
+          "sha256": "22b6287d74ba9718bad439786aff1b886bf49697cb50c7da70399dd3f71cebcd"
+        },
+        "wall_seconds": 6.2532724142074585,
+        "finished_at": "2026-12-07T20:35:59.374268+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:35:49.240266+00:00",
+        "inventory_sha256": "a9f6fa80ddf21f060a1e9e5c9273a918e70855613950083c019b83f65d9c605a",
+        "plan_sha256": "6b88bfdaa4835b8da793cf7ae222c87b1f3520ed46a3c30b18b6fc05ae02cd7c",
+        "lower_seconds": 0.002061977982521057,
+        "compile": {
+          "ok": true,
+          "seconds": 1.7567999992370606,
+          "meshes": 9,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05218935012817383,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.022,
+        "projection_seconds": 2.027899997711182,
+        "extended_seconds": 0.029400001525878905,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "tractor is on the right of farmhouse"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "plow",
+            "after": "right_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "plow": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 0,
+            "border_margin": 0.13578763212554995,
+            "bbox_px": [
+              620.1366412601284,
+              311.06914450431196,
+              829.643873159472,
+              425.0700734031299
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "farmhouse",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              112.43809124371765,
+              403.60881857349386,
+              411.61120749226694
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 131.3193,
+            "max_occlusion": 0.0003,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 59,
+            "safe_margin": 1
+          },
+          {
+            "id": "farmhouse",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "farmhouse"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 260.6531,
+            "max_occlusion": 0.0001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 222,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "plow",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.189810099464601,
+              3.579429310347869,
+              13.39503310052884
+            ],
+            "target": [
+              -0.16249998658895493,
+              1.600000011920929,
+              0
+            ],
+            "span": 6.654941926740593
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -4.399999976158142,
+              0,
+              -1.399999976158142
+            ],
+            "max": [
+              4.075000002980232,
+              3.200000023841858,
+              1.399999976158142
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "farmhouse"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "plow",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 231.1142,
+            "raw_signed_px": 231.1142,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 231.1142,
+                "raw_px": 231.1142
+              }
+            ],
+            "net_peak_px": 232.1292,
+            "net_vector": [
+              -231.11419999999998,
+              -21.68399999999997
+            ],
+            "world_move": 2.9829,
+            "rotation_deg": 845.625,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "d6e749fa0a9a9c0de071374d951f5a266c8ce5c985b45bb84e5e510d8f9739c9"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "eaaca678eeb8a1f10c3a75d616873999879935b305bb20b36fe9b49f8d95077f"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_01/validation_0/preview.png",
+          "sha256": "e5340da7534bfee0e03a0eae6b619745a8a1cf2782fdafbf4548faf8ff850bf0"
+        },
+        "wall_seconds": 6.889407213777304,
+        "finished_at": "2026-12-07T20:35:56.129681+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:35:16.984507+00:00",
+        "inventory_sha256": "2b1a9cc6c437b601fdaca5bdb8d6ad171a552e6b8f0faff7f21e06d2a7208230",
+        "plan_sha256": "77c1289042f780475618fd8319b5bb3c59e62d8404bcdd7d95788c2f5cc66073",
+        "lower_seconds": 0.0015908516943454742,
+        "compile": {
+          "ok": true,
+          "seconds": 1.2140999984741212,
+          "meshes": 6,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.045957960188388824,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.019299999237060547,
+        "projection_seconds": 2.0375,
+        "extended_seconds": 0.023700000762939454,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "pos_right"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "pos_right",
+            "description": "tractor is to the right of farmhouse"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "plow": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "farmhouse",
+            "f": 0,
+            "border_margin": 0.11999999999999998,
+            "bbox_px": [
+              115.19999999999999,
+              144.32467724208215,
+              415.6145188698484,
+              380.26752024202204
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tractor",
+            "f": 120,
+            "border_margin": 0.14098218317542432,
+            "bbox_px": [
+              662.4678412602833,
+              261.51520414850654,
+              824.6571041515926,
+              394.0340546309037
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "farmhouse",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "farmhouse"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 291.1656,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 277,
+            "safe_margin": 1
+          },
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 124.9193,
+            "max_occlusion": 0.0003,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 53,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "plow",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 120,
+            "valid_frames": 120,
+            "longest_valid_frames": 120,
+            "latent_cells_any": 30,
+            "latent_cells_full": 30,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.715483428811447,
+              2.576100805281783,
+              10.665661296060115
+            ],
+            "target": [
+              0.2500000003725291,
+              1,
+              0
+            ],
+            "span": 5.424662423680595
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.25,
+              0,
+              -1
+            ],
+            "max": [
+              3.7500000007450582,
+              2,
+              1
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "farmhouse",
+            "tractor"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "plow",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 120,
+            "old_visible_evidence": 120,
+            "signed_px": 189.8792,
+            "raw_signed_px": 189.8792,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 119,
+                "net_px": 189.8792,
+                "raw_px": 189.8792
+              }
+            ],
+            "net_peak_px": 190.0973,
+            "net_vector": [
+              189.87919999999997,
+              9.103200000000015
+            ],
+            "world_move": 1.9833,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "4be6ea65b790c19deee1ec12b3323c254cf7c51244486658fafe904a1864692f"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "ff6cdbbd52bc08f5a351b5d359fa111a760103d1b56d9fd3ea95113815dd182d"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_02/validation_0/preview.png",
+          "sha256": "50618b2d0fe0de7f79fc858905c175f920594101b1c8ec2a654d618837d06c95"
+        },
+        "wall_seconds": 6.2003911472857,
+        "finished_at": "2026-12-07T20:35:23.184902+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:35:50.805977+00:00",
+        "inventory_sha256": "a832e562e458237d76fd6ae120cfd7c1d673f2573802574b3644d91cbfbd6333",
+        "plan_sha256": "26b1721f0adf0f2d9781672cf445ad751d61892959525697360baf0a3b356556",
+        "lower_seconds": 0.0020890720188617706,
+        "compile": {
+          "ok": true,
+          "seconds": 1.3542999992370606,
+          "meshes": 10,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.03449500352144241,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 2,
+        "rgb_failed": 0,
+        "world_seconds": 0.012899997711181641,
+        "projection_seconds": 2.116400001525879,
+        "extended_seconds": 0.03390000152587891,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "tractor is on the right of farmhouse"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "plow",
+            "after": "right_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "plow": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "farmhouse",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000005,
+              133.66790697075237,
+              483.1510072815836,
+              393.97829603623336
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tractor",
+            "f": 0,
+            "border_margin": 0.13544892256380442,
+            "bbox_px": [
+              632.1261525682218,
+              257.77912577224754,
+              829.9690343387477,
+              403.9795342116708
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "farmhouse",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "farmhouse"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 309.6039,
+            "max_occlusion": 0.0001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 306,
+            "safe_margin": 1
+          },
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 143.0863,
+            "max_occlusion": 0.0005,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 69,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "plow",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.308972957345709,
+              3.6280094357116104,
+              14.56967048032814
+            ],
+            "target": [
+              -0.4249999493360521,
+              1.4750000029802321,
+              0
+            ],
+            "span": 7.367585814214026
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -5.099999904632568,
+              0,
+              -1.600000023841858
+            ],
+            "max": [
+              4.250000005960464,
+              2.9500000059604643,
+              1.600000023841858
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "farmhouse",
+            "tractor"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "plow",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 140.6836,
+            "raw_signed_px": 140.6836,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 140.6836,
+                "raw_px": 140.6836
+              }
+            ],
+            "net_peak_px": 140.9599,
+            "net_vector": [
+              -140.74710000000005,
+              -7.74309999999997
+            ],
+            "world_move": 2.0002,
+            "rotation_deg": 615,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "6ace8069b1d8d045fa6390bd9c71bfdab611aa71ae3d473a0b63da0f0e9d997d"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "04ec90989174565f37016c71436660ba1035fe992b403782c0daa8787c92a257"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:plow",
+              "event": "plow",
+              "subjects": [
+                "tractor"
+              ],
+              "direction": "left",
+              "signed_px": 140.6836,
+              "raw_signed_px": 140.6836,
+              "want": 144,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:plow",
+              "id": "plow",
+              "signed_px": 140.6836,
+              "raw_signed_px": 140.6836,
+              "direction": "left"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_03/validation_0/preview.png",
+          "sha256": "7eb0ce647deb5b7c76c57a608c5329c528d79c1967f606835aa1138919e5b9c6"
+        },
+        "wall_seconds": 6.531418789178133,
+        "finished_at": "2026-12-07T20:35:57.337399+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:35:53.120994+00:00",
+    "inventory_sha256": "6f6a5fbdb92463ab637d79e4026935ab5045679bac51a9e04885d9e3b3c4eb06",
+    "plan_sha256": "115415853d617289b93613116cb9198579f30ff391edc882e86a71f2981df5ff",
+    "lower_seconds": 0.0020389482378959656,
+    "compile": {
+      "ok": true,
+      "seconds": 1.1709000015258788,
+      "meshes": 8,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05238970369100571,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.021700000762939452,
+    "projection_seconds": 2.024,
+    "extended_seconds": 0.03010000228881836,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "right_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "right_of",
+        "description": "tractor is on the right of the farmhouse"
+      },
+      {
+        "code": "static_after_ignored",
+        "event": "plow",
+        "after": "right_of"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "plow": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "right_of"
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "tractor",
+        "f": 0,
+        "border_margin": 0.1337764798174523,
+        "bbox_px": [
+          672.8368496505478,
+          270.3555660094959,
+          831.5745793752458,
+          420.11057544721996
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "farmhouse",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          118.22457006353768,
+          371.6199732457604,
+          404.37819047363047
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "tractor",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tractor"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 128.5758,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 54,
+        "safe_margin": 1
+      },
+      {
+        "id": "farmhouse",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "farmhouse"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 251.3628,
+        "max_occlusion": 0.0001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 202,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "plow",
+        "type": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "unit_targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.1522218881668977,
+          2.7132194943706707,
+          10.240136038912638
+        ],
+        "target": [
+          -0.17500000298023233,
+          1.1999999940395356,
+          0
+        ],
+        "span": 5.084307080835321
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -3.5,
+          0,
+          -0.800000011920929
+        ],
+        "max": [
+          3.1499999940395353,
+          2.3999999880790712,
+          0.800000011920929
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "tractor",
+        "farmhouse"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "plow",
+        "kind": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 303.3161,
+        "raw_signed_px": 303.3161,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "tractor",
+            "end_frame": 123,
+            "net_px": 303.3161,
+            "raw_px": 303.3161
+          }
+        ],
+        "net_peak_px": 303.9953,
+        "net_vector": [
+          -303.31609999999995,
+          -20.309499999999957
+        ],
+        "world_move": 2.9803,
+        "rotation_deg": 820,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "right_of"
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "2c87e4e1664eb687c6f451a420b6c4dd3b0767df4bf4402d76745f312ae842a4"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "c8b09365664552ed84dff97096fac967236de73967aa46c7424af2bffd3fcca4"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/preview.png",
+      "sha256": "22b6287d74ba9718bad439786aff1b886bf49697cb50c7da70399dd3f71cebcd"
+    },
+    "wall_seconds": 6.2532724142074585,
+    "finished_at": "2026-12-07T20:35:59.374268+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:36:48.935018+00:00",
+    "inventory_sha256": "6f6a5fbdb92463ab637d79e4026935ab5045679bac51a9e04885d9e3b3c4eb06",
+    "plan_sha256": "ae64d47e6349d3372ce27be97513d7d2417bc06a264177ba8f2c508d53d43caa",
+    "lower_seconds": 0.0020194053649902344,
+    "compile": {
+      "ok": true,
+      "seconds": 1.030900001525879,
+      "meshes": 8,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.052582524716854095,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.021,
+    "projection_seconds": 2.0705,
+    "extended_seconds": 0.03179999923706055,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "right_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "right_of",
+        "description": "tractor is on the right of the farmhouse"
+      },
+      {
+        "code": "static_after_ignored",
+        "event": "plow",
+        "after": "right_of"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "plow": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "right_of"
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "tractor",
+        "f": 0,
+        "border_margin": 0.13287838916566308,
+        "bbox_px": [
+          684.04715154388,
+          271.5381620772994,
+          832.4367464009634,
+          411.53062144296354
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "farmhouse",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          127.17381672658243,
+          354.90391922067613,
+          394.6730424820746
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "tractor",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tractor"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 118.4744,
+        "max_occlusion": 0.0354,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 48,
+        "safe_margin": 1
+      },
+      {
+        "id": "farmhouse",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "farmhouse"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 226.734,
+        "max_occlusion": 0.0707,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 170,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "plow",
+        "type": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "unit_targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.613954110433669,
+          2.8095152444181855,
+          10.89178081367261
+        ],
+        "target": [
+          0.07499999701976767,
+          1.1999999940395356,
+          0
+        ],
+        "span": 5.438867624190969
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -3.5,
+          0,
+          -0.800000011920929
+        ],
+        "max": [
+          3.6499999940395353,
+          2.3999999880790712,
+          0.800000011920929
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "tractor",
+        "farmhouse"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "plow",
+        "kind": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 375.6211,
+        "raw_signed_px": 375.6211,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "tractor",
+            "end_frame": 123,
+            "net_px": 375.6211,
+            "raw_px": 375.6211
+          }
+        ],
+        "net_peak_px": 376.3798,
+        "net_vector": [
+          -375.6211,
+          -23.88579999999996
+        ],
+        "world_move": 3.9733,
+        "rotation_deg": 820,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "right_of"
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/lowered_ir.json",
+      "sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/rgb_qa.json",
+      "sha256": "e29dd5f507354b4b5d32f20b295f0feed2466de61a4a635ea392f72a78fb4d95"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/preview.png",
+      "sha256": "63af47ea866ef99c5c976c6353d5e45ee592064ab1857afd8df1680ab4419802"
+    },
+    "wall_seconds": 6.129107736051083,
+    "finished_at": "2026-12-07T20:36:55.064133+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:35:53.120994+00:00",
+    "inventory_sha256": "6f6a5fbdb92463ab637d79e4026935ab5045679bac51a9e04885d9e3b3c4eb06",
+    "plan_sha256": "115415853d617289b93613116cb9198579f30ff391edc882e86a71f2981df5ff",
+    "lower_seconds": 0.0020389482378959656,
+    "compile": {
+      "ok": true,
+      "seconds": 1.1709000015258788,
+      "meshes": 8,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05238970369100571,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.021700000762939452,
+    "projection_seconds": 2.024,
+    "extended_seconds": 0.03010000228881836,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "right_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "right_of",
+        "description": "tractor is on the right of the farmhouse"
+      },
+      {
+        "code": "static_after_ignored",
+        "event": "plow",
+        "after": "right_of"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "plow": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "right_of"
+        }
+      }
+    },
+    "border_margins": [
+      {
+        "id": "tractor",
+        "f": 0,
+        "border_margin": 0.1337764798174523,
+        "bbox_px": [
+          672.8368496505478,
+          270.3555660094959,
+          831.5745793752458,
+          420.11057544721996
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "farmhouse",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          115.20000000000016,
+          118.22457006353768,
+          371.6199732457604,
+          404.37819047363047
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "tractor",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tractor"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 128.5758,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 54,
+        "safe_margin": 1
+      },
+      {
+        "id": "farmhouse",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "farmhouse"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 251.3628,
+        "max_occlusion": 0.0001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 202,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "plow",
+        "type": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "unit_targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.1522218881668977,
+          2.7132194943706707,
+          10.240136038912638
+        ],
+        "target": [
+          -0.17500000298023233,
+          1.1999999940395356,
+          0
+        ],
+        "span": 5.084307080835321
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -3.5,
+          0,
+          -0.800000011920929
+        ],
+        "max": [
+          3.1499999940395353,
+          2.3999999880790712,
+          0.800000011920929
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "tractor",
+        "farmhouse"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "plow",
+        "kind": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 303.3161,
+        "raw_signed_px": 303.3161,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "tractor",
+            "end_frame": 123,
+            "net_px": 303.3161,
+            "raw_px": 303.3161
+          }
+        ],
+        "net_peak_px": 303.9953,
+        "net_vector": [
+          -303.31609999999995,
+          -20.309499999999957
+        ],
+        "world_move": 2.9803,
+        "rotation_deg": 820,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "right_of"
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "2c87e4e1664eb687c6f451a420b6c4dd3b0767df4bf4402d76745f312ae842a4"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "c8b09365664552ed84dff97096fac967236de73967aa46c7424af2bffd3fcca4"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/candidates/sample_00/validation_0/preview.png",
+      "sha256": "22b6287d74ba9718bad439786aff1b886bf49697cb50c7da70399dd3f71cebcd"
+    },
+    "wall_seconds": 6.2532724142074585,
+    "finished_at": "2026-12-07T20:35:59.374268+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T20:35:59.449407+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": true,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Action absent: The tractor is completely static in all four frames (position does not change), failing to depict the requested 'plowing' motion."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T20:36:48.935018+00:00",
+      "inventory_sha256": "6f6a5fbdb92463ab637d79e4026935ab5045679bac51a9e04885d9e3b3c4eb06",
+      "plan_sha256": "ae64d47e6349d3372ce27be97513d7d2417bc06a264177ba8f2c508d53d43caa",
+      "lower_seconds": 0.0020194053649902344,
+      "compile": {
+        "ok": true,
+        "seconds": 1.030900001525879,
+        "meshes": 8,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.052582524716854095,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.021,
+      "projection_seconds": 2.0705,
+      "extended_seconds": 0.03179999923706055,
+      "safe_margin": 1,
+      "requirement_coverage": 0.5,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "right_of"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "right_of",
+          "description": "tractor is on the right of the farmhouse"
+        },
+        {
+          "code": "static_after_ignored",
+          "event": "plow",
+          "after": "right_of"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "plow": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "right_of"
+          }
+        }
+      },
+      "border_margins": [
+        {
+          "id": "tractor",
+          "f": 0,
+          "border_margin": 0.13287838916566308,
+          "bbox_px": [
+            684.04715154388,
+            271.5381620772994,
+            832.4367464009634,
+            411.53062144296354
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "farmhouse",
+          "f": 0,
+          "border_margin": 0.12000000000000016,
+          "bbox_px": [
+            115.20000000000016,
+            127.17381672658243,
+            354.90391922067613,
+            394.6730424820746
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "tractor",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "tractor"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 118.4744,
+          "max_occlusion": 0.0354,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 48,
+          "safe_margin": 1
+        },
+        {
+          "id": "farmhouse",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "farmhouse"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 226.734,
+          "max_occlusion": 0.0707,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 170,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "plow",
+          "type": "motion",
+          "targets": [
+            "tractor"
+          ],
+          "unit_targets": [
+            "tractor"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            3.613954110433669,
+            2.8095152444181855,
+            10.89178081367261
+          ],
+          "target": [
+            0.07499999701976767,
+            1.1999999940395356,
+            0
+          ],
+          "span": 5.438867624190969
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -3.5,
+            0,
+            -0.800000011920929
+          ],
+          "max": [
+            3.6499999940395353,
+            2.3999999880790712,
+            0.800000011920929
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "tractor",
+          "farmhouse"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "plow",
+          "kind": "motion",
+          "targets": [
+            "tractor"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 375.6211,
+          "raw_signed_px": 375.6211,
+          "direction": "left",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "tractor",
+              "end_frame": 123,
+              "net_px": 375.6211,
+              "raw_px": 375.6211
+            }
+          ],
+          "net_peak_px": 376.3798,
+          "net_vector": [
+            -375.6211,
+            -23.88579999999996
+          ],
+          "world_move": 3.9733,
+          "rotation_deg": 820,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "right_of"
+          }
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/lowered_ir.json",
+        "sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/rgb_qa.json",
+        "sha256": "e29dd5f507354b4b5d32f20b295f0feed2466de61a4a635ea392f72a78fb4d95"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/preview.png",
+        "sha256": "63af47ea866ef99c5c976c6353d5e45ee592064ab1857afd8df1680ab4419802"
+      },
+      "wall_seconds": 6.129107736051083,
+      "finished_at": "2026-12-07T20:36:55.064133+00:00"
+    },
+    "nonregression_pass": true,
+    "rejection_reasons": [],
+    "state": {
+      "inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/inventory.json",
+      "plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/plan.json",
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:36:48.935018+00:00",
+        "inventory_sha256": "6f6a5fbdb92463ab637d79e4026935ab5045679bac51a9e04885d9e3b3c4eb06",
+        "plan_sha256": "ae64d47e6349d3372ce27be97513d7d2417bc06a264177ba8f2c508d53d43caa",
+        "lower_seconds": 0.0020194053649902344,
+        "compile": {
+          "ok": true,
+          "seconds": 1.030900001525879,
+          "meshes": 8,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.052582524716854095,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.021,
+        "projection_seconds": 2.0705,
+        "extended_seconds": 0.03179999923706055,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "right_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "right_of",
+            "description": "tractor is on the right of the farmhouse"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "plow",
+            "after": "right_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "plow": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 0,
+            "border_margin": 0.13287838916566308,
+            "bbox_px": [
+              684.04715154388,
+              271.5381620772994,
+              832.4367464009634,
+              411.53062144296354
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "farmhouse",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              115.20000000000016,
+              127.17381672658243,
+              354.90391922067613,
+              394.6730424820746
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 118.4744,
+            "max_occlusion": 0.0354,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 48,
+            "safe_margin": 1
+          },
+          {
+            "id": "farmhouse",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "farmhouse"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 226.734,
+            "max_occlusion": 0.0707,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 170,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "plow",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.613954110433669,
+              2.8095152444181855,
+              10.89178081367261
+            ],
+            "target": [
+              0.07499999701976767,
+              1.1999999940395356,
+              0
+            ],
+            "span": 5.438867624190969
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.5,
+              0,
+              -0.800000011920929
+            ],
+            "max": [
+              3.6499999940395353,
+              2.3999999880790712,
+              0.800000011920929
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "farmhouse"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "plow",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 375.6211,
+            "raw_signed_px": 375.6211,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 375.6211,
+                "raw_px": 375.6211
+              }
+            ],
+            "net_peak_px": 376.3798,
+            "net_vector": [
+              -375.6211,
+              -23.88579999999996
+            ],
+            "world_move": 3.9733,
+            "rotation_deg": 820,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "right_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/lowered_ir.json",
+          "sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/rgb_qa.json",
+          "sha256": "e29dd5f507354b4b5d32f20b295f0feed2466de61a4a635ea392f72a78fb4d95"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/preview.png",
+          "sha256": "63af47ea866ef99c5c976c6353d5e45ee592064ab1857afd8df1680ab4419802"
+        },
+        "wall_seconds": 6.129107736051083,
+        "finished_at": "2026-12-07T20:36:55.064133+00:00"
+      }
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T20:36:55.138739+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 80459,
+    "sha256": "b9b8716aa0ecd8beb09ad4a3391c26f15de25b99a0434680e810407bb34b546a"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/render_prompt.txt",
+    "sha256": "c2a793eef21cd06cbda6686bc4f7f4b80ab5f9d963a2383a8e3fd20ea94ddec5"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/lowered_ir.json",
+    "sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/semantic/validation/preview.png",
+    "sha256": "63af47ea866ef99c5c976c6353d5e45ee592064ab1857afd8df1680ab4419802"
+  },
+  "render_seconds": 7.291377451270819,
+  "proxy_cpu_wall_s": 10.015852820128202,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 14324,
+    "cached_input_tokens": 0,
+    "output_tokens": 13253,
+    "reasoning_tokens": 10220,
+    "total_tokens": 27577,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 616.5702314116061,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 14324,
+    "cached_input_tokens": 0,
+    "output_tokens": 13253,
+    "reasoning_tokens": 10220,
+    "total_tokens": 27577,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 616.5702314116061,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 14324,
+    "cached_input_tokens": 0,
+    "output_tokens": 13253,
+    "reasoning_tokens": 10220,
+    "total_tokens": 27577,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 616.5702314116061,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 201.7149658203125,
+    "cpu_union_s": 32.47927951812744,
+    "llm_cpu_union_s": 224.27616047859192,
+    "overlap_s": 9.918084859848022,
+    "llm_calls_sum_s": 616.5749340057373,
+    "cpu_calls_sum_s": 42.01938843727112
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 224.85147869959474,
+  "finished_at": "2026-12-07T20:37:14.132272+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702",
+      "started_at": "2026-12-07T20:37:05.549452+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f000.png",
+          "sha256": "6ff9773f74a83ac3ae5f03efa7bd5a730f1f79dfa270cde4bbb0023367f67332"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f018.png",
+          "sha256": "7f2238a4977142920d42d9ec8991d649a8e394bdc08c10f4d1604b5e4589187c"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f035.png",
+          "sha256": "5348afa79478052ba4ae0e2e4f240187849faa130faa61ed690c5bc0fef4e472"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f053.png",
+          "sha256": "56fec6bab04f74e875857f629a3842d3bbcd3d98f832556b6cc55f6458938cee"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f070.png",
+          "sha256": "ebe8710dbb0534851cf56b654fdd1f8374f3c0aa3defa6fc23d6eecb278cd1a5"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f088.png",
+          "sha256": "414591b4d4451aaca7274f49afe7c558572b11b165d991676ef879e6e08487c2"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f105.png",
+          "sha256": "809cf78c73a113859819ced8fc0662bacf875587df474df9b69efc5344658727"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0175/blind/f123.png",
+          "sha256": "6c68f3992ac3bfe4665a62fffb115097c193461005b48f4042bd9ad721588809"
+        }
+      ],
+      "fitted_ir_sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702",
+      "deterministic_seek": true,
+      "wall_seconds": 2.5145100466907024,
+      "finished_at": "2026-12-07T20:37:08.063878+00:00"
+    },
+    "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+    "fitted_ir_sha256": "fc4d61f493341a41939c1fef6e481465e015349e5d05f74842458b3010d57702",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 4,
+      "action": 1,
+      "reason": "The scene correctly includes a tractor and a farmhouse with the tractor positioned to the right (layout 4). However, the tractor is missing a plow attachment, making the 'plowing' entity incomplete (content 2). The animation shows the tractor moving left towards the house, but without a plow, the specific action of plowing is not depicted (action 1).",
+      "score": 0.5833333333333334,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4201,
+      "cached_input_tokens": 0,
+      "output_tokens": 110,
+      "reasoning_tokens": 0,
+      "total_tokens": 4311,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 5.960942406207323,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

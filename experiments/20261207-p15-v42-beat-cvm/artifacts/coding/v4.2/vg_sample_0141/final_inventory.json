@@ -1,0 +1,251 @@
+{
+  "entities": [
+    {
+      "id": "wall",
+      "label": "seamless wall",
+      "shape": "box",
+      "size": [
+        12,
+        8,
+        0.04
+      ],
+      "role": "prop",
+      "framing": "ignore"
+    },
+    {
+      "id": "softbox",
+      "label": "circular softbox",
+      "shape": "cylinder",
+      "size": [
+        3,
+        0.3,
+        3
+      ],
+      "role": "hero",
+      "color": "white"
+    },
+    {
+      "id": "stylist",
+      "label": "stylist",
+      "shape": "biped",
+      "size": [
+        0.5,
+        1.7,
+        0.3
+      ],
+      "role": "hero",
+      "color": "navy"
+    },
+    {
+      "id": "pedestal",
+      "label": "rotating pedestal",
+      "shape": "cylinder",
+      "size": [
+        0.7,
+        0.8,
+        0.7
+      ],
+      "role": "hero",
+      "color": "white"
+    },
+    {
+      "id": "sneakers",
+      "label": "matte white sneakers",
+      "shape": "custom",
+      "size": [
+        0.59658395216345,
+        0.2889949493661167,
+        0.20239415942021938
+      ],
+      "parts": [
+        {
+          "id": "shoeL",
+          "shape": "box",
+          "size": [
+            0.28,
+            0.14,
+            0.12
+          ],
+          "pos": [
+            -0.15,
+            0,
+            0.08
+          ],
+          "rotation": [
+            0,
+            10,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "shoeR",
+          "shape": "box",
+          "size": [
+            0.28,
+            0.14,
+            0.12
+          ],
+          "pos": [
+            0.15,
+            0,
+            0.08
+          ],
+          "rotation": [
+            0,
+            -10,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "tongueL",
+          "shape": "box",
+          "size": [
+            0.18,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            -0.15,
+            0.12,
+            0.1
+          ],
+          "rotation": [
+            45,
+            0,
+            0
+          ],
+          "color": "white"
+        },
+        {
+          "id": "tongueR",
+          "shape": "box",
+          "size": [
+            0.18,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            0.15,
+            0.12,
+            0.1
+          ],
+          "rotation": [
+            45,
+            0,
+            0
+          ],
+          "color": "white"
+        }
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "ribbon",
+      "label": "satin ribbon",
+      "shape": "custom",
+      "size": [
+        0.1131370849898476,
+        0.02,
+        1.186568542494924
+      ],
+      "parts": [
+        {
+          "id": "strip",
+          "shape": "box",
+          "size": [
+            0.08,
+            0.02,
+            1.1
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "color": "pink"
+        },
+        {
+          "id": "tip",
+          "shape": "box",
+          "size": [
+            0.08,
+            0.02,
+            0.08
+          ],
+          "pos": [
+            0,
+            0,
+            -0.58
+          ],
+          "rotation": [
+            0,
+            45,
+            0
+          ],
+          "color": "pink"
+        }
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "pedestal"
+      ],
+      "description": "pedestal rotates continuously",
+      "signal": "rotate"
+    },
+    {
+      "id": "pull",
+      "kind": "motion",
+      "subjects": [
+        "stylist"
+      ],
+      "description": "stylist pulls ribbon through laces",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "draw",
+      "kind": "motion",
+      "subjects": [
+        "ribbon"
+      ],
+      "description": "ribbon is drawn through laces",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "tighten",
+      "kind": "deform",
+      "subjects": [
+        "ribbon"
+      ],
+      "description": "ribbon tightens",
+      "signal": "scale"
+    },
+    {
+      "id": "settle",
+      "kind": "deform",
+      "subjects": [
+        "sneakers"
+      ],
+      "description": "sneaker tongue settles flat as result of tightening",
+      "signal": "scale"
+    },
+    {
+      "id": "speedup",
+      "kind": "motion",
+      "subjects": [
+        "pedestal"
+      ],
+      "description": "pedestal rotation speeds up slightly as result",
+      "signal": "rotate"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "status": "PASS",
+  "compile_ok": true,
+  "gate_pass": false,
+  "started_at": "2026-12-07T17:01:35.012127+00:00",
+  "inventory_sha256": "adba1e85acbb2e91e93e8aa4b4e6420e6399077514856340c8cf8e50590d4fb9",
+  "plan_sha256": "ccff48d5ae33e9dc7933094ffed5643b1a11784e1f4d0b26f65a1ab3bd7abfab",
+  "lower_seconds": 0.0009627193212509155,
+  "compile": {
+    "ok": true,
+    "seconds": 2.873099998474121,
+    "meshes": 2,
+    "subjects": 2,
+    "bandwidth_units": 2
+  },
+  "camera_seconds": 0.04252292215824127,
+  "world_pass": true,
+  "projection_pass": false,
+  "dual_pass": false,
+  "extended_pass": false,
+  "rgb_contrast_pass": false,
+  "world_failed": 0,
+  "projection_failed": 4,
+  "extended_failed": 3,
+  "rgb_failed": 1,
+  "world_seconds": 0.0165,
+  "projection_seconds": 1.4362000007629394,
+  "extended_seconds": 0.021400001525878905,
+  "safe_margin": 0.25,
+  "requirement_coverage": 1,
+  "contract_audit": [],
+  "inventory_warnings": [],
+  "observed_event_onsets": {
+    "drop": {
+      "frame": 1,
+      "basis": "observed pose and screen motion",
+      "signal_pass": false,
+      "order_check": null
+    },
+    "land": {
+      "frame": 29,
+      "basis": "realized contact trigger",
+      "signal_pass": false,
+      "order_check": {
+        "status": "PASS",
+        "after": "drop",
+        "resolved_event": "drop",
+        "resolution": "event_id",
+        "predecessor_onset_frame": 1,
+        "successor_onset_frame": 29
+      }
+    }
+  },
+  "border_margins": [
+    {
+      "id": "ball",
+      "f": 0,
+      "border_margin": 0.21865720070656508,
+      "bbox_px": [
+        461.759999728203,
+        118.9495171843714,
+        498.2400002717973,
+        152.69549818348506
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "court",
+      "f": 0,
+      "border_margin": 0.11999999999999993,
+      "bbox_px": [
+        115.20000000000026,
+        371.7416181860582,
+        844.8000000000001,
+        473.28231264652203
+      ],
+      "want": 0.08
+    }
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "spatial": [
+    {
+      "id": "ball",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "ball"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 0,
+      "longest_clear_frames": 0,
+      "min_diam_px": 28.546,
+      "max_occlusion": 0,
+      "safe_fraction": 0,
+      "min_grid_cells_25pct": 2,
+      "safe_margin": 0
+    },
+    {
+      "id": "court",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "court"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 167.5937,
+      "max_occlusion": 0.527,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 109,
+      "safe_margin": 1
+    }
+  ],
+  "events": [
+    {
+      "id": "drop",
+      "type": "motion",
+      "targets": [
+        "ball"
+      ],
+      "unit_targets": [
+        "ball"
+      ],
+      "declared_frames": 29,
+      "valid_frames": 0,
+      "longest_valid_frames": 0,
+      "latent_cells_any": 0,
+      "latent_cells_full": 0,
+      "safe_margin": 0
+    },
+    {
+      "id": "land",
+      "type": "contact",
+      "targets": [
+        "ball",
+        "court"
+      ],
+      "unit_targets": [
+        "ball",
+        "court"
+      ],
+      "declared_frames": 31,
+      "valid_frames": 0,
+      "longest_valid_frames": 0,
+      "latent_cells_any": 0,
+      "latent_cells_full": 0,
+      "safe_margin": 0
+    }
+  ],
+  "camera_fit": {
+    "camera": {
+      "mode": "orthographic",
+      "pos": [
+        2.769725554985092,
+        2.309670337586918,
+        8.52433874307121
+      ],
+      "target": [
+        0,
+        1.050000000745058,
+        0
+      ],
+      "span": 3.75811397919153
+    },
+    "fit_frames": 1,
+    "world_bounds": {
+      "min": [
+        -2,
+        7.006815358365183e-19,
+        -2
+      ],
+      "max": [
+        2,
+        2.100000001490116,
+        2
+      ]
+    },
+    "intent": "fixed",
+    "requested_view": "three_quarter",
+    "geometry_rescaled": false,
+    "foreground_only": true,
+    "framed_ids": [
+      "ball",
+      "court"
+    ],
+    "motion_preserving": true
+  },
+  "directional_measures": [
+    {
+      "id": "drop",
+      "kind": "motion",
+      "targets": [
+        "ball"
+      ],
+      "declared_frames": 29,
+      "old_visible_evidence": 0,
+      "signed_px": 262,
+      "raw_signed_px": 262,
+      "direction": "down",
+      "direction_min_px": 81.6,
+      "by_actor": [
+        {
+          "id": "ball",
+          "end_frame": 28,
+          "net_px": 262,
+          "raw_px": 262
+        }
+      ],
+      "net_peak_px": 262,
+      "net_vector": [
+        0,
+        262
+      ],
+      "world_move": 1.8278,
+      "rotation_deg": 0,
+      "signal_pass": false,
+      "pass": false,
+      "observed_onset_frame": 1,
+      "onset_basis": "observed pose and screen motion"
+    }
+  ],
+  "fitted_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0163/semantic/validation/lowered_ir.json",
+    "sha256": "9529e624c5ceb4ddd05e5e902d95434fbdd2a1fec29b488281c2e710a440a3f8"
+  },
+  "rgb_qa": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0163/semantic/validation/rgb_qa.json",
+    "sha256": "e340d42dd748572286905d49c3ba3ea49a04d3331320c04f810cf7bfeef066c2"
+  },
+  "diagnostics": {
+    "errors": [
+      {
+        "code": "event_signal:drop",
+        "id": "drop",
+        "signed_px": 262,
+        "raw_signed_px": 262,
+        "direction": "down"
+      },
+      {
+        "code": "event_signal:land",
+        "id": "land",
+        "response_frames": 0
+      },
+      {
+        "code": "event_bandwidth:drop",
+        "event": "drop",
+        "want": 8
+      },
+      {
+        "code": "event_bandwidth:land",
+        "event": "land",
+        "want": 8
+      },
+      {
+        "code": "diameter:ball",
+        "id": "ball",
+        "f": 2,
+        "d": 28.546,
+        "want": 32
+      },
+      {
+        "code": "framing48:ball",
+        "id": "ball",
+        "diameter": 28.546,
+        "want": 48,
+        "reason": "fitted camera cannot resolve every expected subject at this scale"
+      },
+      {
+        "code": "rgb_contrast:court",
+        "id": "court",
+        "median_rgb_l2": 2.4495,
+        "want": 55,
+        "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+      },
+      {
+        "code": "subject_presence:ball",
+        "id": "ball",
+        "want": 8
+      }
+    ],
+    "omitted": 0
+  },
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0163/semantic/validation/preview.png",
+    "sha256": "6e797b1ea41e4dbc5022a10db836ac6fcbe5feb57a2870d8ea0a7c25ff5c6128"
+  },
+  "wall_seconds": 7.274184875190258,
+  "finished_at": "2026-12-07T17:01:42.286319+00:00"
+}

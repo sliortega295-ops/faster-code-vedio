@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__cvm__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c58608bddb3328cc389b1135dd873cec332cb11c7cb2629ad899649fbf012b70",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "2994acd90fb60338953575bbea82ee6e2bcb18c4a9917971928cd76843ae902d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2994acd90fb60338953575bbea82ee6e2bcb18c4a9917971928cd76843ae902d",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 112,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.763406705111265,
+      "finished_at": "2026-12-08T21:21:24.656667+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:16.893141+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a single yellow egg entering from the left, rolling across a wooden table surface, and exiting to the right. The subject, setting, and direction of motion fully match the prompt. The object maintains consistent identity and the camera remains static, providing a coherent and natural sequence.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.7645532079041,
+  "wall_seconds": 7.975647140294313,
+  "finished_at": "2026-12-08T21:21:24.657723+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__cvm__tc_motion_0067/candidate.mp4"
+}

@@ -1,0 +1,81 @@
+{
+  "job": "p18__cvm__s1024__tc_motion_0085",
+  "status": "PASS",
+  "video_sha256": "6d67ea43e176ba84b5486d2dc067f1ca16e127acc6a5a85d922d13784b5b69c8",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.0,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "toy car": [
+        {
+          "box": [
+            1.2065072059631348,
+            1.3859081268310547,
+            854.530517578125,
+            361.4187927246094
+          ],
+          "confidence": 0.41849422454833984
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 211,
+      "delta": [
+        -62.15570068359375,
+        -2.2166824340820312
+      ]
+    },
+    "objects": [
+      {
+        "object": "toy car",
+        "required_direction": "right",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -24.122093200683594,
+          -2.261829376220703
+        ],
+        "signed_fraction": -0.02818001542135934,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 102,
+          "delta": [
+            -86.27779388427734,
+            -4.478511810302734
+          ]
+        }
+      }
+    ],
+    "failure_diff": "toy car: requested right; background-corrected signed displacement -2.8% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 512,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.5903943441808224
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A3_tex_fg__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d56036b2b1d3542e809ae8baa545fc8822524d2612530de372aae6a251981e27",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "13ce298b8b04179d90be9278cdd810982db8e78f0e7f52278f598e57b2438307",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "13ce298b8b04179d90be9278cdd810982db8e78f0e7f52278f598e57b2438307",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.450316969305277,
+      "finished_at": "2026-12-08T21:25:14.385922+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:03.935519+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a green humanoid figure and a red, four-legged creature with pointed ears. The figure is on the left, satisfying the spatial layout. However, the creature is not an elephant, which is a critical content failure. The figure's motion is a static, in-place leg animation, not a walking action. The visual rendering is stable and coherent.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 10.451405324041843,
+  "wall_seconds": 10.644213989377022,
+  "finished_at": "2026-12-08T21:25:14.386943+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A3_tex_fg__tc_spatial_0088/candidate.mp4"
+}

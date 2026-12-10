@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ec8445c037169f1dd2e8e9077bfac36fd89fdb904018985cbd57e1ffc7124f59",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "31755b1bc35b4853084d12a0d9b4a128f08c1851dafaf925372dfa718f745ec7",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "31755b1bc35b4853084d12a0d9b4a128f08c1851dafaf925372dfa718f745ec7",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.110005006194115,
+      "finished_at": "2026-12-08T01:03:07.575155+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:57.465047+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a girl standing and facing a red elephant, not walking. The girl is positioned to the left of the red elephant, but the prompt's core action of 'walking' is absent. The girl remains largely stationary throughout the frames, with only minor shifts in posture, contradicting the requested action.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 10.111070111393929,
+  "wall_seconds": 10.39073084667325,
+  "finished_at": "2026-12-08T01:03:07.576142+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_spatial_0088/candidate.mp4"
+}

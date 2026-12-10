@@ -1,0 +1,151 @@
+{
+  "placements": [
+    {
+      "id": "kite1",
+      "pos": [
+        -2.2,
+        1.2,
+        0
+      ],
+      "support": "free"
+    },
+    {
+      "id": "kite2",
+      "pos": [
+        1.8,
+        1,
+        -0.3
+      ],
+      "support": "free"
+    },
+    {
+      "id": "balloon",
+      "pos": [
+        -1.2,
+        2,
+        0.4
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "kite1",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -2.2,
+            1.2,
+            0
+          ]
+        },
+        {
+          "t": 5,
+          "pos": [
+            -2.2,
+            3.5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kite2",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            1.8,
+            1,
+            -0.3
+          ]
+        },
+        {
+          "t": 5,
+          "pos": [
+            1.8,
+            3.3,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balloon",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1.2,
+            2,
+            0.4
+          ]
+        },
+        {
+          "t": 5,
+          "pos": [
+            2.4,
+            2.2,
+            0.4
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "soar1",
+      "kind": "motion",
+      "subjects": [
+        "kite1"
+      ],
+      "actors": [
+        "kite1"
+      ],
+      "requirement": "soar1",
+      "start": 0,
+      "end": 5,
+      "direction": "up",
+      "after": "soar2",
+      "frame_exit": false
+    },
+    {
+      "id": "soar2",
+      "kind": "motion",
+      "subjects": [
+        "kite2"
+      ],
+      "actors": [
+        "kite2"
+      ],
+      "requirement": "soar2",
+      "start": 0,
+      "end": 5,
+      "direction": "up",
+      "after": "soar1",
+      "frame_exit": false
+    },
+    {
+      "id": "drift",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "actors": [
+        "balloon"
+      ],
+      "requirement": "drift",
+      "start": 0,
+      "end": 5,
+      "direction": "right",
+      "after": "soar1",
+      "frame_exit": false
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "front"
+  }
+}

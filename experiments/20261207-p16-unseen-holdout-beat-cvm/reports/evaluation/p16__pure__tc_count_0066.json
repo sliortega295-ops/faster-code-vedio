@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_count_0066",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e7c85f1596bdb39a763425a18a9d91f40df4855240de50f40bc3a4a24c22f22c",
+  "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+  "request_sha256": "039618672ceb2155ebbf276cafe5d1416495dcfd306043a222944ee5a369af8d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "039618672ceb2155ebbf276cafe5d1416495dcfd306043a222944ee5a369af8d",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 106,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.108887121081352,
+      "finished_at": "2026-12-08T01:03:40.070773+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:33.961795+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt explicitly requires 'Three apples', but every provided frame shows only a single apple rolling on the grass. The count is fundamentally wrong. The rolling action and grass setting are present and reasonably coherent, but the core subject count is absent/contradicted.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 6.11009331792593,
+  "wall_seconds": 6.4168446362018585,
+  "finished_at": "2026-12-08T01:03:40.071912+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0066",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_count_0066/candidate.mp4"
+}

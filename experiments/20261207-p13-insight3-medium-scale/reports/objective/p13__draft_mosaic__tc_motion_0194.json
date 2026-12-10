@@ -1,0 +1,121 @@
+{
+  "job": "p13__draft_mosaic__tc_motion_0194",
+  "status": "PASS",
+  "video_sha256": "fcb1b9a3acac7291af0ac85874e7a004c2a911223aa3b24ffd19a45e3017b4f4",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.06745564142862956,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.5,
+    "first_frame_boxes": {
+      "statue": [
+        {
+          "box": [
+            340.5539245605469,
+            219.6644287109375,
+            389.72808837890625,
+            318.19122314453125
+          ],
+          "confidence": 0.5268086194992065
+        },
+        {
+          "box": [
+            311.6705627441406,
+            61.975921630859375,
+            425.21197509765625,
+            457.6141052246094
+          ],
+          "confidence": 0.48973557353019714
+        }
+      ],
+      "ceramic vase": [
+        {
+          "box": [
+            477.0082092285156,
+            367.7523193359375,
+            517.316162109375,
+            458.3592529296875
+          ],
+          "confidence": 0.8571679592132568
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 356,
+      "delta": [
+        -0.9640693664550781,
+        0.07819366455078125
+      ]
+    },
+    "objects": [
+      {
+        "object": "statue",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          1.2215003967285156,
+          64.75741577148438
+        ],
+        "signed_fraction": 0.13491128285725912,
+        "strict_correct": true,
+        "score": 0.13491128285725912,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.2574310302734375,
+            64.83560943603516
+          ]
+        }
+      },
+      {
+        "object": "ceramic vase",
+        "required_direction": "up",
+        "tracking_valid": true,
+        "net_xy_px": [
+          1.1542091369628906,
+          0.22397613525390625
+        ],
+        "signed_fraction": -0.00046661694844563805,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.1901397705078125,
+            0.3021697998046875
+          ]
+        }
+      }
+    ],
+    "failure_diff": "ceramic vase: requested up; background-corrected signed displacement -0.0% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.6096648089587688
+}

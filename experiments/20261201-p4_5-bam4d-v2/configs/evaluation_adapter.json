@@ -1,0 +1,71 @@
+{
+  "at": "2026-11-30T18:54:53.299032+00:00",
+  "pilot_manifest_sha256": "84016e6ad92aaea4152b9e4f82074cd6e71b48668fe459a6998365293b422a89",
+  "explicit_caption_source": {
+    "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/explicit_prompts.json",
+    "sha256": "23e8a0b64cb0f82bceb0345fdade79ad4236364d82f4a23b7a612967aaf72234",
+    "note": "Official released explicit descriptions used only in PhyGen multi-image q3; source commit frozen in pilot manifest; not generation inputs."
+  },
+  "phygen_explicit": {
+    "phy_003": "A bottle of juice is slowly poured out in the space station, releasing the liquid into the surrounding area. The liquid forms floating globules, spreading out and moving randomly through the air as the absence of gravity prevents it from falling or settling.",
+    "phy_007": "A stone is gently placed on the surface of a pool filled with water. The stone will sink, transitioning from the surface to the bottom of the pool due to the force of gravity overcoming the upward buoyant force, gradually displacing water as it descends.",
+    "phy_011": "A timelapse of a water-filled sponge being forcefully squeezed by hand, with the pressure intensifying rapidly over time, showing the sponge progressively shrinking as water is squeezed out of it.",
+    "phy_028": "A vibrant, elastic tennis ball is thrown forcefully towards the ground, capturing its dynamic interaction with the surface upon impact. The ball compresses as it hits the ground, then rapidly decompresses, resulting in the ball bouncing up.",
+    "phy_032": "A blue marker is used to write on the smooth, white surface of a whiteboard, showcasing the interaction between the marker and the whiteboard surface. As the marker is pressed and moved against the whiteboard, friction causes the ink to be deposited, resulting in a visible blue mark on the surface.",
+    "phy_131": "A delicate, fragile egg is hurled with significant force towards a rugged, solid rock surface, where it collides upon impact. Upon collision, the egg shatters, breaking apart as the force exceeds its structural integrity due to the high hardness of the rock compared to the low hardness of the egg. Fragments of the egg shell scatter and the inner contents spill out.",
+    "phy_061": "A wooden block is moving closer to an upright mirror, with the reflection in the mirror moving closer synchronously. As the block approaches, its image remains the same size as the original wooden block, appearing to move simultaneously towards the mirror.",
+    "phy_066": "A magnifying glass is gradually moving closer to the pages of an open book, revealing the intricate details and textures of the printed text as it approaches. As the magnifying glass draws nearer, the characters observed through the lens appear increasingly larger compared to those on the book's pages, exhibiting the phenomenon of refraction where the light bends and magnifies the text.",
+    "phy_098": "A timelapse captures the gradual transformation of butter as the temperature rises significantly, showing the butter transitioning from a solid to a liquid state.",
+    "phy_123": "Equal amounts of green and blue paint are rapidly combined, with the mixture being vigorously stirred until fully blended. The resulting color is teal, achieved through the process of the green and blue pigments dispersing and merging uniformly throughout the mixture."
+  },
+  "vgif": {
+    "objective": "official dependency rounds, official build_dependency_round_prompt and evaluate_predictions",
+    "subjective": "official AutoRubric prompt from evaluate_video_autorubric_scores.py and original 4 dimensions",
+    "temperature": 0,
+    "seed": 42,
+    "reasoning_effort": "xhigh",
+    "video_loader_fps": 6,
+    "processor_resample": false,
+    "max_tokens": 12000,
+    "source_code_hashes": {
+      "evaluate_video_qa_accuracy.py": "a3741fcaa7c7a90d7bb36a320441f39460fbc48dd5655ed2135477fee816a8a4",
+      "evaluate_video_autorubric_scores.py": "2ffc3f54fbf0e05beed591683cb0cef6350e21bdaff5b6636f501303314ea0cd",
+      "scoring.py": "601ecb29e6b4a0a6442e24775a2430768a4c50521fe4692ab66442cb5003b81f"
+    }
+  },
+  "phygen": {
+    "mode": "local Qwen adaptation, preserves three stages and supplied official questions / statements / antonyms / descriptions",
+    "retrieval": "Qwen selects best index from 32 uniform incl endpoints, labels exact native indices; no GT answers given during retrieval",
+    "frame_score": "Qwen constrained Yes/No, first-token normalized exp(logpYes)/(exp(logpYes)+exp(logpNo)); statement/antonym normalization as upstream on non-last frames; not VQAScore/CLIP calibration",
+    "single": "32-sample retrieval neighbors ±2; last frame exact; use official single discrete thresholds [1,1.5,2.25] for two questions, quartiles for one",
+    "multi": "middle exact native frame or selected keyframe ±2, first->key, key->last, first+key neighborhood+last q3 official explicit caption; retrieval probability + Yes binary threshold >=1.5 when applicable; score 0..3",
+    "video": "official 4 descriptions (release has Description1..4; older script references 5, use actual dataset and paper order), 26 uniform frames incl endpoints, 0..3 ordinal",
+    "aggregate": "round((single+multi+video)/3)/3 as released per-evaluator aggregation, not original two-model ensemble",
+    "binary_config": {
+      "temperature": 0,
+      "max_tokens": 5,
+      "enable_thinking": false,
+      "structured_choice": [
+        "Yes",
+        "No"
+      ],
+      "top_logprobs": 20
+    },
+    "other_config": {
+      "temperature": 0,
+      "seed": 42,
+      "reasoning_effort": "xhigh",
+      "max_tokens": 8000
+    },
+    "source_code_hashes": {
+      "single/vqascore.py": "55aa20b40894b033a01ab2049a6a8aec68d83077d53b7ecc91f0c9b4efe8c28a",
+      "multi/GPT4o.py": "028c7d0803d0dee8da535490fcd9150e05fedb2e68315644e86ee723d4977155",
+      "video/GPT4o.py": "416d36dd34cc8157cce19414372c3a0e6ca13c902591226b4b22e2099125415c",
+      "overall.py": "92bb13230b3924b9696a6005c777c9062d909c3598896d21a63d925d33f58bbf"
+    }
+  },
+  "transport_amendment": {
+    "at": "2026-11-30T18:56:01.592570+00:00",
+    "reason": "Local Qwen rejects effort high (HTTP 400; supported xhigh, medium, low). Before any complete pilot evaluation, select supported xhigh consistent with P2, extend transport token caps to prevent truncation; retain all failed request receipts. Binary no-thinking configuration unchanged; frozen prompt selection/pass rule unchanged."
+  }
+}

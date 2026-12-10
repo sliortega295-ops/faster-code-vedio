@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s2027__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "73dfe7dc9fb892d24ae7d20431ddf0a24c2602506b2f95da224527db3bbc97ff",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "6a0e66a772aeecf4944f5a8e051dc10b80c2b5e39416472dff324dbe8efac85d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6a0e66a772aeecf4944f5a8e051dc10b80c2b5e39416472dff324dbe8efac85d",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 220,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.58675592020154,
+      "finished_at": "2026-12-08T09:56:46.890662+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:56:35.303810+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 1,
+    "action_time": 2,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "Visible evidence shows three pandas in a bamboo garden eating, but the entire frame is heavily corrupted by a mosaic/patchwork of duplicated panda tiles, so the scene is not a clean, coherent garden shot. Content: three pandas and bamboo are present and they are chewing, but the duplicated panda fragments in the background contradict a simple 'three pandas' scene. Layout: the spatial composition is broken into a grid of repeated panda faces/bodies; persistent identity of the three main pandas is partly maintained in the center but the surrounding area is incoherent. Action/time: the central pandas show continuous chewing motions over time, but the duplicated background tiles also shift, indicating the action is not a clean single-scene event. Visual coherence: severe temporal and spatial artifacts (mosaic blocks, duplicated faces) make the video unnatural and unstable.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 11.587595991790295,
+  "wall_seconds": 11.828365329653025,
+  "finished_at": "2026-12-08T09:56:46.891429+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s2027__tc_count_0070/candidate.mp4"
+}

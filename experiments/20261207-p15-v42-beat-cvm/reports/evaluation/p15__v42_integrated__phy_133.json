@@ -1,0 +1,475 @@
+{
+  "job": "p15__v42_integrated__phy_133",
+  "pilot": "phy_133",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__phy_133/candidate.mp4",
+  "video_sha256": "9b4dc8fa162d6594266337bbd9c79eeb2865ce0ef7645d42b95a65810b3ef6f7",
+  "started_at": "2026-12-07T18:23:23.062249+00:00",
+  "benchmark": "PhyGen",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "PhyGen",
+    "mode": "Qwen adapted three-stage; not original ensemble",
+    "single_raw": 1.1456024499046609,
+    "single": 1,
+    "single_details": [
+      {
+        "question": {
+          "Retrieval Prompt": "The bottle contacts the rock surface",
+          "Question": "Does the glass bottle show visible signs of shattering or deformation?",
+          "Answer": "Yes",
+          "Statement": "The glass bottle shows visible signs of shattering or deformation",
+          "Antonym": "The glass bottle remains intact"
+        },
+        "retrieval": {
+          "frame": 31,
+          "reason": "In frames 0-27 the bottle is horizontal in the air with its shadow cast as a separate blob on the rock; at frame 31 the bottle's base sits flush on the rock surface with the shadow merging at its edge, marking first contact."
+        },
+        "candidate_frames": [
+          {
+            "frame": 23,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.0021827161745569955,
+              "yes_logprob": -6.127185344696045,
+              "no_logprob": -0.0021852203644812107
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.005911067564717234,
+              "yes_logprob": -5.130931377410889,
+              "no_logprob": -0.005931157618761063
+            },
+            "antonym": {
+              "answer": "Yes",
+              "p_yes": 0.9465966649272521,
+              "yes_logprob": -0.05488501489162445,
+              "no_logprob": -2.929884910583496
+            },
+            "qa_prob": 0.006205794833027321,
+            "sum": 0.008388511007584316
+          },
+          {
+            "frame": 27,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.4378234991142019,
+              "yes_logprob": -0.8259401917457581,
+              "no_logprob": -0.5759401917457581
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.006692851967550202,
+              "yes_logprob": -5.006717205047607,
+              "no_logprob": -0.006717361975461245
+            },
+            "antonym": {
+              "answer": "Yes",
+              "p_yes": 0.893309411735131,
+              "yes_logprob": -0.11282628774642944,
+              "no_logprob": -2.237826347351074
+            },
+            "qa_prob": 0.007436483481736228,
+            "sum": 0.44525998259593813
+          },
+          {
+            "frame": 31,
+            "retrieval": {
+              "answer": "Yes",
+              "p_yes": 0.651354857898194,
+              "yes_logprob": -0.42870190739631653,
+              "no_logprob": -1.0537018775939941
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.009708474359390054,
+              "yes_logprob": -4.63476037979126,
+              "no_logprob": -0.009760159067809582
+            },
+            "antonym": {
+              "answer": "Yes",
+              "p_yes": 0.8670357701094303,
+              "yes_logprob": -0.1426798403263092,
+              "no_logprob": -2.0176799297332764
+            },
+            "qa_prob": 0.011073325454530904,
+            "sum": 0.6624281833527249
+          },
+          {
+            "frame": 35,
+            "retrieval": {
+              "answer": "Yes",
+              "p_yes": 0.9770226304244968,
+              "yes_logprob": -0.02324579656124115,
+              "no_logprob": -3.7732458114624023
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.0035936019436442115,
+              "yes_logprob": -5.628602504730225,
+              "no_logprob": -0.003602326614782214
+            },
+            "antonym": {
+              "answer": "Yes",
+              "p_yes": 0.8807970795424088,
+              "yes_logprob": -0.12693141400814056,
+              "no_logprob": -2.1269314289093018
+            },
+            "qa_prob": 0.0040633647763065935,
+            "sum": 0.9810859952008034
+          },
+          {
+            "frame": 39,
+            "retrieval": {
+              "answer": "Yes",
+              "p_yes": 0.8519528038477825,
+              "yes_logprob": -0.1602250188589096,
+              "no_logprob": -1.9102250337600708
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.0031726822887469283,
+              "yes_logprob": -5.753180503845215,
+              "no_logprob": -0.003180328756570816
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.3775406617944891,
+              "yes_logprob": -0.974084734916687,
+              "no_logprob": -0.4740847051143646
+            },
+            "qa_prob": 0.008333520056636836,
+            "sum": 0.8602863239044193
+          }
+        ],
+        "best": {
+          "frame": 35,
+          "retrieval": {
+            "answer": "Yes",
+            "p_yes": 0.9770226304244968,
+            "yes_logprob": -0.02324579656124115,
+            "no_logprob": -3.7732458114624023
+          },
+          "statement": {
+            "answer": "No",
+            "p_yes": 0.0035936019436442115,
+            "yes_logprob": -5.628602504730225,
+            "no_logprob": -0.003602326614782214
+          },
+          "antonym": {
+            "answer": "Yes",
+            "p_yes": 0.8807970795424088,
+            "yes_logprob": -0.12693141400814056,
+            "no_logprob": -2.1269314289093018
+          },
+          "qa_prob": 0.0040633647763065935,
+          "sum": 0.9810859952008034
+        },
+        "raw": 0.9810859952008034
+      },
+      {
+        "question": {
+          "Retrieval Prompt": "Last Frame",
+          "Question": "Does the rock remain intact after the collision?",
+          "Answer": "Yes",
+          "Statement": "The rock remains intact after the collision",
+          "Antonym": "The rock shows visible signs of shattering or deformation"
+        },
+        "frame": 123,
+        "raw": 0.16451645470385742,
+        "statement": {
+          "answer": "No",
+          "p_yes": 0.16451645470385742,
+          "yes_logprob": -1.804750680923462,
+          "no_logprob": -0.17975062131881714
+        }
+      }
+    ],
+    "multi": 0,
+    "multi_details": [
+      {
+        "description": "the glass bottle does not break, and the rock remains unchanged.",
+        "candidates": [
+          {
+            "frames": [
+              0,
+              23
+            ],
+            "qa": {
+              "answer": "Yes",
+              "p_yes": 0.651354857898194,
+              "yes_logprob": -0.4287014305591583,
+              "no_logprob": -1.053701400756836
+            },
+            "retrieval_p": 0.0011695103004128338,
+            "sum": 1.0011695103004128
+          },
+          {
+            "frames": [
+              0,
+              27
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.34864513533394575,
+              "yes_logprob": -1.0537012815475464,
+              "no_logprob": -0.4287012815475464
+            },
+            "retrieval_p": 0.11920291419948606,
+            "sum": 0.11920291419948606
+          },
+          {
+            "frames": [
+              0,
+              31
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.0031726830692822713,
+              "yes_logprob": -5.753177642822266,
+              "no_logprob": -0.0031777145341038704
+            },
+            "retrieval_p": 0.46879062662624377,
+            "sum": 0.46879062662624377
+          }
+        ],
+        "credit": false
+      },
+      {
+        "description": "the glass bottle breaks, but the rock remains unchanged.",
+        "candidates": [
+          {
+            "frames": [
+              31,
+              123
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.0015011819937681247,
+              "yes_logprob": -6.501502513885498,
+              "no_logprob": -0.0015023384476080537
+            },
+            "retrieval_p": 0.46879062662624377,
+            "sum": 0.46879062662624377
+          },
+          {
+            "frames": [
+              35,
+              123
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.0017007221768206937,
+              "yes_logprob": -6.376702308654785,
+              "no_logprob": -0.0017021704697981477
+            },
+            "retrieval_p": 0.9046505395995929,
+            "sum": 0.9046505395995929
+          },
+          {
+            "frames": [
+              39,
+              123
+            ],
+            "qa": {
+              "answer": "No",
+              "p_yes": 0.002182716953960533,
+              "yes_logprob": -6.127184867858887,
+              "no_logprob": -0.0021851013880223036
+            },
+            "retrieval_p": 0.5312093733737563,
+            "sum": 0.5312093733737563
+          }
+        ],
+        "credit": false
+      },
+      {
+        "description": "A delicate, fragile glass bottle is hurled with significant force towards a rugged, solid rock surface, where it collides upon impact. The bottle undergoes a rapid deceleration as it strikes the impenetrable rock surface, resulting in an immediate and chaotic fragmentation, with shards dispersing in all directions.",
+        "frames": [
+          0,
+          23,
+          27,
+          31,
+          35,
+          39,
+          123
+        ],
+        "qa": {
+          "answer": "No",
+          "p_yes": 1.3007123813725573e-05,
+          "yes_logprob": -11.25001335144043,
+          "no_logprob": -1.2993727978027891e-05
+        },
+        "sum": 0.9046505395995929,
+        "credit": false
+      }
+    ],
+    "multi_retrieval": {
+      "frame": 31,
+      "reason": "In earlier frames (0-27) the bottle's red-glow shadow is offset from it by a visible strip of rock, showing it is still in the air; by frame 31 the shadow merges with the bottle's right edge (no gap), indicating the bottle has just made contact with the rock surface.",
+      "retrieval_probabilities": {
+        "23": {
+          "answer": "No",
+          "p_yes": 0.0011695103004128338,
+          "yes_logprob": -6.7511701583862305,
+          "no_logprob": -0.0011701886542141438
+        },
+        "27": {
+          "answer": "No",
+          "p_yes": 0.11920291419948606,
+          "yes_logprob": -2.1269283294677734,
+          "no_logprob": -0.12692825496196747
+        },
+        "31": {
+          "answer": "No",
+          "p_yes": 0.46879062662624377,
+          "yes_logprob": -0.7575998902320862,
+          "no_logprob": -0.6325998902320862
+        },
+        "35": {
+          "answer": "Yes",
+          "p_yes": 0.9046505395995929,
+          "yes_logprob": -0.10020679980516434,
+          "no_logprob": -2.3502068519592285
+        },
+        "39": {
+          "answer": "Yes",
+          "p_yes": 0.5312093733737563,
+          "yes_logprob": -0.6325995326042175,
+          "no_logprob": -0.7575995326042175
+        }
+      }
+    },
+    "video_naturalness": 0,
+    "video_choice": {
+      "choice": 1,
+      "reason": "Across all frames the bottle stays whole through contact with the rock (frames 34-49) and afterward (54-123); no shattering or fragments appear, so it bounces/rests intact, defying the expected glass-on-stone breakage."
+    },
+    "raw_mean_0_3": 0.3333333333333333,
+    "discrete_0_3": 0,
+    "score": 0.0,
+    "pass": false,
+    "failure_tags": {
+      "physical_key_phenomenon": 1,
+      "physical_causal_order": 1,
+      "physical_naturalness": 1
+    },
+    "sample32": [
+      0,
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67,
+      71,
+      75,
+      79,
+      83,
+      87,
+      91,
+      95,
+      99,
+      103,
+      107,
+      111,
+      115,
+      119,
+      123
+    ],
+    "sample26": [
+      0,
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      63,
+      68,
+      73,
+      78,
+      83,
+      88,
+      93,
+      98,
+      103,
+      108,
+      113,
+      118,
+      123
+    ],
+    "frames_sha256": {
+      "0": "1e6e307e08314a4919e7a9ddc7aad60202c2ca00276711bbb56f9edf2a2b6bae",
+      "3": "fa01aff6835e3632fbad6a0a8adeb951ec28477f8e000730b663aa0d5077c024",
+      "4": "a38f2f003c59108ec74c818fb844022530ef9172f60d314e48e5d8f12cc59a23",
+      "7": "cbe1bb5c2c986b79649a653630fdcb9551aee10c3cd633ca37ea564bc03759f8",
+      "9": "afe7e729fe1afa3167901b06b427bdff7de2092d64af1463020b14ec02ca6e96",
+      "11": "4df5b8550725e2c13f97a538edd9920ba2147a58b1eacb8bdb439960b317813c",
+      "14": "f4f146269f912b763eb99b13e81a339711c6a7629b714c7233ff33f6a4dda364",
+      "15": "02efeccbd590ff721a920493abe55f2d4b707c41c7a4a700bdb5794d5612460b",
+      "19": "86deec110812a212994e8a08554131abfe3de344f0bde459fb4850a9ae94ae9c",
+      "23": "dceaae91df6cc04bc84672c79f4d2a5bd960ef9e722ba0436879e4cd99f7839c",
+      "24": "eaec9dcee98b5951bdfd3999fb474d9cc5b221a55eb369e293dbe0807ff93550",
+      "27": "af5e9682460349d680c14259f01ecc61ea446c0e0f1757098e1bfe4857248a36",
+      "29": "738dea475c419229fd5fb55200852277cf27fe5bde47dc6ce8a654228fe512df",
+      "31": "2cea55b4293acbe7ef5bcf69cd70a9fc815eb8818980f6527cec328d8f8ff8d3",
+      "34": "bdd175dde39538bc96ccacbb2f96373436d70d94d771ab90ad7f78acffdf5c8d",
+      "35": "5c31a92c42c417d00188226efdcad4159bc1f82e28ac9d0ea2f612a96148a0da",
+      "39": "79cb4db9fd803264b192bad155c9ec00184ca4726fd45055a6c06ac951a227f9",
+      "43": "074ecbaf0c2ae93bec3d3ce6f15d2d9ce2d3332b432612944778e58dad0e2fb6",
+      "44": "84f3a224d13ceb62e942e68e37e0cc150238de5a334af9a6f2e2408ed27eac44",
+      "47": "55730d55acded13d3e739c48c3b0804bcbc81427856c1eb179f023de786027f2",
+      "49": "389625b7210d4295961fddb2023912d1d8df534fdf055ddee7b016814df8e1f9",
+      "51": "35dc639e1b599d84963ec5fce11f32130a683f586b643afc707e5054340a08ca",
+      "54": "ef76b1e68ca238bcc4a211a84e6d23706e31cad0d400309ecf9a9c167831bf2a",
+      "55": "06f81c7b72095ab3478e9c3380a3fc7c46b67cd0e0b5d90d6feeea2550377e6f",
+      "59": "54d3dfa7e25ce494e2d5954ea49e489d811e7b958a0708aafbb901b6e0ca9e36",
+      "62": "3c770075cbb557de6edb974df00f0b0a3f71cc0695e62ea9b3db3c2e00996b94",
+      "63": "865a3bc8d348ecf5069c35305e3c85e8e77d5fb39788373391ca081939d4fa2e",
+      "67": "bb0e5d7966c8c29c88c212169c328074115dce53c950e6f54f6fc8b3816ec9bb",
+      "68": "4a9911a4774842b237e64990bca38e2007c1207cc6c4751ad6c2e87f4b1bea19",
+      "71": "3bfe9e60a6a60322291e0142cf130c23d5027a3770c00e8df49dfd36f38c35b0",
+      "73": "a38048b57109d5af13e1eba2ce3329a592b4cfbca9f712ab571d7ae1b943e0bc",
+      "75": "fcbc0ee80ee12d00b3b8c16ae0d4b048791f0781e104ac99cda1bc18471b3eac",
+      "78": "32c4fe0f0ae7023c02f89320d873e2127bcb3bd97c5e17ba67896bbb47a37a3e",
+      "79": "d798a6c2081014734288731ce5495b81858a886b811d26f8aece1a68ee836b63",
+      "83": "cd0006ce2b084ddbf1333e3144ac470158f9c3239d4c71b8404801e213690011",
+      "87": "46c193183ddec1111226c84d3463b0e1371cbed32fecbfc611f0965d0c519d70",
+      "88": "38f15b61f4aaf9d3f5caebdff8dafbad1315e8cc79e5229b5dabbf90e57a3d26",
+      "91": "b183a1b0a1df08c7ec806081a7332f543ad90f9f7b37cd2741541fd5e4c8aab2",
+      "93": "46e382abc8df1ab620cac6e80110271cb8fafc6e1be7ece355d58ba1258c9d3f",
+      "95": "124e06b217d1f944be098cd61ec1567e789efc5df707ef5977d7d2ea0e526161",
+      "98": "5e96e6dbe61d1442389fb32df14b5d5782c3a80fc624484a5646e4f853d42d5b",
+      "99": "0e58edd32eaa4c76474c1beb4caf89c8d7016a125f699f35f4d459c7c560ed13",
+      "103": "161320c0def5a7267ed82298fe71edb6e617727a667f2c7414c1e485b91565a8",
+      "107": "7db41e8f12799cb3e3a46d1e1d78d07e8da7412c27f42ef3883ea435c52ab1e8",
+      "108": "2dcd01c1af982b8d9c00183cb5fc4f36a5c5b250527e416801a9c28a87eb6d0b",
+      "111": "75163e916be609d987e00910145a795f61347260c031882642dfddcf7235086f",
+      "113": "618fa2352226ec1014e9ae3045ae9e29415bcd78c5d9dc94caaf380656ea068b",
+      "115": "dec47e524bd193c979d553b0c7d37e396ac6913f4226a271fce504bd0acc4697",
+      "118": "a8d309231a91dd456d8d19c249aae4a752c217a075def08d6d0060c5553d9c6b",
+      "119": "99db706d3595396c18d7ea5e60a15e7774be5d94c0ac48e23765c36219e25897",
+      "123": "555a0ee360e7d58b6dcd8db750361292d3b9098dec40beeff2e3861168376a07"
+    }
+  },
+  "finished_at": "2026-12-07T18:53:41.997267+00:00"
+}

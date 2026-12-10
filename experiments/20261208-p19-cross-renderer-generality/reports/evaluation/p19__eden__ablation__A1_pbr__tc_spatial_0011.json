@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "57fc4663e3deebac700f5c3e8a8db4948a6e9a989c838ce8d8e6f1dac46ecca0",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "38f5ba5f7cdc7419a7f63156c3ba616a89af3607f9195abde2d019e60f9e2fb9",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "38f5ba5f7cdc7419a7f63156c3ba616a89af3607f9195abde2d019e60f9e2fb9",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 167,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.429484497755766,
+      "finished_at": "2026-12-08T21:24:53.616912+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:42.187311+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a static, low-poly 3D scene of a grey humanoid figure sitting next to a red vending machine on a plain grey floor. The prompt explicitly requires a 'gorilla' and a 'forest' setting. The subject is a generic humanoid, not a gorilla, and the background is a void, not a forest. These are essential, explicit requirements that are absent, constituting a critical mismatch. The layout (sitting on the left) is correct, and the scene is temporally stable, but the core content is wrong.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 11.430744711309671,
+  "wall_seconds": 11.67897916957736,
+  "finished_at": "2026-12-08T21:24:53.618085+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 167,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_spatial_0011/candidate.mp4"
+}

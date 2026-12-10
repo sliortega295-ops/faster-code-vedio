@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "4fd4fc9926a31c61e1919f188d4ca0904b16974c9bb2510cd7d909c7fe177106",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "0c4443a700930ae50206aaa9e252b760f76eeca8c67e821623b18b74ca74f836",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0c4443a700930ae50206aaa9e252b760f76eeca8c67e821623b18b74ca74f836",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.349727001041174,
+      "finished_at": "2026-12-08T01:03:17.596909+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:08.247066+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A green tractor is present and moves across a field, but it travels to the right (background trees shift left), directly contradicting the prompt's 'moves left.' The soil is brown with tire tracks, but a large red surface appears and expands, which is not described in the prompt. The tractor's identity and the camera tracking are stable, but the core directional requirement is reversed.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 9.350899018347263,
+  "wall_seconds": 9.6771231405437,
+  "finished_at": "2026-12-08T01:03:17.597994+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_motion_0115/candidate.mp4"
+}

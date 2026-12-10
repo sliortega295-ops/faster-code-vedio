@@ -1,0 +1,157 @@
+{
+  "placements": [
+    {
+      "id": "crane",
+      "pos": [
+        -3.5,
+        0.15,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "pedestal",
+      "pos": [
+        -0.5,
+        0.3,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "statue",
+      "pos": [
+        -0.5,
+        2.35,
+        0
+      ],
+      "support": "free"
+    },
+    {
+      "id": "vase",
+      "pos": [
+        2.5,
+        0.45,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "statue",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -0.5,
+            2.35,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -0.5,
+            1.3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vase",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            2.5,
+            0.45,
+            0
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            2.5,
+            2.5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crane",
+      "parts": [
+        {
+          "id": "cable",
+          "keys": [
+            {
+              "t": 0,
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "scale": [
+                1,
+                0.83,
+                1
+              ]
+            },
+            {
+              "t": 5.168,
+              "offset": [
+                0,
+                -0.4,
+                0
+              ],
+              "scale": [
+                1,
+                1.67,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "lower",
+      "kind": "motion",
+      "subjects": [
+        "statue"
+      ],
+      "actors": [
+        "statue"
+      ],
+      "requirement": "lower",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "frame_exit": false
+    },
+    {
+      "id": "lift",
+      "kind": "motion",
+      "subjects": [
+        "vase"
+      ],
+      "actors": [
+        "vase"
+      ],
+      "requirement": "lift",
+      "start": 0,
+      "end": 5.168,
+      "direction": "up",
+      "frame_exit": false
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "front"
+  }
+}

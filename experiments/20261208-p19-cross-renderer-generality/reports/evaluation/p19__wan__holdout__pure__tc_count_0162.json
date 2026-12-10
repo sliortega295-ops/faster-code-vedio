@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_count_0162",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "6717b2d3a5d2a4276951f8d15551a4baa3778c3791aee0ce5ad3393fa2367a14",
+  "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+  "request_sha256": "e8c9c35d8de03cb88280477120cda47e4e45794496f05574a3bf363789eeee01",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e8c9c35d8de03cb88280477120cda47e4e45794496f05574a3bf363789eeee01",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 91,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.449132286012173,
+      "finished_at": "2026-12-08T21:22:34.903960+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:28.454727+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows one cat and one bird. The prompt explicitly requires two birds. The bird is on the ground, not swooping overhead. The cat is sitting, not lounging.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 6.450194779783487,
+  "wall_seconds": 6.729415390640497,
+  "finished_at": "2026-12-08T21:22:34.904948+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0162",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_count_0162/candidate.mp4"
+}

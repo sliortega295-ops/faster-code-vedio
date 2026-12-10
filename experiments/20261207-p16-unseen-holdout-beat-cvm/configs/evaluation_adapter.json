@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-01T07:45:14.493518+00:00",
+  "pilot_manifest_sha256": "cc5d38795f8f1a1ebccd859eedc0edcb8350166ea6e3814ce739174a3b125c74",
+  "explicit_caption_source": {
+    "path": "/path/to/BAM4D_WORKSPACE/datasets/PhyGenBench/PhyGenBench/explicit_prompts.json",
+    "sha256": "23e8a0b64cb0f82bceb0345fdade79ad4236364d82f4a23b7a612967aaf72234",
+    "note": "Official released explicit descriptions used only in PhyGen multi-image q3; source commit frozen in pilot manifest; not generation inputs."
+  },
+  "phygen_explicit": {},
+  "vgif": {
+    "objective": "official dependency rounds, official build_dependency_round_prompt and evaluate_predictions",
+    "subjective": "official AutoRubric prompt from evaluate_video_autorubric_scores.py and original 4 dimensions",
+    "temperature": 0,
+    "seed": 42,
+    "reasoning_effort": "xhigh",
+    "video_loader_fps": 6,
+    "processor_resample": false,
+    "max_tokens": 12000,
+    "source_code_hashes": {
+      "evaluate_video_qa_accuracy.py": "a3741fcaa7c7a90d7bb36a320441f39460fbc48dd5655ed2135477fee816a8a4",
+      "evaluate_video_autorubric_scores.py": "2ffc3f54fbf0e05beed591683cb0cef6350e21bdaff5b6636f501303314ea0cd",
+      "scoring.py": "601ecb29e6b4a0a6442e24775a2430768a4c50521fe4692ab66442cb5003b81f"
+    }
+  },
+  "phygen": {
+    "mode": "local Qwen adaptation, preserves three stages and supplied official questions / statements / antonyms / descriptions",
+    "retrieval": "Qwen selects best index from 32 uniform incl endpoints, labels exact native indices; no GT answers given during retrieval",
+    "frame_score": "Qwen constrained Yes/No, first-token normalized exp(logpYes)/(exp(logpYes)+exp(logpNo)); statement/antonym normalization as upstream on non-last frames; not VQAScore/CLIP calibration",
+    "single": "32-sample retrieval neighbors ±2; last frame exact; use official single discrete thresholds [1,1.5,2.25] for two questions, quartiles for one",
+    "multi": "middle exact native frame or selected keyframe ±2, first->key, key->last, first+key neighborhood+last q3 official explicit caption; retrieval probability + Yes binary threshold >=1.5 when applicable; score 0..3",
+    "video": "official 4 descriptions (release has Description1..4; older script references 5, use actual dataset and paper order), 26 uniform frames incl endpoints, 0..3 ordinal",
+    "aggregate": "round((single+multi+video)/3)/3 as released per-evaluator aggregation, not original two-model ensemble",
+    "binary_config": {
+      "temperature": 0,
+      "max_tokens": 5,
+      "enable_thinking": false,
+      "structured_choice": [
+        "Yes",
+        "No"
+      ],
+      "top_logprobs": 20
+    },
+    "other_config": {
+      "temperature": 0,
+      "seed": 42,
+      "reasoning_effort": "xhigh",
+      "max_tokens": 8000
+    },
+    "source_code_hashes": {
+      "single/vqascore.py": "55aa20b40894b033a01ab2049a6a8aec68d83077d53b7ecc91f0c9b4efe8c28a",
+      "multi/GPT4o.py": "028c7d0803d0dee8da535490fcd9150e05fedb2e68315644e86ee723d4977155",
+      "video/GPT4o.py": "416d36dd34cc8157cce19414372c3a0e6ca13c902591226b4b22e2099125415c",
+      "overall.py": "92bb13230b3924b9696a6005c777c9062d909c3598896d21a63d925d33f58bbf"
+    }
+  },
+  "transport_amendment": {
+    "at": "2026-11-30T18:56:01.592570+00:00",
+    "reason": "Local Qwen rejects effort high (HTTP 400; supported xhigh, medium, low). Before any complete pilot evaluation, select supported xhigh consistent with P2, extend transport token caps to prevent truncation; retain all failed request receipts. Binary no-thinking configuration unchanged; frozen prompt selection/pass rule unchanged."
+  },
+  "source_adapter_sha256": "566290dfcb6af67cf1d2469f0cce05db1cbeec3f7a261b120dcfdf948162d061"
+}

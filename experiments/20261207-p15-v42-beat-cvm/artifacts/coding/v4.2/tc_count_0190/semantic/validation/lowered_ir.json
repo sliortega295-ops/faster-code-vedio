@@ -1,0 +1,263 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": false,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "kite1",
+      "label": "first kite",
+      "pos": [
+        -2.2,
+        1.2,
+        0.0
+      ],
+      "color_id": "lime",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.7,
+            0.9,
+            0.04
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            45
+          ],
+          "id": "body",
+          "color_id": "red"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.04,
+            0.6,
+            0.04
+          ],
+          "pos": [
+            0,
+            -0.7,
+            0
+          ],
+          "id": "tail",
+          "color_id": "white"
+        }
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -2.2,
+            1.2,
+            0
+          ]
+        },
+        {
+          "t_sec": 5.0,
+          "pos": [
+            -2.2,
+            3.5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kite2",
+      "label": "second kite",
+      "pos": [
+        1.8,
+        1.0,
+        -0.3
+      ],
+      "color_id": "teal",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "box",
+          "size": [
+            0.7,
+            0.9,
+            0.04
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            45
+          ],
+          "id": "body",
+          "color_id": "yellow"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.04,
+            0.6,
+            0.04
+          ],
+          "pos": [
+            0,
+            -0.7,
+            0
+          ],
+          "id": "tail",
+          "color_id": "white"
+        }
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            1.8,
+            1,
+            -0.3
+          ]
+        },
+        {
+          "t_sec": 5.0,
+          "pos": [
+            1.8,
+            3.3,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balloon",
+      "label": "balloon",
+      "pos": [
+        -1.2,
+        2.0,
+        0.4
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.5,
+            0.62,
+            0.5
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "body",
+          "color_id": "red"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.02,
+            0.5,
+            0.02
+          ],
+          "pos": [
+            0,
+            -0.55,
+            0
+          ],
+          "id": "string",
+          "color_id": "gray"
+        }
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -1.2,
+            2,
+            0.4
+          ]
+        },
+        {
+          "t_sec": 5.0,
+          "pos": [
+            2.4,
+            2.2,
+            0.4
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      3.082311187249983,
+      3.4609837322587467,
+      9.8293999421454
+    ],
+    "target": [
+      -0.057842706152591905,
+      2.032842700192127,
+      0.16500000022351743
+    ],
+    "span": 5.668426040446879
+  },
+  "events": [
+    {
+      "id": "soar1",
+      "type": "motion",
+      "subjects": [
+        "kite1"
+      ],
+      "start_sec": 0,
+      "end_sec": 5,
+      "evidence": [
+        "kite1"
+      ]
+    },
+    {
+      "id": "soar2",
+      "type": "motion",
+      "subjects": [
+        "kite2"
+      ],
+      "start_sec": 0,
+      "end_sec": 5,
+      "evidence": [
+        "kite2"
+      ]
+    },
+    {
+      "id": "drift",
+      "type": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "start_sec": 0,
+      "end_sec": 5,
+      "evidence": [
+        "balloon"
+      ]
+    }
+  ]
+}

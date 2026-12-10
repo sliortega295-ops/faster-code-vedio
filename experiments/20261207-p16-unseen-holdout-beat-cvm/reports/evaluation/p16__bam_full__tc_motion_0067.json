@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "96e86de1700b9b1d8a1cf2c64e300e716d789a776000f02f9586372a10e83197",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "b8d2ba4b5b25a0633426e61a548bf742ce53e44aaa1413410beea62900654cad",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b8d2ba4b5b25a0633426e61a548bf742ce53e44aaa1413410beea62900654cad",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.0225252173841,
+      "finished_at": "2026-12-08T01:03:10.683485+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:02.660851+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a single red egg starting on the left side of a green surface on a table and rolling continuously to the right, ending near the right edge. The subject, count, color, and setting match the prompt. The spatial composition is stable, the egg's identity is consistent, and the motion is smooth and temporally coherent with no visible artifacts or reversals.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.02397583052516,
+  "wall_seconds": 8.210558824241161,
+  "finished_at": "2026-12-08T01:03:10.684857+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_motion_0067/candidate.mp4"
+}

@@ -1,0 +1,34 @@
+"""Complete actual-video/case diagnostics; only sealed P15 and Dev baselines."""
+from common import *
+from p15_report import fmt
+def main():
+ R=X/"reports";S=read(R/"p15_summary.json");n=read(R/"p15_prescore_visual_notes.json");rows=S["rows"];D0={r["task"]:r for r in rows}
+ assert len(rows)==20 and len(n["observations"])==20
+ for p,h in n["source_sha256"].items():assert sha(X/p)==h,p
+ def metric(r,k,field="original_score"):return r["methods"][k].get(field) if r["methods"].get(k) else None
+ def evidence(task,arm):return D0[task]["methods"][arm].get("evaluation_evidence",{})
+ f=evidence("tc_motion_0113","full");o=f["objects"][0];bg=f["background_tracks"]
+ f2=evidence("tc_motion_0113","integrated");o2=f2["objects"][0];bg2=f2["background_tracks"]
+ k=evidence("tc_spatial_0103","integrated");x=evidence("tc_motion_0163","integrated")
+ s=S["count_cross_label_sensitivity"];cs=s["paired_sensitivity"]["full"];alls=s["paired_sensitivity"]["full_all12"]
+ z=S["targets"];a=S["groups"]["Medium"];h=S["groups"]["Hard"]
+ t=["# P15 — actual downstream visual / quantitative failure diagnosis",
+ f"- Score-free visual observation sheet: {n['basis']}; observation timestamp {n['at']}. No new generation or selection. These observations are paired here with the frozen objective and independent VLM results.",
+ "## What improved vs what remains",
+ f"1. **Geometry delivery and count/framing are improved but not solved.** CPU mandatory invariants all pass; all 20 executable proxies have measured foreground border minima >=12% in their validated trajectories. Final Medium standalone score {fmt(z['full_medium_all12'])}, strict {a['full']['strict_pass']}/12. tc_count_0074 now really has three distinct airplanes in the matched Full20 output, and tc_spatial_0032 shows a separately detectable sheep, with 16/16 correct original relation. The H3 final-stage camera is not bounded by the proxy validator: some final frames still zoom/crop actors.",
+ f"2. **Background track availability is not correct net motion.** tc_motion_0113 v4.1's 3/384 valid background tracks have become {bg['visible']}/384 at matched Full20 and {bg2['visible']}/384 at Draft; both pass the original direction verdict and are tracking-valid. But the foreground/background x displacements are {o['tracks']['delta'][0]:.1f}/{bg['delta'][0]:.1f}px (net {o['net_xy_px'][0]:.1f}px) and {o2['tracks']['delta'][0]:.1f}/{bg2['delta'][0]:.1f}px (net {o2['net_xy_px'][0]:.1f}px), respectively. Hence scores {fmt(o['score'])}/{fmt(o2['score'])}, still much lower than CVM. A real downstream camera/scene drift and magnitude defect remains, not a missing-track zero. tc_motion_0194 has visible up/down motion after H3 but weak causal connection to crane.",
+ f"3. **Same 4D proxy, different Draft-Mosaic conditioning, different outcomes.** tc_spatial_0103 Full20={fmt(metric(D0['tc_spatial_0103'],'full'))}, Draft={fmt(metric(D0['tc_spatial_0103'],'integrated'))}; the sheep is detected in {k.get('detected_frames',{}).get('sheep','NA')}/16 Draft frames, consistent with the sampled green-balloon identity replacement. tc_count_0074 Full20={fmt(metric(D0['tc_count_0074'],'full'))}, Draft={fmt(metric(D0['tc_count_0074'],'integrated'))} (four detected aircraft across all 16 frames). tc_motion_0163 Draft has insufficient foreground/background tracking evidence: {x.get('failure_diff','NA')}. These are paired, same seed/same proxy/input text, not model resampling.",
+ f"4. **Count identity metric disagreement is material.** tc_count_0190 Full20 and CVM each label the same balloon as a kite and a balloon at near-unity IoU throughout 16/16 frames. Draft appears to preserve two kites + one balloon but has a reverse cross-label duplicate. The frozen primary metrics remain unchanged; separate class-agnostic IoU>=.5 sensitivity across all four count tasks and all six arms gives v4.2/CVM common-11 {fmt(cs['new'])}/{fmt(cs['base'])}, all12 {fmt(alls['new'])}/{fmt(alls['base'])}. This reverses the very small common-11 point advantage. See exact detection overlay and per-frame ledger. Highest-confidence class assignment is not ground truth.",
+ f"5. **Actual appearance is mixed, not restored to the .75 target.** Matched Full20 Medium appearance {fmt(a['full']['appearance_mean'])}, common-CVM {fmt(z['full_common_appearance'])} vs CVM {fmt(z['cvm_common_appearance'])}; old v4.1 medium {fmt(a['v41']['appearance_mean'])}. Explicit colors, clean floor and wider proxy borders do not guarantee photorealism. Some final videos inherit arbitrary vivid proxy material (red dog, green puppy), and phy_004/phy_026 visibly inherit the shuffled style-reference patch grid itself. The visual reference is not a guaranteed style-only channel. Successful photorealistic indoor/advertising cases coexist with these failures.",
+ f"6. **Strict routing and continuous quality are distinct.** Frozen P13 R4 routed only 3/20 PASS, including phy_008 (the only Hard PASS and a false accept under frozen strict truth). All four VGIF Pure clips had strict FAIL, even two high continuous scores; the router therefore escalated them. This is not a binary-gate false reject, but is often a poor continuous-quality decision. Hard standalone {fmt(h['full']['delivery_adjusted_score'])}; full integrated {fmt(h['integrated']['delivery_adjusted_score'])}; Pure {fmt(h['pure']['delivery_adjusted_score'])}. Any recommendation to change route utility or reference conditioning is a future experiment, not a P15 rerun.",
+ "7. **Scope and limitations.** This is a single seed, known Dev-20. We did not read new holdout prompts. Actual proxy/core/recorded service timings depend on shared-server load and historical conditions; do not label timing or a point-score win statistically decisive. Preserve all failed gates/cases and the two distinct arms.",
+ "## All 20 paired visual observations and measured scores",
+ "| Task | Pure task | CVM | v4.1 | Full20 v4.2 | Integrated | App Full/Draft | Route | Score-free visual diagnosis |",
+ "|---|---:|---:|---:|---:|---:|---:|---|---|"]
+ for r in rows:
+  id_=r["task"];z_=r["methods"]
+  t.append(f"| {id_} | {fmt(metric(r,'pure'))} | {fmt(metric(r,'cvm'))} | {fmt(metric(r,'v41'))} | {fmt(metric(r,'full'))} | {fmt(metric(r,'integrated'))} | {fmt(metric(r,'full','appearance'))}/{fmt(metric(r,'integrated','appearance'))} | {z_['integrated']['route']} | {n['observations'][id_]} |")
+ t += ["","## Decision","Keep the source frozen for future holdout measurement; the original primary metric point target and cost can pass without proving robust superiority. Do not use posthoc sensitivity or final evaluation to alter the selected v4.2 proxies or P13 route decisions. The complete standalone and integrated comparisons are separate. No Stage P16 launched."]
+ (R/"posthoc_visual_diagnosis.md").write_text("\n".join(t)+"\n")
+ print("P15 actual posthoc visual audit",len(rows),"cases",flush=True)
+if __name__=="__main__":main()

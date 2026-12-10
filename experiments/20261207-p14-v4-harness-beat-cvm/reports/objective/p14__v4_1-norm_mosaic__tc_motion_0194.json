@@ -1,0 +1,112 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_motion_0194",
+  "status": "PASS",
+  "video_sha256": "0df538803511e48853390aafe57a2f32da16be436c3c0b83847c5d176574f59e",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.4248974800109863,
+    "strict_pass": true,
+    "direction_correct_fraction": 1.0,
+    "first_frame_boxes": {
+      "statue": [
+        {
+          "box": [
+            630.253173828125,
+            90.79981231689453,
+            689.0885009765625,
+            254.83641052246094
+          ],
+          "confidence": 0.842423141002655
+        }
+      ],
+      "ceramic vase": [
+        {
+          "box": [
+            169.5606689453125,
+            294.601318359375,
+            255.55284118652344,
+            446.581298828125
+          ],
+          "confidence": 0.8870560526847839
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 359,
+      "delta": [
+        -0.28271484375,
+        0.06768798828125
+      ]
+    },
+    "objects": [
+      {
+        "object": "statue",
+        "required_direction": "down",
+        "tracking_valid": true,
+        "net_xy_px": [
+          0.51715087890625,
+          149.29226684570312
+        ],
+        "signed_fraction": 0.3110255559285482,
+        "strict_correct": true,
+        "score": 0.3110255559285482,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            0.23443603515625,
+            149.35995483398438
+          ]
+        }
+      },
+      {
+        "object": "ceramic vase",
+        "required_direction": "up",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -23.07196807861328,
+          -258.60931396484375
+        ],
+        "signed_fraction": 0.5387694040934244,
+        "strict_correct": true,
+        "score": 0.5387694040934244,
+        "tracks": {
+          "sampled": 128,
+          "visible": 128,
+          "delta": [
+            -23.35468292236328,
+            -258.5416259765625
+          ]
+        }
+      }
+    ],
+    "failure_diff": "",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.6653359569609165
+}

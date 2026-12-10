@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "187f240c25d5d8ecedc311c558600cc61fc8c2919586f213c6e0fa7c9d49426d",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "0c10d9eb3763376f5bc34f6caf78477f3a70c65616f15b923fcc235de30acf18",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0c10d9eb3763376f5bc34f6caf78477f3a70c65616f15b923fcc235de30acf18",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.062759194523096,
+      "finished_at": "2026-12-08T04:26:31.392193+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:22.329329+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows only two teal figures on red chairs around a green cone emitting green smoke, not a campfire. There are no marshmallows or roasting action, and the count of people is two, not three. The central object is a green cone, not a fire, and the surrounding cylinders do not represent marshmallows. The scene's core elements (campfire, marshmallows, three people) are absent or contradicted.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 9.06360887736082,
+  "wall_seconds": 9.329330883920193,
+  "finished_at": "2026-12-08T04:26:31.392961+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_count_0170/candidate.mp4"
+}

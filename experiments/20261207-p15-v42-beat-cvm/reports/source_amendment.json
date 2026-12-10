@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "at": "2026-12-07T16:32:38.367763+00:00",
+  "prior_compiler_sha256": "5cf8b2f179a92c5dd4880e9490e45b55d35b49df6a9916132d7f173181e1848a",
+  "final_compiler_sha256": "ae834fe94305d72584ff4edbbac62d641ce33a9723851f20b445498ea7f516ea",
+  "candidate_test_sha256": "e8a9ac607822111af135429487f338dca867604fe76c13d8fa9e4966c336bdb0",
+  "mandatory_cpu_tests": 9,
+  "extra_tests": {
+    "achromatic_semantic_color": true,
+    "unknown_shape_rejected": true,
+    "unsubstantiated_exit_does_not_bypass_border": true,
+    "real_declared_exit_preserved": true
+  },
+  "cause": "optional frame_exit annotation mislabeled as motion caused invalid_frame_exit_declaration; actual hard 8% border still required",
+  "fix": "deny unsupported optional exit exemption, record structured diagnostic, retain actual strict border; only explicit appear/disappear with frame entry/exit semantics may claim exemption",
+  "scope": "generic compiler-only amendment before hard source freeze; unchanged schema/prompt/runtime; same fresh B4 states and original budgets; all 20 initial states uniformly CPU replayed before H3",
+  "history_preserved": true,
+  "new_generation_sampling": false,
+  "source_hashes_unchanged": {
+    "prompt": "32be7c417aa4dd98e0b1b0cc5d0380654fd3146592e603e41bfed6588497f2f3",
+    "runtime": "31c938959014016f8d31ade6f917092e88de6bfa0ddef618d29793dcc784a921"
+  },
+  "archive": "experiments/20261207-p15-v42-beat-cvm/configs/versions/v4.2-initial"
+}

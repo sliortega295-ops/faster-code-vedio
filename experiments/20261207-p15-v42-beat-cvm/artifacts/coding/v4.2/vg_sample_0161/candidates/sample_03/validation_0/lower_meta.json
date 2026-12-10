@@ -1,0 +1,253 @@
+{
+  "inventory_ids": [
+    "pillar",
+    "courier",
+    "woman",
+    "door_l",
+    "door_r"
+  ],
+  "requirements": [
+    {
+      "id": "approach",
+      "kind": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "description": "courier approaches pillar",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "raise",
+      "kind": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "description": "courier raises phone to scan height",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "scan",
+      "kind": "contact",
+      "subjects": [
+        "courier",
+        "pillar"
+      ],
+      "description": "phone contacts QR code on pillar",
+      "signal": "contact"
+    },
+    {
+      "id": "glow",
+      "kind": "deform",
+      "subjects": [
+        "pillar"
+      ],
+      "description": "panel indicator glows",
+      "signal": "scale"
+    },
+    {
+      "id": "shut",
+      "kind": "motion",
+      "subjects": [
+        "door_l",
+        "door_r"
+      ],
+      "description": "elevator doors slide shut",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "stand",
+      "kind": "hold",
+      "subjects": [
+        "woman"
+      ],
+      "description": "woman stands still outside reflection"
+    }
+  ],
+  "covered_requirements": [
+    "approach",
+    "glow",
+    "raise",
+    "scan",
+    "shut",
+    "stand"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 11,
+    "total_translation": 0.65,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "row",
+      "subjects": [
+        "door_l",
+        "pillar",
+        "door_r"
+      ],
+      "gap": 0.5
+    }
+  ],
+  "events": [
+    {
+      "id": "approach",
+      "kind": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "actors": [
+        "courier"
+      ],
+      "requirement": "approach",
+      "start": 0,
+      "end": 2.5,
+      "direction": "right",
+      "after": "signal_translate",
+      "evidence": [
+        "courier"
+      ]
+    },
+    {
+      "id": "raise",
+      "kind": "motion",
+      "subjects": [
+        "courier"
+      ],
+      "actors": [
+        "courier"
+      ],
+      "requirement": "raise",
+      "start": 2,
+      "end": 3,
+      "direction": "up",
+      "after": "approach",
+      "evidence": [
+        "courier"
+      ]
+    },
+    {
+      "id": "scan",
+      "kind": "contact",
+      "subjects": [
+        "courier",
+        "pillar"
+      ],
+      "actors": [
+        "courier"
+      ],
+      "requirement": "scan",
+      "start": 3,
+      "end": 3.5,
+      "after": "raise",
+      "evidence": [
+        "courier",
+        "pillar"
+      ]
+    },
+    {
+      "id": "glow",
+      "kind": "deform",
+      "subjects": [
+        "pillar"
+      ],
+      "actors": [
+        "pillar"
+      ],
+      "requirement": "glow",
+      "start": 3.5,
+      "end": 4.2,
+      "after": "scan",
+      "evidence": [
+        "pillar"
+      ]
+    },
+    {
+      "id": "shut",
+      "kind": "motion",
+      "subjects": [
+        "door_l",
+        "door_r"
+      ],
+      "actors": [
+        "door_l",
+        "door_r"
+      ],
+      "requirement": "shut",
+      "start": 4,
+      "end": 5.16,
+      "direction": "up",
+      "after": "glow",
+      "evidence": [
+        "door_l",
+        "door_r"
+      ]
+    },
+    {
+      "id": "stand",
+      "kind": "hold",
+      "subjects": [
+        "woman"
+      ],
+      "requirement": "stand",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "woman"
+      ]
+    }
+  ],
+  "palette": {
+    "courier": "red",
+    "door_l": "green",
+    "door_r": "black",
+    "pillar": "blue",
+    "woman": "yellow"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "pillar",
+    "courier",
+    "woman",
+    "door_l",
+    "door_r"
+  ],
+  "directional_events": [
+    "approach",
+    "raise",
+    "shut"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

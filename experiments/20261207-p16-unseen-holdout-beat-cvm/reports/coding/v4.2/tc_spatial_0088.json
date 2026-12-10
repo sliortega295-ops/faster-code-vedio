@@ -1,0 +1,2163 @@
+{
+  "status": "PASS",
+  "pilot": "tc_spatial_0088",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 1,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:46:23.193364+00:00",
+        "inventory_sha256": "72d738487f4b63d8bc958dfc4951202de13b6dbeb9eef4954c4dfde5981cac49",
+        "plan_sha256": "b2443a426184b2e8897b9364f61ee6c94541dcd801e3be6c1acdff12e2dca226",
+        "lower_seconds": 0.002212151885032654,
+        "compile": {
+          "ok": true,
+          "seconds": 0.9708000030517578,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.032856233417987823,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 2,
+        "rgb_failed": 0,
+        "world_seconds": 0.015,
+        "projection_seconds": 2.0957999992370606,
+        "extended_seconds": 0.0415,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "girl is to the left of elephant"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "walk",
+            "after": "left_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "left_of"
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "girl",
+            "f": 120,
+            "border_margin": 0.1201757560514854,
+            "bbox_px": [
+              115.36872580942598,
+              176.51673295805938,
+              194.5454452280138,
+              413.2457848899963
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "elephant",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              597.1632008196757,
+              133.35637600927203,
+              844.8,
+              385.7368640762169
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "girl",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "girl"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 82.7957,
+            "max_occlusion": 0.0007,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 30,
+            "safe_margin": 1
+          },
+          {
+            "id": "elephant",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "elephant"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 181.3288,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 115,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "girl"
+            ],
+            "unit_targets": [
+              "girl"
+            ],
+            "declared_frames": 120,
+            "valid_frames": 120,
+            "longest_valid_frames": 120,
+            "latent_cells_any": 30,
+            "latent_cells_full": 30,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.210371716266046,
+              2.1272950821245495,
+              9.994785005300313
+            ],
+            "target": [
+              0.39161414167546216,
+              0.8453249977350235,
+              1.3195412226948258
+            ],
+            "span": 3.9834382157083366
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7607717342920504,
+              0,
+              -0.7004324419155511
+            ],
+            "max": [
+              2.5440000176429747,
+              1.690649995470047,
+              3.3395148873052025
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "girl",
+            "elephant"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "walk",
+            "kind": "motion",
+            "targets": [
+              "girl"
+            ],
+            "declared_frames": 120,
+            "old_visible_evidence": 120,
+            "signed_px": -57.0857,
+            "raw_signed_px": -57.0857,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "girl",
+                "end_frame": 119,
+                "net_px": -57.0857,
+                "raw_px": -57.0857
+              }
+            ],
+            "net_peak_px": 145.5677,
+            "net_vector": [
+              -133.9074,
+              57.0857
+            ],
+            "world_move": 3.1733,
+            "rotation_deg": 40,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": null,
+            "onset_basis": null,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "left_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "59cf01e2b033ab449c7563fc3ba83f6656b7fbefe5b3a8efee63d51b67f65f05"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "4d38bb4e1c55c83a29abe63870becccddceb4ca99ff970b47a53b6a6330ac693"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:walk",
+              "event": "walk",
+              "subjects": [
+                "girl"
+              ],
+              "direction": "up",
+              "signed_px": -57.0857,
+              "raw_signed_px": -57.0857,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:walk",
+              "id": "walk",
+              "signed_px": -57.0857,
+              "raw_signed_px": -57.0857,
+              "direction": "up"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_00/validation_0/preview.png",
+          "sha256": "22e3d6d93e650ebe514994a7ed18aa96d3ae36f3031bc53fd0c3fa1d4b4fd229"
+        },
+        "wall_seconds": 6.0267243310809135,
+        "finished_at": "2026-12-07T20:46:29.220097+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:46:22.971111+00:00",
+        "inventory_sha256": "74ba30473089d049415ef129003c1c999f3fa99416b7332b8c1de233840e1be0",
+        "plan_sha256": "85d3a1aee40433122adac2bbee5de59414d873d0a90ea15d7d6f38d81d6f47e8",
+        "lower_seconds": 0.0019027404487133026,
+        "compile": {
+          "ok": true,
+          "seconds": 0.9263000030517579,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05698240548372269,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.024900001525878908,
+        "projection_seconds": 2.2780999984741213,
+        "extended_seconds": 0.041200000762939455,
+        "safe_margin": 1,
+        "requirement_coverage": 0.6666666666666666,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "girl is on the left of elephant"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "walk",
+            "after": "left_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "left_of"
+            }
+          },
+          "still": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "girl",
+            "f": 123,
+            "border_margin": 0.14147143717624694,
+            "bbox_px": [
+              135.81257968919707,
+              175.38815659123955,
+              205.2085671599716,
+              369.4561795758399
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "elephant",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              577.1482112449152,
+              158.8394936403268,
+              844.8,
+              406.0498422076717
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "girl",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "girl"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 69.4114,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 21,
+            "safe_margin": 1
+          },
+          {
+            "id": "elephant",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "elephant"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 184.7236,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 120,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "girl"
+            ],
+            "unit_targets": [
+              "girl"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "elephant"
+            ],
+            "unit_targets": [
+              "elephant"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.9028082981284995,
+              2.254221452592808,
+              9.036754130685674
+            ],
+            "target": [
+              -0.055612591005346435,
+              0.9087325353866099,
+              -0.06832913583693989
+            ],
+            "span": 4.604507665245265
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.0412251891632502,
+              0,
+              -0.8716582651173688
+            ],
+            "max": [
+              2.9300000071525574,
+              1.8174650707732198,
+              0.734999993443489
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "girl",
+            "elephant"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "walk",
+            "kind": "motion",
+            "targets": [
+              "girl"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 200.8647,
+            "raw_signed_px": 200.8647,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "girl",
+                "end_frame": 123,
+                "net_px": 200.8647,
+                "raw_px": 200.8647
+              }
+            ],
+            "net_peak_px": 201.0649,
+            "net_vector": [
+              -200.86469999999997,
+              -8.969299999999976
+            ],
+            "world_move": 1.7878,
+            "rotation_deg": 59.6154,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "left_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "c40015e3902691556bea384d0bd833a25c928568b3886d0f78d7270801576d21"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "26032ae5973f956d5f6d6f0b5ea8bc263d651a82975680ae175345b34f0d6640"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/preview.png",
+          "sha256": "9ad03cb5c53cdf3f768dd200a7513eba3eb48c650e4b4efca1bc55cc72ad3a6b"
+        },
+        "wall_seconds": 6.208422187715769,
+        "finished_at": "2026-12-07T20:46:29.179537+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_02",
+      "error": {
+        "type": "ValueError",
+        "message": "requirement has invalid/duplicate subjects: pos",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/ir_v42.py\", line 202, in expand\n    if not set(r[\"subjects\"])<=ids or len(set(r[\"subjects\"]))!=len(r[\"subjects\"]):raise ValueError(\"requirement has invalid/duplicate subjects: \"+r[\"id\"])\nValueError: requirement has invalid/duplicate subjects: pos\n"
+      }
+    },
+    {
+      "sample": 3,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_03",
+      "error": {
+        "type": "ValueError",
+        "message": "requirement has invalid/duplicate subjects: left_of",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/ir_v42.py\", line 202, in expand\n    if not set(r[\"subjects\"])<=ids or len(set(r[\"subjects\"]))!=len(r[\"subjects\"]):raise ValueError(\"requirement has invalid/duplicate subjects: \"+r[\"id\"])\nValueError: requirement has invalid/duplicate subjects: left_of\n"
+      }
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:46:22.971111+00:00",
+    "inventory_sha256": "74ba30473089d049415ef129003c1c999f3fa99416b7332b8c1de233840e1be0",
+    "plan_sha256": "85d3a1aee40433122adac2bbee5de59414d873d0a90ea15d7d6f38d81d6f47e8",
+    "lower_seconds": 0.0019027404487133026,
+    "compile": {
+      "ok": true,
+      "seconds": 0.9263000030517579,
+      "meshes": 17,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05698240548372269,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.024900001525878908,
+    "projection_seconds": 2.2780999984741213,
+    "extended_seconds": 0.041200000762939455,
+    "safe_margin": 1,
+    "requirement_coverage": 0.6666666666666666,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "left_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "left_of",
+        "description": "girl is on the left of elephant"
+      },
+      {
+        "code": "static_after_ignored",
+        "event": "walk",
+        "after": "left_of"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "walk": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "left_of"
+        }
+      },
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "girl",
+        "f": 123,
+        "border_margin": 0.14147143717624694,
+        "bbox_px": [
+          135.81257968919707,
+          175.38815659123955,
+          205.2085671599716,
+          369.4561795758399
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "elephant",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          577.1482112449152,
+          158.8394936403268,
+          844.8,
+          406.0498422076717
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "girl",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "girl"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 69.4114,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 21,
+        "safe_margin": 1
+      },
+      {
+        "id": "elephant",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "elephant"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 184.7236,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 120,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "walk",
+        "type": "motion",
+        "targets": [
+          "girl"
+        ],
+        "unit_targets": [
+          "girl"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "elephant"
+        ],
+        "unit_targets": [
+          "elephant"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.9028082981284995,
+          2.254221452592808,
+          9.036754130685674
+        ],
+        "target": [
+          -0.055612591005346435,
+          0.9087325353866099,
+          -0.06832913583693989
+        ],
+        "span": 4.604507665245265
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -3.0412251891632502,
+          0,
+          -0.8716582651173688
+        ],
+        "max": [
+          2.9300000071525574,
+          1.8174650707732198,
+          0.734999993443489
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "girl",
+        "elephant"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "walk",
+        "kind": "motion",
+        "targets": [
+          "girl"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 200.8647,
+        "raw_signed_px": 200.8647,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "girl",
+            "end_frame": 123,
+            "net_px": 200.8647,
+            "raw_px": 200.8647
+          }
+        ],
+        "net_peak_px": 201.0649,
+        "net_vector": [
+          -200.86469999999997,
+          -8.969299999999976
+        ],
+        "world_move": 1.7878,
+        "rotation_deg": 59.6154,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "left_of"
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/lowered_ir.json",
+      "sha256": "c40015e3902691556bea384d0bd833a25c928568b3886d0f78d7270801576d21"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/rgb_qa.json",
+      "sha256": "26032ae5973f956d5f6d6f0b5ea8bc263d651a82975680ae175345b34f0d6640"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/preview.png",
+      "sha256": "9ad03cb5c53cdf3f768dd200a7513eba3eb48c650e4b4efca1bc55cc72ad3a6b"
+    },
+    "wall_seconds": 6.208422187715769,
+    "finished_at": "2026-12-07T20:46:29.179537+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:47:48.502124+00:00",
+    "inventory_sha256": "74ba30473089d049415ef129003c1c999f3fa99416b7332b8c1de233840e1be0",
+    "plan_sha256": "67133a0da6c6f3c342150624ab6640ef48c460a04ad2fe8e712579ad70479cfa",
+    "lower_seconds": 0.002151321619749069,
+    "compile": {
+      "ok": true,
+      "seconds": 8.837400001525879,
+      "meshes": 17,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05702408030629158,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.029,
+    "projection_seconds": 2.1862000007629394,
+    "extended_seconds": 0.028599998474121095,
+    "safe_margin": 1,
+    "requirement_coverage": 0.6666666666666666,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "left_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "left_of",
+        "description": "girl is on the left of elephant"
+      },
+      {
+        "code": "static_after_ignored",
+        "event": "walk",
+        "after": "left_of"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "walk": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "left_of"
+        }
+      },
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "girl",
+        "f": 123,
+        "border_margin": 0.13953936329483208,
+        "bbox_px": [
+          133.9577887630388,
+          179.69519200178155,
+          200.327991332965,
+          363.1907339483878
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "elephant",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          592.4996329835321,
+          166.27608170488796,
+          844.8,
+          399.3074466881536
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "girl",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "girl"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 64.8204,
+        "max_occlusion": 0.0012,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 17,
+        "safe_margin": 1
+      },
+      {
+        "id": "elephant",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "elephant"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 174.3994,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 105,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "walk",
+        "type": "motion",
+        "targets": [
+          "girl"
+        ],
+        "unit_targets": [
+          "girl"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "elephant"
+        ],
+        "unit_targets": [
+          "elephant"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.874025115148762,
+          2.3309737548555445,
+          9.556146073690755
+        ],
+        "target": [
+          -0.253156446332113,
+          0.9087325353866099,
+          -0.06832913583693989
+        ],
+        "span": 4.884672691970178
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -3.4363128998167833,
+          0,
+          -0.8716582651173688
+        ],
+        "max": [
+          2.9300000071525574,
+          1.8174650707732198,
+          0.734999993443489
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "girl",
+        "elephant"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "walk",
+        "kind": "motion",
+        "targets": [
+          "girl"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 231.3096,
+        "raw_signed_px": 231.3096,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "girl",
+            "end_frame": 123,
+            "net_px": 231.3096,
+            "raw_px": 231.3096
+          }
+        ],
+        "net_peak_px": 231.5604,
+        "net_vector": [
+          -231.3096,
+          -10.773400000000038
+        ],
+        "world_move": 2.1847,
+        "rotation_deg": 69.5513,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "left_of"
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/lowered_ir.json",
+      "sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/rgb_qa.json",
+      "sha256": "e8f297cbe426c1616ab022e698296d2362ffefb653f826a03273c789f627a8a7"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/preview.png",
+      "sha256": "4ea491b67095120393ed11bd43c40be2ade6c86f4f8265a90d075957baa98f4b"
+    },
+    "wall_seconds": 14.029143910855055,
+    "finished_at": "2026-12-07T20:48:02.531278+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:46:22.971111+00:00",
+    "inventory_sha256": "74ba30473089d049415ef129003c1c999f3fa99416b7332b8c1de233840e1be0",
+    "plan_sha256": "85d3a1aee40433122adac2bbee5de59414d873d0a90ea15d7d6f38d81d6f47e8",
+    "lower_seconds": 0.0019027404487133026,
+    "compile": {
+      "ok": true,
+      "seconds": 0.9263000030517579,
+      "meshes": 17,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.05698240548372269,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.024900001525878908,
+    "projection_seconds": 2.2780999984741213,
+    "extended_seconds": 0.041200000762939455,
+    "safe_margin": 1,
+    "requirement_coverage": 0.6666666666666666,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "left_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "left_of",
+        "description": "girl is on the left of elephant"
+      },
+      {
+        "code": "static_after_ignored",
+        "event": "walk",
+        "after": "left_of"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "walk": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "left_of"
+        }
+      },
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "girl",
+        "f": 123,
+        "border_margin": 0.14147143717624694,
+        "bbox_px": [
+          135.81257968919707,
+          175.38815659123955,
+          205.2085671599716,
+          369.4561795758399
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "elephant",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          577.1482112449152,
+          158.8394936403268,
+          844.8,
+          406.0498422076717
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "girl",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "girl"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 69.4114,
+        "max_occlusion": 0.001,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 21,
+        "safe_margin": 1
+      },
+      {
+        "id": "elephant",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "elephant"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 184.7236,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 120,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "walk",
+        "type": "motion",
+        "targets": [
+          "girl"
+        ],
+        "unit_targets": [
+          "girl"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "elephant"
+        ],
+        "unit_targets": [
+          "elephant"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.9028082981284995,
+          2.254221452592808,
+          9.036754130685674
+        ],
+        "target": [
+          -0.055612591005346435,
+          0.9087325353866099,
+          -0.06832913583693989
+        ],
+        "span": 4.604507665245265
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -3.0412251891632502,
+          0,
+          -0.8716582651173688
+        ],
+        "max": [
+          2.9300000071525574,
+          1.8174650707732198,
+          0.734999993443489
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "girl",
+        "elephant"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "walk",
+        "kind": "motion",
+        "targets": [
+          "girl"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 200.8647,
+        "raw_signed_px": 200.8647,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "girl",
+            "end_frame": 123,
+            "net_px": 200.8647,
+            "raw_px": 200.8647
+          }
+        ],
+        "net_peak_px": 201.0649,
+        "net_vector": [
+          -200.86469999999997,
+          -8.969299999999976
+        ],
+        "world_move": 1.7878,
+        "rotation_deg": 59.6154,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "STATIC_NOT_TEMPORAL",
+          "after": "left_of"
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/lowered_ir.json",
+      "sha256": "c40015e3902691556bea384d0bd833a25c928568b3886d0f78d7270801576d21"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/rgb_qa.json",
+      "sha256": "26032ae5973f956d5f6d6f0b5ea8bc263d651a82975680ae175345b34f0d6640"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/candidates/sample_01/validation_0/preview.png",
+      "sha256": "9ad03cb5c53cdf3f768dd200a7513eba3eb48c650e4b4efca1bc55cc72ad3a6b"
+    },
+    "wall_seconds": 6.208422187715769,
+    "finished_at": "2026-12-07T20:46:29.179537+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T20:46:29.298798+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": true,
+    "audit": {
+      "pass": false,
+      "critical_issue": "The requested action of 'walking' is absent; the girl figure remains completely static in position and pose across all four frames, serving as a static stand-in for the requested motion."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T20:47:48.502124+00:00",
+      "inventory_sha256": "74ba30473089d049415ef129003c1c999f3fa99416b7332b8c1de233840e1be0",
+      "plan_sha256": "67133a0da6c6f3c342150624ab6640ef48c460a04ad2fe8e712579ad70479cfa",
+      "lower_seconds": 0.002151321619749069,
+      "compile": {
+        "ok": true,
+        "seconds": 8.837400001525879,
+        "meshes": 17,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.05702408030629158,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.029,
+      "projection_seconds": 2.1862000007629394,
+      "extended_seconds": 0.028599998474121095,
+      "safe_margin": 1,
+      "requirement_coverage": 0.6666666666666666,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "left_of"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "left_of",
+          "description": "girl is on the left of elephant"
+        },
+        {
+          "code": "static_after_ignored",
+          "event": "walk",
+          "after": "left_of"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "walk": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "left_of"
+          }
+        },
+        "still": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "girl",
+          "f": 123,
+          "border_margin": 0.13953936329483208,
+          "bbox_px": [
+            133.9577887630388,
+            179.69519200178155,
+            200.327991332965,
+            363.1907339483878
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "elephant",
+          "f": 0,
+          "border_margin": 0.12000000000000005,
+          "bbox_px": [
+            592.4996329835321,
+            166.27608170488796,
+            844.8,
+            399.3074466881536
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "girl",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "girl"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 64.8204,
+          "max_occlusion": 0.0012,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 17,
+          "safe_margin": 1
+        },
+        {
+          "id": "elephant",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "elephant"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 174.3994,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 105,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "walk",
+          "type": "motion",
+          "targets": [
+            "girl"
+          ],
+          "unit_targets": [
+            "girl"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        },
+        {
+          "id": "still",
+          "type": "hold",
+          "targets": [
+            "elephant"
+          ],
+          "unit_targets": [
+            "elephant"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            2.874025115148762,
+            2.3309737548555445,
+            9.556146073690755
+          ],
+          "target": [
+            -0.253156446332113,
+            0.9087325353866099,
+            -0.06832913583693989
+          ],
+          "span": 4.884672691970178
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -3.4363128998167833,
+            0,
+            -0.8716582651173688
+          ],
+          "max": [
+            2.9300000071525574,
+            1.8174650707732198,
+            0.734999993443489
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "girl",
+          "elephant"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "walk",
+          "kind": "motion",
+          "targets": [
+            "girl"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 231.3096,
+          "raw_signed_px": 231.3096,
+          "direction": "left",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "girl",
+              "end_frame": 123,
+              "net_px": 231.3096,
+              "raw_px": 231.3096
+            }
+          ],
+          "net_peak_px": 231.5604,
+          "net_vector": [
+            -231.3096,
+            -10.773400000000038
+          ],
+          "world_move": 2.1847,
+          "rotation_deg": 69.5513,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "left_of"
+          }
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/lowered_ir.json",
+        "sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/rgb_qa.json",
+        "sha256": "e8f297cbe426c1616ab022e698296d2362ffefb653f826a03273c789f627a8a7"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/preview.png",
+        "sha256": "4ea491b67095120393ed11bd43c40be2ade6c86f4f8265a90d075957baa98f4b"
+      },
+      "wall_seconds": 14.029143910855055,
+      "finished_at": "2026-12-07T20:48:02.531278+00:00"
+    },
+    "nonregression_pass": true,
+    "rejection_reasons": [],
+    "state": {
+      "inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/inventory.json",
+      "plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/plan.json",
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:47:48.502124+00:00",
+        "inventory_sha256": "74ba30473089d049415ef129003c1c999f3fa99416b7332b8c1de233840e1be0",
+        "plan_sha256": "67133a0da6c6f3c342150624ab6640ef48c460a04ad2fe8e712579ad70479cfa",
+        "lower_seconds": 0.002151321619749069,
+        "compile": {
+          "ok": true,
+          "seconds": 8.837400001525879,
+          "meshes": 17,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05702408030629158,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.029,
+        "projection_seconds": 2.1862000007629394,
+        "extended_seconds": 0.028599998474121095,
+        "safe_margin": 1,
+        "requirement_coverage": 0.6666666666666666,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "girl is on the left of elephant"
+          },
+          {
+            "code": "static_after_ignored",
+            "event": "walk",
+            "after": "left_of"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "walk": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "left_of"
+            }
+          },
+          "still": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "girl",
+            "f": 123,
+            "border_margin": 0.13953936329483208,
+            "bbox_px": [
+              133.9577887630388,
+              179.69519200178155,
+              200.327991332965,
+              363.1907339483878
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "elephant",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              592.4996329835321,
+              166.27608170488796,
+              844.8,
+              399.3074466881536
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "girl",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "girl"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 64.8204,
+            "max_occlusion": 0.0012,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 17,
+            "safe_margin": 1
+          },
+          {
+            "id": "elephant",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "elephant"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 174.3994,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 105,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "walk",
+            "type": "motion",
+            "targets": [
+              "girl"
+            ],
+            "unit_targets": [
+              "girl"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "elephant"
+            ],
+            "unit_targets": [
+              "elephant"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.874025115148762,
+              2.3309737548555445,
+              9.556146073690755
+            ],
+            "target": [
+              -0.253156446332113,
+              0.9087325353866099,
+              -0.06832913583693989
+            ],
+            "span": 4.884672691970178
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.4363128998167833,
+              0,
+              -0.8716582651173688
+            ],
+            "max": [
+              2.9300000071525574,
+              1.8174650707732198,
+              0.734999993443489
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "girl",
+            "elephant"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "walk",
+            "kind": "motion",
+            "targets": [
+              "girl"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 231.3096,
+            "raw_signed_px": 231.3096,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "girl",
+                "end_frame": 123,
+                "net_px": 231.3096,
+                "raw_px": 231.3096
+              }
+            ],
+            "net_peak_px": 231.5604,
+            "net_vector": [
+              -231.3096,
+              -10.773400000000038
+            ],
+            "world_move": 2.1847,
+            "rotation_deg": 69.5513,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "STATIC_NOT_TEMPORAL",
+              "after": "left_of"
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/lowered_ir.json",
+          "sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/rgb_qa.json",
+          "sha256": "e8f297cbe426c1616ab022e698296d2362ffefb653f826a03273c789f627a8a7"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/preview.png",
+          "sha256": "4ea491b67095120393ed11bd43c40be2ade6c86f4f8265a90d075957baa98f4b"
+        },
+        "wall_seconds": 14.029143910855055,
+        "finished_at": "2026-12-07T20:48:02.531278+00:00"
+      }
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T20:48:02.621227+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 67026,
+    "sha256": "5a47b50f74eb21e2a29df7f8402a58b01d7c02c435c6f642dd22b501f3f75229"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/render_prompt.txt",
+    "sha256": "21c4d9915ae8d1e5da6e68c3308087efe6de679656a74cf294a81bc3879fb39c"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/lowered_ir.json",
+    "sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/semantic/validation/preview.png",
+    "sha256": "4ea491b67095120393ed11bd43c40be2ade6c86f4f8265a90d075957baa98f4b"
+  },
+  "render_seconds": 6.268334217369556,
+  "proxy_cpu_wall_s": 14.533146154135466,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 9683,
+    "cached_input_tokens": 0,
+    "output_tokens": 7200,
+    "reasoning_tokens": 3469,
+    "total_tokens": 16883,
+    "coverage": {
+      "input_tokens": 8,
+      "cached_input_tokens": 8,
+      "output_tokens": 8,
+      "reasoning_tokens": 8,
+      "total_tokens": 8
+    },
+    "calls": 8,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 329.43179211393,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 9683,
+    "cached_input_tokens": 0,
+    "output_tokens": 7200,
+    "reasoning_tokens": 3469,
+    "total_tokens": 16883,
+    "coverage": {
+      "input_tokens": 8,
+      "cached_input_tokens": 8,
+      "output_tokens": 8,
+      "reasoning_tokens": 8,
+      "total_tokens": 8
+    },
+    "calls": 8,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 329.43179211393,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 9683,
+    "cached_input_tokens": 0,
+    "output_tokens": 7200,
+    "reasoning_tokens": 3469,
+    "total_tokens": 16883,
+    "coverage": {
+      "input_tokens": 8,
+      "cached_input_tokens": 8,
+      "output_tokens": 8,
+      "reasoning_tokens": 8,
+      "total_tokens": 8
+    },
+    "calls": 8,
+    "successful_calls": 8,
+    "images_sent_total": 2,
+    "model_seconds_sum": 329.43179211393,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 180.69089603424072,
+    "cpu_union_s": 34.81119179725647,
+    "llm_cpu_union_s": 215.4375388622284,
+    "overlap_s": 0.06454896926879883,
+    "llm_calls_sum_s": 329.4365360736847,
+    "cpu_calls_sum_s": 40.797364950180054
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 216.02444345876575,
+  "finished_at": "2026-12-07T20:48:27.114311+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c",
+      "started_at": "2026-12-07T20:48:17.543565+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f000.png",
+          "sha256": "fe082797e211aba246ea770c49bcfbee7033a3d1460b33fea4346b18fe58349f"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f018.png",
+          "sha256": "6002a0617e2a937a0a1e887de02e741d25498acf79a5821e3635815d8900c69a"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f035.png",
+          "sha256": "b9ea39c667aa03423001f2639ee5ac85f7eaad837716b44f72df454e559eec62"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f053.png",
+          "sha256": "8f19b47260f636d8cf43997281f5638ee0eca83897254cfef108e8744915ea10"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f070.png",
+          "sha256": "c337d3679df53e7404f755984dc1d7b5bb3a997b702398a0bb4825dfb38fd441"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f088.png",
+          "sha256": "342829512178bca40a0c699f00674ba437ae3ae20450c22f7a22a3aa104304c0"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f105.png",
+          "sha256": "b0c32908b70cfbbf3c94a1fb79e80c53981910f0d09f7e25759b69ba773387d3"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0088/blind/f123.png",
+          "sha256": "57a485a06e7cae5a7483aa91e429026043751b60e3b00efd968155a147285e0e"
+        }
+      ],
+      "fitted_ir_sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c",
+      "deterministic_seek": true,
+      "wall_seconds": 2.5182318538427353,
+      "finished_at": "2026-12-07T20:48:20.061708+00:00"
+    },
+    "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+    "fitted_ir_sha256": "0ac3a2b76748c279e5cfb6ff353fd22945a9a2bd10faacf0032a1714bec0943c",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 4,
+      "action": 3,
+      "reason": "The scene contains a green humanoid figure and a red object with ears and legs, but the red object is ambiguous and does not clearly resemble an elephant. The girl is consistently positioned to the left of the red object across all frames. The green figure exhibits a walking motion, indicated by the alternating leg positions in the sequence.",
+      "score": 0.75,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4200,
+      "cached_input_tokens": 0,
+      "output_tokens": 98,
+      "reasoning_tokens": 0,
+      "total_tokens": 4298,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 6.965575899928808,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

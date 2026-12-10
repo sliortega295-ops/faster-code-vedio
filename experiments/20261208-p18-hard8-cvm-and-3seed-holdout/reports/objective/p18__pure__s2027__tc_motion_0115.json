@@ -1,0 +1,81 @@
+{
+  "job": "p18__pure__s2027__tc_motion_0115",
+  "status": "PASS",
+  "video_sha256": "b365c205ec9860065c731ed0c790d5ccd1036ee7245337a96d8a47d69292a0d8",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.009570184155045269,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "tractor": [
+        {
+          "box": [
+            225.03326416015625,
+            233.5146026611328,
+            762.8619995117188,
+            401.28875732421875
+          ],
+          "confidence": 0.708852231502533
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 251,
+      "delta": [
+        -4.7982177734375,
+        -1.4521713256835938
+      ]
+    },
+    "objects": [
+      {
+        "object": "tractor",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -8.19207763671875,
+          0.38851165771484375
+        ],
+        "signed_fraction": 0.009570184155045269,
+        "strict_correct": false,
+        "score": 0.009570184155045269,
+        "tracks": {
+          "sampled": 128,
+          "visible": 127,
+          "delta": [
+            -12.99029541015625,
+            -1.06365966796875
+          ]
+        }
+      }
+    ],
+    "failure_diff": "tractor: requested left; background-corrected signed displacement 1.0% of frame axis (positive means correct), below 3% or reversed.",
+    "track_count": 512,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.6220637336373329
+}

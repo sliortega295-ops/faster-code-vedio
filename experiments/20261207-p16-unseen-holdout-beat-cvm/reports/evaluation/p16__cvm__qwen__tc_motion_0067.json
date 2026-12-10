@@ -1,0 +1,48 @@
+{
+  "job": "p16__cvm__qwen__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "881f271252d92a766fa2d109d1e0a31525656cc1b5e96dc35528180494f2dd83",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "08b04eded428db20dad52aad2801e5bfefb4b4ecc1f0dffc9cd49cba745f691e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "08b04eded428db20dad52aad2801e5bfefb4b4ecc1f0dffc9cd49cba745f691e",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 120,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.377331670373678,
+      "finished_at": "2026-12-08T01:03:08.227944+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:00.850509+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a single egg starting on the left side of a brown table and rolling steadily to the right, eventually exiting the frame. The subject, setting, and motion direction perfectly match the prompt. The animation is smooth, the object identity is consistent, and the camera remains static, providing a clear view of the action.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.3786616101861,
+  "wall_seconds": 7.564911708235741,
+  "finished_at": "2026-12-08T01:03:08.229200+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__cvm__qwen__tc_motion_0067/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_integrated__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "fd9c66a288fc603c5ba975717cd9a38124e935151ee7ba065a3bdbe97ab39bf0",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "e77165095a5a1028878219ecbf27e57a3890af2c063d0dc14e4ba9b128ce441d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e77165095a5a1028878219ecbf27e57a3890af2c063d0dc14e4ba9b128ce441d",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 115,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.520775657147169,
+      "finished_at": "2026-12-07T18:32:42.759084+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:32:35.238227+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows two hot air balloons (one red, one green) floating in a plain sky. The explicit prompt requirement of a 'sheep' is completely absent in every frame. While the balloons are present and drift slowly, the core subject of the prompt is missing, constituting a critical mismatch.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 7.5221186876297,
+  "wall_seconds": 7.677084259688854,
+  "finished_at": "2026-12-07T18:32:42.760368+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 115,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__tc_spatial_0103/candidate.mp4"
+}

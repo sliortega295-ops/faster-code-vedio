@@ -1,0 +1,2765 @@
+{
+  "status": "PASS",
+  "pilot": "tc_spatial_0006",
+  "version": "v4.2-frozen",
+  "seed": 42,
+  "selected_sample": 3,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:38:46.810579+00:00",
+        "inventory_sha256": "90d31cc4137a8f4f0c6d202a35926ef5fae7fb3a352d0033405ab35923c38c9f",
+        "plan_sha256": "d198501fe751560cff0f29a5e6b0a114617495b6612cc2270f55bcd905fd3900",
+        "lower_seconds": 0.002206839621067047,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4545,
+          "meshes": 14,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.048320453613996506,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.022799999237060546,
+        "projection_seconds": 2.109,
+        "extended_seconds": 0.028700000762939454,
+        "safe_margin": 0.9909,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of_tree"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of_tree"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of_tree",
+            "description": "photographer and tripod are to the left of the tree"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "setup": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "glide",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "photog",
+            "f": 0,
+            "border_margin": 0.14488520556765366,
+            "bbox_px": [
+              139.08979734494753,
+              227.12049045573784,
+              194.93722975874914,
+              432.560172801281
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tripod",
+            "f": 0,
+            "border_margin": 0.17589902480907255,
+            "bbox_px": [
+              398.0814609012088,
+              255.63876107517635,
+              518.890621470804,
+              448.31093050386454
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tree",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              632.6988381765468,
+              96.30188287474255,
+              844.7999999999998,
+              471.0994568609094
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "photog",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "photog"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 64.2681,
+            "max_occlusion": 0.0024,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "tripod",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tripod"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 56.6442,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 21,
+            "safe_margin": 0.9634
+          },
+          {
+            "id": "tree",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tree"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 182.4907,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 118,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "setup",
+            "type": "motion",
+            "targets": [
+              "photog"
+            ],
+            "unit_targets": [
+              "photog"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.3328267372652203,
+              2.8579084612370176,
+              9.527483732695973
+            ],
+            "target": [
+              0.2371596169736887,
+              1.4500000000000002,
+              0
+            ],
+            "span": 4.52459553324859
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.7256807541316936,
+              0,
+              -0.699999988079071
+            ],
+            "max": [
+              3.199999988079071,
+              2.9000000000000004,
+              0.699999988079071
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "photog",
+            "tripod",
+            "tree"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "setup",
+            "kind": "motion",
+            "targets": [
+              "photog"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 204.3692,
+            "raw_signed_px": 204.3692,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "photog",
+                "end_frame": 123,
+                "net_px": 204.3692,
+                "raw_px": 204.3692
+              }
+            ],
+            "net_peak_px": 204.5986,
+            "net_vector": [
+              204.3692,
+              9.686000000000035
+            ],
+            "world_move": 1.7878,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "glide",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "1731bb80d665ff1bb0aceff93f1d85f9d92eb70aa789c38ad707be2366a76b56"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "9af7538e51f66188a97e4fb39f627b5e9a7e725337be14ecd43af86678d1e9ef"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_order:setup",
+              "id": "setup",
+              "event": "setup",
+              "reason": "unknown temporal event ID"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_00/validation_0/preview.png",
+          "sha256": "106fca9211c72b9ec6bdf7587566291593c1dd00ec2a7500e52ed560933dc43b"
+        },
+        "wall_seconds": 5.603995848447084,
+        "finished_at": "2026-12-07T16:38:52.414581+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:39:18.880810+00:00",
+        "inventory_sha256": "d82b87fb266cd2c674507b6cc576abd61a5bd7ad2b8d14094683ffd89167e52b",
+        "plan_sha256": "86a2b60f7a6767d603cc5cf73833d4706d19e494d8ad03901131aca36b8de2f0",
+        "lower_seconds": 0.002323310822248459,
+        "compile": {
+          "ok": true,
+          "seconds": 1.6809000015258788,
+          "meshes": 15,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.05764761194586754,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 3,
+        "rgb_failed": 0,
+        "world_seconds": 0.026799999237060546,
+        "projection_seconds": 2.111099998474121,
+        "extended_seconds": 0.02519999694824219,
+        "safe_margin": 0.9614,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "leftOfTree"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "tripodLeft"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "leftOfTree",
+            "description": "photographer is to the left of the tree"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "tripodLeft",
+            "description": "tripod is to the left of the tree"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "setup": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "FAIL",
+              "after": "glide",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          },
+          "contact": {
+            "frame": 72,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "setup",
+              "resolved_event": "setup",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": 72
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "photographer",
+            "f": 72,
+            "border_margin": 0.1720071740213554,
+            "bbox_px": [
+              378.69277861699567,
+              267.3268727428558,
+              433.6059567317798,
+              450.42809733238266
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tripod",
+            "f": 0,
+            "border_margin": 0.1627446791362832,
+            "bbox_px": [
+              420.8705919903555,
+              304.799995629423,
+              521.2972598457823,
+              455.46689454986193
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tree",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              535.4136532180914,
+              82.43925969701137,
+              804.0473971953818,
+              478.7199999999999
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "photographer",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "photographer"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 62.4596,
+            "max_occlusion": 0.0127,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 16,
+            "safe_margin": 0.9983
+          },
+          {
+            "id": "tripod",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tripod"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 46.0843,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 16,
+            "safe_margin": 0.8088
+          },
+          {
+            "id": "tree",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tree"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 220.6897,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 169,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "setup",
+            "type": "motion",
+            "targets": [
+              "photographer"
+            ],
+            "unit_targets": [
+              "photographer"
+            ],
+            "declared_frames": 72,
+            "valid_frames": 72,
+            "longest_valid_frames": 72,
+            "latent_cells_any": 18,
+            "latent_cells_full": 18,
+            "safe_margin": 1
+          },
+          {
+            "id": "contact",
+            "type": "contact",
+            "targets": [
+              "photographer",
+              "tripod"
+            ],
+            "unit_targets": [
+              "photographer",
+              "tripod"
+            ],
+            "declared_frames": 52,
+            "valid_frames": 52,
+            "longest_valid_frames": 52,
+            "latent_cells_any": 13,
+            "latent_cells_full": 13,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.826544807077516,
+              3.1544822697207247,
+              9.842654265229442
+            ],
+            "target": [
+              0.6284725730936469,
+              1.6999999940395356,
+              0
+            ],
+            "span": 5.103454090730193
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -2.243054853812706,
+              0,
+              -1
+            ],
+            "max": [
+              3.5,
+              3.3999999880790712,
+              1
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "photographer",
+            "tripod",
+            "tree"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "setup",
+            "kind": "motion",
+            "targets": [
+              "photographer"
+            ],
+            "declared_frames": 72,
+            "old_visible_evidence": 72,
+            "signed_px": 189.9811,
+            "raw_signed_px": 189.9811,
+            "direction": "right",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "photographer",
+                "end_frame": 71,
+                "net_px": 189.9811,
+                "raw_px": 189.9811
+              }
+            ],
+            "net_peak_px": 190.1878,
+            "net_vector": [
+              189.98110000000003,
+              8.865000000000009
+            ],
+            "world_move": 1.8736,
+            "rotation_deg": 0,
+            "signal_pass": true,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "glide",
+              "resolved_event": null,
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "ea6243ec68ac277a09b1db2209c86e3384431ebe64811cce3e3fd6e11adab5bb"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "c8c0da961a63228663aed31414ef1378913c6f632b79cf32720356e4a359d483"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:contact",
+              "id": "contact",
+              "response_frames": 0
+            },
+            {
+              "code": "framing48:tripod",
+              "id": "tripod",
+              "diameter": 46.0843,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "event_order:setup",
+              "id": "setup",
+              "event": "setup",
+              "reason": "unknown temporal event ID"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_01/validation_0/preview.png",
+          "sha256": "312d2bb4718252195eff1c31e4f8a9bc2eb2b8c743df03d212517dd41310d315"
+        },
+        "wall_seconds": 6.865041978657246,
+        "finished_at": "2026-12-07T16:39:25.745858+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:40:25.388205+00:00",
+        "inventory_sha256": "59d5f4bffc9e2dd141daa7be2a3b0deb758ca6bc1ede5da7baa0ec15f42b5988",
+        "plan_sha256": "a9e3dc0db0e34216ce1826c6af58f4281a371659b0cc79a5b21e30d9b2d49557",
+        "lower_seconds": 0.002103317528963089,
+        "compile": {
+          "ok": true,
+          "seconds": 0.49210000228881834,
+          "meshes": 14,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.0425584502518177,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.028099998474121094,
+        "projection_seconds": 1.7565,
+        "extended_seconds": 0.0245,
+        "safe_margin": 0.9716,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "tripod is on the left of the tree"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "setup": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "photog",
+            "f": 29,
+            "border_margin": 0.21433374598010715,
+            "bbox_px": [
+              300.83288979168003,
+              226.39487559014754,
+              358.8937281946081,
+              427.4024421868217
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tripod",
+            "f": 0,
+            "border_margin": 0.196757340796486,
+            "bbox_px": [
+              368.8284936345655,
+              290.1905866765569,
+              472.5214809540392,
+              436.9640066067116
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tree",
+            "f": 0,
+            "border_margin": 0.11999999999999984,
+            "bbox_px": [
+              525.3973120071404,
+              102.85728744983038,
+              747.6479564803163,
+              478.7200000000001
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "photog",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "photog"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 70.0323,
+            "max_occlusion": 0.001,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 20,
+            "safe_margin": 1
+          },
+          {
+            "id": "tripod",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tripod"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 50.5635,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 18,
+            "safe_margin": 0.8863
+          },
+          {
+            "id": "tree",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tree"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 184.1714,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 122,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "setup",
+            "type": "contact",
+            "targets": [
+              "photog",
+              "tripod"
+            ],
+            "unit_targets": [
+              "photog",
+              "tripod"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.710469608362644,
+              3.1783756743896117,
+              7.041971413257676
+            ],
+            "target": [
+              0.6447855172926763,
+              1.4500000119209289,
+              0
+            ],
+            "span": 4.681043478056076
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.6104289534937186,
+              0,
+              -0.699999988079071
+            ],
+            "max": [
+              2.8999999880790712,
+              2.9000000238418577,
+              0.699999988079071
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "photog",
+            "tripod",
+            "tree"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "610b54fe94244261f1f5f26d42590a5035b0f210a13c35a65d4cd5071af07ae3"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "3db49c248844a82d04cb9df5917a10c1fe3b55eaf7f1ae00b3d544df6e6a37e6"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:setup",
+              "id": "setup"
+            },
+            {
+              "code": "contact:setup",
+              "event": "setup",
+              "subjects": [
+                "photog",
+                "tripod"
+              ]
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_02/validation_0/preview.png",
+          "sha256": "aab79119e4274da0749694bd7ea6c1117ead92bab4e340072a9c1b45507e9ea7"
+        },
+        "wall_seconds": 5.175143551081419,
+        "finished_at": "2026-12-07T16:40:30.563355+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:39:01.392007+00:00",
+        "inventory_sha256": "e1a3612a79f4fb3f9a2c0da0c3249761aa6964d04d8961491ccbfc0d9dfe41a6",
+        "plan_sha256": "6b439999733d80125e7474732b048e9e92a258b7735f61181a38257e5b5ca90f",
+        "lower_seconds": 0.0025695934891700745,
+        "compile": {
+          "ok": true,
+          "seconds": 1.204,
+          "meshes": 14,
+          "subjects": 3,
+          "bandwidth_units": 3
+        },
+        "camera_seconds": 0.05421363189816475,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.025700000762939452,
+        "projection_seconds": 1.8515,
+        "extended_seconds": 0.032700000762939455,
+        "safe_margin": 1,
+        "requirement_coverage": 0.6666666666666666,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "position_left"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "position_left"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "position_left",
+            "description": "photographer and tripod on the left of the tree"
+          }
+        ],
+        "inventory_warnings": [
+          {
+            "code": "absent_temporal_predecessor",
+            "event": "setup"
+          }
+        ],
+        "observed_event_onsets": {
+          "setup": {
+            "frame": 12,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "stationary": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "photographer",
+            "f": 48,
+            "border_margin": 0.20266020769882426,
+            "bbox_px": [
+              194.5537993908713,
+              207.7069868686052,
+              281.8674774809459,
+              429.56902141066416
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tripod",
+            "f": 0,
+            "border_margin": 0.18782558356698353,
+            "bbox_px": [
+              342.978035218841,
+              260.9737150749867,
+              504.4712714593041,
+              441.82288253956096
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tree",
+            "f": 0,
+            "border_margin": 0.11999999999999995,
+            "bbox_px": [
+              573.6976577907609,
+              107.03945508691496,
+              765.4462006091287,
+              478.72
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "photographer",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "photographer"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 74.8822,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 25,
+            "safe_margin": 1
+          },
+          {
+            "id": "tripod",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tripod"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 64.9774,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 22,
+            "safe_margin": 1
+          },
+          {
+            "id": "tree",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tree"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 177.0225,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 107,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "setup",
+            "type": "motion",
+            "targets": [
+              "photographer"
+            ],
+            "unit_targets": [
+              "photographer"
+            ],
+            "declared_frames": 112,
+            "valid_frames": 112,
+            "longest_valid_frames": 112,
+            "latent_cells_any": 28,
+            "latent_cells_full": 28,
+            "safe_margin": 1
+          },
+          {
+            "id": "stationary",
+            "type": "hold",
+            "targets": [
+              "tree",
+              "tripod"
+            ],
+            "unit_targets": [
+              "tree",
+              "tripod"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              4.936187293541144,
+              3.264787246834934,
+              7.460846158716896
+            ],
+            "target": [
+              0.6672358895999039,
+              1.4499999821186067,
+              0.06680543204817602
+            ],
+            "span": 4.6505772921038275
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7655282446420502,
+              0,
+              -0.6000000238418579
+            ],
+            "max": [
+              3.100000023841858,
+              2.8999999642372134,
+              0.7336108879382099
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "photographer",
+            "tripod",
+            "tree"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "a5e72f0450ef8ec71c4924b4fbc2066e432b7b0f7d1fea312c0401945280a1be"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/preview.png",
+          "sha256": "b11c08ed6ffddae897102f963258ab120be261555dff6c312359ee7bd91ca0fd"
+        },
+        "wall_seconds": 6.069761484861374,
+        "finished_at": "2026-12-07T16:39:07.461777+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:39:01.392007+00:00",
+    "inventory_sha256": "e1a3612a79f4fb3f9a2c0da0c3249761aa6964d04d8961491ccbfc0d9dfe41a6",
+    "plan_sha256": "6b439999733d80125e7474732b048e9e92a258b7735f61181a38257e5b5ca90f",
+    "lower_seconds": 0.0025695934891700745,
+    "compile": {
+      "ok": true,
+      "seconds": 1.204,
+      "meshes": 14,
+      "subjects": 3,
+      "bandwidth_units": 3
+    },
+    "camera_seconds": 0.05421363189816475,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.025700000762939452,
+    "projection_seconds": 1.8515,
+    "extended_seconds": 0.032700000762939455,
+    "safe_margin": 1,
+    "requirement_coverage": 0.6666666666666666,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "position_left"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "position_left"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "position_left",
+        "description": "photographer and tripod on the left of the tree"
+      }
+    ],
+    "inventory_warnings": [
+      {
+        "code": "absent_temporal_predecessor",
+        "event": "setup"
+      }
+    ],
+    "observed_event_onsets": {
+      "setup": {
+        "frame": 12,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "stationary": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "photographer",
+        "f": 48,
+        "border_margin": 0.20266020769882426,
+        "bbox_px": [
+          194.5537993908713,
+          207.7069868686052,
+          281.8674774809459,
+          429.56902141066416
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "tripod",
+        "f": 0,
+        "border_margin": 0.18782558356698353,
+        "bbox_px": [
+          342.978035218841,
+          260.9737150749867,
+          504.4712714593041,
+          441.82288253956096
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "tree",
+        "f": 0,
+        "border_margin": 0.11999999999999995,
+        "bbox_px": [
+          573.6976577907609,
+          107.03945508691496,
+          765.4462006091287,
+          478.72
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "photographer",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "photographer"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 74.8822,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      },
+      {
+        "id": "tripod",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tripod"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 64.9774,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 22,
+        "safe_margin": 1
+      },
+      {
+        "id": "tree",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tree"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 177.0225,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 107,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "setup",
+        "type": "motion",
+        "targets": [
+          "photographer"
+        ],
+        "unit_targets": [
+          "photographer"
+        ],
+        "declared_frames": 112,
+        "valid_frames": 112,
+        "longest_valid_frames": 112,
+        "latent_cells_any": 28,
+        "latent_cells_full": 28,
+        "safe_margin": 1
+      },
+      {
+        "id": "stationary",
+        "type": "hold",
+        "targets": [
+          "tree",
+          "tripod"
+        ],
+        "unit_targets": [
+          "tree",
+          "tripod"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          4.936187293541144,
+          3.264787246834934,
+          7.460846158716896
+        ],
+        "target": [
+          0.6672358895999039,
+          1.4499999821186067,
+          0.06680543204817602
+        ],
+        "span": 4.6505772921038275
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7655282446420502,
+          0,
+          -0.6000000238418579
+        ],
+        "max": [
+          3.100000023841858,
+          2.8999999642372134,
+          0.7336108879382099
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "photographer",
+        "tripod",
+        "tree"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "a5e72f0450ef8ec71c4924b4fbc2066e432b7b0f7d1fea312c0401945280a1be"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/preview.png",
+      "sha256": "b11c08ed6ffddae897102f963258ab120be261555dff6c312359ee7bd91ca0fd"
+    },
+    "wall_seconds": 6.069761484861374,
+    "finished_at": "2026-12-07T16:39:07.461777+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T17:18:45.040046+00:00",
+    "inventory_sha256": "e1a3612a79f4fb3f9a2c0da0c3249761aa6964d04d8961491ccbfc0d9dfe41a6",
+    "plan_sha256": "6b439999733d80125e7474732b048e9e92a258b7735f61181a38257e5b5ca90f",
+    "lower_seconds": 0.0025661922991275787,
+    "compile": {
+      "ok": true,
+      "seconds": 8.278599998474121,
+      "meshes": 14,
+      "subjects": 3,
+      "bandwidth_units": 3
+    },
+    "camera_seconds": 0.05831433832645416,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.029799999237060545,
+    "projection_seconds": 1.9396000022888185,
+    "extended_seconds": 0.029799999237060545,
+    "safe_margin": 1,
+    "requirement_coverage": 0.6666666666666666,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "position_left"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "position_left"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "position_left",
+        "description": "photographer and tripod on the left of the tree"
+      }
+    ],
+    "inventory_warnings": [
+      {
+        "code": "absent_temporal_predecessor",
+        "event": "setup"
+      }
+    ],
+    "observed_event_onsets": {
+      "setup": {
+        "frame": 12,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "stationary": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "photographer",
+        "f": 48,
+        "border_margin": 0.20266020769882426,
+        "bbox_px": [
+          194.5537993908713,
+          207.7069868686052,
+          281.8674774809459,
+          429.56902141066416
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "tripod",
+        "f": 0,
+        "border_margin": 0.18782558356698353,
+        "bbox_px": [
+          342.978035218841,
+          260.9737150749867,
+          504.4712714593041,
+          441.82288253956096
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "tree",
+        "f": 0,
+        "border_margin": 0.11999999999999995,
+        "bbox_px": [
+          573.6976577907609,
+          107.03945508691496,
+          765.4462006091287,
+          478.72
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "photographer",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "photographer"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 74.8822,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      },
+      {
+        "id": "tripod",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tripod"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 64.9774,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 22,
+        "safe_margin": 1
+      },
+      {
+        "id": "tree",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tree"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 177.0225,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 107,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "setup",
+        "type": "motion",
+        "targets": [
+          "photographer"
+        ],
+        "unit_targets": [
+          "photographer"
+        ],
+        "declared_frames": 112,
+        "valid_frames": 112,
+        "longest_valid_frames": 112,
+        "latent_cells_any": 28,
+        "latent_cells_full": 28,
+        "safe_margin": 1
+      },
+      {
+        "id": "stationary",
+        "type": "hold",
+        "targets": [
+          "tree",
+          "tripod"
+        ],
+        "unit_targets": [
+          "tree",
+          "tripod"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          4.936187293541144,
+          3.264787246834934,
+          7.460846158716896
+        ],
+        "target": [
+          0.6672358895999039,
+          1.4499999821186067,
+          0.06680543204817602
+        ],
+        "span": 4.6505772921038275
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7655282446420502,
+          0,
+          -0.6000000238418579
+        ],
+        "max": [
+          3.100000023841858,
+          2.8999999642372134,
+          0.7336108879382099
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "photographer",
+        "tripod",
+        "tree"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0006/validation_uniform/lowered_ir.json",
+      "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0006/validation_uniform/rgb_qa.json",
+      "sha256": "a5e72f0450ef8ec71c4924b4fbc2066e432b7b0f7d1fea312c0401945280a1be"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0006/validation_uniform/preview.png",
+      "sha256": "b11c08ed6ffddae897102f963258ab120be261555dff6c312359ee7bd91ca0fd"
+    },
+    "wall_seconds": 13.244419664144516,
+    "finished_at": "2026-12-07T17:18:58.284474+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:39:01.392007+00:00",
+    "inventory_sha256": "e1a3612a79f4fb3f9a2c0da0c3249761aa6964d04d8961491ccbfc0d9dfe41a6",
+    "plan_sha256": "6b439999733d80125e7474732b048e9e92a258b7735f61181a38257e5b5ca90f",
+    "lower_seconds": 0.0025695934891700745,
+    "compile": {
+      "ok": true,
+      "seconds": 1.204,
+      "meshes": 14,
+      "subjects": 3,
+      "bandwidth_units": 3
+    },
+    "camera_seconds": 0.05421363189816475,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.025700000762939452,
+    "projection_seconds": 1.8515,
+    "extended_seconds": 0.032700000762939455,
+    "safe_margin": 1,
+    "requirement_coverage": 0.6666666666666666,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "position_left"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "position_left"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "position_left",
+        "description": "photographer and tripod on the left of the tree"
+      }
+    ],
+    "inventory_warnings": [
+      {
+        "code": "absent_temporal_predecessor",
+        "event": "setup"
+      }
+    ],
+    "observed_event_onsets": {
+      "setup": {
+        "frame": 12,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "stationary": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "photographer",
+        "f": 48,
+        "border_margin": 0.20266020769882426,
+        "bbox_px": [
+          194.5537993908713,
+          207.7069868686052,
+          281.8674774809459,
+          429.56902141066416
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "tripod",
+        "f": 0,
+        "border_margin": 0.18782558356698353,
+        "bbox_px": [
+          342.978035218841,
+          260.9737150749867,
+          504.4712714593041,
+          441.82288253956096
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "tree",
+        "f": 0,
+        "border_margin": 0.11999999999999995,
+        "bbox_px": [
+          573.6976577907609,
+          107.03945508691496,
+          765.4462006091287,
+          478.72
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "photographer",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "photographer"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 74.8822,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      },
+      {
+        "id": "tripod",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tripod"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 64.9774,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 22,
+        "safe_margin": 1
+      },
+      {
+        "id": "tree",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tree"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 177.0225,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 107,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "setup",
+        "type": "motion",
+        "targets": [
+          "photographer"
+        ],
+        "unit_targets": [
+          "photographer"
+        ],
+        "declared_frames": 112,
+        "valid_frames": 112,
+        "longest_valid_frames": 112,
+        "latent_cells_any": 28,
+        "latent_cells_full": 28,
+        "safe_margin": 1
+      },
+      {
+        "id": "stationary",
+        "type": "hold",
+        "targets": [
+          "tree",
+          "tripod"
+        ],
+        "unit_targets": [
+          "tree",
+          "tripod"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          4.936187293541144,
+          3.264787246834934,
+          7.460846158716896
+        ],
+        "target": [
+          0.6672358895999039,
+          1.4499999821186067,
+          0.06680543204817602
+        ],
+        "span": 4.6505772921038275
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7655282446420502,
+          0,
+          -0.6000000238418579
+        ],
+        "max": [
+          3.100000023841858,
+          2.8999999642372134,
+          0.7336108879382099
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "photographer",
+        "tripod",
+        "tree"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "a5e72f0450ef8ec71c4924b4fbc2066e432b7b0f7d1fea312c0401945280a1be"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/preview.png",
+      "sha256": "b11c08ed6ffddae897102f963258ab120be261555dff6c312359ee7bd91ca0fd"
+    },
+    "wall_seconds": 6.069761484861374,
+    "finished_at": "2026-12-07T16:39:07.461777+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T16:40:30.634135+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Static stand-in for requested motion: the photographer and tripod remain in the exact same position and orientation across all four frames, failing to depict the action of 'setting up' the tripod."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "started_at": "2026-12-07T16:41:29.767156+00:00",
+      "inventory_sha256": "e1a3612a79f4fb3f9a2c0da0c3249761aa6964d04d8961491ccbfc0d9dfe41a6",
+      "plan_sha256": "11fec2c2c06c54e78435350879dc8f7747468160d68fd7016a2cc3928360e645",
+      "lower_seconds": 0.002780098468065262,
+      "compile": {
+        "ok": true,
+        "seconds": 0.36310000228881834,
+        "meshes": 14,
+        "subjects": 3,
+        "bandwidth_units": 3
+      },
+      "camera_seconds": 0.05604281648993492,
+      "world_pass": false,
+      "projection_pass": true,
+      "dual_pass": false,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 1,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.02989999771118164,
+      "projection_seconds": 2.205,
+      "extended_seconds": 0.029599998474121095,
+      "safe_margin": 0.9998,
+      "requirement_coverage": 0.6666666666666666,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "position_left"
+        },
+        {
+          "code": "requirement_mismatch",
+          "requirement": "position_left"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "position_left",
+          "description": "photographer and tripod on the left of the tree"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "setup": {
+          "frame": 12,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "stationary": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "photographer",
+          "f": 72,
+          "border_margin": 0.19795034939996214,
+          "bbox_px": [
+            309.0503821835633,
+            218.1354498349817,
+            409.3032857303679,
+            436.3150099264206
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "tripod",
+          "f": 0,
+          "border_margin": 0.18736704239494953,
+          "bbox_px": [
+            340.02352693206603,
+            262.4458091056557,
+            500.4249731144583,
+            442.07232893714746
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "tree",
+          "f": 0,
+          "border_margin": 0.12000000000000016,
+          "bbox_px": [
+            569.1833480163817,
+            109.55223601298574,
+            759.6355569598935,
+            478.7199999999999
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "photographer",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "photographer"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 62.7849,
+          "max_occlusion": 0.188,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 17,
+          "safe_margin": 0.9989
+        },
+        {
+          "id": "tripod",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "tripod"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 64.2681,
+          "max_occlusion": 0.0205,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 23,
+          "safe_margin": 1
+        },
+        {
+          "id": "tree",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "tree"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 176.0995,
+          "max_occlusion": 0.0002,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 108,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "setup",
+          "type": "motion",
+          "targets": [
+            "photographer"
+          ],
+          "unit_targets": [
+            "photographer"
+          ],
+          "declared_frames": 112,
+          "valid_frames": 112,
+          "longest_valid_frames": 112,
+          "latent_cells_any": 28,
+          "latent_cells_full": 28,
+          "safe_margin": 1
+        },
+        {
+          "id": "stationary",
+          "type": "hold",
+          "targets": [
+            "tree",
+            "tripod"
+          ],
+          "unit_targets": [
+            "tree",
+            "tripod"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            4.914795297262997,
+            3.2556932284826527,
+            7.356988702239645
+          ],
+          "target": [
+            0.6672358895999039,
+            1.4499999821186067,
+            0
+          ],
+          "span": 4.682231957149899
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -1.7655282446420502,
+            -5.551115123125783e-17,
+            -0.6000000238418579
+          ],
+          "max": [
+            3.100000023841858,
+            2.8999999642372134,
+            0.6000000238418579
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "photographer",
+          "tripod",
+          "tree"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/semantic/validation/lowered_ir.json",
+        "sha256": "20a8dee89922a28fc87f9713a22e38857676c662bbbaf7844e3dfe0219108d29"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/semantic/validation/rgb_qa.json",
+        "sha256": "42376705c22a69e2638523e9fa7a5c193a0647a6a3710316fb3e8b57a83add58"
+      },
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "penetration:photographer:tripod",
+            "ids": [
+              "photographer",
+              "tripod"
+            ],
+            "f": 123,
+            "ratio": 0.8952,
+            "want": "overlap depth <= 25% minimum edge"
+          }
+        ],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/semantic/validation/preview.png",
+        "sha256": "6c5e012de46d8e6627a6e35e1926eae4ba4bde9991fae80b5340cc887c25c149"
+      },
+      "wall_seconds": 5.604583341628313,
+      "finished_at": "2026-12-07T16:41:35.371746+00:00"
+    },
+    "nonregression_pass": false,
+    "rejection_reasons": [
+      "world_pass_regressed",
+      "world_failed_increased",
+      "dual_pass_regressed",
+      "accepted_gate_regressed"
+    ],
+    "status": "PASS",
+    "finished_at": "2026-12-07T16:41:35.451037+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 21642,
+    "sha256": "d2129209bf11734673fec54e4a6e6389d4f218619db681477aded4334e040252"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/render_prompt.txt",
+    "sha256": "ee769da205f016fc8b662be7826ced77272855f5c69484080c3a64714f8de4eb"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/lowered_ir.json",
+    "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/candidates/sample_03/validation_0/preview.png",
+    "sha256": "b11c08ed6ffddae897102f963258ab120be261555dff6c312359ee7bd91ca0fd"
+  },
+  "render_seconds": 6.125448491424322,
+  "proxy_cpu_wall_s": 11.413363445550203,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 14837,
+    "cached_input_tokens": 0,
+    "output_tokens": 11901,
+    "reasoning_tokens": 7646,
+    "total_tokens": 26738,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 596.9785820320249,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 14837,
+    "cached_input_tokens": 0,
+    "output_tokens": 11901,
+    "reasoning_tokens": 7646,
+    "total_tokens": 26738,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 596.9785820320249,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 14837,
+    "cached_input_tokens": 0,
+    "output_tokens": 11901,
+    "reasoning_tokens": 7646,
+    "total_tokens": 26738,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 596.9785820320249,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 255.73939609527588,
+    "cpu_union_s": 40.73183274269104,
+    "llm_cpu_union_s": 277.93240904808044,
+    "overlap_s": 18.538819789886475,
+    "llm_calls_sum_s": 596.9824903011322,
+    "cpu_calls_sum_s": 40.73183274269104
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 278.67423424497247,
+  "finished_at": "2026-12-07T16:41:57.648098+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858",
+      "started_at": "2026-12-07T16:41:47.258384+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f000.png",
+          "sha256": "f052ad858a8a09499110519bd4ba00266707ba9bf001e2ab4b03f37746590172"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f018.png",
+          "sha256": "095d30ca5e9476e3633599e37b2049ca9d1ad906c351cdf9b09527256eb4a048"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f035.png",
+          "sha256": "75988e76b015db2478a4c38235635a8662032ff909172e50aa94c059b7dcda11"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f053.png",
+          "sha256": "6d12f404ffcf0308f4c685608010f59a76568b484e9296b1b696c7bc13b89f90"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f070.png",
+          "sha256": "6d12f404ffcf0308f4c685608010f59a76568b484e9296b1b696c7bc13b89f90"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f088.png",
+          "sha256": "6d12f404ffcf0308f4c685608010f59a76568b484e9296b1b696c7bc13b89f90"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f105.png",
+          "sha256": "6d12f404ffcf0308f4c685608010f59a76568b484e9296b1b696c7bc13b89f90"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0006/blind/f123.png",
+          "sha256": "6d12f404ffcf0308f4c685608010f59a76568b484e9296b1b696c7bc13b89f90"
+        }
+      ],
+      "fitted_ir_sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858",
+      "deterministic_seek": true,
+      "wall_seconds": 3.0157946534454823,
+      "finished_at": "2026-12-07T16:41:50.274088+00:00"
+    },
+    "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+    "fitted_ir_sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 3,
+      "layout": 4,
+      "action": 0,
+      "reason": "The scene correctly includes the required entities: a person (photographer), a tripod (represented by three legs and a camera head), and a tree. The spatial arrangement is accurate, with the photographer and tripod positioned to the left of the tree. However, the action of 'setting up' is not depicted; the figures and objects remain completely static across all frames, showing no movement or procedural change.",
+      "score": 0.5833333333333334,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4203,
+      "cached_input_tokens": 0,
+      "output_tokens": 114,
+      "reasoning_tokens": 0,
+      "total_tokens": 4317,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 7.282949320971966,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  },
+  "compiler_reconciliation": {
+    "task": "tc_spatial_0006",
+    "prior_status": "PASS",
+    "prior_coding_sha256": "fa675a712386eaa54be8f5b672b0486282efeaf1440a3818f31611139f3f028b",
+    "status": "UNCHANGED",
+    "at": "2026-12-07T17:18:44.867379+00:00",
+    "compiler_sha256": "ae834fe94305d72584ff4edbbac62d641ce33a9723851f20b445498ea7f516ea",
+    "lowered_pre_camera_exact": true,
+    "lowered_sha256": "92c3db860623506f459eed24cdf1cda57a79fb7688a5c7b0193b5eb53dedfd41",
+    "reused_proxy_sha256": "d2129209bf11734673fec54e4a6e6389d4f218619db681477aded4334e040252",
+    "validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T17:18:45.040046+00:00",
+      "inventory_sha256": "e1a3612a79f4fb3f9a2c0da0c3249761aa6964d04d8961491ccbfc0d9dfe41a6",
+      "plan_sha256": "6b439999733d80125e7474732b048e9e92a258b7735f61181a38257e5b5ca90f",
+      "lower_seconds": 0.0025661922991275787,
+      "compile": {
+        "ok": true,
+        "seconds": 8.278599998474121,
+        "meshes": 14,
+        "subjects": 3,
+        "bandwidth_units": 3
+      },
+      "camera_seconds": 0.05831433832645416,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.029799999237060545,
+      "projection_seconds": 1.9396000022888185,
+      "extended_seconds": 0.029799999237060545,
+      "safe_margin": 1,
+      "requirement_coverage": 0.6666666666666666,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "position_left"
+        },
+        {
+          "code": "requirement_mismatch",
+          "requirement": "position_left"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "position_left",
+          "description": "photographer and tripod on the left of the tree"
+        }
+      ],
+      "inventory_warnings": [
+        {
+          "code": "absent_temporal_predecessor",
+          "event": "setup"
+        }
+      ],
+      "observed_event_onsets": {
+        "setup": {
+          "frame": 12,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "stationary": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "photographer",
+          "f": 48,
+          "border_margin": 0.20266020769882426,
+          "bbox_px": [
+            194.5537993908713,
+            207.7069868686052,
+            281.8674774809459,
+            429.56902141066416
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "tripod",
+          "f": 0,
+          "border_margin": 0.18782558356698353,
+          "bbox_px": [
+            342.978035218841,
+            260.9737150749867,
+            504.4712714593041,
+            441.82288253956096
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "tree",
+          "f": 0,
+          "border_margin": 0.11999999999999995,
+          "bbox_px": [
+            573.6976577907609,
+            107.03945508691496,
+            765.4462006091287,
+            478.72
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "photographer",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "photographer"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 74.8822,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 25,
+          "safe_margin": 1
+        },
+        {
+          "id": "tripod",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "tripod"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 64.9774,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 22,
+          "safe_margin": 1
+        },
+        {
+          "id": "tree",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "tree"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 177.0225,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 107,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "setup",
+          "type": "motion",
+          "targets": [
+            "photographer"
+          ],
+          "unit_targets": [
+            "photographer"
+          ],
+          "declared_frames": 112,
+          "valid_frames": 112,
+          "longest_valid_frames": 112,
+          "latent_cells_any": 28,
+          "latent_cells_full": 28,
+          "safe_margin": 1
+        },
+        {
+          "id": "stationary",
+          "type": "hold",
+          "targets": [
+            "tree",
+            "tripod"
+          ],
+          "unit_targets": [
+            "tree",
+            "tripod"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            4.936187293541144,
+            3.264787246834934,
+            7.460846158716896
+          ],
+          "target": [
+            0.6672358895999039,
+            1.4499999821186067,
+            0.06680543204817602
+          ],
+          "span": 4.6505772921038275
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -1.7655282446420502,
+            0,
+            -0.6000000238418579
+          ],
+          "max": [
+            3.100000023841858,
+            2.8999999642372134,
+            0.7336108879382099
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "photographer",
+          "tripod",
+          "tree"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0006/validation_uniform/lowered_ir.json",
+        "sha256": "901407dc239187b528f41960ec31900bba1f0f3dbce3827c135d9b3d9b6d2858"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0006/validation_uniform/rgb_qa.json",
+        "sha256": "a5e72f0450ef8ec71c4924b4fbc2066e432b7b0f7d1fea312c0401945280a1be"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_spatial_0006/validation_uniform/preview.png",
+        "sha256": "b11c08ed6ffddae897102f963258ab120be261555dff6c312359ee7bd91ca0fd"
+      },
+      "wall_seconds": 13.244419664144516,
+      "finished_at": "2026-12-07T17:18:58.284474+00:00"
+    },
+    "old_gate": true,
+    "new_gate": true,
+    "cpu_validation_wall_s": 13.244419664144516,
+    "cpu_seconds": 13.492762058973312
+  },
+  "source_initial_receipt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2/tc_spatial_0006.json",
+    "sha256": "fa675a712386eaa54be8f5b672b0486282efeaf1440a3818f31611139f3f028b"
+  }
+}

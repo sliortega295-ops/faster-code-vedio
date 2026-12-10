@@ -1,0 +1,385 @@
+{
+  "stage": "P16",
+  "frozen_at": "2026-12-07T19:16:48.556253+00:00",
+  "selection": {
+    "stage": "P16",
+    "manifest_sha256": "8526a6d21e9a4c4f106ec651ecac4df630bcb734533c44c177b6d92a90827bde",
+    "note": "New holdout, exact P5 objective/evaluation protocol copied."
+  },
+  "sources": {
+    "CVB": {
+      "commit": "5463a61533ffe04c2fbaac99010e176a7fff0995",
+      "prompt_only": true
+    },
+    "VGIF": {
+      "commit": "86a76525eeb2087097f4dd829edff114e69456ce",
+      "data_sha256": "94abd05923cf8fcd3d57160567f46313bb49be4f1298a1a68c5e951aa0069d08"
+    },
+    "PhyGen": {
+      "commit": "f8642cb796f3bcb01f0b7c1b2ec53b75d357c739",
+      "files": {
+        "prompts.json": "f09559115cf436392b8d1e039b3cff1af949017ad5de5c88e0cc897998005f0c",
+        "single_question.json": "e3f3668dc04c647f025d65734a87d692bae7fb4a07f61d9a8891b1701267edfa",
+        "multi_question.json": "7715550641df0b666b82feb0cb1692e2ba81367af282feb73bc61adc47029e66",
+        "video_question.json": "61d7e0d635771eaa24617a32c961f588e105af78d0dc5fa704d7d76ba31eb8b5",
+        "explicit_prompts.json": "23e8a0b64cb0f82bceb0345fdade79ad4236364d82f4a23b7a612967aaf72234"
+      }
+    },
+    "T2V-CompBench": {
+      "commit": "dd5eff7b93af0550b9efa2bdabbb21b3b017ceda",
+      "branch": "V2",
+      "url": "https://github.com/KaiyueSun98/T2V-CompBench",
+      "arxiv": "https://arxiv.org/abs/2407.14505"
+    }
+  },
+  "generation": {
+    "seed": 42,
+    "updates": 20,
+    "scheduler_input_steps": 21,
+    "width": 960,
+    "height": 544,
+    "fps": 24,
+    "frames": 124,
+    "pure": "native t2va, prompt alone",
+    "direct_spec": "video-only ref2va, keep=5, original text + unchanged BAM-4D color legend, no image; failure diff only coding",
+    "core_source_hashes": {
+      "scripts/bam4d.js": "5a7d1b87de5043bad148dc7e87f28bb6a08a387b9d9ea31f39272f20ced37c89",
+      "scripts/bam_schema.py": "a4a0498ec886bc42c1c12fce28f76220c340d3b31d6abe5707a10193af985bc7",
+      "scripts/bam_runner.py": "8460071dc83d48274a75245f6309e8050ce26603b97d8c8ca5f7c6f00c97f786",
+      "scripts/coding_driver.py": "2b87099baae798b26824f529b92c9c7493692fa3c5a508a66cbb94ec873a05d5",
+      "scripts/coding_model.py": "bd28c0952668c9cc3d87eab54a78a630dcf1c03a0263fb9d213054653b2deac9",
+      "configs/bam_schema_prompt.txt": "921e84b466b309934954dfa265f23cce0ee1f014fd84f452b6277326810d8ee2",
+      "configs/bam_visual_prompt.txt": "6918882e242cc2de82209b683e5b57f6353a4425a5f1139d6ec550fa3cf0bec5",
+      "artifacts/vendor/three.module.js": "39e62f76ce2c8fcb943b6e271679bd64e04edda17baa7c7cc3d217c799f45513"
+    },
+    "p45_finalization_sha256": "c2491ea0257aa59923b5b6f61629d478f76084c168994e308378b0525c3e7b04"
+  },
+  "objective_policy": {
+    "implementation": "P5 adapted CompBench V2, not leaderboard-compatible: same DINO-tiny family HF conversion; SAM ViT-B first-frame masks + official bundled CoTracker3 scaled_offline sparse tracks in place of full DOT; 16 equally time-spaced frames; official-style spatial 2D and count formulas; foreground-background relative motion",
+    "detector": "IDEA-Research/grounding-dino-tiny@a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sam": "facebook/sam-vit-base@70c1a07f894ebb5b307fd9eaa97b9dfc16068f",
+    "tracker": "facebook/cotracker3@bf55ea50d4390e1820a267f131cd6587240fb2c5",
+    "detector_box_threshold_spatial_motion": 0.35,
+    "detector_box_threshold_count": 0.4,
+    "text_threshold": 0.25,
+    "nms_iou": 0.9,
+    "spatial_count_strict": "all specified relations/counts correct in >=12 of 16 frames",
+    "motion_strict": "every target correct background-compensated axis direction, displacement >=3% frame axis, visible at first+last for >=8 sampled foreground tracks; background >=8 tracks; otherwise fail",
+    "motion_score": "mean clipped abs(target-direction net displacement)/frame dimension, zero for absent, wrong-direction targets; report direction pass separately (not official leaderboard scaling)",
+    "gate": "Medium strict objective; no hidden QA labels; object labels/directions/counts all literal prompt facts",
+    "independence": "same detector for gate and final Medium primary pass; additionally independent prompt-only VLM score and pass"
+  },
+  "evaluation": {
+    "gate": "Easy/Hard: prompt-only lightweight Qwen nonthinking, 16 chronological frames, conservative all critical prompt requirements met; no reference/official QA; failure evidence only <=200 Qwen tokens; technical failure fail closed with explicit marker",
+    "final_easy_medium": "independent prompt-only Qwen rubric content/layout/action-time/visual coherence each integer 0..4; normalized mean; VLM strict all >=3 and no critical mismatch; Medium strict primary objective. No official CVB reference used.",
+    "final_hard": "exact P4.5/P3 evaluate_p3.py adapted VGIF-Score + PhyGenEval, thresholds unchanged; isolated from coding and gates",
+    "missing": "all denominators fixed; missing output not passed, score null; complete-case mean and lower-bound zero imputation separate",
+    "video_first": "reuse same Pure seed42 video and gate for both backbones; passed -> no coding and no second H3; failed -> one new independent full BAM v2 coding call sequence with observed failure text; no official QA"
+  },
+  "matrix": {
+    "tasks": 12,
+    "stage": "P16"
+  },
+  "rows": [
+    {
+      "id": "tc_spatial_0175",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "stratum": "spatial_right",
+      "p5_matching_strata": [
+        "spatial_right"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/3_spatial_relationship.txt",
+      "source_sha256": "fda338d7f4f0929bbc5345fbd0f03a086f0f8f9733d727d77e30fe3861b906ba",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/spatial_relationships.json",
+      "metadata_sha256": "479dfcad03527872acebf43a3a9b13d828da2bcf9d386927831dacb23fc562e7",
+      "source_index": 174,
+      "line_index": 175,
+      "prompt": "A tractor plowing on the right of a farmhouse",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0175.txt",
+      "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+      "normalized_prompt_sha256": "0491998d6d860f850a898dc1064e2f4ab60d07e3d9be0854c1edea2791187b2a",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_spatial_0175.json",
+      "entry_sha256": "8b0191f8a0016f0277fade3b1df43782d4012360cc52bf9efc4d1bde2fb3102c",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 0
+    },
+    {
+      "id": "tc_spatial_0186",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "stratum": "spatial_right",
+      "p5_matching_strata": [
+        "spatial_right"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/3_spatial_relationship.txt",
+      "source_sha256": "fda338d7f4f0929bbc5345fbd0f03a086f0f8f9733d727d77e30fe3861b906ba",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/spatial_relationships.json",
+      "metadata_sha256": "479dfcad03527872acebf43a3a9b13d828da2bcf9d386927831dacb23fc562e7",
+      "source_index": 185,
+      "line_index": 186,
+      "prompt": "A penguin waddling on the right of a box.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0186.txt",
+      "prompt_sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839",
+      "normalized_prompt_sha256": "5d4cf4d4b9d2e4d44af9e637d45f0a8781e7a2b4c9ba076a5fd0b85c79eb4ce0",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_spatial_0186.json",
+      "entry_sha256": "08d43a00b2b3436b174d178de6c5e80b0a2c52956dcc4272d22f4c246ecbc196",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 1
+    },
+    {
+      "id": "tc_spatial_0011",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "stratum": "spatial_left",
+      "p5_matching_strata": [
+        "spatial_left"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/3_spatial_relationship.txt",
+      "source_sha256": "fda338d7f4f0929bbc5345fbd0f03a086f0f8f9733d727d77e30fe3861b906ba",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/spatial_relationships.json",
+      "metadata_sha256": "479dfcad03527872acebf43a3a9b13d828da2bcf9d386927831dacb23fc562e7",
+      "source_index": 10,
+      "line_index": 11,
+      "prompt": "A gorilla sitting on the left side of a vending machine in a forest",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0011.txt",
+      "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+      "normalized_prompt_sha256": "5dff53e7129e450c4b3fa66fa5733861ae5e1b1de098bdf6f78dc11cc3b933ae",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_spatial_0011.json",
+      "entry_sha256": "d9e8563f86f806dc7145a5bad78f29adb48af2aaaf149953179f5e0381918fa5",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 2
+    },
+    {
+      "id": "tc_spatial_0088",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "stratum": "spatial_left",
+      "p5_matching_strata": [
+        "spatial_left"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/3_spatial_relationship.txt",
+      "source_sha256": "fda338d7f4f0929bbc5345fbd0f03a086f0f8f9733d727d77e30fe3861b906ba",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/spatial_relationships.json",
+      "metadata_sha256": "479dfcad03527872acebf43a3a9b13d828da2bcf9d386927831dacb23fc562e7",
+      "source_index": 87,
+      "line_index": 88,
+      "prompt": "A girl walking on the left of an elephant",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_spatial_0088.txt",
+      "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+      "normalized_prompt_sha256": "c186154c0f3dc11cb68b6aea9ca112e898ee4720c65173f58aa11d66f6cb8ef0",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_spatial_0088.json",
+      "entry_sha256": "f9ee2711988a80a1a4ea6808cbc91097ab90547aefa15a6367c6868e322aade8",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 3
+    },
+    {
+      "id": "tc_motion_0067",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "stratum": "motion_single_horizontal",
+      "p5_matching_strata": [
+        "motion_single_horizontal"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/4_motion_binding.txt",
+      "source_sha256": "1aa4e95be06791d1ae9931805b0fece179ef33e14e3250c498980ba4791cd310",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/motion_binding.json",
+      "metadata_sha256": "52e9ee152e3fa069647643e92018752f209d182fda85bddcd66321ded52afcfe",
+      "source_index": 66,
+      "line_index": 67,
+      "prompt": "An egg rolling from the left to right on the table",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0067.txt",
+      "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+      "normalized_prompt_sha256": "7758e2d5a4fdf425f410c7453f6d5108ac33da0a0a95e7bb02f69d5de956ad81",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_motion_0067.json",
+      "entry_sha256": "7f1b4884abad24b396d00706e0ac6e3058e756eee7ad51a192e14a8e5475ab46",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 0
+    },
+    {
+      "id": "tc_motion_0115",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "stratum": "motion_single_horizontal",
+      "p5_matching_strata": [
+        "motion_single_horizontal"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/4_motion_binding.txt",
+      "source_sha256": "1aa4e95be06791d1ae9931805b0fece179ef33e14e3250c498980ba4791cd310",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/motion_binding.json",
+      "metadata_sha256": "52e9ee152e3fa069647643e92018752f209d182fda85bddcd66321ded52afcfe",
+      "source_index": 114,
+      "line_index": 115,
+      "prompt": "A tractor moves left across the field, its large tires leaving deep defined tracks in the soil.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0115.txt",
+      "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+      "normalized_prompt_sha256": "4533e94ed5eb9e3c45d9148506a52fbcc67d758671984dd2014e9accbd5119fa",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_motion_0115.json",
+      "entry_sha256": "ed10d6993e5580e83b98cf86ed4091b02eab7d4a5c343d606415f7068cc1704c",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 1
+    },
+    {
+      "id": "tc_motion_0085",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "stratum": "motion_single_horizontal",
+      "p5_matching_strata": [
+        "motion_single_horizontal"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/4_motion_binding.txt",
+      "source_sha256": "1aa4e95be06791d1ae9931805b0fece179ef33e14e3250c498980ba4791cd310",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/motion_binding.json",
+      "metadata_sha256": "52e9ee152e3fa069647643e92018752f209d182fda85bddcd66321ded52afcfe",
+      "source_index": 84,
+      "line_index": 85,
+      "prompt": "A toy car drives from left to right, passing miniature buildings and trees",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0085.txt",
+      "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+      "normalized_prompt_sha256": "87e9d296f1878198ff27d6a5da37719b641b276fb44e5f5794ec04a69376c7cd",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_motion_0085.json",
+      "entry_sha256": "96845490186034f59f9e1c3fd87cb881c3d5c293b313b1cbb5a62ca0c2e1d17b",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 2
+    },
+    {
+      "id": "tc_motion_0173",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "stratum": "motion_single_vertical",
+      "p5_matching_strata": [
+        "motion_single_vertical"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/4_motion_binding.txt",
+      "source_sha256": "1aa4e95be06791d1ae9931805b0fece179ef33e14e3250c498980ba4791cd310",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/motion_binding.json",
+      "metadata_sha256": "52e9ee152e3fa069647643e92018752f209d182fda85bddcd66321ded52afcfe",
+      "source_index": 172,
+      "line_index": 173,
+      "prompt": "A balloon descends downward from the mid-air, leaving it to rest on the sandy beach.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_motion_0173.txt",
+      "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+      "normalized_prompt_sha256": "73ef9a10f4e58ec9c0c0f55ffb0e016d6d4d64907cf17413283bde0de9ca833e",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_motion_0173.json",
+      "entry_sha256": "0cc7484c9dbe76392f4ae5f9c5ce6ebe6dc67ab9530f1a4771505f25b2774b2d",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 3
+    },
+    {
+      "id": "tc_count_0033",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "stratum": "count_single_2_3",
+      "p5_matching_strata": [
+        "count_single_2_3"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/7_numeracy.txt",
+      "source_sha256": "0db38a0976bd4a7adfffad963c37f596215ac8d2d64419de27721a645f074536",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/generative_numeracy.json",
+      "metadata_sha256": "bd40fc97c2d45b7deaaf2fb65c9c46571f3e54051c496e435aeebf1fa1ba1975",
+      "source_index": 32,
+      "line_index": 33,
+      "prompt": "Two motorcycles glide down the highway.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0033.txt",
+      "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+      "normalized_prompt_sha256": "586b83d6b8f756e6c3683e0730528f20f3df40bef914337961a2a4a9cc97cee6",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_count_0033.json",
+      "entry_sha256": "8061a0b2bd7847e975967b802387d2c629e9acd564d030f1c6d0d95608d5270b",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 0
+    },
+    {
+      "id": "tc_count_0162",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "stratum": "count_dual_low",
+      "p5_matching_strata": [
+        "count_dual_low"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/7_numeracy.txt",
+      "source_sha256": "0db38a0976bd4a7adfffad963c37f596215ac8d2d64419de27721a645f074536",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/generative_numeracy.json",
+      "metadata_sha256": "bd40fc97c2d45b7deaaf2fb65c9c46571f3e54051c496e435aeebf1fa1ba1975",
+      "source_index": 161,
+      "line_index": 162,
+      "prompt": "One cat lounges in the garden, and two birds swoop overhead.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0162.txt",
+      "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+      "normalized_prompt_sha256": "1151726e3480df99a0d51d6e3c5af33eba628164ddbb5f1ef38094792ce7a44a",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_count_0162.json",
+      "entry_sha256": "0cdc621eba2c3ae06281fb16eb586ac3fd9f7ab024746cde07eadc716deaa010",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 1
+    },
+    {
+      "id": "tc_count_0070",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "stratum": "count_single_2_3",
+      "p5_matching_strata": [
+        "count_single_2_3"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/7_numeracy.txt",
+      "source_sha256": "0db38a0976bd4a7adfffad963c37f596215ac8d2d64419de27721a645f074536",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/generative_numeracy.json",
+      "metadata_sha256": "bd40fc97c2d45b7deaaf2fb65c9c46571f3e54051c496e435aeebf1fa1ba1975",
+      "source_index": 69,
+      "line_index": 70,
+      "prompt": "Three pandas munch bamboo in the garden.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0070.txt",
+      "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+      "normalized_prompt_sha256": "419d18ab099d86b1a997f69f00f9b0c7c57ce67c49447f108536765e9199df6d",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_count_0070.json",
+      "entry_sha256": "ce8bb7030bbf5b5514bb6bb4023025a892789e4d718eaba8b0a395c155f57ccb",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 2
+    },
+    {
+      "id": "tc_count_0066",
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "stratum": "count_single_2_3",
+      "p5_matching_strata": [
+        "count_single_2_3"
+      ],
+      "source_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/prompts/7_numeracy.txt",
+      "source_sha256": "0db38a0976bd4a7adfffad963c37f596215ac8d2d64419de27721a645f074536",
+      "metadata_file": "/path/to/BAM4D_WORKSPACE/datasets/T2V-CompBench/meta_data/generative_numeracy.json",
+      "metadata_sha256": "bd40fc97c2d45b7deaaf2fb65c9c46571f3e54051c496e435aeebf1fa1ba1975",
+      "source_index": 65,
+      "line_index": 66,
+      "prompt": "Three apples rolling over the grass.",
+      "prompt_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_prompts/tc_count_0066.txt",
+      "prompt_sha256": "87a33050e8068d04c836a62348c3df4ccef87d17659c6a21763ac689b67b93f1",
+      "normalized_prompt_sha256": "d11ec60810d30986f26fb6a15652fb7e777289bcf0ffdc907bfc44c97859d855",
+      "entry_path": "experiments/20261207-p16-unseen-holdout-beat-cvm/configs/pilot_entries/tc_count_0066.json",
+      "entry_sha256": "3c5c11262cc95819ecbabb62c1e367912cc5fc9ab8ff9fc0e45de86690781f4f",
+      "parseability": true,
+      "prior_overlap": false,
+      "selection_position": 3
+    }
+  ]
+}

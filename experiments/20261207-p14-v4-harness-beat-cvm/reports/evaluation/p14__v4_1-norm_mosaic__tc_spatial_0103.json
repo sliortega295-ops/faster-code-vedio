@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a7b83095a1c0ee8d6eb628a0177f65589d694df90849de375cf1983704eab32b",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "dadd4fa9bef3a6fc45268057cea3e7b12ad75ab0ee282f50b8c569a6ffa6da6c",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "dadd4fa9bef3a6fc45268057cea3e7b12ad75ab0ee282f50b8c569a6ffa6da6c",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 141,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.02323504164815,
+      "finished_at": "2026-12-07T15:19:25.921763+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:19:17.898439+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video contains a hot air balloon and a sheep, but the sheep is a flat, cut-out image pasted onto the background, not a real subject in the scene. The prompt implies a natural scene with a sheep, which is not satisfied. The balloon floats, but the sheep does not interact or exist in the same physical space, making the core requirement of a sheep in the scene unverified and contradicted by visual evidence.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.024185430258512,
+  "wall_seconds": 8.265098575502634,
+  "finished_at": "2026-12-07T15:19:25.922646+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 141,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_spatial_0103/candidate.mp4"
+}

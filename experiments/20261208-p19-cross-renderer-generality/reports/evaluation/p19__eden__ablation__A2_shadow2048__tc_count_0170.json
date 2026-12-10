@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ea189ac3b7bfb6772a8263654bbf8722e94eb0e603d114de6526cd5b89aa6ee4",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "59143f7a425428310a57f9193635aed109ad159ed43d9e4748f812850e50da7e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "59143f7a425428310a57f9193635aed109ad159ed43d9e4748f812850e50da7e",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.77301785722375,
+      "finished_at": "2026-12-08T21:24:22.634819+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:24:12.861693+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "Visible evidence shows only one red chair, one campfire, and one teal figure; the prompt requires two chairs and three people. No marshmallows or roasting action are present in any frame. The scene is static with no camera or character motion, so the requested interaction is absent. The 3D render is internally stable and coherent, but it contradicts the essential prompt requirements.",
+    "score": 0.1875,
+    "pass": false
+  },
+  "api_wall_seconds": 9.77408243343234,
+  "wall_seconds": 10.040006197988987,
+  "finished_at": "2026-12-08T21:24:22.635802+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_count_0170/candidate.mp4"
+}

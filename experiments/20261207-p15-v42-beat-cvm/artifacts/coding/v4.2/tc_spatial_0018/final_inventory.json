@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "id": "dog",
+      "label": "dog",
+      "shape": "quadruped",
+      "size": [
+        0.5,
+        0.4,
+        0.9
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "toddler",
+      "label": "toddler",
+      "shape": "biped",
+      "size": [
+        0.35,
+        0.65,
+        0.3
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "right_of",
+      "kind": "split",
+      "subjects": [
+        "toddler",
+        "dog"
+      ],
+      "description": "toddler is to the right of dog"
+    },
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "toddler"
+      ],
+      "description": "toddler walks forward",
+      "signal": "translate"
+    }
+  ]
+}

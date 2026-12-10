@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0359462a3cd78b1024b0fbd94ee879e6f50740cf97720e1410f6628e1b4a23b9",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "c703f349a280e0a36a3712c1eaade2b97a42e57c27c9033350cd78f35f5031e9",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c703f349a280e0a36a3712c1eaade2b97a42e57c27c9033350cd78f35f5031e9",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.40755556896329,
+      "finished_at": "2026-12-08T04:26:20.697457+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:11.289764+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a campfire and two people roasting marshmallows on two chairs, but the prompt explicitly requires three people. The count of people is wrong (2 vs 3), which is an essential, explicit requirement. The fire color also shifts unnaturally from green to orange, but the main failure is the missing third person.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 9.409539505839348,
+  "wall_seconds": 9.629144437611103,
+  "finished_at": "2026-12-08T04:26:20.699337+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_count_0170/candidate.mp4"
+}

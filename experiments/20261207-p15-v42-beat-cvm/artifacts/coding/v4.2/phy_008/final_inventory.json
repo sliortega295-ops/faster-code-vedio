@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {
+      "id": "ball",
+      "label": "tennis ball",
+      "shape": "sphere",
+      "size": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "bucket",
+      "label": "bucket",
+      "shape": "container",
+      "size": [
+        0.45,
+        0.55,
+        0.45
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "place",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball gently placed down onto water surface",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "rest",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "bucket"
+      ],
+      "description": "ball comes to rest on water surface"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "bucket"
+      ],
+      "description": "bucket stays stationary"
+    }
+  ]
+}

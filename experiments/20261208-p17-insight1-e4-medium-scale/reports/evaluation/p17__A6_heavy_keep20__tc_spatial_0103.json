@@ -1,0 +1,48 @@
+{
+  "job": "p17__A6_heavy_keep20__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0a5565d53b9c0eb037d6b153846a4be7cfe497c155e7dd2bacc5931ddd697edf",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "00b31617d03454c2f15b37f02103916352434cfa2717d2236b5eeef1fada18cd",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "00b31617d03454c2f15b37f02103916352434cfa2717d2236b5eeef1fada18cd",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 127,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.937824483960867,
+      "finished_at": "2026-12-08T04:25:49.671461+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:41.733521+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a hot air balloon floating under a sheep. The video shows a green, low-poly creature (resembling a frog or alien) moving across the top of the frame and a grey sphere on a brown base. There is no hot air balloon, no sheep, and no 'floating under' relationship. The subjects are completely different from the request.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 7.9391405284404755,
+  "wall_seconds": 8.125332161784172,
+  "finished_at": "2026-12-08T04:25:49.672691+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A6_heavy_keep20__tc_spatial_0103/candidate.mp4"
+}

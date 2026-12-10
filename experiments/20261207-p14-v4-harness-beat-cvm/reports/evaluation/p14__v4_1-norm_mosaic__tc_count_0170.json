@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1296481e7193e1209f1e7750d00663b52c4e1492a92473a774048aae2731980e",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "7231fc85c15e94400e882cb45083a9303c3f9f66b02199f1ee6360859db08e72",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7231fc85c15e94400e882cb45083a9303c3f9f66b02199f1ee6360859db08e72",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 191,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.701997186988592,
+      "finished_at": "2026-12-07T15:18:55.649094+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:43.946994+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows three people roasting marshmallows around a campfire, but it contains two chairs (red and blue), not one. The chairs are also not consistently 'around' the fire in a way that matches a typical campfire seating arrangement; they are placed off to the sides and one is even moved by a character. The core action of roasting marshmallows is present and well-animated, but the explicit requirement of 'two chairs' is contradicted by the presence of only one chair in the initial frames and its subsequent movement, which breaks the static scene description. The layout is inconsistent as the chairs are not fixed in position relative to the fire and people.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 11.702950727194548,
+  "wall_seconds": 11.975563030689955,
+  "finished_at": "2026-12-07T15:18:55.649970+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 191,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_count_0170/candidate.mp4"
+}

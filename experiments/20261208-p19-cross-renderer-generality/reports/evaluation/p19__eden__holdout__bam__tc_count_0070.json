@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0110877c67315746a3557f3f39494012e96f7c641ea737f98619d8b88964e271",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "37163eae06b8188364c6fd843e37e8f6e624b683dc56f6742994404953830b49",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "37163eae06b8188364c6fd843e37e8f6e624b683dc56f6742994404953830b49",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.429595440626144,
+      "finished_at": "2026-12-08T21:22:58.052334+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:50.622536+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows three abstract, low-poly figures with red, green, and black appendages, not pandas. There is no bamboo and no garden environment. The figures are static and do not perform any munching action. The core subjects, setting, and action from the prompt are entirely absent.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 7.430968634784222,
+  "wall_seconds": 7.672294870018959,
+  "finished_at": "2026-12-08T21:22:58.053531+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_count_0070/candidate.mp4"
+}

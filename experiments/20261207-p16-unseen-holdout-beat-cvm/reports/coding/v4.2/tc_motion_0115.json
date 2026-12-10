@@ -1,0 +1,2656 @@
+{
+  "status": "PASS",
+  "pilot": "tc_motion_0115",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:53:49.180049+00:00",
+        "inventory_sha256": "06a3adb2384046608fca03a5954fd08b50803b1df45989454c4080c9a921ab11",
+        "plan_sha256": "65276863a8b2b7bc568dca9f8b7ee218c5d0a3215b97e47a139ff0d8c3ce4963",
+        "lower_seconds": 0.0019248463213443756,
+        "compile": {
+          "ok": true,
+          "seconds": 1.095099998474121,
+          "meshes": 7,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.052806880325078964,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 1,
+        "world_seconds": 0.0225,
+        "projection_seconds": 1.8506999969482423,
+        "extended_seconds": 0.0295,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "move": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          },
+          "tracks": {
+            "frame": 0,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 123,
+            "border_margin": 0.2051392227509829,
+            "bbox_px": [
+              196.93365384094358,
+              191.1609337890208,
+              393.56505920761174,
+              340.3094008250097
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "field",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000026,
+              297.32023065163423,
+              844.8,
+              375.9150215724053
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 126.2978,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 55,
+            "safe_margin": 1
+          },
+          {
+            "id": "field",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "field"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 187.9759,
+            "max_occlusion": 0.1932,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 132,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "move",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "tracks",
+            "type": "contact",
+            "targets": [
+              "tractor",
+              "field"
+            ],
+            "unit_targets": [
+              "tractor",
+              "field"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.4336998793587625,
+              3.48765782875455,
+              16.723208664653626
+            ],
+            "target": [
+              0,
+              1.0164127824682694,
+              0
+            ],
+            "span": 8.47365531563249
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -5,
+              -3.2857731512974395e-18,
+              -3
+            ],
+            "max": [
+              5,
+              2.0328255649365388,
+              3
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "field"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "move",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 365.9587,
+            "raw_signed_px": 365.9587,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 365.9587,
+                "raw_px": 365.9587
+              }
+            ],
+            "net_peak_px": 367.1303,
+            "net_vector": [
+              -365.9587000000001,
+              -29.306399999999996
+            ],
+            "world_move": 5.955,
+            "rotation_deg": 1240.25,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "bae92bb0551c274db56bf44486f5322ff7c25900fb7e4b93d7a90c0860cd7ef2"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:tracks",
+              "id": "tracks",
+              "response_frames": 121
+            },
+            {
+              "code": "rgb_contrast:field",
+              "id": "field",
+              "median_rgb_l2": 0.0,
+              "want": 55,
+              "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/preview.png",
+          "sha256": "913c3864373bd969b7c0da7bbb0de99c426f82904902f3c28d9f78530c7a565c"
+        },
+        "wall_seconds": 5.851218074560165,
+        "finished_at": "2026-12-07T20:53:55.031272+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:54:44.921034+00:00",
+        "inventory_sha256": "bc040688da98201612f858997215e9e1490eebc0bbebda1cc16f587903caeaab",
+        "plan_sha256": "ecd3469d2ce968f7501edf0881fd1c2281dd3a3de8d6fca0318baa97dbaab567",
+        "error": {
+          "type": "ValueError",
+          "message": "contact needs two IDs",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/ir_v42.py\", line 676, in lower\n    if e[\"kind\"]==\"contact\" and len(e[\"subjects\"])!=2:raise ValueError(\"contact needs two IDs\")\nValueError: contact needs two IDs\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "lower_or_runtime",
+              "message": "contact needs two IDs"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.39948219060897827,
+        "finished_at": "2026-12-07T20:54:45.320518+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_02",
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 87, in initial\n    raw=initial_call(row,version,i,\"inventory\",inventory_messages(row[\"prompt\"]),inventory_schema(),base,reuse)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 80, in initial_call\n    return request(messages,base/(kind+\"_call\"),schema=schema,seed=42+i,temperature=.75,max_tokens=12000)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      }
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:53:27.231663+00:00",
+        "inventory_sha256": "d9986845c6eccd7f5df30d5fc11ebfc4da1f3356cadb1f867a4ad14c1410bfde",
+        "plan_sha256": "e04613af1e8695848910fc9d1fd63d839f471bf78140587486619a2c1a5ec644",
+        "lower_seconds": 0.0019492469727993011,
+        "compile": {
+          "ok": true,
+          "seconds": 0.43679999923706053,
+          "meshes": 7,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.055124592036008835,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 1,
+        "world_seconds": 0.023800003051757813,
+        "projection_seconds": 2.033900001525879,
+        "extended_seconds": 0.032599998474121095,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "drive": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          },
+          "tracks": {
+            "frame": 0,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 122,
+            "border_margin": 0.15964956224889748,
+            "bbox_px": [
+              153.26357975894157,
+              151.63466852202083,
+              426.98915200854157,
+              383.97818939708833
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "soil",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              129.69433788400326,
+              337.30426948490526,
+              844.8,
+              418.41971664716976
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 214.297,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 148,
+            "safe_margin": 1
+          },
+          {
+            "id": "soil",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "soil"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 175.4185,
+            "max_occlusion": 0.3179,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 121,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "drive",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "tracks",
+            "type": "contact",
+            "targets": [
+              "tractor",
+              "soil"
+            ],
+            "unit_targets": [
+              "tractor",
+              "soil"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.4432356118361636,
+              2.6342470220682612,
+              10.82487007999694
+            ],
+            "target": [
+              -0.0739778863171181,
+              1.0346193968729809,
+              0
+            ],
+            "span": 5.281274710889726
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.1736817415663072,
+              -5.551115123125783e-17,
+              -2
+            ],
+            "max": [
+              3.025725968932071,
+              2.0692387937459618,
+              2
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "soil"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "drive",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 389.1028,
+            "raw_signed_px": 389.1028,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 389.1028,
+                "raw_px": 389.1028
+              }
+            ],
+            "net_peak_px": 390.4604,
+            "net_vector": [
+              -389.10280000000006,
+              -32.53250000000003
+            ],
+            "world_move": 3.9756,
+            "rotation_deg": 922.5,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "67afc36342d87ee1e8406138709f942c79050f49321a844ddaa09e107a2c1277"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "69be12b26ab21fa93eab20dc65f3bc766e48d84cab31b518c853481e87b18802"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:tracks",
+              "id": "tracks",
+              "response_frames": 123
+            },
+            {
+              "code": "rgb_contrast:soil",
+              "id": "soil",
+              "median_rgb_l2": 12.398600000000002,
+              "want": 55,
+              "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_03/validation_0/preview.png",
+          "sha256": "7f7dd88b1438e8d83602e60f96c4da76d3552951c361e41c6d0463c2ba8ecdce"
+        },
+        "wall_seconds": 5.538026425987482,
+        "finished_at": "2026-12-07T20:53:32.769695+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:53:49.180049+00:00",
+    "inventory_sha256": "06a3adb2384046608fca03a5954fd08b50803b1df45989454c4080c9a921ab11",
+    "plan_sha256": "65276863a8b2b7bc568dca9f8b7ee218c5d0a3215b97e47a139ff0d8c3ce4963",
+    "lower_seconds": 0.0019248463213443756,
+    "compile": {
+      "ok": true,
+      "seconds": 1.095099998474121,
+      "meshes": 7,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.052806880325078964,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": false,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 1,
+    "world_seconds": 0.0225,
+    "projection_seconds": 1.8506999969482423,
+    "extended_seconds": 0.0295,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "move": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "tracks",
+          "resolved_event": "tracks",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      },
+      "tracks": {
+        "frame": 0,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "tractor",
+        "f": 123,
+        "border_margin": 0.2051392227509829,
+        "bbox_px": [
+          196.93365384094358,
+          191.1609337890208,
+          393.56505920761174,
+          340.3094008250097
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "field",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.20000000000026,
+          297.32023065163423,
+          844.8,
+          375.9150215724053
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "tractor",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tractor"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 126.2978,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 55,
+        "safe_margin": 1
+      },
+      {
+        "id": "field",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "field"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 187.9759,
+        "max_occlusion": 0.1932,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 132,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "move",
+        "type": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "unit_targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "tracks",
+        "type": "contact",
+        "targets": [
+          "tractor",
+          "field"
+        ],
+        "unit_targets": [
+          "tractor",
+          "field"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          5.4336998793587625,
+          3.48765782875455,
+          16.723208664653626
+        ],
+        "target": [
+          0,
+          1.0164127824682694,
+          0
+        ],
+        "span": 8.47365531563249
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -5,
+          -3.2857731512974395e-18,
+          -3
+        ],
+        "max": [
+          5,
+          2.0328255649365388,
+          3
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "tractor",
+        "field"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "move",
+        "kind": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 365.9587,
+        "raw_signed_px": 365.9587,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "tractor",
+            "end_frame": 123,
+            "net_px": 365.9587,
+            "raw_px": 365.9587
+          }
+        ],
+        "net_peak_px": 367.1303,
+        "net_vector": [
+          -365.9587000000001,
+          -29.306399999999996
+        ],
+        "world_move": 5.955,
+        "rotation_deg": 1240.25,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "tracks",
+          "resolved_event": "tracks",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "bae92bb0551c274db56bf44486f5322ff7c25900fb7e4b93d7a90c0860cd7ef2"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:tracks",
+          "id": "tracks",
+          "response_frames": 121
+        },
+        {
+          "code": "rgb_contrast:field",
+          "id": "field",
+          "median_rgb_l2": 0.0,
+          "want": 55,
+          "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/preview.png",
+      "sha256": "913c3864373bd969b7c0da7bbb0de99c426f82904902f3c28d9f78530c7a565c"
+    },
+    "wall_seconds": 5.851218074560165,
+    "finished_at": "2026-12-07T20:53:55.031272+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:53:49.180049+00:00",
+    "inventory_sha256": "06a3adb2384046608fca03a5954fd08b50803b1df45989454c4080c9a921ab11",
+    "plan_sha256": "65276863a8b2b7bc568dca9f8b7ee218c5d0a3215b97e47a139ff0d8c3ce4963",
+    "lower_seconds": 0.0019248463213443756,
+    "compile": {
+      "ok": true,
+      "seconds": 1.095099998474121,
+      "meshes": 7,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.052806880325078964,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": false,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 1,
+    "world_seconds": 0.0225,
+    "projection_seconds": 1.8506999969482423,
+    "extended_seconds": 0.0295,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "move": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "tracks",
+          "resolved_event": "tracks",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      },
+      "tracks": {
+        "frame": 0,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "tractor",
+        "f": 123,
+        "border_margin": 0.2051392227509829,
+        "bbox_px": [
+          196.93365384094358,
+          191.1609337890208,
+          393.56505920761174,
+          340.3094008250097
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "field",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.20000000000026,
+          297.32023065163423,
+          844.8,
+          375.9150215724053
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "tractor",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tractor"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 126.2978,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 55,
+        "safe_margin": 1
+      },
+      {
+        "id": "field",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "field"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 187.9759,
+        "max_occlusion": 0.1932,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 132,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "move",
+        "type": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "unit_targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "tracks",
+        "type": "contact",
+        "targets": [
+          "tractor",
+          "field"
+        ],
+        "unit_targets": [
+          "tractor",
+          "field"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          5.4336998793587625,
+          3.48765782875455,
+          16.723208664653626
+        ],
+        "target": [
+          0,
+          1.0164127824682694,
+          0
+        ],
+        "span": 8.47365531563249
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -5,
+          -3.2857731512974395e-18,
+          -3
+        ],
+        "max": [
+          5,
+          2.0328255649365388,
+          3
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "tractor",
+        "field"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "move",
+        "kind": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 365.9587,
+        "raw_signed_px": 365.9587,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "tractor",
+            "end_frame": 123,
+            "net_px": 365.9587,
+            "raw_px": 365.9587
+          }
+        ],
+        "net_peak_px": 367.1303,
+        "net_vector": [
+          -365.9587000000001,
+          -29.306399999999996
+        ],
+        "world_move": 5.955,
+        "rotation_deg": 1240.25,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "tracks",
+          "resolved_event": "tracks",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "bae92bb0551c274db56bf44486f5322ff7c25900fb7e4b93d7a90c0860cd7ef2"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:tracks",
+          "id": "tracks",
+          "response_frames": 121
+        },
+        {
+          "code": "rgb_contrast:field",
+          "id": "field",
+          "median_rgb_l2": 0.0,
+          "want": 55,
+          "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/preview.png",
+      "sha256": "913c3864373bd969b7c0da7bbb0de99c426f82904902f3c28d9f78530c7a565c"
+    },
+    "wall_seconds": 5.851218074560165,
+    "finished_at": "2026-12-07T20:53:55.031272+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T20:53:49.180049+00:00",
+    "inventory_sha256": "06a3adb2384046608fca03a5954fd08b50803b1df45989454c4080c9a921ab11",
+    "plan_sha256": "65276863a8b2b7bc568dca9f8b7ee218c5d0a3215b97e47a139ff0d8c3ce4963",
+    "lower_seconds": 0.0019248463213443756,
+    "compile": {
+      "ok": true,
+      "seconds": 1.095099998474121,
+      "meshes": 7,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.052806880325078964,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": false,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 1,
+    "world_seconds": 0.0225,
+    "projection_seconds": 1.8506999969482423,
+    "extended_seconds": 0.0295,
+    "safe_margin": 1,
+    "requirement_coverage": 1,
+    "contract_audit": [],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "move": {
+        "frame": 1,
+        "basis": "observed pose and screen motion",
+        "signal_pass": true,
+        "order_check": {
+          "status": "PASS",
+          "after": "tracks",
+          "resolved_event": "tracks",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      },
+      "tracks": {
+        "frame": 0,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "tractor",
+        "f": 123,
+        "border_margin": 0.2051392227509829,
+        "bbox_px": [
+          196.93365384094358,
+          191.1609337890208,
+          393.56505920761174,
+          340.3094008250097
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "field",
+        "f": 0,
+        "border_margin": 0.12000000000000005,
+        "bbox_px": [
+          115.20000000000026,
+          297.32023065163423,
+          844.8,
+          375.9150215724053
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "tractor",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "tractor"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 126.2978,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 55,
+        "safe_margin": 1
+      },
+      {
+        "id": "field",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "field"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 187.9759,
+        "max_occlusion": 0.1932,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 132,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "move",
+        "type": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "unit_targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "tracks",
+        "type": "contact",
+        "targets": [
+          "tractor",
+          "field"
+        ],
+        "unit_targets": [
+          "tractor",
+          "field"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          5.4336998793587625,
+          3.48765782875455,
+          16.723208664653626
+        ],
+        "target": [
+          0,
+          1.0164127824682694,
+          0
+        ],
+        "span": 8.47365531563249
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -5,
+          -3.2857731512974395e-18,
+          -3
+        ],
+        "max": [
+          5,
+          2.0328255649365388,
+          3
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "tractor",
+        "field"
+      ],
+      "motion_preserving": true
+    },
+    "directional_measures": [
+      {
+        "id": "move",
+        "kind": "motion",
+        "targets": [
+          "tractor"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 365.9587,
+        "raw_signed_px": 365.9587,
+        "direction": "left",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "tractor",
+            "end_frame": 123,
+            "net_px": 365.9587,
+            "raw_px": 365.9587
+          }
+        ],
+        "net_peak_px": 367.1303,
+        "net_vector": [
+          -365.9587000000001,
+          -29.306399999999996
+        ],
+        "world_move": 5.955,
+        "rotation_deg": 1240.25,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion",
+        "order_check": {
+          "status": "PASS",
+          "after": "tracks",
+          "resolved_event": "tracks",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 0,
+          "successor_onset_frame": 1
+        }
+      }
+    ],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "bae92bb0551c274db56bf44486f5322ff7c25900fb7e4b93d7a90c0860cd7ef2"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:tracks",
+          "id": "tracks",
+          "response_frames": 121
+        },
+        {
+          "code": "rgb_contrast:field",
+          "id": "field",
+          "median_rgb_l2": 0.0,
+          "want": 55,
+          "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/preview.png",
+      "sha256": "913c3864373bd969b7c0da7bbb0de99c426f82904902f3c28d9f78530c7a565c"
+    },
+    "wall_seconds": 5.851218074560165,
+    "finished_at": "2026-12-07T20:53:55.031272+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T20:59:35.835418+00:00",
+      "prior_validation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        -2,
+        1.0,
+        1.0
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T21:00:30.871835+00:00",
+        "inventory_sha256": "d6d865d8bbff51c90d57475be594b872d40ece774388431785c25a1418397037",
+        "plan_sha256": "65276863a8b2b7bc568dca9f8b7ee218c5d0a3215b97e47a139ff0d8c3ce4963",
+        "lower_seconds": 0.0018341653048992157,
+        "compile": {
+          "ok": true,
+          "seconds": 0.39810000228881837,
+          "meshes": 7,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.050974611192941666,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 1,
+        "world_seconds": 0.019700000762939453,
+        "projection_seconds": 1.9169000015258788,
+        "extended_seconds": 0.03289999771118164,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "move": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          },
+          "tracks": {
+            "frame": 0,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 123,
+            "border_margin": 0.2051392227509829,
+            "bbox_px": [
+              196.93365384094358,
+              191.1609337890208,
+              393.56505920761174,
+              340.3094008250097
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "field",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000026,
+              297.32023065163423,
+              844.8,
+              375.9150215724053
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 126.2978,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 55,
+            "safe_margin": 1
+          },
+          {
+            "id": "field",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "field"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 187.9759,
+            "max_occlusion": 0.1932,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 132,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "move",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "tracks",
+            "type": "contact",
+            "targets": [
+              "tractor",
+              "field"
+            ],
+            "unit_targets": [
+              "tractor",
+              "field"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.4336998793587625,
+              3.48765782875455,
+              16.723208664653626
+            ],
+            "target": [
+              0,
+              1.0164127824682694,
+              0
+            ],
+            "span": 8.47365531563249
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -5,
+              -3.2857731512974395e-18,
+              -3
+            ],
+            "max": [
+              5,
+              2.0328255649365388,
+              3
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "field"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "move",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 365.9587,
+            "raw_signed_px": 365.9587,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 365.9587,
+                "raw_px": 365.9587
+              }
+            ],
+            "net_peak_px": 367.1303,
+            "net_vector": [
+              -365.9587000000001,
+              -29.306399999999996
+            ],
+            "world_move": 5.955,
+            "rotation_deg": 1240.25,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "d2c2bb7238c00b27d177d01c24096906859d36d544dad84e0e0e5ef11eb744df"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "751a3d4360350a70bfef44a9afba366be3fea9b6973706bf3143dab4b8798abc"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:tracks",
+              "id": "tracks",
+              "response_frames": 121
+            },
+            {
+              "code": "rgb_contrast:field",
+              "id": "field",
+              "median_rgb_l2": 0.0,
+              "want": 55,
+              "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/symbolic/round_01/validation/preview.png",
+          "sha256": "38e36dd58122b4ca693abcdd678720823a7257d1ccf677d00b22397b56c4e98b"
+        },
+        "wall_seconds": 5.220033571124077,
+        "finished_at": "2026-12-07T21:00:36.091871+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T21:00:36.159556+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T21:00:36.161204+00:00",
+      "prior_validation": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        -2,
+        1.0,
+        1.0
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T21:01:38.581440+00:00",
+        "inventory_sha256": "d6d865d8bbff51c90d57475be594b872d40ece774388431785c25a1418397037",
+        "plan_sha256": "65276863a8b2b7bc568dca9f8b7ee218c5d0a3215b97e47a139ff0d8c3ce4963",
+        "lower_seconds": 0.0018296316266059875,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4154000015258789,
+          "meshes": 7,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.05007351189851761,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": false,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 1,
+        "world_seconds": 0.020699996948242188,
+        "projection_seconds": 1.9725,
+        "extended_seconds": 0.0195,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "move": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": true,
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          },
+          "tracks": {
+            "frame": 0,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "tractor",
+            "f": 123,
+            "border_margin": 0.2051392227509829,
+            "bbox_px": [
+              196.93365384094358,
+              191.1609337890208,
+              393.56505920761174,
+              340.3094008250097
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "field",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000026,
+              297.32023065163423,
+              844.8,
+              375.9150215724053
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "tractor",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tractor"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 126.2978,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 55,
+            "safe_margin": 1
+          },
+          {
+            "id": "field",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "field"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 187.9759,
+            "max_occlusion": 0.1932,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 132,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "move",
+            "type": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "unit_targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "tracks",
+            "type": "contact",
+            "targets": [
+              "tractor",
+              "field"
+            ],
+            "unit_targets": [
+              "tractor",
+              "field"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              5.4336998793587625,
+              3.48765782875455,
+              16.723208664653626
+            ],
+            "target": [
+              0,
+              1.0164127824682694,
+              0
+            ],
+            "span": 8.47365531563249
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -5,
+              -3.2857731512974395e-18,
+              -3
+            ],
+            "max": [
+              5,
+              2.0328255649365388,
+              3
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "tractor",
+            "field"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "move",
+            "kind": "motion",
+            "targets": [
+              "tractor"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 365.9587,
+            "raw_signed_px": 365.9587,
+            "direction": "left",
+            "direction_min_px": 144,
+            "by_actor": [
+              {
+                "id": "tractor",
+                "end_frame": 123,
+                "net_px": 365.9587,
+                "raw_px": 365.9587
+              }
+            ],
+            "net_peak_px": 367.1303,
+            "net_vector": [
+              -365.9587000000001,
+              -29.306399999999996
+            ],
+            "world_move": 5.955,
+            "rotation_deg": 1240.25,
+            "signal_pass": true,
+            "pass": true,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "PASS",
+              "after": "tracks",
+              "resolved_event": "tracks",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 0,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "d2c2bb7238c00b27d177d01c24096906859d36d544dad84e0e0e5ef11eb744df"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "751a3d4360350a70bfef44a9afba366be3fea9b6973706bf3143dab4b8798abc"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:tracks",
+              "id": "tracks",
+              "response_frames": 121
+            },
+            {
+              "code": "rgb_contrast:field",
+              "id": "field",
+              "median_rgb_l2": 0.0,
+              "want": 55,
+              "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/symbolic/round_02/validation/preview.png",
+          "sha256": "38e36dd58122b4ca693abcdd678720823a7257d1ccf677d00b22397b56c4e98b"
+        },
+        "wall_seconds": 5.291180342435837,
+        "finished_at": "2026-12-07T21:01:43.872627+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T21:01:43.942960+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T21:01:43.943846+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "The requested 'deep defined tracks' are not visible in the soil; the tractor moves across a plain grey surface with no corresponding tire marks or deformation."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "started_at": "2026-12-07T21:03:44.171883+00:00",
+      "inventory_sha256": "c675137ce737d215f02d8e424ad699fe6ad66cc239f39b9e4a9d4b9c80e7b0ef",
+      "plan_sha256": "fe4ab68877d5ed10f7baa3dfe062e2b60ee7db3e9b8934ac55bb6b11e821c974",
+      "lower_seconds": 0.0024998709559440613,
+      "compile": {
+        "ok": true,
+        "seconds": 1.691599998474121,
+        "meshes": 9,
+        "subjects": 4,
+        "bandwidth_units": 4
+      },
+      "camera_seconds": 0.0575479194521904,
+      "world_pass": false,
+      "projection_pass": false,
+      "dual_pass": false,
+      "extended_pass": false,
+      "rgb_contrast_pass": true,
+      "world_failed": 3,
+      "projection_failed": 4,
+      "extended_failed": 4,
+      "rgb_failed": 0,
+      "world_seconds": 0.030200000762939452,
+      "projection_seconds": 1.9786000022888184,
+      "extended_seconds": 0.026,
+      "safe_margin": 0.5819,
+      "requirement_coverage": 1,
+      "contract_audit": [],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "move": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "tracks",
+            "resolved_event": "tracks",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        },
+        "tracks": {
+          "frame": 0,
+          "basis": "realized contact trigger",
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "tractor",
+          "f": 123,
+          "border_margin": 0.1826322824213416,
+          "bbox_px": [
+            175.32699112448793,
+            208.97969968779086,
+            363.625545284418,
+            351.80754880821115
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "field",
+          "f": 0,
+          "border_margin": 0.12000000000000005,
+          "bbox_px": [
+            146.11900924523835,
+            289.62542781792143,
+            844.8,
+            364.8895264866272
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "trackL",
+          "f": 0,
+          "border_margin": 0.24181122082051815,
+          "bbox_px": [
+            232.13877198769742,
+            352.87630217026765,
+            588.2744874115293,
+            372.84510844412193
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "trackR",
+          "f": 0,
+          "border_margin": 0.26610274913249343,
+          "bbox_px": [
+            255.4586391671937,
+            342.8876856998739,
+            611.5943545910255,
+            362.8564919737281
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "tractor",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "tractor"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 121.1734,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 52,
+          "safe_margin": 1
+        },
+        {
+          "id": "field",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "field"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 0,
+          "longest_clear_frames": 0,
+          "min_diam_px": 0,
+          "max_occlusion": 1,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "trackL",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "trackL"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 44.0502,
+          "max_occlusion": 0.013,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 18,
+          "safe_margin": 0.7691
+        },
+        {
+          "id": "trackR",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "trackR"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 41.7957,
+          "max_occlusion": 0.1091,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 15,
+          "safe_margin": 0.7224
+        }
+      ],
+      "events": [
+        {
+          "id": "move",
+          "type": "motion",
+          "targets": [
+            "tractor"
+          ],
+          "unit_targets": [
+            "tractor"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        },
+        {
+          "id": "tracks",
+          "type": "contact",
+          "targets": [
+            "tractor",
+            "field"
+          ],
+          "unit_targets": [
+            "tractor",
+            "field"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            5.847908345459194,
+            3.676039712683945,
+            16.22926124202756
+          ],
+          "target": [
+            0,
+            1.0164127824682694,
+            -1.7687499997019764
+          ],
+          "span": 8.848643372430738
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -5,
+            -3.2857731512974395e-18,
+            -5.5825
+          ],
+          "max": [
+            5,
+            2.0328255649365388,
+            2.0450000005960467
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "tractor",
+          "field",
+          "trackL",
+          "trackR"
+        ],
+        "motion_preserving": true
+      },
+      "directional_measures": [
+        {
+          "id": "move",
+          "kind": "motion",
+          "targets": [
+            "tractor"
+          ],
+          "declared_frames": 124,
+          "old_visible_evidence": 124,
+          "signed_px": 350.5356,
+          "raw_signed_px": 350.5356,
+          "direction": "left",
+          "direction_min_px": 144,
+          "by_actor": [
+            {
+              "id": "tractor",
+              "end_frame": 123,
+              "net_px": 350.5356,
+              "raw_px": 350.5356
+            }
+          ],
+          "net_peak_px": 351.6751,
+          "net_vector": [
+            -350.53560000000004,
+            -28.28720000000004
+          ],
+          "world_move": 5.955,
+          "rotation_deg": 1240.25,
+          "signal_pass": true,
+          "pass": true,
+          "observed_onset_frame": 1,
+          "onset_basis": "observed pose and screen motion",
+          "order_check": {
+            "status": "PASS",
+            "after": "tracks",
+            "resolved_event": "tracks",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        }
+      ],
+      "fitted_ir": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/semantic/validation/lowered_ir.json",
+        "sha256": "3886881c76e85248f2a10bd6e28dbec938764890af84237c8d8b4cb461a39d72"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/semantic/validation/rgb_qa.json",
+        "sha256": "eacbd7b4602b3d8cc58b1999641a6de46402702f2b89571e75e346598091277e"
+      },
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_signal:tracks",
+            "id": "tracks",
+            "response_frames": 0
+          },
+          {
+            "code": "diameter:field",
+            "id": "field",
+            "f": 0,
+            "d": 0,
+            "want": 32
+          },
+          {
+            "code": "event_bandwidth:tracks",
+            "event": "tracks",
+            "want": 8
+          },
+          {
+            "code": "occlusion:field",
+            "id": "field",
+            "f": 0,
+            "occ": 1,
+            "want": "<=.90"
+          },
+          {
+            "code": "framing48:field",
+            "id": "field",
+            "diameter": 0,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "framing48:trackL",
+            "id": "trackL",
+            "diameter": 44.0502,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "framing48:trackR",
+            "id": "trackR",
+            "diameter": 41.7957,
+            "want": 48,
+            "reason": "fitted camera cannot resolve every expected subject at this scale"
+          },
+          {
+            "code": "support:trackL",
+            "id": "trackL",
+            "f": 0,
+            "bottom": 0,
+            "top": 0
+          }
+        ],
+        "omitted": 3
+      },
+      "preview": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/semantic/validation/preview.png",
+        "sha256": "169b71000ae2781b9dd20dc2e7a34d8bf9d6ee892b4ff0283e28fd7abe2ea940"
+      },
+      "wall_seconds": 6.71341360732913,
+      "finished_at": "2026-12-07T21:03:50.885304+00:00"
+    },
+    "nonregression_pass": false,
+    "rejection_reasons": [
+      "world_pass_regressed",
+      "world_failed_increased",
+      "projection_pass_regressed",
+      "projection_failed_increased",
+      "dual_pass_regressed"
+    ],
+    "status": "PASS",
+    "finished_at": "2026-12-07T21:03:50.954377+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 81938,
+    "sha256": "2cf95c0643fa24b97be1c7cbde2a565e380ce0a4c09df2d768ffae8cb7006439"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/render_prompt.txt",
+    "sha256": "88e5bc234797759b5bdc1abb7b1bb3a0910f84fc7bd123b5930bd16a6999b8cb"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/lowered_ir.json",
+    "sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/candidates/sample_00/validation_0/preview.png",
+    "sha256": "913c3864373bd969b7c0da7bbb0de99c426f82904902f3c28d9f78530c7a565c"
+  },
+  "render_seconds": 5.670829985290766,
+  "proxy_cpu_wall_s": 8.527523547410965,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 15581,
+    "cached_input_tokens": 0,
+    "output_tokens": 30354,
+    "reasoning_tokens": 16694,
+    "total_tokens": 45935,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1422.959929678589,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 15581,
+    "cached_input_tokens": 0,
+    "output_tokens": 30354,
+    "reasoning_tokens": 16694,
+    "total_tokens": 45935,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1422.959929678589,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 15581,
+    "cached_input_tokens": 0,
+    "output_tokens": 30354,
+    "reasoning_tokens": 16694,
+    "total_tokens": 45935,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1422.959929678589,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 785.2762989997864,
+    "cpu_union_s": 37.54082679748535,
+    "llm_cpu_union_s": 811.0283868312836,
+    "overlap_s": 11.78873896598816,
+    "llm_calls_sum_s": 1422.9689648151398,
+    "cpu_calls_sum_s": 37.54082679748535
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 812.0122162289917,
+  "finished_at": "2026-12-07T21:04:08.825420+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851",
+      "started_at": "2026-12-07T21:03:59.873820+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f000.png",
+          "sha256": "27b5a5ca4e1ffb73036dbbda2475665135f463f433fc1cd9156e04b6b7ecab13"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f018.png",
+          "sha256": "c57fc0b19c6cdf66b7d11bce8c2c7bcc05b92597ef7c4c8ee45c1f38c5b71be6"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f035.png",
+          "sha256": "e13c1ecf6d57e0a292db3d175f6bd5a4c3f8128c528f429a74f42c8a671ca888"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f053.png",
+          "sha256": "0f1197a24e0c67d18866ca7dc2e5ede498368ce74f180951a12e0208a7672fd1"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f070.png",
+          "sha256": "a3543aaf9e3d1663170c8c957fb0b9af058b3185e0a9362731f025221e8c2f11"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f088.png",
+          "sha256": "3cb434cba947e64dd47ad8eb10e326ea3aedca39f292065ef9f3e099a7454ac1"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f105.png",
+          "sha256": "1a4cde789e4bdf807036dd132cd6498b439bca5c8141d98365a2b08548c680b1"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_motion_0115/blind/f123.png",
+          "sha256": "4bb9b9e6a6610f45438066b63281b856a7d8c954c8f3b7bc0bea608839a762f5"
+        }
+      ],
+      "fitted_ir_sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851",
+      "deterministic_seek": true,
+      "wall_seconds": 3.0163347013294697,
+      "finished_at": "2026-12-07T21:04:02.890077+00:00"
+    },
+    "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+    "fitted_ir_sha256": "9b10e0b31657e82402082b6a3083ccb7a80c18bc0c1a8c58a95eca3aa6b1a851",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 3,
+      "action": 3,
+      "reason": "Content: A tractor and a field are present, but the 'deep defined tracks' are represented by a single, flat red polygon rather than distinct tire tracks, making the specific detail ambiguous. Layout: The side-view camera angle and arrangement of the tractor on the field are clear and consistent. Action: The sequence clearly shows the tractor moving from right to left across the field.",
+      "score": 0.6666666666666666,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4210,
+      "cached_input_tokens": 0,
+      "output_tokens": 109,
+      "reasoning_tokens": 0,
+      "total_tokens": 4319,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 5.855081133544445,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

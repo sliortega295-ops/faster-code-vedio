@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_spatial_0186",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "29f066e09ab63f18f33f22c68dca2772c626a0123495272c7786145a509c33eb",
+  "prompt_sha256": "3e31275e67ea27ecb314c9025a9f565bc2d74efd9894689959967f8bf665a839",
+  "request_sha256": "455b0366114e7ad8bf0f791393a589674172ac59ba14de5362697599aff18cd4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "455b0366114e7ad8bf0f791393a589674172ac59ba14de5362697599aff18cd4",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.457471698522568,
+      "finished_at": "2026-12-08T21:20:47.087491+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:38.629908+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 3,
+    "action_time": 2,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows a green humanoid figure, not a penguin, as the primary subject. While the figure is positioned to the right of the red box and performs a waddling motion, the core subject requirement is unmet. The layout (box on left, figure on right) and the action (waddling) are present, but the identity of the actor is fundamentally incorrect.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.45911842957139,
+  "wall_seconds": 8.70797936245799,
+  "finished_at": "2026-12-08T21:20:47.089055+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0186",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_spatial_0186/candidate.mp4"
+}

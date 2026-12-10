@@ -1,0 +1,261 @@
+{
+  "status": "PASS",
+  "at": "2026-12-07T19:36:06.934149+00:00",
+  "gpu_used": false,
+  "v42_mandatory_9": 9,
+  "v42_extra_regressions": {
+    "achromatic_semantic_color": true,
+    "unknown_shape_rejected": true,
+    "unsubstantiated_exit_does_not_bypass_border": true,
+    "real_declared_exit_preserved": true
+  },
+  "cvm_preview_full_smoke": [
+    {
+      "mode": "preview",
+      "status": "PASS",
+      "seconds": 3.559437319636345,
+      "preview_sha256": "d61b58355f09a8cf70e8dd3e63c0eb4f27f49b40e28bf5a749024f27a4489f7a"
+    },
+    {
+      "mode": "video",
+      "status": "PASS",
+      "seconds": 16.188991758972406,
+      "preview_sha256": "01d440b3be6f5ca087286078bbe7a00a9c5ccd4d25b5cc4f5721e48227ab2b32"
+    }
+  ],
+  "native_cpu_schedules": {
+    "video": {
+      "native_sigmas": [
+        1.0,
+        0.9956331849098206,
+        0.9908256530761719,
+        0.9855073094367981,
+        0.9795918464660645,
+        0.9729729890823364,
+        0.9655172228813171,
+        0.9570552110671997,
+        0.9473683834075928,
+        0.936170220375061,
+        0.9230769276618958,
+        0.9075629711151123,
+        0.8888888955116272,
+        0.8659793734550476,
+        0.8372092843055725,
+        0.800000011920929,
+        0.75,
+        0.6792452931404114,
+        0.5714285969734192,
+        0.3870967924594879,
+        0.0
+      ],
+      "fork_sigmas": [
+        0.9473683834075928,
+        0.4736841917037964,
+        0.0
+      ],
+      "resume_begin_index": 8
+    },
+    "audio": {
+      "native_sigmas": [
+        1.0,
+        0.9827585816383362,
+        0.964285671710968,
+        0.944444477558136,
+        0.9230769872665405,
+        0.8999999761581421,
+        0.8749999403953552,
+        0.8478260636329651,
+        0.8181818127632141,
+        0.7857143878936768,
+        0.75,
+        0.7105262875556946,
+        0.6666666865348816,
+        0.6176469922065735,
+        0.5625,
+        0.5,
+        0.4285714626312256,
+        0.3461538851261139,
+        0.25,
+        0.13636364042758942,
+        0.0
+      ],
+      "fork_sigmas": [
+        0.8181818127632141,
+        0.40909090638160706,
+        0.0
+      ],
+      "resume_begin_index": 8
+    }
+  },
+  "vllm_flags_exact_p9_p15": true,
+  "objective_weight_hashes": [
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/cotracker3/scaled_offline.pth",
+      "sha256": "2670d4562ed69326dda775a26e54883925cd11b6fc9b24cb7aa9f8078bce7834"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/added_tokens.json",
+      "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/config.json",
+      "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/model.safetensors",
+      "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/preprocessor_config.json",
+      "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/special_tokens_map.json",
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/tokenizer.json",
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/tokenizer_config.json",
+      "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/grounding-dino-tiny/vocab.txt",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/sam-vit-base/config.json",
+      "sha256": "5ebd0d8643b486f3a716bf17c2a15531eb818b2b96ff0c6c5dcc88fa015161af"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/sam-vit-base/model.safetensors",
+      "sha256": "892c410e496344e527255ccdcb2cb7244a609acb5389c7c4fdba1288f861c579"
+    },
+    {
+      "path": "/path/to/BAM4D_WORKSPACE/models/compbench-p5/sam-vit-base/preprocessor_config.json",
+      "sha256": "225545a743c654e3c495ec6f545a0eaba57c8ba3fbbd8483b3cb1c0fc58db517"
+    }
+  ],
+  "guard_foreign_immediate_yield": true,
+  "snapshot": {
+    "at": "2026-12-07T19:36:06.773751+00:00",
+    "source": "NVML per-device live read",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+        "used_mib": 55045,
+        "util_pct": 0
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+        "used_mib": 78979,
+        "util_pct": 100
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+        "used_mib": 86661,
+        "util_pct": 100
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+        "used_mib": 86659,
+        "util_pct": 100
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+        "used_mib": 86837,
+        "util_pct": 87
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+        "used_mib": 81963,
+        "util_pct": 98
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "used_mib": 104351,
+        "util_pct": 96
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+        "used_mib": 86821,
+        "util_pct": 69
+      }
+    ],
+    "compute_apps": [
+      {
+        "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+        "pid": 3196513,
+        "used_mib": 54954
+      },
+      {
+        "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+        "pid": 4069508,
+        "used_mib": 80248
+      },
+      {
+        "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+        "pid": 4088558,
+        "used_mib": 86650
+      },
+      {
+        "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+        "pid": 4095303,
+        "used_mib": 86648
+      },
+      {
+        "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+        "pid": 4155408,
+        "used_mib": 86826
+      },
+      {
+        "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+        "pid": 4155409,
+        "used_mib": 81952
+      },
+      {
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "pid": 236924,
+        "used_mib": 22178
+      },
+      {
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "pid": 4155410,
+        "used_mib": 82156
+      },
+      {
+        "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+        "pid": 4155411,
+        "used_mib": 86810
+      }
+    ],
+    "unreadable_cards": [],
+    "age_ms": {
+      "6": 48.5,
+      "3": 36.0,
+      "0": 25.2,
+      "2": 15.5,
+      "1": 15.1,
+      "5": 7.9,
+      "4": 3.1,
+      "7": 0.1
+    },
+    "read_errors": {}
+  },
+  "manifest_sha256": "8526a6d21e9a4c4f106ec651ecac4df630bcb734533c44c177b6d92a90827bde",
+  "source_freeze_sha256": "8651f102f7694372e9a21dcbc23966351327bdb6d29ecf79a90f5cbcdb0db3b4",
+  "exec_contract_sha256": "bdccf273806b3776f27096e6c25f2e20dce4deb532d3d4b11b93ab90eaa8d90d",
+  "cpu_input_preparation_sha256": "339e09957302bcbed1b8fcb64da374d8747f1579fa94b3afdde0ba4b61c6b66a",
+  "no_gpu_no_model_calls": true,
+  "legacy_eval_dependency_amendment": "reports/eval_import_compatibility_recovery.json"
+}

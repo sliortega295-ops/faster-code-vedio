@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_count_0162",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ecb4ac1348c7e96cbefb8f44a48d2fda9fbd1f74948a692e268349d0ab7467d9",
+  "prompt_sha256": "c8ca86f0fba9c9908bf1b8291988e27f41aaa3344e9bc01f2b81b21cdbed8cea",
+  "request_sha256": "fabccfe0201cfee036c312a0b9ad3d054072e56dd48ed9c13b9af4d68982fca4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "fabccfe0201cfee036c312a0b9ad3d054072e56dd48ed9c13b9af4d68982fca4",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 127,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.769826374948025,
+      "finished_at": "2026-12-08T21:22:46.294164+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:38.524237+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires one cat and two birds. The video shows a small bird on the ground and two birds flying overhead, but no cat is present in any frame. The flying birds do not 'swoop' but fly in a steady, level path. The ground animal is a bird, not a cat, which is a direct contradiction of the primary subject.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 7.770785979926586,
+  "wall_seconds": 7.978534284979105,
+  "finished_at": "2026-12-08T21:22:46.295047+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0162",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_count_0162/candidate.mp4"
+}

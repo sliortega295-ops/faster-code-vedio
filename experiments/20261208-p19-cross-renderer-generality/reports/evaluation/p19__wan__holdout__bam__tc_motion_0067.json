@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "a183fb59b0dbca1e576078553acebb594f0dccd33053879a976300ccd2e6e41a",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "cffdc2abf59c8c2a05ec855ef59ff8a405e7f10a13068878b1220ebee15cd128",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "cffdc2abf59c8c2a05ec855ef59ff8a405e7f10a13068878b1220ebee15cd128",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 117,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.735060833394527,
+      "finished_at": "2026-12-08T21:21:29.897998+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:21.162840+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requests an egg rolling from left to right on a table. The video shows a static, bread-like object on a plate. A small yellow object appears and moves, but it is not an egg and does not roll; it slides or is manipulated. The core subject and action are absent or contradicted.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.73606300726533,
+  "wall_seconds": 8.919444307684898,
+  "finished_at": "2026-12-08T21:21:29.898927+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_motion_0067/candidate.mp4"
+}

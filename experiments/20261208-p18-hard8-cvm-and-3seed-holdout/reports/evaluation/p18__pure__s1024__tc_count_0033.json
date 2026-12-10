@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "351b0883126be2c9a6ab083df48ba7a89a6a1d6e141cd0259668134eba887a4e",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "1fd3b8bb14d2c7ef01a1a8896cdc54d2e7681a344c6275006627a26d619e7d77",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1fd3b8bb14d2c7ef01a1a8896cdc54d2e7681a344c6275006627a26d619e7d77",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 120,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.463543187826872,
+      "finished_at": "2026-12-08T09:53:41.515883+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:33.052239+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show exactly two motorcycles (one blue, one green) traveling down a multi-lane highway. They maintain consistent identity and relative positions, moving forward toward the camera in a smooth, continuous sequence. The environment (road, guardrails, trees, mountains) is stable and natural throughout, with no contradictions to the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.464513313025236,
+  "wall_seconds": 8.741427779197693,
+  "finished_at": "2026-12-08T09:53:41.516780+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_count_0033/candidate.mp4"
+}

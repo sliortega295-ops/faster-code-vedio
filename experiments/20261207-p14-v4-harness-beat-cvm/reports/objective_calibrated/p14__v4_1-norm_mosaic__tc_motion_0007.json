@@ -1,0 +1,108 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "31c865503670456987f99b0b7428e6820661cb7802731086cc67d98d04592988",
+  "protocol": "frozen P6.5 NMS=.5 / exclusive identities / late detection",
+  "result": {
+    "score": 0.6354796864161981,
+    "strict_pass": true,
+    "tracking_valid": true,
+    "start_sample": 0,
+    "remaining_samples": 16,
+    "distinct_boxes": {
+      "ball": {
+        "box": [
+          685.080322265625,
+          230.9163360595703,
+          756.6062622070312,
+          302.8167724609375
+        ],
+        "confidence": 0.587483286857605
+      },
+      "puppy": {
+        "box": [
+          112.93667602539062,
+          191.9713134765625,
+          217.76425170898438,
+          270.1464538574219
+        ],
+        "confidence": 0.4984997510910034
+      }
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": true,
+        "net_xy_px": [
+          -231.94122314453125,
+          -14.017196655273438
+        ],
+        "signed_fraction": 0.2709593728323963,
+        "strict_correct": true,
+        "score": 0.2709593728323963,
+        "tracks": {
+          "sampled": 128,
+          "visible": 124,
+          "delta": [
+            -605.9649658203125,
+            -13.904632568359375
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": true,
+        "net_xy_px": [
+          936.2831420898438,
+          19.6055908203125
+        ],
+        "signed_fraction": 1.0937887173946772,
+        "strict_correct": true,
+        "score": 1.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 106,
+          "delta": [
+            562.2593994140625,
+            19.718154907226562
+          ]
+        }
+      }
+    ],
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 203,
+      "delta": [
+        -374.02374267578125,
+        0.1125640869140625
+      ]
+    },
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 3.192348640412092
+}

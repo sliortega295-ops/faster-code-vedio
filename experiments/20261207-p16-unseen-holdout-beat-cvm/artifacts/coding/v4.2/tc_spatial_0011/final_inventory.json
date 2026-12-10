@@ -1,0 +1,206 @@
+{
+  "entities": [
+    {
+      "id": "gorilla",
+      "label": "sitting gorilla",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.7,
+            0.55,
+            0.5
+          ],
+          "pos": [
+            0,
+            -0.1,
+            0
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "head",
+          "shape": "sphere",
+          "size": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.45,
+            0.1
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "arm_l",
+          "shape": "capsule",
+          "size": [
+            0.18,
+            0.5,
+            0.18
+          ],
+          "pos": [
+            -0.35,
+            -0.15,
+            0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            15
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "arm_r",
+          "shape": "capsule",
+          "size": [
+            0.18,
+            0.5,
+            0.18
+          ],
+          "pos": [
+            0.35,
+            -0.15,
+            0.2
+          ],
+          "rotation": [
+            0,
+            0,
+            -15
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "leg_l",
+          "shape": "capsule",
+          "size": [
+            0.2,
+            0.4,
+            0.2
+          ],
+          "pos": [
+            -0.2,
+            -0.55,
+            0.25
+          ],
+          "rotation": [
+            70,
+            0,
+            0
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "leg_r",
+          "shape": "capsule",
+          "size": [
+            0.2,
+            0.4,
+            0.2
+          ],
+          "pos": [
+            0.2,
+            -0.55,
+            0.25
+          ],
+          "rotation": [
+            70,
+            0,
+            0
+          ],
+          "color": "gray"
+        }
+      ],
+      "size": [
+        1.0032761712832925,
+        1.3123732907437247,
+        0.7221405384897486
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "vending",
+      "label": "vending machine",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.7,
+            1.6,
+            0.55
+          ],
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "color": "red"
+        },
+        {
+          "id": "door",
+          "shape": "box",
+          "size": [
+            0.55,
+            1.1,
+            0.04
+          ],
+          "pos": [
+            0,
+            0.3,
+            0.29
+          ],
+          "color": "white"
+        },
+        {
+          "id": "slot",
+          "shape": "box",
+          "size": [
+            0.3,
+            0.08,
+            0.04
+          ],
+          "pos": [
+            0,
+            0.9,
+            0.31
+          ],
+          "color": "black"
+        }
+      ],
+      "size": [
+        0.7,
+        1.6,
+        0.605
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "left_of",
+      "kind": "split",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "description": "gorilla sits on the left side of vending machine",
+      "signal": "contact"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "gorilla",
+        "vending"
+      ],
+      "description": "both stationary"
+    }
+  ]
+}

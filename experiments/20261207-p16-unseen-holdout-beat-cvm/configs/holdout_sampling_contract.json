@@ -1,0 +1,36 @@
+{
+  "status": "FROZEN_BEFORE_POOL_READ",
+  "at": "2026-12-07T19:16:48.540597+00:00",
+  "v42_freeze_sha256": "8651f102f7694372e9a21dcbc23966351327bdb6d29ecf79a90f5cbcdb0db3b4",
+  "historical_exclusion_sha256": "1868d7da60b6a2d37dbeefa9c415918503536c6e20bf00dc02fa5476646ece94",
+  "frozen_p5_source": "experiments/20261201-p5-video-first-holdout/scripts/freeze_p5.py",
+  "frozen_p5_source_sha256": "399d26cacd16d444e0d910d2212948586c179b21482172e9f71b256c318f83ad",
+  "exact_predicate_registration_source": [
+    "def norm(s):return \" \".join(re.findall(r\"\\w+\",s.lower()))",
+    "bad=r\"\\b(heist|thief|gun|weapon|rifle|pistol|attack|assault|explosive|bomb|battlefield|sword|shoot at|martial arts|blood|kill)\\b\"",
+    "for relation in (\"left\",\"right\",\"above\",\"below\"):\n tcselect(\"spatial_relationships\",\"spatial\",\"spatial_\"+relation,lambda r,rel=relation:r[\"spatial\"]==rel)",
+    "for s,pred in ((\"motion_single_horizontal\",lambda r:not r[\"object_2\"] and r[\"d_1\"] in (\"left\",\"right\")),(\"motion_single_vertical\",lambda r:not r[\"object_2\"] and r[\"d_1\"] in (\"up\",\"down\")),(\"motion_dual_horizontal\",lambda r:r[\"object_2\"] and r[\"d_1\"] in (\"left\",\"right\")),(\"motion_dual_vertical\",lambda r:r[\"object_2\"] and r[\"d_1\"] in (\"up\",\"down\"))):\n tcselect(\"motion_binding\",\"motion\",s,pred)",
+    "def counts(r):return [int(x.strip()) for x in r[\"numbers\"].split(\",\")]",
+    "for s,pred in ((\"count_single_2_3\",lambda r:len(counts(r))==1 and 2<=counts(r)[0]<=3),(\"count_single_4_5\",lambda r:len(counts(r))==1 and 4<=counts(r)[0]<=5),(\"count_dual_low\",lambda r:len(counts(r))==2 and sum(counts(r))<=4),(\"count_dual_high\",lambda r:len(counts(r))==2 and 5<=sum(counts(r))<=8)):\n tcselect(\"generative_numeracy\",\"count\",s,pred)"
+  ],
+  "rule": "Union of the four original P5 objective strata predicates within each category; original P5 safety-regex eligibility; exclude prior exact text, P5-normalized text and canonical 1-based line ID; no score-based or shape/content filters. Text/meta line identity must match under the original P5 norm; preserve exact pool text, exclude only unmatchable evaluator specs (official punctuation differences do not alter semantics).",
+  "shuffle": "For each category separately, start sorted by source line index, random.Random(20261207).shuffle, take first four; no manual substitution.",
+  "seed": 20261207,
+  "categories": [
+    [
+      "spatial",
+      "spatial_relationships",
+      "3_spatial_relationship.txt"
+    ],
+    [
+      "motion",
+      "motion_binding",
+      "4_motion_binding.txt"
+    ],
+    [
+      "count",
+      "generative_numeracy",
+      "7_numeracy.txt"
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s2027__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b365c205ec9860065c731ed0c790d5ccd1036ee7245337a96d8a47d69292a0d8",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "c85a046596d7903c2b7b145da579a81c747d50ae987d502d8c77e54768681a28",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "c85a046596d7903c2b7b145da579a81c747d50ae987d502d8c77e54768681a28",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.700395189225674,
+      "finished_at": "2026-12-08T09:54:09.459822+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:54:02.759321+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A tractor is present in a field and tire tracks are visible, but the tractor does not move left across the field; it remains in the same central position with the same orientation throughout all frames. The explicit motion requirement is unverified/contradicted.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.7013974860310555,
+  "wall_seconds": 6.990203280001879,
+  "finished_at": "2026-12-08T09:54:09.460746+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s2027__tc_motion_0115/candidate.mp4"
+}

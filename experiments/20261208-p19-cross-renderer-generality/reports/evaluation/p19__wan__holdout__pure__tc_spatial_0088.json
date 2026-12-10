@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1a8ba37d1de34c0ec178af32bb5547337627b595a2042aa96284ca81ae1d9aa5",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "ec46105d6d6b44428b4ba727c919dd13df593ed724ff1c131858715592f1380f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ec46105d6d6b44428b4ba727c919dd13df593ed724ff1c131858715592f1380f",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 146,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.151140429079533,
+      "finished_at": "2026-12-08T21:21:04.842895+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:55.691691+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video clearly shows a girl walking on the left side of the frame while an elephant is on the right, matching the prompt's spatial requirement. The girl's walking motion is visible across frames (leg positions change), and the elephant remains present and consistent. Minor issue: the girl's forward progress is subtle and she stays in a similar left-side zone, so the 'walking' action is present but not strongly dynamic. No essential requirement is absent or reversed.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 9.151870209723711,
+  "wall_seconds": 9.521374486386776,
+  "finished_at": "2026-12-08T21:21:04.843576+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 146,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_spatial_0088/candidate.mp4"
+}

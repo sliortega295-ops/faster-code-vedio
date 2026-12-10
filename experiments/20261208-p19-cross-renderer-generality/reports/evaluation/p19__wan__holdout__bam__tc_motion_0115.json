@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "966aeb31e855b2e1f5e9dc288c35f8a89e6b97708f6945f694d93e257def7c03",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "4d6b45505bc9447d4f3a9eaa81db7c34c86edff13b2e66ca8d6de43b447a811a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "4d6b45505bc9447d4f3a9eaa81db7c34c86edff13b2e66ca8d6de43b447a811a",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 12.894971124827862,
+      "finished_at": "2026-12-08T21:21:50.277473+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:37.382430+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "A tractor is present in a field and moves, but it travels rightward (x increases from ~370 to ~150 across frames), directly contradicting the prompt's 'moves left.' The 'deep defined tracks' are not clearly visible; only a faint dust plume and a pre-existing tilled strip are seen. The vehicle's structure also flickers (e.g., front wheel/attachment changes), hurting coherence.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 12.895932924002409,
+  "wall_seconds": 13.127998258918524,
+  "finished_at": "2026-12-08T21:21:50.278381+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_motion_0115/candidate.mp4"
+}

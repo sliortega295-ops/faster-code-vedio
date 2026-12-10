@@ -1,0 +1,197 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "a1",
+      "label": "apple 1",
+      "pos": [
+        -2.199999666213989,
+        0.2,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -2.199999666213989,
+            0.2,
+            0.0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            0.8000003337860108,
+            0.2,
+            0.0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "root",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -160
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "apple 2",
+      "pos": [
+        -1.5000001668930052,
+        0.2,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -1.5000001668930052,
+            0.2,
+            0.0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            1.4999998331069948,
+            0.2,
+            0.0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "root",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -160
+          }
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "label": "apple 3",
+      "pos": [
+        -0.8000001668930052,
+        0.2,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "composite",
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -0.8000001668930052,
+            0.2,
+            0.0
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            2.1999998331069945,
+            0.2,
+            0.0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "root",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -160
+          }
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.2369132675528522,
+      1.2974912448070217,
+      6.86705679980566
+    ],
+    "target": [
+      0.00567125814588354,
+      0.28272306010125836,
+      0
+    ],
+    "span": 3.503986929138355
+  },
+  "events": [
+    {
+      "id": "roll",
+      "type": "motion",
+      "subjects": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.16,
+      "evidence": [
+        "a1",
+        "a2",
+        "a3"
+      ]
+    }
+  ]
+}

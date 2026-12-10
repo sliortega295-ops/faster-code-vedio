@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_motion_0113",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "6fa048f007268c451fde3dcfa211c5ec2bcd85099818143d549bb0dfd49de373",
+  "prompt_sha256": "be4adaf6ffda4705e0d4c8b8de588b26b9c33377f2a9c443f2479da18729ef15",
+  "request_sha256": "5dfe807854b29a6a2c1f5449934f9d87059b326b283902e04d6efb51633298a2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "5dfe807854b29a6a2c1f5449934f9d87059b326b283902e04d6efb51633298a2",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 112,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.403928387910128,
+      "finished_at": "2026-12-07T11:59:21.944530+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:59:15.540497+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A red suitcase on a polished floor is present and visually stable, but it does not roll left. It tilts progressively and rotates in place, with no clear leftward translation and no visible smooth wheel spin. The core requested action (rolling left with spinning wheels) is absent/reversed.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.405312187969685,
+  "wall_seconds": 6.629900217056274,
+  "finished_at": "2026-12-07T11:59:21.945837+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0113",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_motion_0113/draft_mosaic.mp4"
+}

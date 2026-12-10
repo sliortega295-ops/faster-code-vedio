@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "d99f7e50bb1a0a391b8eafa06869ee1c3374e042b60192493307316d6f072634",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "af15cf1eb480a46676b6f913b46c8a04a4ba88733cb77c84def249b10d758760",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "af15cf1eb480a46676b6f913b46c8a04a4ba88733cb77c84def249b10d758760",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 16.22078939154744,
+      "finished_at": "2026-12-08T04:25:44.205851+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:27.984486+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a red hot air balloon and a green sheep, but the sheep is positioned above the balloon and drifts away to the upper right, never appearing under it. The prompt's essential spatial requirement (balloon under a sheep) is contradicted. The sheep's motion is a continuous drift rather than a floating interaction, and the sheep's orientation flips mid-sequence, hurting temporal coherence.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 16.223177175968885,
+  "wall_seconds": 16.496014662086964,
+  "finished_at": "2026-12-08T04:25:44.207702+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_spatial_0103/candidate.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0df538803511e48853390aafe57a2f32da16be436c3c0b83847c5d176574f59e",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "d0e9a9e94a26c6af1f8807c4fbcc863d196b9861cb24a90d3db749ebf08ea35d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "d0e9a9e94a26c6af1f8807c4fbcc863d196b9861cb24a90d3db749ebf08ea35d",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 113,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 5.875369377434254,
+      "finished_at": "2026-12-07T15:19:09.104991+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:19:03.229516+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires the statue to be lowered and the vase to be lifted. The video shows the opposite: the orange vase is lifted upward while the blue statue remains stationary on the right. The crane's hook is empty and never interacts with either object, so the specified actions are absent/reversed.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 5.876373004168272,
+  "wall_seconds": 6.081508960574865,
+  "finished_at": "2026-12-07T15:19:09.105914+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 113,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_motion_0194/candidate.mp4"
+}

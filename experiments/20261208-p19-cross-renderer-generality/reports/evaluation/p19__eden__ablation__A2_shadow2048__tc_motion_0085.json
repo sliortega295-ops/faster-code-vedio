@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "f330bb3b0296d2bed01c2797663f2012788621a9b6c2a60da983f9afebe74abe",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "8273c7306c8e4e0811d58cb67ce6674332399619dcb76ed3451ec037830aae0e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8273c7306c8e4e0811d58cb67ce6674332399619dcb76ed3451ec037830aae0e",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.573854427784681,
+      "finished_at": "2026-12-08T21:25:30.638757+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:21.064814+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a red toy car starting on the left and moving steadily to the right, passing a gray block, a green tree, a tan block, and a second green tree. Subjects, counts, and attributes match the prompt; spatial composition and object identities remain stable; motion and event order are consistent; rendering is clean and temporally stable.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 9.57471813634038,
+  "wall_seconds": 9.79718079790473,
+  "finished_at": "2026-12-08T21:25:30.639553+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_motion_0085/candidate.mp4"
+}

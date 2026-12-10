@@ -1,0 +1,163 @@
+{
+  "inventory_ids": [
+    "car",
+    "b1",
+    "b2",
+    "t1",
+    "t2"
+  ],
+  "requirements": [
+    {
+      "id": "drive",
+      "kind": "motion",
+      "subjects": [
+        "car"
+      ],
+      "description": "car drives from left to right",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "pass",
+      "kind": "split",
+      "subjects": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "description": "car passes buildings and trees"
+    }
+  ],
+  "covered_requirements": [
+    "drive"
+  ],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "pass",
+      "event": "pass"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "pass",
+      "description": "car passes buildings and trees"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "row",
+      "subjects": [
+        "b1",
+        "t1",
+        "b2",
+        "t2"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "drive",
+      "kind": "motion",
+      "subjects": [
+        "car"
+      ],
+      "actors": [
+        "car"
+      ],
+      "requirement": "drive",
+      "start": 0,
+      "end": 5.168,
+      "direction": "right",
+      "frame_exit": false,
+      "evidence": [
+        "car"
+      ]
+    },
+    {
+      "id": "pass",
+      "kind": "motion",
+      "subjects": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "actors": [
+        "car"
+      ],
+      "requirement": "pass",
+      "start": 0.72,
+      "end": 4.45,
+      "direction": "right",
+      "frame_exit": false,
+      "evidence": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ]
+    }
+  ],
+  "palette": {
+    "b1": "gray",
+    "b2": "tan",
+    "car": "red",
+    "t1": "black",
+    "t2": "cyan"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "car",
+    "b1",
+    "b2",
+    "t1",
+    "t2"
+  ],
+  "directional_events": [
+    "drive",
+    "pass"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {
+    "b1": "gray",
+    "b2": "tan"
+  }
+}

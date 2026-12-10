@@ -1,0 +1,48 @@
+{
+  "job": "p14__v4_1-norm_mosaic__tc_count_0190",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "345b38e6e08e852f65e5c053869db8f251fd0d8075f9f2daaee52ee0f2ea82b0",
+  "prompt_sha256": "5123fe34bceaa4e66d77efd495baee4e11487990609f6e064b2567f93cce8a10",
+  "request_sha256": "6c78e7958c040a17d7cc91ce09c089251bd47ec1b32194af3a60a37953b80f05",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6c78e7958c040a17d7cc91ce09c089251bd47ec1b32194af3a60a37953b80f05",
+      "usage": {
+        "input_tokens": 2362,
+        "cached_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.834586001932621,
+      "finished_at": "2026-12-07T15:18:53.272021+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T15:18:45.437334+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows two kites (red and blue) and two balloons (one pink/white, one black), not one balloon as required. The kites and balloons drift and move across the water surface, but the count of balloons is incorrect. Spatial composition and motion are otherwise consistent and natural.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 7.8354916125535965,
+  "wall_seconds": 8.0987044647336,
+  "finished_at": "2026-12-07T15:18:53.272851+00:00",
+  "usage": {
+    "input_tokens": 2362,
+    "cached_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0190",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/videos/p14__v4_1-norm_mosaic__tc_count_0190/candidate.mp4"
+}

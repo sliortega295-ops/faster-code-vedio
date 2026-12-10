@@ -1,0 +1,30 @@
+{
+  "fun_inference": {
+    "source": "https://github.com/aigc-apps/VideoX-Fun",
+    "commit": "278a4c3cd29efd988f971fcecf62c4f31860beb6",
+    "implementation": "official unmodified V1.0 pipeline, config, model loaders, and input adapter",
+    "example": "examples/wan2.1_fun/predict_v2v_control.py",
+    "config": "config/wan2.1/wan_civitai.yaml"
+  },
+  "depth_convention": {
+    "source": "https://github.com/aigc-apps/VideoX-Fun",
+    "commit": "5ee65758c09e5d7a4eea5b4d924dd4d35db6bd23",
+    "files": [
+      "comfyui/annotator/nodes.py",
+      "comfyui/annotator/zoe/__init__.py",
+      "comfyui/wan2_1_fun/v1/wan2.1_fun_workflow_v2v_control_depth.json"
+    ]
+  },
+  "vace_depth": {
+    "source": "https://github.com/ali-vilab/VACE",
+    "commit": "48eb44f1c4be87cc65a98bff985a26976841e9f3",
+    "file": "vace/annotators/depth.py"
+  },
+  "environment": "validated cvm base + stage-only overlays; no upstream repo or base env writes. EdenLive validated isolated env; Qwen validated isolated env. Native Wan diffusers version in worker receipts.",
+  "evidence_sha256": {
+    "fun_zoe_depth_source.py": "8406dbbf6aa3f6a07d3af19515baf08dc74a79875c920ce8490c6f1547144aec",
+    "fun_annotator_nodes.py": "9ed95f60bec8e74cce68e82a31d4313921c0bc826ab7450182f2efebdad38463",
+    "fun_depth_workflow.json": "c85868dc43f6c3811bb774570c7dbd07392d327b9c78cae7a191483e9484d372",
+    "VACE/vace/annotators/depth.py": "794fa18c9034ee7eb3fa986dca38ba4d04cb9dd2a34884ecdbec24ec43f7e745"
+  }
+}

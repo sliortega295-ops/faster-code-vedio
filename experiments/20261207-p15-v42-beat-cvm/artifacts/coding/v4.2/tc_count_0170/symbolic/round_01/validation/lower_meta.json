@@ -1,0 +1,218 @@
+{
+  "inventory_ids": [
+    "fire",
+    "chairs",
+    "people",
+    "marsh1",
+    "marsh2",
+    "marsh3"
+  ],
+  "requirements": [
+    {
+      "id": "around_fire",
+      "kind": "split",
+      "subjects": [
+        "chairs",
+        "people"
+      ],
+      "description": "chairs and people arranged around campfire",
+      "signal": "contact"
+    },
+    {
+      "id": "roast",
+      "kind": "contact",
+      "subjects": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ],
+      "description": "each person holds a marshmallow near the fire",
+      "signal": "contact"
+    }
+  ],
+  "covered_requirements": [],
+  "contract_issues": [
+    {
+      "code": "requirement_mismatch",
+      "requirement": "around_fire"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "around_fire"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "roast"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "roast"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "roast"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "around_fire",
+      "event": "around_fire"
+    },
+    {
+      "code": "requirement_mismatch",
+      "requirement": "roast",
+      "event": "roast"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "around_fire",
+      "description": "chairs and people arranged around campfire"
+    },
+    {
+      "code": "missing_requirement",
+      "requirement": "roast",
+      "description": "each person holds a marshmallow near the fire"
+    }
+  ],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 11,
+    "total_translation": 0.6763,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [
+    {
+      "relation": "separated",
+      "subjects": [
+        "chairs",
+        "fire"
+      ],
+      "gap": 0.7,
+      "requirement": "around_fire"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "people",
+        "fire"
+      ],
+      "gap": 0.7,
+      "requirement": "around_fire"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "marsh1",
+        "fire"
+      ],
+      "gap": 0.35,
+      "requirement": "roast"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "marsh2",
+        "fire"
+      ],
+      "gap": 0.4,
+      "requirement": "roast"
+    },
+    {
+      "relation": "separated",
+      "subjects": [
+        "marsh3",
+        "fire"
+      ],
+      "gap": 0.45,
+      "requirement": "roast"
+    }
+  ],
+  "events": [
+    {
+      "id": "around_fire",
+      "kind": "hold",
+      "subjects": [
+        "chairs",
+        "people",
+        "fire"
+      ],
+      "requirement": "around_fire",
+      "start": 0,
+      "end": 5.16,
+      "signal": "contact",
+      "evidence": [
+        "chairs",
+        "people",
+        "fire"
+      ]
+    },
+    {
+      "id": "roast",
+      "kind": "hold",
+      "subjects": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ],
+      "requirement": "roast",
+      "start": 0,
+      "end": 5.16,
+      "signal": "hold",
+      "evidence": [
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3",
+        "fire"
+      ]
+    }
+  ],
+  "palette": {
+    "chairs": "red",
+    "fire": "green",
+    "marsh1": "black",
+    "marsh2": "blue",
+    "marsh3": "yellow",
+    "people": "cyan"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "fire",
+    "chairs",
+    "people",
+    "marsh1",
+    "marsh2",
+    "marsh3"
+  ],
+  "directional_events": [],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

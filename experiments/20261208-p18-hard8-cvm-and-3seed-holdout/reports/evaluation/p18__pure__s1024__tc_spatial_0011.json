@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_spatial_0011",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "310a75ec62e00f67eb13098d38a48ba12fa7e0976a20c1981e901cfcf438d692",
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "request_sha256": "a7a544213d7186920a87cfdae4de7cf3c8ae238c2713a57f4e163907965dade6",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a7a544213d7186920a87cfdae4de7cf3c8ae238c2713a57f4e163907965dade6",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 12.354228235781193,
+      "finished_at": "2026-12-08T09:53:22.019480+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:09.664755+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a single gorilla sitting on the left side of a vending machine, set against a forest background with trees and ferns. The gorilla's posture is static (sitting), and the camera remains fixed, perfectly matching the prompt's requirements. The subjects, their attributes, and the spatial layout are accurate and stable throughout the clip.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 12.355396900326014,
+  "wall_seconds": 12.607252605259418,
+  "finished_at": "2026-12-08T09:53:22.020171+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 125,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0011",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_spatial_0011/candidate.mp4"
+}

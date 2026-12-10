@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b25e5ea46c0a6fba23078967cb36cd0bed8378f29a4c8445ff4e4fda50df71f9",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "8e953c4334aa840a8717d838381f54bbb102cd6e8b962ba2caf63289c5192edf",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "8e953c4334aa840a8717d838381f54bbb102cd6e8b962ba2caf63289c5192edf",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.444723039865494,
+      "finished_at": "2026-12-08T21:23:30.187764+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:21.742959+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 0,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The scene contains a red figure, a tripod, and a tree, but the figure is static and does not perform the action of 'setting up' the tripod. The tripod remains in a disassembled state on the ground throughout the entire video. The spatial layout (figure on the left, tree on the right) is correct, but the core action is missing.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.445927456021309,
+  "wall_seconds": 8.660482302308083,
+  "finished_at": "2026-12-08T21:23:30.188907+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_spatial_0006/candidate.mp4"
+}

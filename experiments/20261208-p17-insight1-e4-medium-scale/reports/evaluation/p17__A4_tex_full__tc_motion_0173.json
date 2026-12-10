@@ -1,0 +1,48 @@
+{
+  "job": "p17__A4_tex_full__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5070b4177edb5f7ff48bec4361e8a693ed05794afa8a69ddf5812ba00738df38",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "ab3a0911a66c66d07eda9b4e3a16c4dc2955d08ad6e6f983841c4f39fb205249",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ab3a0911a66c66d07eda9b4e3a16c4dc2955d08ad6e6f983841c4f39fb205249",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.477768022567034,
+      "finished_at": "2026-12-08T04:27:19.558843+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:12.080973+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red balloon descending and coming to rest on a flat green rectangular mat, not on a sandy beach. The surrounding ground is a textured tan surface, but the explicit resting surface is the green mat, contradicting the prompt's 'sandy beach' requirement. The descent motion and final rest are otherwise consistent and temporally stable.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 7.478690702468157,
+  "wall_seconds": 7.662841483950615,
+  "finished_at": "2026-12-08T04:27:19.559689+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A4_tex_full__tc_motion_0173/candidate.mp4"
+}

@@ -1,0 +1,641 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "ball",
+      "label": "bowling ball",
+      "pos": [
+        -3.5,
+        0.55,
+        0.0
+      ],
+      "color_id": "cyan",
+      "role": "hero",
+      "type": "composite",
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -3.5,
+            0.55,
+            0
+          ]
+        },
+        {
+          "t_sec": 0.8,
+          "pos": [
+            -2.8,
+            0.3,
+            0
+          ]
+        },
+        {
+          "t_sec": 1.5,
+          "pos": [
+            -1.5,
+            0.11,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "pos": [
+            -0.5,
+            0.11,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "type": "sphere",
+          "size": [
+            0.22,
+            0.22,
+            0.22
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "id": "ball",
+          "spin": {
+            "axis": "z",
+            "deg_per_sec": -620
+          }
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "label": "rubber ramp",
+      "pos": [
+        -3.5,
+        0.04,
+        0.0
+      ],
+      "color_id": "orange",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        0.6,
+        0.08,
+        0.3
+      ],
+      "grounded": true
+    },
+    {
+      "id": "dumbbell",
+      "label": "metal dumbbell",
+      "pos": [
+        -1.5,
+        0.14,
+        0.0
+      ],
+      "color_id": "lime",
+      "role": "hero",
+      "type": "composite",
+      "parts": [
+        {
+          "type": "cylinder",
+          "size": [
+            0.28,
+            0.04,
+            0.04
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "bar",
+          "color_id": "silver"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.14,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            -0.16,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wL",
+          "color_id": "gray"
+        },
+        {
+          "type": "cylinder",
+          "size": [
+            0.14,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            0.16,
+            0,
+            0
+          ],
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "id": "wR",
+          "color_id": "gray"
+        }
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            -1.5,
+            0.14,
+            0
+          ]
+        },
+        {
+          "t_sec": 1.5,
+          "pos": [
+            -1.5,
+            0.14,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "pos": [
+            0.5,
+            0.14,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.5,
+          "pos": [
+            1.5,
+            0.14,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "label": "phone",
+      "pos": [
+        2.4,
+        0.45,
+        0.0
+      ],
+      "color_id": "brown",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        0.08,
+        0.01,
+        0.16
+      ],
+      "rest_on": "bench",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            2.4,
+            0.45,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 4.0,
+          "pos": [
+            2.4,
+            0.45,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 4.5,
+          "pos": [
+            2.7,
+            0.45,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 4.8,
+          "pos": [
+            2.7,
+            0.45,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            2.7,
+            0.45,
+            0
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            1.05
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "label": "bench",
+      "pos": [
+        2.5976708984375,
+        0.04,
+        0.0
+      ],
+      "color_id": "pink",
+      "role": "hero",
+      "type": "box",
+      "size": [
+        1.0,
+        0.08,
+        0.35
+      ],
+      "grounded": true
+    },
+    {
+      "id": "b1",
+      "label": "bottle 1",
+      "pos": [
+        0.3438241648674011,
+        0.11,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.5,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.0,
+          "rot": [
+            0,
+            0,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "bottle 2",
+      "pos": [
+        0.7615036123991014,
+        0.11,
+        0.0
+      ],
+      "color_id": "green",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 2.8,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.3,
+          "rot": [
+            0,
+            0,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "bottle 3",
+      "pos": [
+        1.1796262341737749,
+        0.11,
+        0.0
+      ],
+      "color_id": "black",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.1,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.6,
+          "rot": [
+            0,
+            0,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "bottle 4",
+      "pos": [
+        1.5986875450611115,
+        0.11,
+        0.0
+      ],
+      "color_id": "blue",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.4,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.9,
+          "rot": [
+            0,
+            0,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "bottle 5",
+      "pos": [
+        2.0186875450611117,
+        0.11,
+        0.0
+      ],
+      "color_id": "yellow",
+      "role": "hero",
+      "type": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "grounded": true,
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 3.7,
+          "rot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_sec": 4.2,
+          "rot": [
+            0,
+            0,
+            80
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.836674056040752,
+      1.76900597750714,
+      9.811158417732196
+    ],
+    "target": [
+      -0.35116455674171454,
+      0.31917794962414214,
+      0
+    ],
+    "span": 4.971926483187252
+  },
+  "events": [
+    {
+      "id": "roll",
+      "type": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "start_sec": 0,
+      "end_sec": 2.5,
+      "evidence": [
+        "ball"
+      ]
+    },
+    {
+      "id": "clip",
+      "type": "contact",
+      "subjects": [
+        "ball",
+        "dumbbell"
+      ],
+      "start_sec": 1.5,
+      "end_sec": 1.8,
+      "evidence": [
+        "ball",
+        "dumbbell"
+      ]
+    },
+    {
+      "id": "skid",
+      "type": "motion",
+      "subjects": [
+        "dumbbell"
+      ],
+      "start_sec": 1.5,
+      "end_sec": 3.5,
+      "evidence": [
+        "dumbbell"
+      ]
+    },
+    {
+      "id": "topple",
+      "type": "motion",
+      "subjects": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "start_sec": 2.5,
+      "end_sec": 4.2,
+      "evidence": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    },
+    {
+      "id": "knock",
+      "type": "contact",
+      "subjects": [
+        "b5",
+        "phone"
+      ],
+      "start_sec": 4.0,
+      "end_sec": 4.3,
+      "evidence": [
+        "b5",
+        "phone"
+      ]
+    },
+    {
+      "id": "slide",
+      "type": "motion",
+      "subjects": [
+        "phone"
+      ],
+      "start_sec": 4.0,
+      "end_sec": 4.8,
+      "evidence": [
+        "phone"
+      ]
+    },
+    {
+      "id": "light",
+      "type": "state",
+      "subjects": [
+        "phone"
+      ],
+      "start_sec": 4.8,
+      "end_sec": 5.16,
+      "evidence": [
+        "phone"
+      ]
+    }
+  ]
+}

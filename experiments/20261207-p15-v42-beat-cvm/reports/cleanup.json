@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "at": "2026-12-07T18:57:21.899962+00:00",
+  "leased_cards": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "phases": {
+    "eval": {
+      "status": "PASS",
+      "sha256": "a4d0874c22f6e178c6e4008888080cfd12f7fbcdc3262951d6eb53f85697bcfc",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "phase1": {
+      "status": "PASS",
+      "sha256": "17ea44e78621423631e6542d1c2c94799fb93fa7d40c971d292430c7fbb92618",
+      "leased": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "phase1_reconcile": {
+      "status": "PASS",
+      "sha256": "827f9a1423a31eeaa7c814979ce35fbce8a841f47413bfaf213a26be45eccb4b",
+      "leased": [
+        2
+      ]
+    },
+    "phase2_render": {
+      "status": "PASS",
+      "sha256": "19ab51b856b97768de757e00698ac4b920fd489d1c7fdd508a6a4e18ef2e053e",
+      "leased": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    }
+  },
+  "all_own_processes_gone": true,
+  "live_own": {
+    "redacted_operational_metadata": true,
+    "original_count": 0
+  },
+  "owned_compute_apps": [],
+  "foreign_processes_never_signaled": true,
+  "foreign_compute_apps_observed": {
+    "redacted_operational_metadata": true,
+    "original_count": 5
+  },
+  "physical_zero_by_card": {
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": false,
+    "5": false,
+    "7": false
+  },
+  "strict_all_leased_zero": false,
+  "smi": {
+    "redacted_operational_metadata": true,
+    "original_count": 6
+  },
+  "unreadable": {},
+  "recorded_identity_count": 1314,
+  "permanent_excluded": [
+    0,
+    6
+  ],
+  "note": "PASS means all P15 identities/context gone and zero MiB/0% on leased cards without external compute applications. Occupancy by others after release is not disturbed."
+}

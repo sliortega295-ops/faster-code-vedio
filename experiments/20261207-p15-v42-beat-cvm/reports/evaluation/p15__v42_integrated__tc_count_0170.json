@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_integrated__tc_count_0170",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "cd83e81517e72a352fea31aeff18b72243568d202da864050fd00a71bac6be73",
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "request_sha256": "76fdd44208a622dd6f0423941a4161f5d388d3b97873502e36753a7b5de88e4b",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "76fdd44208a622dd6f0423941a4161f5d388d3b97873502e36753a7b5de88e4b",
+      "usage": {
+        "input_tokens": 2361,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.239591397345066,
+      "finished_at": "2026-12-07T18:32:13.418442+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:32:07.178739+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows only two blue figures on two red chairs roasting two marshmallows (one yellow, one black) over a stylized fire. The prompt explicitly requires three people, which is absent. The two-chair and campfire elements are present and stable, and the roasting action is visible, but the headcount is wrong.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.240744847804308,
+  "wall_seconds": 6.466198947280645,
+  "finished_at": "2026-12-07T18:32:13.419515+00:00",
+  "usage": {
+    "input_tokens": 2361,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0170",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__tc_count_0170/candidate.mp4"
+}

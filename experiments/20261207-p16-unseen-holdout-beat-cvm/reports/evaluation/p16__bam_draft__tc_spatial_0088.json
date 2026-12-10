@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_draft__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "69cd7a3bfd8fbf1342155c1b9eaea1ac01acf6e8c4c800acfd4b430aa05d4e5b",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "6082904d402bc01c200b11191526f72446ec6397220775edad2f012b2e6660ff",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6082904d402bc01c200b11191526f72446ec6397220775edad2f012b2e6660ff",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.06724612787366,
+      "finished_at": "2026-12-08T01:03:07.914009+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:57.846662+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a girl standing on the left of a red creature, with an elephant's legs and tusks visible on the far right. The girl is not walking on the left of the elephant; she is stationary and positioned to the left of a different animal. The core action and spatial relationship described in the prompt are not present.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 10.068595804274082,
+  "wall_seconds": 10.316735286265612,
+  "finished_at": "2026-12-08T01:03:07.915285+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_draft__tc_spatial_0088/candidate.mp4"
+}

@@ -1,0 +1,2096 @@
+{
+  "stage": "P11-Pilot",
+  "status": "PRE_REGISTERED",
+  "created_at": "2026-12-07T05:55:20.432961+00:00",
+  "model": "/path/to/BAM4D_WORKSPACE/models/MiniMax-H3-ref2va",
+  "pure_workflow": "native t2va transformer with exact P5 split text_encoder and CPU generator seed=42",
+  "ref_workflow": "transformer_ref, official STYLE_REFERENCE, video keep5, same saved IR proxy",
+  "shape": [
+    960,
+    544,
+    124,
+    24
+  ],
+  "seed": 42,
+  "arms": [
+    "x0_k4",
+    "x0_k6",
+    "x0_k8",
+    "fj_k6_j2",
+    "fj_k6_j3",
+    "fj_k8_j2",
+    "direct_8step_s12",
+    "direct_8step_s5"
+  ],
+  "parity_case": "tc_spatial_0006",
+  "cases": [
+    {
+      "id": "tc_spatial_0006",
+      "expected_pure_pass": true,
+      "preferred_card": 1,
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+      "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+      "prompt": "A photographer setting up a tripod on the left of a tree",
+      "pure": {
+        "receipt": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_spatial_0006.json",
+          "sha256": "b26f980d4a948e14b8a90ce214df61866547355c21f06120eb34ddfb83657392"
+        },
+        "video": {
+          "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0006.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 1543417,
+          "sha256": "1b302fc885035b7581d7512bee7d245a7fb3a7feabce0032a248509b788b377d"
+        },
+        "service_seconds": 109.24863427442808,
+        "phase_seconds": {
+          "condition": 0.056421853601932526,
+          "native_generation_pipeline": 81.86896869540215,
+          "encode": 2.98356669023633
+        },
+        "scheduler": {
+          "video_shift": 12.0,
+          "audio_shift": 3.0,
+          "video_sigmas": [
+            1.0,
+            0.9956331849098206,
+            0.9908256530761719,
+            0.9855073094367981,
+            0.9795918464660645,
+            0.9729729890823364,
+            0.9655172228813171,
+            0.9570552110671997,
+            0.9473683834075928,
+            0.936170220375061,
+            0.9230769276618958,
+            0.9075629711151123,
+            0.8888888955116272,
+            0.8659793734550476,
+            0.8372092843055725,
+            0.800000011920929,
+            0.75,
+            0.6792452931404114,
+            0.5714285969734192,
+            0.3870967924594879,
+            0.0
+          ],
+          "audio_sigmas": [
+            1.0,
+            0.9827585816383362,
+            0.964285671710968,
+            0.944444477558136,
+            0.9230769872665405,
+            0.8999999761581421,
+            0.8749999403953552,
+            0.8478260636329651,
+            0.8181818127632141,
+            0.7857143878936768,
+            0.75,
+            0.7105262875556946,
+            0.6666666865348816,
+            0.6176469922065735,
+            0.5625,
+            0.5,
+            0.4285714626312256,
+            0.3461538851261139,
+            0.25,
+            0.13636364042758942,
+            0.0
+          ]
+        },
+        "gate": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/gates/tc_spatial_0006.json",
+          "sha256": "14927211f42f8696cddb8a6c3d4611b382b0c8afa1cea03d2b8ecbbe54ec0bf4"
+        },
+        "objective": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_spatial_0006.json",
+          "sha256": "95f5b7935ffc115cd47b94984fbe3f69cda4732e43d3dbe72ba2e5b8a5ab137d"
+        },
+        "calibrated": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_spatial_0006.json",
+          "sha256": "c9b733d0b412f40e251e496773a04b24de6a5a0ff97cdb765c9541d986ec9e94"
+        },
+        "evaluation": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_spatial_0006.json",
+          "sha256": "3270fb5ae49af660d7ced620fb0956907fcfc46824931ddb459ac038c11b91a9"
+        },
+        "style": null
+      },
+      "parity_case": true,
+      "preview_jobs": [
+        {
+          "id": "p11__x0_k4__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "x0_k4",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/x0_k4.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k4__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__x0_k6__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "x0_k6",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/x0_k6.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k6__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__x0_k8__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "x0_k8",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/x0_k8.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k8__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__fj_k6_j2__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "fj_k6_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/fj_k6_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j2__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__fj_k6_j3__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j3__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__fj_k8_j2__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "fj_k8_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/fj_k8_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k8_j2__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__direct_8step_s12__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "direct_8step_s12",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/direct_8step_s12.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s12__tc_spatial_0006.json"
+        },
+        {
+          "id": "p11__direct_8step_s5__tc_spatial_0006",
+          "pilot": "tc_spatial_0006",
+          "type": "pure",
+          "method": "direct_8step_s5",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0006.txt",
+          "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0006/direct_8step_s5.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s5__tc_spatial_0006.json"
+        }
+      ],
+      "downstream_jobs": []
+    },
+    {
+      "id": "tc_spatial_0018",
+      "expected_pure_pass": true,
+      "preferred_card": 2,
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+      "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+      "prompt": "A toddler walking on the right of a dog in a park",
+      "pure": {
+        "receipt": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_spatial_0018.json",
+          "sha256": "d261f8366e198ad3539e373472d3b2806d02e79e87a39852fa840f6bf78a6ca7"
+        },
+        "video": {
+          "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0018.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 1105484,
+          "sha256": "4802811eb387e2e71d251d79c78c233560d7f0eb72bccbe4619b10c0a5c0ac33"
+        },
+        "service_seconds": 109.20606064734359,
+        "phase_seconds": {
+          "condition": 0.03866284713149071,
+          "native_generation_pipeline": 81.85447492450476,
+          "encode": 2.983337339013815
+        },
+        "scheduler": {
+          "video_shift": 12.0,
+          "audio_shift": 3.0,
+          "video_sigmas": [
+            1.0,
+            0.9956331849098206,
+            0.9908256530761719,
+            0.9855073094367981,
+            0.9795918464660645,
+            0.9729729890823364,
+            0.9655172228813171,
+            0.9570552110671997,
+            0.9473683834075928,
+            0.936170220375061,
+            0.9230769276618958,
+            0.9075629711151123,
+            0.8888888955116272,
+            0.8659793734550476,
+            0.8372092843055725,
+            0.800000011920929,
+            0.75,
+            0.6792452931404114,
+            0.5714285969734192,
+            0.3870967924594879,
+            0.0
+          ],
+          "audio_sigmas": [
+            1.0,
+            0.9827585816383362,
+            0.964285671710968,
+            0.944444477558136,
+            0.9230769872665405,
+            0.8999999761581421,
+            0.8749999403953552,
+            0.8478260636329651,
+            0.8181818127632141,
+            0.7857143878936768,
+            0.75,
+            0.7105262875556946,
+            0.6666666865348816,
+            0.6176469922065735,
+            0.5625,
+            0.5,
+            0.4285714626312256,
+            0.3461538851261139,
+            0.25,
+            0.13636364042758942,
+            0.0
+          ]
+        },
+        "gate": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/gates/tc_spatial_0018.json",
+          "sha256": "66580a6beaad88df807ce082fbf68c82d1cb40430ce821b3852203b027cf9871"
+        },
+        "objective": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_spatial_0018.json",
+          "sha256": "78aea6204d4941afdbe854429a7eed45be27f602ac094ad0264244135f95da8e"
+        },
+        "calibrated": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_spatial_0018.json",
+          "sha256": "d6cd8ff9bd073adf030df312f2112029eb8d8edce2ac1283fcac0109a167592a"
+        },
+        "evaluation": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_spatial_0018.json",
+          "sha256": "f10a5c60eb44dd904b5d1f0f9776d3cbfe58ae74a8763328946060abe767ec5b"
+        },
+        "style": null
+      },
+      "parity_case": false,
+      "preview_jobs": [
+        {
+          "id": "p11__x0_k4__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "x0_k4",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/x0_k4.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k4__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__x0_k6__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "x0_k6",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/x0_k6.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k6__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__x0_k8__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "x0_k8",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/x0_k8.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k8__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__fj_k6_j2__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "fj_k6_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/fj_k6_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j2__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__fj_k6_j3__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j3__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__fj_k8_j2__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "fj_k8_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/fj_k8_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k8_j2__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__direct_8step_s12__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "direct_8step_s12",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/direct_8step_s12.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s12__tc_spatial_0018.json"
+        },
+        {
+          "id": "p11__direct_8step_s5__tc_spatial_0018",
+          "pilot": "tc_spatial_0018",
+          "type": "pure",
+          "method": "direct_8step_s5",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0018.txt",
+          "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0018/direct_8step_s5.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s5__tc_spatial_0018.json"
+        }
+      ],
+      "downstream_jobs": []
+    },
+    {
+      "id": "tc_count_0109",
+      "expected_pure_pass": false,
+      "preferred_card": 3,
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "generative_numeracy",
+      "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+      "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+      "prompt": "Four girls paint a large canvas together.",
+      "pure": {
+        "receipt": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_count_0109.json",
+          "sha256": "387f9f68920059c0f6d8a7f5701f8c67a30860acf3901948cc56bd2a2aea9fad"
+        },
+        "video": {
+          "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0109.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 766920,
+          "sha256": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d"
+        },
+        "service_seconds": 106.62344966704647,
+        "phase_seconds": {
+          "condition": 0.26796720549464226,
+          "native_generation_pipeline": 81.61642453819513,
+          "encode": 2.542348526418209
+        },
+        "scheduler": {
+          "video_shift": 12.0,
+          "audio_shift": 3.0,
+          "video_sigmas": [
+            1.0,
+            0.9956331849098206,
+            0.9908256530761719,
+            0.9855073094367981,
+            0.9795918464660645,
+            0.9729729890823364,
+            0.9655172228813171,
+            0.9570552110671997,
+            0.9473683834075928,
+            0.936170220375061,
+            0.9230769276618958,
+            0.9075629711151123,
+            0.8888888955116272,
+            0.8659793734550476,
+            0.8372092843055725,
+            0.800000011920929,
+            0.75,
+            0.6792452931404114,
+            0.5714285969734192,
+            0.3870967924594879,
+            0.0
+          ],
+          "audio_sigmas": [
+            1.0,
+            0.9827585816383362,
+            0.964285671710968,
+            0.944444477558136,
+            0.9230769872665405,
+            0.8999999761581421,
+            0.8749999403953552,
+            0.8478260636329651,
+            0.8181818127632141,
+            0.7857143878936768,
+            0.75,
+            0.7105262875556946,
+            0.6666666865348816,
+            0.6176469922065735,
+            0.5625,
+            0.5,
+            0.4285714626312256,
+            0.3461538851261139,
+            0.25,
+            0.13636364042758942,
+            0.0
+          ]
+        },
+        "gate": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/gates/tc_count_0109.json",
+          "sha256": "5edef4d371b099a455f37f04c32aa4a11120d8fca0c8892785e36266d3aec6b5"
+        },
+        "objective": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_count_0109.json",
+          "sha256": "7f549c359ed230d9c65dea01d53e46caef0f7754ed293fe330f56fa9ff13e2e9"
+        },
+        "calibrated": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_count_0109.json",
+          "sha256": "093c9d52f98c1b963afbc0e519950816badd528e464ad9bb9b1146f68dd09ad3"
+        },
+        "evaluation": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_count_0109.json",
+          "sha256": "3c42f93eff8e41798ab03475273eb2660ac78f3c5aa19042bd8598328334a9d0"
+        },
+        "style": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_count_0109.json",
+          "sha256": "7910bb9a124d34d6a7c52789f8b129d02c18671865f7c2e82b8b4df1ef161a4d"
+        }
+      },
+      "parity_case": false,
+      "full_mosaic": {
+        "arm": "p6__v3_style__qwen__tc_count_0109",
+        "receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_count_0109.json",
+          "sha256": "4762f26be2635da46630e221ba3ed05613c768abca1553651ff7fe5093b7140e"
+        },
+        "coding_receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_count_0109.json",
+          "sha256": "5a263861f8e5c4baf514e67388bc1737244d65579915adee218a6ce19c2f52c9"
+        },
+        "proxy": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/render_0/proxy.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 0,
+          "audio_codecs": [],
+          "bytes": 88332,
+          "sha256": "f2d1a70e91e4a089e03a906d848959fe4f6ce1f127c1c62b4a558f1a30fbd2b2"
+        },
+        "render_prompt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_count_0109/render_prompt.txt",
+          "sha256": "ad944e7ff1f497920df13e23e61e9ed49956509693861a821215dcfabe216609"
+        },
+        "image": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_count_0109/style_only.png",
+          "sha256": "ea9d2a80d8c0e08ea18143e1c7fbd7295fb083337afdc1812f51707067e5d62e"
+        },
+        "video": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0109/candidate.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 915857,
+          "sha256": "708ff976d12bbaa614db8ac443bd970da064d64e133473e5cb0bd9b43ca5aa76"
+        },
+        "service_seconds": 303.50800154171884,
+        "scores": {
+          "id": "p6__v3_style__qwen__tc_count_0109",
+          "generation_status": "PASS",
+          "original_score": 0.875,
+          "strict_pass": true,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.875,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality, realistic rendering of the subjects and environment. The lighting is soft and consistent, and the materials, such as the fabric of the clothing and the texture of the paint on the canvas, are well-defined. The faces and hair of the children look natural and detailed, avoiding the common 'plastic' or overly smooth look of lower-quality AI generation. There are no obvious flat or proxy-like artifacts; the scene has good depth and realistic interaction with the environment.",
+            "score": 0.875
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0109/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 915857,
+            "sha256": "708ff976d12bbaa614db8ac443bd970da064d64e133473e5cb0bd9b43ca5aa76"
+          }
+        },
+        "style_reproduction": {
+          "path": "experiments/20261206-p11-fork-jump-pilot/artifacts/mosaic_qa/tc_count_0109/reproduced.png",
+          "sha256": "ea9d2a80d8c0e08ea18143e1c7fbd7295fb083337afdc1812f51707067e5d62e",
+          "source_video_sha256": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d",
+          "source_frame": 62,
+          "grid": [
+            15,
+            12
+          ],
+          "permutation_seed": 42,
+          "fixed_tiles": 0,
+          "blur_radius": 2.5
+        }
+      },
+      "preview_jobs": [
+        {
+          "id": "p11__x0_k4__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "x0_k4",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/x0_k4.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k4__tc_count_0109.json"
+        },
+        {
+          "id": "p11__x0_k6__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "x0_k6",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/x0_k6.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k6__tc_count_0109.json"
+        },
+        {
+          "id": "p11__x0_k8__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "x0_k8",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/x0_k8.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k8__tc_count_0109.json"
+        },
+        {
+          "id": "p11__fj_k6_j2__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "fj_k6_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/fj_k6_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j2__tc_count_0109.json"
+        },
+        {
+          "id": "p11__fj_k6_j3__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j3__tc_count_0109.json"
+        },
+        {
+          "id": "p11__fj_k8_j2__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "fj_k8_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/fj_k8_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k8_j2__tc_count_0109.json"
+        },
+        {
+          "id": "p11__direct_8step_s12__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "direct_8step_s12",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/direct_8step_s12.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s12__tc_count_0109.json"
+        },
+        {
+          "id": "p11__direct_8step_s5__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "pure",
+          "method": "direct_8step_s5",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/direct_8step_s5.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s5__tc_count_0109.json"
+        }
+      ],
+      "downstream_jobs": [
+        {
+          "id": "p11__draft_fj_k6_j3__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "ref",
+          "method": "draft_fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/draft_fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_fj_k6_j3__tc_count_0109.json"
+        },
+        {
+          "id": "p11__draft_direct8_selected__tc_count_0109",
+          "pilot": "tc_count_0109",
+          "type": "ref",
+          "method": "draft_direct8_selected",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_count_0109.txt",
+          "prompt_sha256": "6fa631d896312fe9cdd4fc488b005f5899bbb25903481284d682074bc22e4d27",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_count_0109/draft_direct8_selected.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_direct8_selected__tc_count_0109.json"
+        }
+      ]
+    },
+    {
+      "id": "tc_spatial_0103",
+      "expected_pure_pass": false,
+      "preferred_card": 4,
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "spatial_relationships",
+      "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+      "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+      "prompt": "A hot air balloon floating under a sheep",
+      "pure": {
+        "receipt": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_spatial_0103.json",
+          "sha256": "4262ff1ff33f87335a7b68e5230c34ef3a18dc722564aacad37a056c9562f5b4"
+        },
+        "video": {
+          "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0103.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 547449,
+          "sha256": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef"
+        },
+        "service_seconds": 107.93892500425379,
+        "phase_seconds": {
+          "condition": 0.04003378376364708,
+          "native_generation_pipeline": 82.25739266350865,
+          "encode": 2.4853818863630295
+        },
+        "scheduler": {
+          "video_shift": 12.0,
+          "audio_shift": 3.0,
+          "video_sigmas": [
+            1.0,
+            0.9956331849098206,
+            0.9908256530761719,
+            0.9855073094367981,
+            0.9795918464660645,
+            0.9729729890823364,
+            0.9655172228813171,
+            0.9570552110671997,
+            0.9473683834075928,
+            0.936170220375061,
+            0.9230769276618958,
+            0.9075629711151123,
+            0.8888888955116272,
+            0.8659793734550476,
+            0.8372092843055725,
+            0.800000011920929,
+            0.75,
+            0.6792452931404114,
+            0.5714285969734192,
+            0.3870967924594879,
+            0.0
+          ],
+          "audio_sigmas": [
+            1.0,
+            0.9827585816383362,
+            0.964285671710968,
+            0.944444477558136,
+            0.9230769872665405,
+            0.8999999761581421,
+            0.8749999403953552,
+            0.8478260636329651,
+            0.8181818127632141,
+            0.7857143878936768,
+            0.75,
+            0.7105262875556946,
+            0.6666666865348816,
+            0.6176469922065735,
+            0.5625,
+            0.5,
+            0.4285714626312256,
+            0.3461538851261139,
+            0.25,
+            0.13636364042758942,
+            0.0
+          ]
+        },
+        "gate": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/gates/tc_spatial_0103.json",
+          "sha256": "0ed14f83399aafe924cad91326c4e669bf1f7e39aba173781a57228b006762c9"
+        },
+        "objective": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_spatial_0103.json",
+          "sha256": "f7db9af40d8468512fdae872cc4d6d1804065c4a561ca52c2a5eb2b01b5306c0"
+        },
+        "calibrated": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_spatial_0103.json",
+          "sha256": "77acf5ad519d2ecdc95f68c9e8014e7a13f68cc988e0049058f3f8d51a0dd866"
+        },
+        "evaluation": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_spatial_0103.json",
+          "sha256": "505a4631defb0ca12802c13d0e9048e88d729403df7f625d64bdb2a1e0390674"
+        },
+        "style": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_spatial_0103.json",
+          "sha256": "aa09cb0b08dc3e4dba714397c4b46b4a4e72d7e068c895d63f9b06bc0bc7ed4c"
+        }
+      },
+      "parity_case": false,
+      "full_mosaic": {
+        "arm": "p6__v3_style__qwen__tc_spatial_0103",
+        "receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_spatial_0103.json",
+          "sha256": "5077d74b8d16582d7a13cc8d2dbb4b1348f35bdaab9b9c6bc915d1dbf366b22e"
+        },
+        "coding_receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_spatial_0103.json",
+          "sha256": "134b581019658448675faed6fc19f3ac4376f93b3d48a5895fd370f72c4b8895"
+        },
+        "proxy": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/render_0/proxy.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 0,
+          "audio_codecs": [],
+          "bytes": 47959,
+          "sha256": "b371a45d3000c25bd02f2b974eb2d0d5183ab14576965d28cc574432dbdb6eee"
+        },
+        "render_prompt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_spatial_0103/render_prompt.txt",
+          "sha256": "1da3b2301c68471ddc465a0060b955d38634a69b91e3d70768fc9568937d9be0"
+        },
+        "image": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_spatial_0103/style_only.png",
+          "sha256": "44ad344df99d9e9c05427e513c63a3ce9e42f1791dd51a212cfa76b6999e285a"
+        },
+        "video": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_spatial_0103/candidate.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 253214,
+          "sha256": "f77209518d3581fc6c8fadea1714778898397459f5270b34a0cb27cd8ffa6a74"
+        },
+        "service_seconds": 284.8670634077862,
+        "scores": {
+          "id": "p6__v3_style__qwen__tc_spatial_0103",
+          "generation_status": "PASS",
+          "original_score": 1.0,
+          "strict_pass": true,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "vlm_score": 0.9375,
+          "vlm_pass": true,
+          "style_score": 0.3125,
+          "naturalness": 1,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 1,
+            "naturalness": 1,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video features a hot air balloon and a sheep that appear to be 2D cutouts or flat proxies composited onto a solid, featureless background. The sheep, in particular, has a distinct 'sticker' look with hard edges and no interaction with the environment, such as casting a shadow on the balloon or being affected by the same atmospheric haze. The lighting on the subjects does not convincingly match the implied ambient light of the scene, and the overall composition lacks depth and realism, resembling a simple graphic animation rather than a realistic video.",
+            "score": 0.3125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_spatial_0103/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 253214,
+            "sha256": "f77209518d3581fc6c8fadea1714778898397459f5270b34a0cb27cd8ffa6a74"
+          }
+        },
+        "style_reproduction": {
+          "path": "experiments/20261206-p11-fork-jump-pilot/artifacts/mosaic_qa/tc_spatial_0103/reproduced.png",
+          "sha256": "44ad344df99d9e9c05427e513c63a3ce9e42f1791dd51a212cfa76b6999e285a",
+          "source_video_sha256": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef",
+          "source_frame": 62,
+          "grid": [
+            15,
+            12
+          ],
+          "permutation_seed": 42,
+          "fixed_tiles": 0,
+          "blur_radius": 2.5
+        }
+      },
+      "preview_jobs": [
+        {
+          "id": "p11__x0_k4__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "x0_k4",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/x0_k4.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k4__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__x0_k6__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "x0_k6",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/x0_k6.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k6__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__x0_k8__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "x0_k8",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/x0_k8.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k8__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__fj_k6_j2__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "fj_k6_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/fj_k6_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j2__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__fj_k6_j3__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j3__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__fj_k8_j2__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "fj_k8_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/fj_k8_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k8_j2__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__direct_8step_s12__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "direct_8step_s12",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/direct_8step_s12.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s12__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__direct_8step_s5__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "pure",
+          "method": "direct_8step_s5",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/direct_8step_s5.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s5__tc_spatial_0103.json"
+        }
+      ],
+      "downstream_jobs": [
+        {
+          "id": "p11__draft_fj_k6_j3__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "ref",
+          "method": "draft_fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/draft_fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_fj_k6_j3__tc_spatial_0103.json"
+        },
+        {
+          "id": "p11__draft_direct8_selected__tc_spatial_0103",
+          "pilot": "tc_spatial_0103",
+          "type": "ref",
+          "method": "draft_direct8_selected",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_spatial_0103.txt",
+          "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_spatial_0103/draft_direct8_selected.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_direct8_selected__tc_spatial_0103.json"
+        }
+      ]
+    },
+    {
+      "id": "tc_motion_0007",
+      "expected_pure_pass": false,
+      "preferred_card": 5,
+      "difficulty": "Medium",
+      "benchmark": "T2V-CompBench",
+      "category": "motion_binding",
+      "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+      "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+      "prompt": "A ball rolls left while a puppy dashes right",
+      "pure": {
+        "receipt": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__tc_motion_0007.json",
+          "sha256": "10f3ac2ae5830e085ded6164bead4a349940ab43b6d5004805cd5aaf2bd91f7f"
+        },
+        "video": {
+          "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_motion_0007.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 1104932,
+          "sha256": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47"
+        },
+        "service_seconds": 109.78086555252473,
+        "phase_seconds": {
+          "condition": 0.0460323691368103,
+          "native_generation_pipeline": 82.96784505993128,
+          "encode": 3.4998292550444603
+        },
+        "scheduler": {
+          "video_shift": 12.0,
+          "audio_shift": 3.0,
+          "video_sigmas": [
+            1.0,
+            0.9956331849098206,
+            0.9908256530761719,
+            0.9855073094367981,
+            0.9795918464660645,
+            0.9729729890823364,
+            0.9655172228813171,
+            0.9570552110671997,
+            0.9473683834075928,
+            0.936170220375061,
+            0.9230769276618958,
+            0.9075629711151123,
+            0.8888888955116272,
+            0.8659793734550476,
+            0.8372092843055725,
+            0.800000011920929,
+            0.75,
+            0.6792452931404114,
+            0.5714285969734192,
+            0.3870967924594879,
+            0.0
+          ],
+          "audio_sigmas": [
+            1.0,
+            0.9827585816383362,
+            0.964285671710968,
+            0.944444477558136,
+            0.9230769872665405,
+            0.8999999761581421,
+            0.8749999403953552,
+            0.8478260636329651,
+            0.8181818127632141,
+            0.7857143878936768,
+            0.75,
+            0.7105262875556946,
+            0.6666666865348816,
+            0.6176469922065735,
+            0.5625,
+            0.5,
+            0.4285714626312256,
+            0.3461538851261139,
+            0.25,
+            0.13636364042758942,
+            0.0
+          ]
+        },
+        "gate": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/gates/tc_motion_0007.json",
+          "sha256": "b4a5491ac021a742f3c7849bf287974f1a98dba04e6594db55a0715c21f86de8"
+        },
+        "objective": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/objective/p5__pure__none__tc_motion_0007.json",
+          "sha256": "d42dc4008d0a6727990747f1d9eaa874f63f36a3abaff2f4b1d9bd0bb44c1d90"
+        },
+        "calibrated": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/objective_calibrated/p5__pure__none__tc_motion_0007.json",
+          "sha256": "97653bbb85879310dff7dd07b716ad44abce0aba4910c7a18d98abbcbdc7b6e2"
+        },
+        "evaluation": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__tc_motion_0007.json",
+          "sha256": "30464eab7d1b963644b5360c20342e41ec6843187574f6e3a8ad44618f4c2db1"
+        },
+        "style": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__tc_motion_0007.json",
+          "sha256": "c7a043ebd9407deaf5a09ac0dc03bd4086806a655dba1e8d7b1eed052804d7e3"
+        }
+      },
+      "parity_case": false,
+      "full_mosaic": {
+        "arm": "p6__v3_style__qwen__tc_motion_0007",
+        "receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__tc_motion_0007.json",
+          "sha256": "e3a8d74e199763247781a2b690521bbf446e312cb7240a5b0e619a0011c9a2f8"
+        },
+        "coding_receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__tc_motion_0007.json",
+          "sha256": "43f037ac883843da54d6b566266651eb9a1ef3fc79572fc5a5da7a44b0f532cb"
+        },
+        "proxy": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/render_0/proxy.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 0,
+          "audio_codecs": [],
+          "bytes": 42330,
+          "sha256": "1d7d20334ab12771261deea4a45b592de76596d7563472acec3100a2b8548e05"
+        },
+        "render_prompt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__tc_motion_0007/render_prompt.txt",
+          "sha256": "ca65553a48142fb948b7515778b7314b5be51b2a0f2ba5e480ac7ce487d43866"
+        },
+        "image": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/tc_motion_0007/style_only.png",
+          "sha256": "412be4615c0ee2ef5f6b21b222a0ea4efe462a3ee8a6950a436f390dba9141e4"
+        },
+        "video": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_motion_0007/candidate.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 161087,
+          "sha256": "4e3e80182c2a4f34001531e05c5ec2545b1ee3eb77d7fa289938003d1b0d72fd"
+        },
+        "service_seconds": 282.1720256879926,
+        "scores": {
+          "id": "p6__v3_style__qwen__tc_motion_0007",
+          "generation_status": "PASS",
+          "original_score": 0.13585734144549502,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.5625,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a 3D-rendered scene with a black ball and a red puppy on a plain beige background. The materials are simple and lack fine texture, appearing somewhat flat and plastic-like, particularly the red puppy which looks like a solid-colored model. Lighting is consistent and coherent, casting soft shadows that ground the objects, but the overall aesthetic is minimal and artificial rather than realistic. The scene is free from complex environmental details, giving it a clean but sterile look.",
+            "score": 0.5625
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_motion_0007/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 161087,
+            "sha256": "4e3e80182c2a4f34001531e05c5ec2545b1ee3eb77d7fa289938003d1b0d72fd"
+          }
+        },
+        "style_reproduction": {
+          "path": "experiments/20261206-p11-fork-jump-pilot/artifacts/mosaic_qa/tc_motion_0007/reproduced.png",
+          "sha256": "412be4615c0ee2ef5f6b21b222a0ea4efe462a3ee8a6950a436f390dba9141e4",
+          "source_video_sha256": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47",
+          "source_frame": 62,
+          "grid": [
+            15,
+            12
+          ],
+          "permutation_seed": 42,
+          "fixed_tiles": 0,
+          "blur_radius": 2.5
+        }
+      },
+      "preview_jobs": [
+        {
+          "id": "p11__x0_k4__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "x0_k4",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/x0_k4.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k4__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__x0_k6__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "x0_k6",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/x0_k6.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k6__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__x0_k8__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "x0_k8",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/x0_k8.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k8__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__fj_k6_j2__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "fj_k6_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/fj_k6_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j2__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__fj_k6_j3__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j3__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__fj_k8_j2__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "fj_k8_j2",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/fj_k8_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k8_j2__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__direct_8step_s12__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "direct_8step_s12",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/direct_8step_s12.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s12__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__direct_8step_s5__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "pure",
+          "method": "direct_8step_s5",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/direct_8step_s5.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s5__tc_motion_0007.json"
+        }
+      ],
+      "downstream_jobs": [
+        {
+          "id": "p11__draft_fj_k6_j3__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "ref",
+          "method": "draft_fj_k6_j3",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/draft_fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_fj_k6_j3__tc_motion_0007.json"
+        },
+        {
+          "id": "p11__draft_direct8_selected__tc_motion_0007",
+          "pilot": "tc_motion_0007",
+          "type": "ref",
+          "method": "draft_direct8_selected",
+          "difficulty": "Medium",
+          "benchmark": "T2V-CompBench",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/tc_motion_0007.txt",
+          "prompt_sha256": "7318f98cc38307ec20d97c8c408f7d7dcd3ba8adb14fa5614d5320894d29fa56",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/tc_motion_0007/draft_direct8_selected.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_direct8_selected__tc_motion_0007.json"
+        }
+      ]
+    },
+    {
+      "id": "vg_sample_0085",
+      "expected_pure_pass": false,
+      "preferred_card": 7,
+      "difficulty": "Hard",
+      "benchmark": "VGIF",
+      "category": {
+        "macro_domain": "Dynamics & Physical Interaction (动态与物理交互)",
+        "micro_domain": "Multi-Object Collision Chain (多物体碰撞连锁)"
+      },
+      "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+      "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+      "prompt": "Create a sleek ad-style shot in a gym hallway: a glossy black bowling ball rolls off a short rubber ramp, clips a metal dumbbell, and the dumbbell skids into a row of upright water bottles by a mirrored wall. Bottles topple one-by-one, and the last bottle knocks a phone on a bench so it slides and stops with the screen lighting up. Keep the camera low and tracking the chain reaction.",
+      "pure": {
+        "receipt": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/runs/p5__pure__none__vg_sample_0085.json",
+          "sha256": "c56840130bbe2d964b6210652b43f89d495491eb676321c8e7bdcc0759ed0b00"
+        },
+        "video": {
+          "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0085.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 921615,
+          "sha256": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e"
+        },
+        "service_seconds": 108.72146408880751,
+        "phase_seconds": {
+          "condition": 0.05044330283999443,
+          "native_generation_pipeline": 81.44128952547908,
+          "encode": 3.4350401014089584
+        },
+        "scheduler": {
+          "video_shift": 12.0,
+          "audio_shift": 3.0,
+          "video_sigmas": [
+            1.0,
+            0.9956331849098206,
+            0.9908256530761719,
+            0.9855073094367981,
+            0.9795918464660645,
+            0.9729729890823364,
+            0.9655172228813171,
+            0.9570552110671997,
+            0.9473683834075928,
+            0.936170220375061,
+            0.9230769276618958,
+            0.9075629711151123,
+            0.8888888955116272,
+            0.8659793734550476,
+            0.8372092843055725,
+            0.800000011920929,
+            0.75,
+            0.6792452931404114,
+            0.5714285969734192,
+            0.3870967924594879,
+            0.0
+          ],
+          "audio_sigmas": [
+            1.0,
+            0.9827585816383362,
+            0.964285671710968,
+            0.944444477558136,
+            0.9230769872665405,
+            0.8999999761581421,
+            0.8749999403953552,
+            0.8478260636329651,
+            0.8181818127632141,
+            0.7857143878936768,
+            0.75,
+            0.7105262875556946,
+            0.6666666865348816,
+            0.6176469922065735,
+            0.5625,
+            0.5,
+            0.4285714626312256,
+            0.3461538851261139,
+            0.25,
+            0.13636364042758942,
+            0.0
+          ]
+        },
+        "gate": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/gates/vg_sample_0085.json",
+          "sha256": "07aafd8508aa4fad6ae160b9e3265e2afd2c1317eb0e3c9577c05d662b2cc242"
+        },
+        "objective": null,
+        "calibrated": null,
+        "evaluation": {
+          "path": "experiments/20261201-p5-video-first-holdout/reports/evaluation/p5__pure__none__vg_sample_0085.json",
+          "sha256": "ebe4a23b1445226cec6ec0c594beef8b7cbf9b8e01d641ab93867409557c0e28"
+        },
+        "style": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/style_eval/p5__pure__none__vg_sample_0085.json",
+          "sha256": "e5ed90460b7e5213c87e4d4cd884b2894626cb42b45ad0ca95f86be07b6d9984"
+        }
+      },
+      "parity_case": false,
+      "full_mosaic": {
+        "arm": "p6__v3_style__qwen__vg_sample_0085",
+        "receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/runs/p6__v3_style__qwen__vg_sample_0085.json",
+          "sha256": "0aa23eb435d9a9e71f9faa1f474fdb6cf9f5da19fb160a2629312c21d0188163"
+        },
+        "coding_receipt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/reports/coding/p6__v3_best4__vg_sample_0085.json",
+          "sha256": "6290d086967f58f58d342200cf937893a6f1f7ac69cdcef9cb47f0d03eef4563"
+        },
+        "proxy": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/render_0/proxy.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 0,
+          "audio_codecs": [],
+          "bytes": 26828,
+          "sha256": "99f3c988ab6ccbabca1c2f98989a5dfa6df3b866d5f40ae2dde2f85b23c5dd18"
+        },
+        "render_prompt": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/coding/p6__v3_best4__vg_sample_0085/render_prompt.txt",
+          "sha256": "cd4e030f30412d91be473fcbb2fe24f18fb7a72502e3a31bb0b009a6063ec1a7"
+        },
+        "image": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/style_ref/vg_sample_0085/style_only.png",
+          "sha256": "e7b55cc4cd2a35ecd4cc855e6941dffd0b6b94f0af6232d1c49cc9b5a67d2b11"
+        },
+        "video": {
+          "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0085/candidate.mp4",
+          "width": 960,
+          "height": 544,
+          "frames": 124,
+          "fps": 24.0,
+          "fps_rational": "24/1",
+          "duration_seconds": 5.166667,
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "audio_streams": 1,
+          "audio_codecs": [
+            "aac"
+          ],
+          "bytes": 1492169,
+          "sha256": "5dbc25ed47f4553e937617c40279a68f97645cb6ae9a80338aa325a35887e96c"
+        },
+        "service_seconds": 284.00294491741806,
+        "scores": {
+          "id": "p6__v3_style__qwen__vg_sample_0085",
+          "generation_status": "PASS",
+          "original_score": 0.75,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.75,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality, realistic materials with convincing reflections on the glossy bowling ball and transparent water bottles. Lighting is consistent with a modern gym environment, and the overall aesthetic is clean and ad-like. However, the dumbbell design is slightly stylized and the phone screen appears somewhat flat, preventing a perfect score.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0085/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1492169,
+            "sha256": "5dbc25ed47f4553e937617c40279a68f97645cb6ae9a80338aa325a35887e96c"
+          }
+        },
+        "style_reproduction": {
+          "path": "experiments/20261206-p11-fork-jump-pilot/artifacts/mosaic_qa/vg_sample_0085/reproduced.png",
+          "sha256": "e7b55cc4cd2a35ecd4cc855e6941dffd0b6b94f0af6232d1c49cc9b5a67d2b11",
+          "source_video_sha256": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e",
+          "source_frame": 62,
+          "grid": [
+            15,
+            12
+          ],
+          "permutation_seed": 42,
+          "fixed_tiles": 0,
+          "blur_radius": 2.5
+        }
+      },
+      "preview_jobs": [
+        {
+          "id": "p11__x0_k4__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "x0_k4",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/x0_k4.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k4__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__x0_k6__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "x0_k6",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/x0_k6.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k6__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__x0_k8__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "x0_k8",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/x0_k8.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__x0_k8__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__fj_k6_j2__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "fj_k6_j2",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/fj_k6_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j2__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__fj_k6_j3__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "fj_k6_j3",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k6_j3__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__fj_k8_j2__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "fj_k8_j2",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/fj_k8_j2.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__fj_k8_j2__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__direct_8step_s12__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "direct_8step_s12",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/direct_8step_s12.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s12__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__direct_8step_s5__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "pure",
+          "method": "direct_8step_s5",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": null,
+          "keep": 0,
+          "backbone": "none",
+          "stage": "A",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/direct_8step_s5.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__direct_8step_s5__vg_sample_0085.json"
+        }
+      ],
+      "downstream_jobs": [
+        {
+          "id": "p11__draft_fj_k6_j3__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "ref",
+          "method": "draft_fj_k6_j3",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/draft_fj_k6_j3.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_fj_k6_j3__vg_sample_0085.json"
+        },
+        {
+          "id": "p11__draft_direct8_selected__vg_sample_0085",
+          "pilot": "vg_sample_0085",
+          "type": "ref",
+          "method": "draft_direct8_selected",
+          "difficulty": "Hard",
+          "benchmark": "VGIF",
+          "seed": 42,
+          "steps": 20,
+          "keep": 5,
+          "backbone": "qwen",
+          "stage": "B",
+          "prompt_path": "experiments/20261201-p5-video-first-holdout/configs/pilot_prompts/vg_sample_0085.txt",
+          "prompt_sha256": "124bee643aacad813c397f19566dbbb1b337548e7777a9005fd2d05d94a8a423",
+          "output": "experiments/20261206-p11-fork-jump-pilot/artifacts/videos/vg_sample_0085/draft_direct8_selected.mp4",
+          "receipt": "experiments/20261206-p11-fork-jump-pilot/reports/runs/p11__draft_direct8_selected__vg_sample_0085.json"
+        }
+      ]
+    }
+  ],
+  "planned_preview": 48,
+  "planned_downstream": 8,
+  "parity_new_videos": 2,
+  "fork_schedule": {
+    "2": [
+      1,
+      0.5,
+      0
+    ],
+    "3": [
+      1,
+      0.65,
+      0.25,
+      0
+    ],
+    "audio": "same fractions on original audio sigma_k; distinct audio grid"
+  },
+  "x0_convention": "zero additional NFE; use data-ward estimate from kth already computed forward at sigma[k-1], before Euler update; fork uses snapshot after k updates at sigma[k]",
+  "direct_rule": "across four FAIL cases, select s12 only if native-sized-frame median Laplacian variance is higher than s5 on at least 3/4 AND mean log1p(Laplacian variance) across the four cases is higher; otherwise s5. Same selected arm for all four. Sharpness is proxy, not proof of quality. Selection recorded before any downstream generation.",
+  "old_baseline_policy": "readonly reuse; only continuous+resumed 20-step parity video for tc_spatial_0006; no old mosaic generation or baseline regeneration",
+  "history_input_hashes": {
+    "experiments/20261201-p5-video-first-holdout/configs/p5_manifest.json": "cc5d38795f8f1a1ebccd859eedc0edcb8350166ea6e3814ce739174a3b125c74",
+    "experiments/20261201-p5-video-first-holdout/configs/render_jobs.json": "8658ef01f97d61a7537541cc3bd18775bc59dbb1d2f0664d0943fdd2fea60f1f",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/configs/render_jobs.json": "10f3c569d50e889fe64990ce649f0af521270ebea77ab890208db76d360d1fbc",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/reports/phase2_style_pairs.json": "636703a1f703c99a474eeda1d68843cde3e8ad7ccb30f8f0926b44238f1c4a7a",
+    "experiments/20261202-p6_5-qwen-ir-v3_1/scripts/prepare_phase2.py": "f392ebae1148b86e8ca5d903c7b3861f23d272a26c704cc4a5fe0866f1393cb8",
+    "experiments/20261201-p5-video-first-holdout/scripts/resident_h3.py": "b3f8e411a70286faf33f6af633cb7eba968ae9094705a3d567f8f952158bfa12",
+    "/path/to/BAM4D_WORKSPACE/repos/CodeVideoModel/cvm/video.py": "7c3e840601b0bb03381e1cbae370fd2cd2688769635e53e29e935d86fb2215df"
+  }
+}

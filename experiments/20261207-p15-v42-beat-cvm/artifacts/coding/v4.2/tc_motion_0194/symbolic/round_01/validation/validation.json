@@ -1,0 +1,363 @@
+{
+  "status": "PASS",
+  "compile_ok": true,
+  "gate_pass": false,
+  "started_at": "2026-12-07T17:12:55.701602+00:00",
+  "inventory_sha256": "70ab896b223b85a89e71d822cb4c9701f4751456490a83cc22c1ce7bfbf846d0",
+  "plan_sha256": "7d38ca91e931686a0ba7c2321aa5f6093547f5116d0f381116ffd4a8728c2f53",
+  "lower_seconds": 0.0023386776447296143,
+  "compile": {
+    "ok": true,
+    "seconds": 6.249,
+    "meshes": 22,
+    "subjects": 4,
+    "bandwidth_units": 4
+  },
+  "camera_seconds": 0.06656742468476295,
+  "world_pass": false,
+  "projection_pass": true,
+  "dual_pass": false,
+  "extended_pass": false,
+  "rgb_contrast_pass": true,
+  "world_failed": 1,
+  "projection_failed": 0,
+  "extended_failed": 2,
+  "rgb_failed": 0,
+  "world_seconds": 0.03229999923706055,
+  "projection_seconds": 2.807699996948242,
+  "extended_seconds": 0.03440000152587891,
+  "safe_margin": 1,
+  "requirement_coverage": 1,
+  "contract_audit": [],
+  "inventory_warnings": [],
+  "observed_event_onsets": {
+    "lower": {
+      "frame": 1,
+      "basis": "observed pose and screen motion",
+      "signal_pass": true,
+      "order_check": null
+    },
+    "lift": {
+      "frame": null,
+      "basis": null,
+      "signal_pass": false,
+      "order_check": null
+    }
+  },
+  "border_margins": [
+    {
+      "id": "crane",
+      "f": 0,
+      "border_margin": 0.1200000000000001,
+      "bbox_px": [
+        115.2000000000001,
+        99.93050478505857,
+        397.71443627780343,
+        435.94841186553333
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "statue",
+      "f": 0,
+      "border_margin": 0.20241244711219558,
+      "bbox_px": [
+        467.3537706920961,
+        110.1123712290344,
+        530.1690181898921,
+        261.8670524255535
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "pedestal",
+      "f": 0,
+      "border_margin": 0.19039764530605807,
+      "bbox_px": [
+        445.19675657904355,
+        362.3710039455378,
+        552.3260323029447,
+        440.4236809535044
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "vase",
+      "f": 0,
+      "border_margin": 0.13269988871390329,
+      "bbox_px": [
+        771.3435533525951,
+        355.7531292592733,
+        832.6081068346529,
+        450.9434946930824
+      ],
+      "want": 0.08
+    }
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "spatial": [
+    {
+      "id": "crane",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "crane"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 153.758,
+      "max_occlusion": 0,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 91,
+      "safe_margin": 1
+    },
+    {
+      "id": "statue",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "statue"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 66.0271,
+      "max_occlusion": 0,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 20,
+      "safe_margin": 1
+    },
+    {
+      "id": "pedestal",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "pedestal"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 97.9548,
+      "max_occlusion": 0.0218,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 36,
+      "safe_margin": 1
+    },
+    {
+      "id": "vase",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "vase"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 77.3578,
+      "max_occlusion": 0,
+      "safe_fraction": 1,
+      "min_grid_cells_25pct": 24,
+      "safe_margin": 1
+    }
+  ],
+  "events": [
+    {
+      "id": "lower",
+      "type": "motion",
+      "targets": [
+        "statue"
+      ],
+      "unit_targets": [
+        "statue"
+      ],
+      "declared_frames": 124,
+      "valid_frames": 124,
+      "longest_valid_frames": 124,
+      "latent_cells_any": 31,
+      "latent_cells_full": 31,
+      "safe_margin": 1
+    },
+    {
+      "id": "lift",
+      "type": "motion",
+      "targets": [
+        "vase"
+      ],
+      "unit_targets": [
+        "vase"
+      ],
+      "declared_frames": 124,
+      "valid_frames": 124,
+      "longest_valid_frames": 124,
+      "latent_cells_any": 31,
+      "latent_cells_full": 31,
+      "safe_margin": 1
+    }
+  ],
+  "camera_fit": {
+    "camera": {
+      "mode": "orthographic",
+      "pos": [
+        2.789926402103144,
+        3.1021797221282075,
+        10.696647370465286
+      ],
+      "target": [
+        -0.6856250122189522,
+        1.5214999999403953,
+        0
+      ],
+      "span": 5.118899538054459
+    },
+    "fit_frames": 1,
+    "world_bounds": {
+      "min": [
+        -4.100000023841858,
+        -2.220446049250313e-16,
+        -0.6000000238418579
+      ],
+      "max": [
+        2.7287499994039535,
+        3.0429999998807906,
+        0.6000000238418579
+      ]
+    },
+    "intent": "fixed",
+    "requested_view": "three_quarter",
+    "geometry_rescaled": false,
+    "foreground_only": true,
+    "framed_ids": [
+      "crane",
+      "statue",
+      "pedestal",
+      "vase"
+    ],
+    "motion_preserving": true
+  },
+  "directional_measures": [
+    {
+      "id": "lower",
+      "kind": "motion",
+      "targets": [
+        "statue"
+      ],
+      "declared_frames": 124,
+      "old_visible_evidence": 124,
+      "signed_px": 109.8583,
+      "raw_signed_px": 109.8583,
+      "direction": "down",
+      "direction_min_px": 81.6,
+      "by_actor": [
+        {
+          "id": "statue",
+          "end_frame": 123,
+          "net_px": 109.8583,
+          "raw_px": 109.8583
+        }
+      ],
+      "net_peak_px": 109.8583,
+      "net_vector": [
+        0.0024000000000228283,
+        109.85830000000001
+      ],
+      "world_move": 1.0413,
+      "rotation_deg": 0,
+      "signal_pass": true,
+      "pass": true,
+      "observed_onset_frame": 1,
+      "onset_basis": "observed pose and screen motion"
+    },
+    {
+      "id": "lift",
+      "kind": "motion",
+      "targets": [
+        "vase"
+      ],
+      "declared_frames": 124,
+      "old_visible_evidence": 124,
+      "signed_px": 0,
+      "raw_signed_px": 0,
+      "direction": "up",
+      "direction_min_px": 81.6,
+      "by_actor": [
+        {
+          "id": "vase",
+          "end_frame": 123,
+          "net_px": 0,
+          "raw_px": 0
+        }
+      ],
+      "net_peak_px": 0,
+      "net_vector": null,
+      "world_move": 0,
+      "rotation_deg": 0,
+      "signal_pass": false,
+      "pass": false,
+      "observed_onset_frame": null,
+      "onset_basis": null
+    }
+  ],
+  "fitted_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0194/symbolic/round_01/validation/lowered_ir.json",
+    "sha256": "db6fd61c90379013b21202c7a8b28fcba974a0848f5a922ab4f372a62486c20c"
+  },
+  "rgb_qa": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0194/symbolic/round_01/validation/rgb_qa.json",
+    "sha256": "a67af54d68922e9e35974e4d2637fdc22ea53a2ed2d5727706d7caecc7ae449d"
+  },
+  "diagnostics": {
+    "errors": [
+      {
+        "code": "directional_screen:lift",
+        "event": "lift",
+        "subjects": [
+          "vase"
+        ],
+        "direction": "up",
+        "signed_px": 0,
+        "raw_signed_px": 0,
+        "want": 81.6,
+        "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+      },
+      {
+        "code": "event_signal:lift",
+        "id": "lift",
+        "signed_px": 0,
+        "raw_signed_px": 0,
+        "direction": "up"
+      },
+      {
+        "code": "event_effect:lift",
+        "event": "lift",
+        "subjects": [
+          "vase"
+        ]
+      }
+    ],
+    "omitted": 0
+  },
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_motion_0194/symbolic/round_01/validation/preview.png",
+    "sha256": "5a0bcb6d4b2a094bfac87e9d8ea488484284a1d5543b8d77f7657d4fc346fc1b"
+  },
+  "wall_seconds": 12.185108698904514,
+  "finished_at": "2026-12-07T17:13:07.886720+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "entities": [
+    {
+      "id": "ball",
+      "label": "rubber ball",
+      "shape": "sphere",
+      "size": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "role": "hero",
+      "color": "red"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "throw",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball thrown forcefully downward",
+      "direction": "down",
+      "signal": "translate"
+    },
+    {
+      "id": "impact",
+      "kind": "deform",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball squashes on ground impact",
+      "signal": "scale"
+    }
+  ]
+}

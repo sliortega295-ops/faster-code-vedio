@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "id": "ball",
+      "label": "ball",
+      "shape": "sphere",
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "puppy",
+      "label": "puppy",
+      "shape": "quadruped",
+      "size": [
+        0.9,
+        0.5,
+        0.4
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "roll_left",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball rolls left",
+      "direction": "left",
+      "signal": "translate"
+    },
+    {
+      "id": "spin",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball rotates as it rolls",
+      "signal": "rotate"
+    },
+    {
+      "id": "dash_right",
+      "kind": "motion",
+      "subjects": [
+        "puppy"
+      ],
+      "description": "puppy dashes right",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ]
+}

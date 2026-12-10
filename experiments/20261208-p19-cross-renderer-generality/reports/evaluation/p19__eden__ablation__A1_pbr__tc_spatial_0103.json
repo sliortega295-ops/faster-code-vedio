@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "89c25449ec2830571ca786b66d1d1c37e49ea7685d55c5a125b0898475de7795",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "0cde0caf6eed10f95b5fa4a488d998f1acae7ffe45d987ba551634e628c0881e",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0cde0caf6eed10f95b5fa4a488d998f1acae7ffe45d987ba551634e628c0881e",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 105,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.494135096669197,
+      "finished_at": "2026-12-08T21:23:14.567703+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:23:05.073466+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The video shows a static 3D scene of a red sphere on a brown cube with a green object above it. There is no hot air balloon, no sheep, and no floating motion. The required subjects and actions from the prompt are entirely absent.",
+    "score": 0.0625,
+    "pass": false
+  },
+  "api_wall_seconds": 9.495390396565199,
+  "wall_seconds": 9.722879525274038,
+  "finished_at": "2026-12-08T21:23:14.568884+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_spatial_0103/candidate.mp4"
+}

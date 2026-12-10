@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A0_base__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2a2aca7dd0d73b8b0feb1f96614b573cd1ac693f2b0d625b6487e607c6ead222",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "bcb66d3ff1fa3cf68daabe681ec250812a68afdcf58b8249ee28b710aa8c99b2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "bcb66d3ff1fa3cf68daabe681ec250812a68afdcf58b8249ee28b710aa8c99b2",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 121,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.175488702952862,
+      "finished_at": "2026-12-08T21:26:08.270433+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:26:00.094833+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows two abstract, blocky 3D objects on a flat gray plane, not motorcycles. There is no highway, no wheels, no riders, and no gliding motion along a road. The objects remain nearly static in position with only minor color flickers, failing to depict the requested subjects, setting, or action.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.176873330026865,
+  "wall_seconds": 8.407615005970001,
+  "finished_at": "2026-12-08T21:26:08.271734+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A0_base__tc_count_0033/candidate.mp4"
+}

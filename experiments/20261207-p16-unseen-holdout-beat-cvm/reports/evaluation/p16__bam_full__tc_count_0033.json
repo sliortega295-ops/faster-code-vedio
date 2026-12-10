@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "838a867a733967ac5f4513138596ff0ee35ca0af5cf6036725ce5eaea73fa817",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "5effbbc547a91e501fdbbdb226fb0eb72c8a31da701ab5b5706ad93f60128cf2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "5effbbc547a91e501fdbbdb226fb0eb72c8a31da701ab5b5706ad93f60128cf2",
+      "usage": {
+        "input_tokens": 2351,
+        "cached_input_tokens": 0,
+        "output_tokens": 148,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.451089143753052,
+      "finished_at": "2026-12-08T01:03:31.894394+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:23.443199+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible evidence shows exactly two motorcycles on a multi-lane highway, both moving forward in the same direction. The lead rider (black bike, yellow/white helmet) and the following rider (white bike, blue/white helmet) maintain consistent identity and relative positions across all frames. The camera tracks them smoothly, and the background (trees, guardrail, sky) flows consistently, indicating stable temporal coherence. No essential prompt requirement is absent, reversed, or contradicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 8.45191840827465,
+  "wall_seconds": 8.77144517377019,
+  "finished_at": "2026-12-08T01:03:31.895150+00:00",
+  "usage": {
+    "input_tokens": 2351,
+    "cached_input_tokens": 0,
+    "output_tokens": 148,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_count_0033/candidate.mp4"
+}

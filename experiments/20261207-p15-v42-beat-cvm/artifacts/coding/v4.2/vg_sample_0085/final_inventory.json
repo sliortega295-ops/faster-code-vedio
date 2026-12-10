@@ -1,0 +1,249 @@
+{
+  "entities": [
+    {
+      "id": "ball",
+      "label": "bowling ball",
+      "shape": "sphere",
+      "size": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "ramp",
+      "label": "rubber ramp",
+      "shape": "box",
+      "size": [
+        0.6,
+        0.08,
+        0.3
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "dumbbell",
+      "label": "metal dumbbell",
+      "shape": "custom",
+      "size": [
+        0.46,
+        0.28,
+        0.14
+      ],
+      "parts": [
+        {
+          "id": "bar",
+          "shape": "cylinder",
+          "size": [
+            0.28,
+            0.04,
+            0.04
+          ],
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "silver"
+        },
+        {
+          "id": "wL",
+          "shape": "cylinder",
+          "size": [
+            0.14,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            -0.16,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "gray"
+        },
+        {
+          "id": "wR",
+          "shape": "cylinder",
+          "size": [
+            0.14,
+            0.14,
+            0.14
+          ],
+          "pos": [
+            0.16,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "gray"
+        }
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "phone",
+      "label": "phone",
+      "shape": "box",
+      "size": [
+        0.08,
+        0.01,
+        0.16
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "bench",
+      "label": "bench",
+      "shape": "box",
+      "size": [
+        1.0,
+        0.08,
+        0.35
+      ],
+      "role": "hero"
+    },
+    {
+      "shape": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "id": "b1",
+      "label": "bottle 1",
+      "role": "hero"
+    },
+    {
+      "shape": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "id": "b2",
+      "label": "bottle 2",
+      "role": "hero"
+    },
+    {
+      "shape": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "id": "b3",
+      "label": "bottle 3",
+      "role": "hero"
+    },
+    {
+      "shape": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "id": "b4",
+      "label": "bottle 4",
+      "role": "hero"
+    },
+    {
+      "shape": "cylinder",
+      "size": [
+        0.07,
+        0.22,
+        0.07
+      ],
+      "id": "b5",
+      "label": "bottle 5",
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "description": "ball rolls off ramp to the right",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "clip",
+      "kind": "contact",
+      "subjects": [
+        "ball",
+        "dumbbell"
+      ],
+      "description": "ball clips dumbbell"
+    },
+    {
+      "id": "skid",
+      "kind": "motion",
+      "subjects": [
+        "dumbbell"
+      ],
+      "description": "dumbbell skids right into bottles",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "topple",
+      "kind": "motion",
+      "subjects": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "description": "bottles topple one-by-one sequentially right",
+      "direction": "right",
+      "signal": "rotate"
+    },
+    {
+      "id": "knock",
+      "kind": "contact",
+      "subjects": [
+        "b5",
+        "phone"
+      ],
+      "description": "last bottle knocks phone"
+    },
+    {
+      "id": "slide",
+      "kind": "motion",
+      "subjects": [
+        "phone"
+      ],
+      "description": "phone slides and stops",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "light",
+      "kind": "state",
+      "subjects": [
+        "phone"
+      ],
+      "description": "screen lights up",
+      "signal": "scale"
+    }
+  ]
+}

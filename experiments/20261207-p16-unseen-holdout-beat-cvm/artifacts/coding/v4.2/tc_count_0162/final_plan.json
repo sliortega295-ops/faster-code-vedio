@@ -1,0 +1,156 @@
+{
+  "placements": [
+    {
+      "id": "cat",
+      "pos": [
+        0,
+        0.2,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "bird1",
+      "pos": [
+        1,
+        3.5,
+        0.3
+      ],
+      "support": "free"
+    },
+    {
+      "id": "bird2",
+      "pos": [
+        1.5,
+        4,
+        -0.3
+      ],
+      "support": "free"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "bird1",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            1,
+            3.5,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            20
+          ]
+        },
+        {
+          "t": 2.5,
+          "pos": [
+            0.2,
+            1.8,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -1.2,
+            0.7,
+            0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bird2",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            1.5,
+            4,
+            -0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            20
+          ]
+        },
+        {
+          "t": 2.5,
+          "pos": [
+            0.5,
+            2.2,
+            -0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "t": 5.168,
+          "pos": [
+            -0.8,
+            1,
+            -0.3
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [],
+  "events": [
+    {
+      "id": "lounge",
+      "kind": "hold",
+      "subjects": [
+        "cat"
+      ],
+      "requirement": "lounge",
+      "start": 0,
+      "end": 5.168
+    },
+    {
+      "id": "swoop",
+      "kind": "motion",
+      "subjects": [
+        "bird1",
+        "bird2"
+      ],
+      "actors": [
+        "bird1",
+        "bird2"
+      ],
+      "requirement": "swoop",
+      "start": 0,
+      "end": 5.168,
+      "direction": "down",
+      "after": "lounge",
+      "frame_exit": true
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

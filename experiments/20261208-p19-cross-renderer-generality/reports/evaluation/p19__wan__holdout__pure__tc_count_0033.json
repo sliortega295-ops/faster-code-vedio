@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_count_0033",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "5f5281a7321abbfce7bc48e95376ca940429cf490ad4a29c53e525fd0d4c0419",
+  "prompt_sha256": "908930d75bf8e5e47a35b9fa59c3ec43340511980d4dc135c4e14487d1483629",
+  "request_sha256": "98cb50d1846d514dd4cc5b6c953678d42db6406914dd154cc017ccbba8b88657",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "98cb50d1846d514dd4cc5b6c953678d42db6406914dd154cc017ccbba8b88657",
+      "usage": {
+        "input_tokens": 2348,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.035576567053795,
+      "finished_at": "2026-12-08T21:22:28.169365+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:20.133689+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt specifies exactly two motorcycles, but the video consistently shows a large group of many motorcycles (e.g., 6+ in the foreground plus more parked on the left) gliding down the highway. The count is fundamentally wrong. The highway setting and the gliding motion are present, and the scene is visually stable, but the core subject count is contradicted.",
+    "score": 0.375,
+    "pass": false
+  },
+  "api_wall_seconds": 8.03627772256732,
+  "wall_seconds": 8.321512762457132,
+  "finished_at": "2026-12-08T21:22:28.169991+00:00",
+  "usage": {
+    "input_tokens": 2348,
+    "cached_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0033",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_count_0033/candidate.mp4"
+}

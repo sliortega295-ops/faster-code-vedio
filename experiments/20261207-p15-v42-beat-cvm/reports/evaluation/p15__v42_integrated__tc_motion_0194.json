@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_integrated__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "fed215b328d152c4e2aabdb7d02dcc99ec159c58590220efe83e9517dd4da0e4",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "0ce62d590e74defe1d6052c5bd8780d82d969d51904de8390046cbffce4657f3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "0ce62d590e74defe1d6052c5bd8780d82d969d51904de8390046cbffce4657f3",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.785217676311731,
+      "finished_at": "2026-12-07T18:32:32.988072+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:32:25.202792+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows the opposite of the prompt. The black statue is lowered by the crane and placed onto the green pedestal, while the blue ceramic vase is lifted upwards and floats in the air. The prompt required the statue to be lowered from the pedestal and the vase to be lifted, which is not what happens. The subjects (statue, vase, crane, pedestal) are present and visually coherent, but the core actions and their relationship to the pedestal are reversed.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 7.786562208086252,
+  "wall_seconds": 7.924762811511755,
+  "finished_at": "2026-12-07T18:32:32.989373+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__tc_motion_0194/candidate.mp4"
+}

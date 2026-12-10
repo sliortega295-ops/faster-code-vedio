@@ -1,0 +1,144 @@
+{
+  "placements": [
+    {
+      "id": "m1",
+      "pos": [
+        -1.1,
+        0.35,
+        -3
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "support": "ground",
+      "visible": true,
+      "windows": [
+        [
+          0,
+          5.16
+        ]
+      ]
+    },
+    {
+      "id": "m2",
+      "pos": [
+        1.1,
+        0.35,
+        -3
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "support": "ground",
+      "visible": true,
+      "windows": [
+        [
+          0,
+          5.16
+        ]
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "m1",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1.1,
+            0.35,
+            -3
+          ],
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            -1.1,
+            0.35,
+            1.0
+          ],
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            1.1,
+            0.35,
+            -3
+          ],
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            1.1,
+            0.35,
+            1.0
+          ],
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "separated",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "gap": 0.4
+    }
+  ],
+  "events": [
+    {
+      "id": "glide",
+      "kind": "motion",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "actors": [
+        "m1",
+        "m2"
+      ],
+      "requirement": "glide",
+      "start": 0,
+      "end": 5.16,
+      "direction": "down",
+      "after": "glide",
+      "frame_exit": false
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "front"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "inventory_ids": [
+    "kite1",
+    "kite2",
+    "balloon"
+  ],
+  "requirements": [
+    {
+      "id": "soar1",
+      "kind": "motion",
+      "subjects": [
+        "kite1"
+      ],
+      "description": "soars high",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "soar2",
+      "kind": "motion",
+      "subjects": [
+        "kite2"
+      ],
+      "description": "soars high",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "drift",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "description": "drifts in the breeze",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ],
+  "covered_requirements": [
+    "drift",
+    "soar1",
+    "soar2"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "front"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "soar1",
+      "kind": "motion",
+      "subjects": [
+        "kite1"
+      ],
+      "actors": [
+        "kite1"
+      ],
+      "requirement": "soar1",
+      "start": 0,
+      "end": 5,
+      "direction": "up",
+      "after": "soar2",
+      "frame_exit": false,
+      "evidence": [
+        "kite1"
+      ]
+    },
+    {
+      "id": "soar2",
+      "kind": "motion",
+      "subjects": [
+        "kite2"
+      ],
+      "actors": [
+        "kite2"
+      ],
+      "requirement": "soar2",
+      "start": 0,
+      "end": 5,
+      "direction": "up",
+      "after": "soar1",
+      "frame_exit": false,
+      "evidence": [
+        "kite2"
+      ]
+    },
+    {
+      "id": "drift",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "actors": [
+        "balloon"
+      ],
+      "requirement": "drift",
+      "start": 0,
+      "end": 5,
+      "direction": "right",
+      "after": "soar1",
+      "frame_exit": false,
+      "evidence": [
+        "balloon"
+      ]
+    }
+  ],
+  "palette": {
+    "balloon": "red",
+    "kite1": "lime",
+    "kite2": "teal"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "kite1",
+    "kite2",
+    "balloon"
+  ],
+  "directional_events": [
+    "soar1",
+    "soar2",
+    "drift"
+  ],
+  "environment_audit": {
+    "all_foreground_free": true,
+    "ground_required": false,
+    "grounded_foreground": false,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": false,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

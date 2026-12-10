@@ -1,0 +1,370 @@
+{
+  "placements": [
+    {
+      "id": "girl",
+      "pos": [
+        -1,
+        0.8,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "elephant",
+      "pos": [
+        2,
+        1,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "girl",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            -1,
+            0.8,
+            0
+          ]
+        },
+        {
+          "t": 1.3,
+          "pos": [
+            -1.55,
+            0.8,
+            0
+          ]
+        },
+        {
+          "t": 2.6,
+          "pos": [
+            -2.1,
+            0.8,
+            0
+          ]
+        },
+        {
+          "t": 3.9,
+          "pos": [
+            -2.65,
+            0.8,
+            0
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            -3.2,
+            0.8,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "leg_l",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                -35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.6,
+              "rotation": [
+                35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.9,
+              "rotation": [
+                -35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                35,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                -35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.6,
+              "rotation": [
+                -35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.9,
+              "rotation": [
+                35,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                -35,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arm_l",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                -25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.6,
+              "rotation": [
+                -25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.9,
+              "rotation": [
+                25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                -25,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arm_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                -25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.6,
+              "rotation": [
+                25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.9,
+              "rotation": [
+                -25,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                25,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "torso",
+          "keys": [
+            {
+              "t": 0,
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 0.65,
+              "offset": [
+                0,
+                0.05,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.95,
+              "offset": [
+                0,
+                0.05,
+                0
+              ]
+            },
+            {
+              "t": 2.6,
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.25,
+              "offset": [
+                0,
+                0.05,
+                0
+              ]
+            },
+            {
+              "t": 3.9,
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 4.55,
+              "offset": [
+                0,
+                0.05,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "left_of",
+      "subjects": [
+        "girl",
+        "elephant"
+      ],
+      "requirement": "left_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "walk",
+      "kind": "motion",
+      "subjects": [
+        "girl"
+      ],
+      "actors": [
+        "girl"
+      ],
+      "requirement": "walk",
+      "start": 0,
+      "end": 5.16,
+      "direction": "left",
+      "after": "left_of",
+      "frame_exit": false
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "elephant"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

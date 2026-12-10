@@ -1,0 +1,4340 @@
+{
+  "stage": "P7.5",
+  "status": "COMPLETE",
+  "at": "2026-12-04T14:05:29.747041+00:00",
+  "new_method": "h3_fullframe_ref",
+  "only_new_jobs": 8,
+  "reused_old_rows": 24,
+  "old_arms_unchanged_verified": true,
+  "frozen_pairs_sha256": "636703a1f703c99a474eeda1d68843cde3e8ad7ccb30f8f0926b44238f1c4a7a",
+  "frozen_protocol_sha256": "99d4d3ee57d098816e704e8fa96c0b3da5b26f93ebd63abdbb3160bf4c1c0a30",
+  "rows": [
+    {
+      "pilot": "tc_spatial_0103",
+      "category": "spatial_relationships",
+      "difficulty": "Medium",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__tc_spatial_0103",
+          "generation_status": "PASS",
+          "original_score": 0.2,
+          "strict_pass": false,
+          "calibrated_score": 0.2,
+          "calibrated_pass": false,
+          "vlm_score": 0.4375,
+          "vlm_pass": false,
+          "style_score": 0.9375,
+          "naturalness": 4,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits high visual fidelity with realistic material textures on the wicker basket and fabric envelope. The lighting is consistent with a sunset scene, featuring natural gradients and appropriate backlighting. The motion and interaction between the passengers and the balloon controls appear natural and fluid, with no visible artifacts or signs of synthetic generation.",
+            "score": 0.9375
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_spatial_0103.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 547449,
+            "sha256": "b736a55246b68fa6cdc91522083f438582de972440b7d8d7f6803e08474a38ef"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_spatial_0103",
+          "generation_status": "PASS",
+          "original_score": 1.0,
+          "strict_pass": true,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "vlm_score": 0.875,
+          "vlm_pass": false,
+          "style_score": 0.0,
+          "naturalness": 0,
+          "appearance": {
+            "material_detail": 0,
+            "lighting_coherence": 0,
+            "naturalness": 0,
+            "freedom_from_flat_proxy_artifacts": 0,
+            "reason": "The video consists of static, 2D flat-color silhouettes (a red sheep and a black hot air balloon) against a solid tan background. There is no material detail, texture, or realistic lighting. The appearance is entirely that of a flat proxy or vector graphic, lacking any naturalistic qualities.",
+            "score": 0.0
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_spatial_0103/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 99016,
+            "sha256": "9759a41666c57a38b0ac15a7c6c1f5020508765815ed8412d2bf5b5d8f73c130"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_spatial_0103",
+          "generation_status": "PASS",
+          "original_score": 1.0,
+          "strict_pass": true,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "vlm_score": 0.9375,
+          "vlm_pass": true,
+          "style_score": 0.3125,
+          "naturalness": 1,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 1,
+            "naturalness": 1,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video features a hot air balloon and a sheep that appear to be 2D cutouts or flat proxies composited onto a solid, featureless background. The sheep, in particular, has a distinct 'sticker' look with hard edges and no interaction with the environment, such as casting a shadow on the balloon or being affected by the same atmospheric haze. The lighting on the subjects does not convincingly match the implied ambient light of the scene, and the overall composition lacks depth and realism, resembling a simple graphic animation rather than a realistic video.",
+            "score": 0.3125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_spatial_0103/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 253214,
+            "sha256": "f77209518d3581fc6c8fadea1714778898397459f5270b34a0cb27cd8ffa6a74"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__tc_spatial_0103",
+          "generation_status": "PASS",
+          "original_score": 0.2375,
+          "calibrated_score": 0.2375,
+          "vlm_score": 0.25,
+          "style_score": 0.9375,
+          "naturalness": 4,
+          "strict_pass": false,
+          "calibrated_pass": false,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a high level of visual fidelity with realistic lighting and material properties. The hot air balloons exhibit clear fabric textures, vertical gores, and accurate volumetric shading consistent with a low-angle sunset light source. The internal burner flames are visible and coherent with the environment. The sky features a smooth, natural gradient without banding or artificial artifacts. The overall appearance is highly natural and free from flat or proxy-like rendering issues.",
+            "score": 0.9375
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_spatial_0103/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 283502,
+            "sha256": "8d82955ce6849fe32fe874440ee48a2753db9321b273ee92367c21f0fd615fa9"
+          },
+          "service_seconds": 323.87032535423833,
+          "torch_peak": {
+            "allocated_mib": 85465.8056640625,
+            "reserved_mib": 91664.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7357,
+              5120
+            ],
+            "full_text": [
+              1,
+              10471,
+              5120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "category": "motion_binding",
+      "difficulty": "Medium",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__tc_motion_0007",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 1.0,
+          "naturalness": 4,
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of photorealism. The puppy's fur is rendered with individual strands and natural movement, while the blue ball displays realistic surface texture and specular highlights. The wooden floor reflects light coherently, and the depth of field shifts naturally as the camera tracks the action, creating a convincing sense of space without visible AI artifacts or flat textures.",
+            "score": 1.0
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_motion_0007.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1104932,
+            "sha256": "a83605ffb71e31c77bea9a9b09717d607650e6b9bc2bac3524115b79d2486a47"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_motion_0007",
+          "generation_status": "PASS",
+          "original_score": 0.1389885906861207,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.5625,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a 3D-rendered scene with a black sphere and a red puppy on a plain beige background. The materials are simple and lack fine texture, appearing somewhat matte and uniform. Lighting is consistent with soft shadows, but the overall aesthetic is stylized and artificial rather than realistic. The puppy's movement is animated but not lifelike, and the flat, featureless background contributes to a proxy-like, non-natural appearance.",
+            "score": 0.5625
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_motion_0007/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 140332,
+            "sha256": "fcfddfb84d14197391900e1c284b8101e5518a8b7557184df51a800c4c24fa7b"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_motion_0007",
+          "generation_status": "PASS",
+          "original_score": 0.13585734144549502,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.5625,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a 3D-rendered scene with a black ball and a red puppy on a plain beige background. The materials are simple and lack fine texture, appearing somewhat flat and plastic-like, particularly the red puppy which looks like a solid-colored model. Lighting is consistent and coherent, casting soft shadows that ground the objects, but the overall aesthetic is minimal and artificial rather than realistic. The scene is free from complex environmental details, giving it a clean but sterile look.",
+            "score": 0.5625
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_motion_0007/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 161087,
+            "sha256": "4e3e80182c2a4f34001531e05c5ec2545b1ee3eb77d7fa289938003d1b0d72fd"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__tc_motion_0007",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "calibrated_score": null,
+          "vlm_score": 0.25,
+          "style_score": 0.6875,
+          "naturalness": 2,
+          "strict_pass": false,
+          "calibrated_pass": null,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 3,
+            "reason": "The video features a realistic indoor setting with good lighting and depth of field. The ball has a convincing rubber texture. However, the appearance of the puppy is highly inconsistent and unnatural; it starts as a bright red, almost neon-colored dog and then abruptly changes to a standard golden/cream color in later frames. This severe color shift and the slightly 'plastic' or over-saturated look of the red dog significantly detract from the overall realism and naturalness, despite the otherwise high-quality rendering of the environment and the ball.",
+            "score": 0.6875
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_motion_0007/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 842166,
+            "sha256": "032a74cf0cee14bf36297349251f56e66eec6c20ee0a9b03d72344ae822fc1a3"
+          },
+          "service_seconds": 351.47322341427207,
+          "torch_peak": {
+            "allocated_mib": 85465.345703125,
+            "reserved_mib": 91664.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7356,
+              5120
+            ],
+            "full_text": [
+              1,
+              10470,
+              5120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "pilot": "tc_count_0190",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__tc_count_0190",
+          "generation_status": "PASS",
+          "original_score": 0.53125,
+          "strict_pass": false,
+          "calibrated_score": 0.53125,
+          "calibrated_pass": false,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.9375,
+          "naturalness": 4,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of realism with consistent, natural daylighting and a coherent sky gradient. The kites and balloon display appropriate material properties, such as the slight translucency of the kite fabric and the volume of the balloon, without appearing flat or artificially rendered. The motion and interaction with the implied breeze look natural, and there are no visible artifacts suggesting a low-quality proxy or synthetic generation.",
+            "score": 0.9375
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0190.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 398628,
+            "sha256": "74367cc063fd33baea3642aa3cc9cc2a1f2070f6b8f89b25e1274104ff0ce90e"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_count_0190",
+          "generation_status": "PASS",
+          "original_score": 0.375,
+          "strict_pass": false,
+          "calibrated_score": 0.375,
+          "calibrated_pass": false,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.5,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 2,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a completely flat, uniform beige background with no texture, clouds, or atmospheric depth, making the scene look like a digital composite or 2D animation rather than a realistic sky. The kites and balloon appear as flat, cut-out shapes with sharp, unblurred edges and lack realistic lighting, shadows, or material texture, resulting in a low level of visual realism and detail.",
+            "score": 0.5
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_count_0190/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 204870,
+            "sha256": "bbd132a834d63e293ef7ded17529cc0904fcd232e0074dc01de1d89512505e72"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_count_0190",
+          "generation_status": "PASS",
+          "original_score": 0.5,
+          "strict_pass": false,
+          "calibrated_score": 0.5,
+          "calibrated_pass": false,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.5,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 2,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 2,
+            "reason": "The video features a completely flat, uniform beige background that lacks any atmospheric depth, clouds, or texture, making the scene look like a 2D cutout or composite rather than a real sky. The kites and balloon appear as static, flat sprites with no realistic lighting, shadows, or material texture, resulting in a low level of visual fidelity and naturalness.",
+            "score": 0.5
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0190/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 219156,
+            "sha256": "5afd55dbbac17d3c102bf60e74f8261f56dbc7351e6e812d6421b5609c017c37"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__tc_count_0190",
+          "generation_status": "PASS",
+          "original_score": 0.09375,
+          "calibrated_score": 0.09375,
+          "vlm_score": 0.75,
+          "style_score": 0.9375,
+          "naturalness": 4,
+          "strict_pass": false,
+          "calibrated_pass": false,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a high level of realism with consistent lighting and natural movement. The kites and balloons exhibit appropriate material properties, such as the fabric of the kites and the inflated texture of the balloons, without any visible flat or proxy artifacts. The sky gradient and object interactions appear seamless and physically plausible.",
+            "score": 0.9375
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_count_0190/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 330824,
+            "sha256": "28f0f8bd8859d6fd5f2fc133d336abc80ad4d4b5858c05c5fa4868db9d8cfbcb"
+          },
+          "service_seconds": 322.9502548960348,
+          "torch_peak": {
+            "allocated_mib": 85472.27880859375,
+            "reserved_mib": 91666.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7370,
+              5120
+            ],
+            "full_text": [
+              1,
+              10484,
+              5120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "pilot": "tc_count_0109",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__tc_count_0109",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "calibrated_score": 0.0,
+          "calibrated_pass": false,
+          "vlm_score": 0.75,
+          "vlm_pass": false,
+          "style_score": 1.0,
+          "naturalness": 4,
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of realism with consistent material properties, such as the texture of the clothing, the wet paint on the canvas, and the wooden floor. Lighting is coherent and natural, with soft shadows and no flickering. The subjects move naturally, and there are no visible artifacts, warping, or 'flat' proxy-like appearances, maintaining a high-quality, realistic aesthetic throughout the sequence.",
+            "score": 1.0
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__tc_count_0109.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 766920,
+            "sha256": "afee8c1fbfef80230576f8828f22b0a7b0a8ed7cd39368e170427785873b243d"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__tc_count_0109",
+          "generation_status": "PASS",
+          "original_score": 0.5,
+          "strict_pass": false,
+          "calibrated_score": 0.5,
+          "calibrated_pass": false,
+          "vlm_score": 0.5625,
+          "vlm_pass": false,
+          "style_score": 0.125,
+          "naturalness": 0,
+          "appearance": {
+            "material_detail": 0,
+            "lighting_coherence": 2,
+            "naturalness": 0,
+            "freedom_from_flat_proxy_artifacts": 0,
+            "reason": "The video is a 2D flat vector animation, not a realistic render. It features solid, untextured colors with no material properties, shadows, or depth, resulting in a completely flat appearance. The figures are abstract silhouettes, making the scene highly unnatural and entirely composed of flat proxy artifacts.",
+            "score": 0.125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__tc_count_0109/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 458868,
+            "sha256": "568822711162b77eff4311f3900f07edf37ebb30a2b2b792f8e520c272a11b77"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__tc_count_0109",
+          "generation_status": "PASS",
+          "original_score": 0.875,
+          "strict_pass": true,
+          "calibrated_score": 1.0,
+          "calibrated_pass": true,
+          "vlm_score": 1.0,
+          "vlm_pass": true,
+          "style_score": 0.875,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 4,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality, realistic rendering of the subjects and environment. The lighting is soft and consistent, and the materials, such as the fabric of the clothing and the texture of the paint on the canvas, are well-defined. The faces and hair of the children look natural and detailed, avoiding the common 'plastic' or overly smooth look of lower-quality AI generation. There are no obvious flat or proxy-like artifacts; the scene has good depth and realistic interaction with the environment.",
+            "score": 0.875
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__tc_count_0109/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 915857,
+            "sha256": "708ff976d12bbaa614db8ac443bd970da064d64e133473e5cb0bd9b43ca5aa76"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__tc_count_0109",
+          "generation_status": "PASS",
+          "original_score": 1.0,
+          "calibrated_score": 1.0,
+          "vlm_score": 1.0,
+          "style_score": 1.0,
+          "naturalness": 4,
+          "strict_pass": true,
+          "calibrated_pass": true,
+          "vlm_pass": true,
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of realism with consistent material properties, such as the texture of the clothing, the wet paint on the canvas, and the hair of the subjects. Lighting is coherent and stable across frames, with no unnatural flickering or shifts. The subjects and objects maintain natural, fluid motion without the tell-tale signs of AI generation, such as morphing, warping, or flat, proxy-like artifacts. The overall visual quality is indistinguishable from a real-world recording.",
+            "score": 1.0
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__tc_count_0109/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1016334,
+            "sha256": "0e4e5132c63959f005218bf67471ffa08bf8d92dafa0cd437b6f6ac7a7bcdc81"
+          },
+          "service_seconds": 341.4265909145276,
+          "torch_peak": {
+            "allocated_mib": 85472.23974609375,
+            "reserved_mib": 91664.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7371,
+              5120
+            ],
+            "full_text": [
+              1,
+              10485,
+              5120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "category": "VGIF",
+      "difficulty": "Hard",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__vg_sample_0141",
+          "generation_status": "PASS",
+          "original_score": 0.8166666666666667,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.8166666666666667,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video presents a highly coherent and realistic studio environment. The lighting is soft and consistent, matching the visible softbox, and the materials of the sneakers, ribbon, and clothing appear natural with appropriate textures. The scene lacks obvious AI artifacts, flat proxy surfaces, or unnatural blending, resulting in a clean, professional product video aesthetic.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0141.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 405891,
+            "sha256": "0a44d515f7723f702f982bc96057dc3eb4f20875963cdfd290e7d2800badc2a9"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__vg_sample_0141",
+          "generation_status": "PASS",
+          "original_score": 0.525,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.525,
+          "vlm_pass": false,
+          "style_score": 1.0,
+          "naturalness": 4,
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of photorealism, particularly in the rendering of the sneaker's matte leather texture, the subtle sheen of the satin ribbon, and the realistic skin tones of the stylist's hands. The lighting is consistent and professional, with the softbox creating a coherent, high-key studio environment that matches the minimalist aesthetic. The scene lacks common AI artifacts such as warped geometry, melting textures, or unnatural blending, resulting in a clean and believable product visualization.",
+            "score": 1.0
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__vg_sample_0141/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 501133,
+            "sha256": "c7a2a97ea1a5c906b76bba5936df49158b5dda9dacbb06e8b1f6190946ec73ee"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__vg_sample_0141",
+          "generation_status": "PASS",
+          "original_score": 0.7166666666666667,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.7166666666666667,
+          "vlm_pass": false,
+          "style_score": 1.0,
+          "naturalness": 4,
+          "appearance": {
+            "material_detail": 4,
+            "lighting_coherence": 4,
+            "naturalness": 4,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits high-fidelity rendering with realistic material properties. The matte finish of the sneakers, the texture of the satin ribbon, and the fabric of the stylist's shirt are all rendered with appropriate micro-contrast and surface detail. Lighting is consistent with a studio setup, featuring a clear key light source (softbox) that creates logical highlights and shadows, including the requested catchlight on the shoe. The scene lacks the tell-tale signs of flat proxy geometry, such as uniform lighting, lack of depth, or repetitive textures, presenting a highly natural and professional appearance.",
+            "score": 1.0
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0141/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 747089,
+            "sha256": "e8183df6522c5d0205c24f2c49d8ed152709d08dcdc1f0a903b745d03d13afdf"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__vg_sample_0141",
+          "generation_status": "PASS",
+          "original_score": 0.675,
+          "calibrated_score": null,
+          "vlm_score": 0.675,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "strict_pass": false,
+          "calibrated_pass": null,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video presents a clean, high-quality studio aesthetic with consistent lighting and realistic material rendering. The sneakers, satin ribbon, and fabric shirt exhibit appropriate textures and reflections, while the background softbox and seamless wall maintain visual coherence. There are no obvious flat or proxy-like artifacts; the scene feels three-dimensional and professionally lit, though minor simplifications in hand interaction and subtle motion dynamics keep it from a perfect score.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__vg_sample_0141/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 410348,
+            "sha256": "212936d9fe9f6619fa30a0a0261161ed682eea395b89678543815b4ff4766951"
+          },
+          "service_seconds": 348.5560834656159,
+          "torch_peak": {
+            "allocated_mib": 85559.9599609375,
+            "reserved_mib": 97792.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7480,
+              5120
+            ],
+            "full_text": [
+              1,
+              10594,
+              5120
+            ]
+          },
+          "benchmark_detail": {
+            "benchmark": "VGIF",
+            "score": 0.675,
+            "pass": false,
+            "failure_tags": {
+              "layout": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "category": "VGIF",
+      "difficulty": "Hard",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__vg_sample_0085",
+          "generation_status": "PASS",
+          "original_score": 0.6583333333333333,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.6583333333333333,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video exhibits a high level of visual polish with realistic material rendering, particularly the glossy bowling ball, metallic dumbbell, and translucent water bottles. Lighting is consistent with the gym environment, featuring coherent reflections on the floor and objects. The scene feels natural and ad-like, with a smooth camera tracking the chain reaction. There are no obvious flat or proxy artifacts; objects have volume and interact plausibly with the environment, though some minor inconsistencies in object deformation (e.g., bottles) are present but do not detract significantly from the overall realistic appearance.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__vg_sample_0085.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 921615,
+            "sha256": "97b183b079d28e1f887fbd82c45b2325fdd77e9d1f985df9f299a65de3347b7e"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__vg_sample_0085",
+          "generation_status": "PASS",
+          "original_score": 0.525,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.525,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality material rendering, particularly the glossy black bowling ball and the translucent, colored water bottles which show realistic refraction and specular highlights. The lighting is consistent with an indoor gym environment, casting appropriate reflections on the floor and objects. However, the naturalness is slightly compromised by the somewhat artificial, 'too clean' look of the objects and the slightly stiff, CGI-like motion of the chain reaction. There are no obvious flat proxy artifacts; the objects have volume and interact with the environment convincingly.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__vg_sample_0085/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1807102,
+            "sha256": "e8f06740fc3556b2bfc0e559cb7a1633a665be0e4a37888e30ab2b3b4c8b2d65"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__vg_sample_0085",
+          "generation_status": "PASS",
+          "original_score": 0.75,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.75,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality, realistic materials with convincing reflections on the glossy bowling ball and transparent water bottles. Lighting is consistent with a modern gym environment, and the overall aesthetic is clean and ad-like. However, the dumbbell design is slightly stylized and the phone screen appears somewhat flat, preventing a perfect score.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__vg_sample_0085/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1492169,
+            "sha256": "5dbc25ed47f4553e937617c40279a68f97645cb6ae9a80338aa325a35887e96c"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__vg_sample_0085",
+          "generation_status": "PASS",
+          "original_score": 0.7250000000000001,
+          "calibrated_score": null,
+          "vlm_score": 0.7250000000000001,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "strict_pass": false,
+          "calibrated_pass": null,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features high-quality rendering of materials, with realistic reflections on the glossy bowling ball, metallic dumbbell, and transparent water bottles. Lighting is consistent with the gym environment, featuring clear overhead fixtures and natural shadows. The scene appears natural and well-composed, with no obvious flat or proxy artifacts, maintaining a sleek, ad-style aesthetic throughout.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__vg_sample_0085/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1002588,
+            "sha256": "45434b18e252876b5ab95095bd721ab23d33ddc4b0e12bced584aebb84c42d52"
+          },
+          "service_seconds": 333.1307078363995,
+          "torch_peak": {
+            "allocated_mib": 85589.029296875,
+            "reserved_mib": 100856.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7515,
+              5120
+            ],
+            "full_text": [
+              1,
+              10629,
+              5120
+            ]
+          },
+          "benchmark_detail": {
+            "benchmark": "VGIF",
+            "score": 0.7250000000000001,
+            "pass": false,
+            "failure_tags": {
+              "physical_causal": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "pilot": "phy_133",
+      "category": "PhyGen",
+      "difficulty": "Hard",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__phy_133",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.0,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features a glass bottle with realistic refraction and surface details, set against a rugged rock environment. The lighting is consistent with an outdoor setting, casting appropriate shadows. The motion blur and camera movement are natural, and the bottle's interaction with the environment appears physically plausible. There are no obvious flat or proxy artifacts, and the overall visual quality is high.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_133.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1815712,
+            "sha256": "7193f5c00a24472a3113102f9eb5da1bb5148a46a56fd8398a7c7ddadb5cceba"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__phy_133",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.0,
+          "vlm_pass": false,
+          "style_score": 0.4375,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 2,
+            "lighting_coherence": 2,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video shows a glass bottle and a rock surface with moderate detail, but the lighting is inconsistent, and the overall appearance lacks naturalness. The presence of flat proxy artifacts, such as the abrupt red screen at the end, significantly detracts from the visual quality.",
+            "score": 0.4375
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__phy_133/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1321431,
+            "sha256": "17b4e53b70a0d24ba36445724983273f4522f4c64aa801ae318360865037f0dc"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__phy_133",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.0,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a glass bottle and rock surface with good material fidelity. The glass exhibits realistic refraction, reflections, and transparency, while the rock shows appropriate texture and roughness. Lighting is consistent with an outdoor setting, casting natural shadows and highlights. The scene appears natural and free from obvious flat or proxy artifacts, maintaining a coherent and believable visual presentation throughout.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_133/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 713077,
+            "sha256": "c773a99e626ebc1c1f995c86a1276ecf092f70958862c7e5d003e1d41f7fe05c"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__phy_133",
+          "generation_status": "PASS",
+          "original_score": 0.0,
+          "calibrated_score": null,
+          "vlm_score": 0.0,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "strict_pass": false,
+          "calibrated_pass": null,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video features a glass bottle with a distinct, repeating ribbed texture that is rendered with high fidelity, showing realistic refraction and transparency. The lighting is consistent with an outdoor, late-afternoon setting, casting appropriate shadows and highlights on the glass and the rocky terrain. The motion and interaction with the environment appear natural and physically plausible. There are no obvious flat or proxy-like artifacts; the surfaces have depth and texture, contributing to a convincing visual presentation.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__phy_133/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 1150707,
+            "sha256": "7f9ca4008fb54c91612d0a60bc5454c739aba250bdc808e86fce0ecf4afede62"
+          },
+          "service_seconds": 431.78863287717104,
+          "torch_peak": {
+            "allocated_mib": 85477.58837890625,
+            "reserved_mib": 91666.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7378,
+              5120
+            ],
+            "full_text": [
+              1,
+              10492,
+              5120
+            ]
+          },
+          "benchmark_detail": {
+            "benchmark": "PhyGen",
+            "single": 1,
+            "multi": 0,
+            "video_naturalness": 0,
+            "score": 0.0,
+            "pass": false,
+            "failure_tags": {
+              "physical_key_phenomenon": 1,
+              "physical_causal_order": 1,
+              "physical_naturalness": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "pilot": "phy_008",
+      "category": "PhyGen",
+      "difficulty": "Hard",
+      "methods": {
+        "pure": {
+          "id": "p5__pure__none__phy_008",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.6666666666666666,
+          "vlm_pass": false,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a realistic interaction between a tennis ball and water. The material properties of the fuzzy ball and the liquid surface, including ripples and refraction, are well-rendered. Lighting is consistent and soft. There are no obvious flat or proxy-like artifacts; the object integrates naturally into the scene.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261201-p5-video-first-holdout/artifacts/videos/p5__pure__none__phy_008.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 491603,
+            "sha256": "33e1af8c040a2b7b30430d676585c4366b6ecd498c231e3418d58c89a881adf9"
+          }
+        },
+        "v3": {
+          "id": "p6__v3__qwen__phy_008",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.6666666666666666,
+          "vlm_pass": false,
+          "style_score": 0.3125,
+          "naturalness": 1,
+          "appearance": {
+            "material_detail": 1,
+            "lighting_coherence": 2,
+            "naturalness": 1,
+            "freedom_from_flat_proxy_artifacts": 1,
+            "reason": "The video displays a low-fidelity 3D render with significant visual artifacts. The water is a flat, opaque cyan disc with no surface tension, ripples, or transparency, and the bucket and ball lack realistic material properties (e.g., the bucket is a uniform matte red, the ball's texture is simplistic). The lighting is basic and flat, failing to create a convincing sense of depth or environment, resulting in a highly artificial and 'proxy-like' appearance.",
+            "score": 0.3125
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3__qwen__phy_008/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 77146,
+            "sha256": "8e616566cdacb1c8142f00510b14fd4cc0b46a56560c0a98f5fbf3642649fb47"
+          }
+        },
+        "v3_style": {
+          "id": "p6__v3_style__qwen__phy_008",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "strict_pass": false,
+          "calibrated_score": null,
+          "calibrated_pass": null,
+          "vlm_score": 0.6666666666666666,
+          "vlm_pass": false,
+          "style_score": 0.6875,
+          "naturalness": 2,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 2,
+            "freedom_from_flat_proxy_artifacts": 3,
+            "reason": "The video displays a clean 3D render with good material properties, such as the fuzzy texture of the tennis ball and the glossy finish of the red bucket. However, the water surface is unnaturally flat and opaque, lacking realistic refraction, transparency, or dynamic ripples upon impact, which reduces overall naturalness. The lighting is consistent but simple, and the background is a flat, featureless color, contributing to a slightly artificial look.",
+            "score": 0.6875
+          },
+          "video": {
+            "path": "experiments/20261202-p6_5-qwen-ir-v3_1/artifacts/videos/p6__v3_style__qwen__phy_008/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 91938,
+            "sha256": "31c03ce4642f0924240a2e1c2bd9314e16e6fd02369b16d9ecf7c1ebda9d4efb"
+          }
+        },
+        "h3_fullframe_ref": {
+          "id": "p75__h3_fullframe_ref__phy_008",
+          "generation_status": "PASS",
+          "original_score": 0.6666666666666666,
+          "calibrated_score": null,
+          "vlm_score": 0.6666666666666666,
+          "style_score": 0.8125,
+          "naturalness": 3,
+          "strict_pass": false,
+          "calibrated_pass": null,
+          "vlm_pass": false,
+          "appearance": {
+            "material_detail": 3,
+            "lighting_coherence": 3,
+            "naturalness": 3,
+            "freedom_from_flat_proxy_artifacts": 4,
+            "reason": "The video displays a realistic interaction between a tennis ball and water. The material properties of the fuzzy ball and the reflective, refractive surface of the water are well-rendered. Lighting is consistent, with appropriate highlights on the water's surface and the ball. The scene lacks obvious flat or proxy-like artifacts, presenting a coherent and natural-looking physical simulation.",
+            "score": 0.8125
+          },
+          "video": {
+            "path": "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/videos/p75__h3_fullframe_ref__phy_008/candidate.mp4",
+            "width": 960,
+            "height": 544,
+            "frames": 124,
+            "fps": 24.0,
+            "fps_rational": "24/1",
+            "duration_seconds": 5.166667,
+            "codec": "h264",
+            "pixel_format": "yuv420p",
+            "audio_streams": 1,
+            "audio_codecs": [
+              "aac"
+            ],
+            "bytes": 465547,
+            "sha256": "d81ef521a86b04acff1aae03ef48d482864d68c204a11481c02a0e18742990cf"
+          },
+          "service_seconds": 316.80537575980026,
+          "torch_peak": {
+            "allocated_mib": 85471.0869140625,
+            "reserved_mib": 91666.0
+          },
+          "reference_policy": {
+            "base": [
+              "image"
+            ],
+            "full": [
+              "image",
+              "video"
+            ]
+          },
+          "condition_shapes": {
+            "base_rows": [
+              7232,
+              96
+            ],
+            "full_rows": [
+              26102,
+              96
+            ],
+            "base_text": [
+              1,
+              7368,
+              5120
+            ],
+            "full_text": [
+              1,
+              10482,
+              5120
+            ]
+          },
+          "benchmark_detail": {
+            "benchmark": "PhyGen",
+            "single": 3,
+            "multi": 1,
+            "video_naturalness": 3,
+            "score": 0.6666666666666666,
+            "pass": false,
+            "failure_tags": {
+              "physical_causal_order": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "difficulty": "Medium",
+      "method": "pure",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 0,
+      "cal_passed": 0,
+      "original_score_mean": 0.1828125,
+      "original_score_n": 4,
+      "calibrated_score_mean": 0.24375,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.796875,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.96875,
+      "style_score_n": 4,
+      "naturalness_mean": 4,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Medium",
+      "method": "v3",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 1,
+      "cal_passed": 1,
+      "original_score_mean": 0.5034971476715302,
+      "original_score_n": 4,
+      "calibrated_score_mean": 0.625,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.859375,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.296875,
+      "style_score_n": 4,
+      "naturalness_mean": 1,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Medium",
+      "method": "v3_style",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 2,
+      "cal_passed": 2,
+      "original_score_mean": 0.6277143353613738,
+      "original_score_n": 4,
+      "calibrated_score_mean": 0.8333333333333334,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.984375,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.5625,
+      "style_score_n": 4,
+      "naturalness_mean": 2,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Medium",
+      "method": "h3_fullframe_ref",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 1,
+      "cal_passed": 1,
+      "original_score_mean": 0.3328125,
+      "original_score_n": 4,
+      "calibrated_score_mean": 0.44375,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.5625,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.890625,
+      "style_score_n": 4,
+      "naturalness_mean": 3.5,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Hard",
+      "method": "pure",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 0,
+      "cal_passed": 0,
+      "original_score_mean": 0.5354166666666667,
+      "original_score_n": 4,
+      "calibrated_score_mean": null,
+      "calibrated_score_n": 0,
+      "vlm_score_mean": 0.5354166666666667,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.8125,
+      "style_score_n": 4,
+      "naturalness_mean": 3,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Hard",
+      "method": "v3",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 0,
+      "cal_passed": 0,
+      "original_score_mean": 0.4291666666666667,
+      "original_score_n": 4,
+      "calibrated_score_mean": null,
+      "calibrated_score_n": 0,
+      "vlm_score_mean": 0.4291666666666667,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.640625,
+      "style_score_n": 4,
+      "naturalness_mean": 2.5,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Hard",
+      "method": "v3_style",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 0,
+      "cal_passed": 0,
+      "original_score_mean": 0.5333333333333333,
+      "original_score_n": 4,
+      "calibrated_score_mean": null,
+      "calibrated_score_n": 0,
+      "vlm_score_mean": 0.5333333333333333,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.828125,
+      "style_score_n": 4,
+      "naturalness_mean": 3,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "Hard",
+      "method": "h3_fullframe_ref",
+      "planned": 4,
+      "delivered": 4,
+      "strict_passed": 0,
+      "cal_passed": 0,
+      "original_score_mean": 0.5166666666666667,
+      "original_score_n": 4,
+      "calibrated_score_mean": null,
+      "calibrated_score_n": 0,
+      "vlm_score_mean": 0.5166666666666667,
+      "vlm_score_n": 4,
+      "style_score_mean": 0.8125,
+      "style_score_n": 4,
+      "naturalness_mean": 3,
+      "naturalness_n": 4
+    },
+    {
+      "difficulty": "All8",
+      "method": "pure",
+      "planned": 8,
+      "delivered": 8,
+      "strict_passed": 0,
+      "cal_passed": 0,
+      "original_score_mean": 0.35911458333333335,
+      "original_score_n": 8,
+      "calibrated_score_mean": 0.24375,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.6661458333333333,
+      "vlm_score_n": 8,
+      "style_score_mean": 0.890625,
+      "style_score_n": 8,
+      "naturalness_mean": 3.5,
+      "naturalness_n": 8
+    },
+    {
+      "difficulty": "All8",
+      "method": "v3",
+      "planned": 8,
+      "delivered": 8,
+      "strict_passed": 1,
+      "cal_passed": 1,
+      "original_score_mean": 0.46633190716909845,
+      "original_score_n": 8,
+      "calibrated_score_mean": 0.625,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.6442708333333333,
+      "vlm_score_n": 8,
+      "style_score_mean": 0.46875,
+      "style_score_n": 8,
+      "naturalness_mean": 1.75,
+      "naturalness_n": 8
+    },
+    {
+      "difficulty": "All8",
+      "method": "v3_style",
+      "planned": 8,
+      "delivered": 8,
+      "strict_passed": 2,
+      "cal_passed": 2,
+      "original_score_mean": 0.5805238343473536,
+      "original_score_n": 8,
+      "calibrated_score_mean": 0.8333333333333334,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.7588541666666666,
+      "vlm_score_n": 8,
+      "style_score_mean": 0.6953125,
+      "style_score_n": 8,
+      "naturalness_mean": 2.5,
+      "naturalness_n": 8
+    },
+    {
+      "difficulty": "All8",
+      "method": "h3_fullframe_ref",
+      "planned": 8,
+      "delivered": 8,
+      "strict_passed": 1,
+      "cal_passed": 1,
+      "original_score_mean": 0.42473958333333334,
+      "original_score_n": 8,
+      "calibrated_score_mean": 0.44375,
+      "calibrated_score_n": 3,
+      "vlm_score_mean": 0.5395833333333333,
+      "vlm_score_n": 8,
+      "style_score_mean": 0.8515625,
+      "style_score_n": 8,
+      "naturalness_mean": 3.25,
+      "naturalness_n": 8
+    }
+  ],
+  "paired_statistics": [
+    {
+      "metric": "original_score",
+      "difficulty": "Medium",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.1828125,
+      "new_mean": 0.3328125,
+      "delta": 0.15,
+      "improved": 2,
+      "worse": 1,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.2,
+          "new": 0.2375,
+          "delta": 0.03749999999999998
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.53125,
+          "new": 0.09375,
+          "delta": -0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.0,
+          "new": 1.0,
+          "delta": 1.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "Medium",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 3,
+      "base_mean": 0.24375,
+      "new_mean": 0.44375,
+      "delta": 0.19999999999999998,
+      "improved": 2,
+      "worse": 1,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.2,
+          "new": 0.2375,
+          "delta": 0.03749999999999998
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.53125,
+          "new": 0.09375,
+          "delta": -0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.0,
+          "new": 1.0,
+          "delta": 1.0
+        }
+      ]
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "Medium",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.796875,
+      "new_mean": 0.5625,
+      "delta": -0.234375,
+      "improved": 1,
+      "worse": 3,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.4375,
+          "new": 0.25,
+          "delta": -0.1875
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.25,
+          "delta": -0.75
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 1.0,
+          "new": 0.75,
+          "delta": -0.25
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.75,
+          "new": 1.0,
+          "delta": 0.25
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "Medium",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.96875,
+      "new_mean": 0.890625,
+      "delta": -0.078125,
+      "improved": 0,
+      "worse": 1,
+      "equal": 3,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.9375,
+          "new": 0.9375,
+          "delta": 0.0
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.6875,
+          "delta": -0.3125
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.9375,
+          "new": 0.9375,
+          "delta": 0.0
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 1.0,
+          "new": 1.0,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "Medium",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 4,
+      "new_mean": 3.5,
+      "delta": -0.5,
+      "improved": 0,
+      "worse": 1,
+      "equal": 3,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 4,
+          "new": 4,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 4,
+          "new": 2,
+          "delta": -2
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 4,
+          "new": 4,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 4,
+          "new": 4,
+          "delta": 0
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "Hard",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.5354166666666667,
+      "new_mean": 0.5166666666666667,
+      "delta": -0.01874999999999996,
+      "improved": 1,
+      "worse": 1,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.8166666666666667,
+          "new": 0.675,
+          "delta": -0.1416666666666666
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.6583333333333333,
+          "new": 0.7250000000000001,
+          "delta": 0.06666666666666676
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "Hard",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 0,
+      "base_mean": null,
+      "new_mean": null,
+      "delta": null,
+      "improved": 0,
+      "worse": 0,
+      "equal": 0,
+      "cases": []
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "Hard",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.5354166666666667,
+      "new_mean": 0.5166666666666667,
+      "delta": -0.01874999999999996,
+      "improved": 1,
+      "worse": 1,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.8166666666666667,
+          "new": 0.675,
+          "delta": -0.1416666666666666
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.6583333333333333,
+          "new": 0.7250000000000001,
+          "delta": 0.06666666666666676
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "Hard",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.8125,
+      "new_mean": 0.8125,
+      "delta": 0.0,
+      "improved": 0,
+      "worse": 0,
+      "equal": 4,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "Hard",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 3,
+      "new_mean": 3,
+      "delta": 0,
+      "improved": 0,
+      "worse": 0,
+      "equal": 4,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "All8",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.35911458333333335,
+      "new_mean": 0.42473958333333334,
+      "delta": 0.06562500000000002,
+      "improved": 3,
+      "worse": 2,
+      "equal": 3,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.2,
+          "new": 0.2375,
+          "delta": 0.03749999999999998
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.53125,
+          "new": 0.09375,
+          "delta": -0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.0,
+          "new": 1.0,
+          "delta": 1.0
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.8166666666666667,
+          "new": 0.675,
+          "delta": -0.1416666666666666
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.6583333333333333,
+          "new": 0.7250000000000001,
+          "delta": 0.06666666666666676
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "All8",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 3,
+      "base_mean": 0.24375,
+      "new_mean": 0.44375,
+      "delta": 0.19999999999999998,
+      "improved": 2,
+      "worse": 1,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.2,
+          "new": 0.2375,
+          "delta": 0.03749999999999998
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.53125,
+          "new": 0.09375,
+          "delta": -0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.0,
+          "new": 1.0,
+          "delta": 1.0
+        }
+      ]
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "All8",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.6661458333333333,
+      "new_mean": 0.5395833333333333,
+      "delta": -0.12656249999999997,
+      "improved": 2,
+      "worse": 4,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.4375,
+          "new": 0.25,
+          "delta": -0.1875
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.25,
+          "delta": -0.75
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 1.0,
+          "new": 0.75,
+          "delta": -0.25
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.75,
+          "new": 1.0,
+          "delta": 0.25
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.8166666666666667,
+          "new": 0.675,
+          "delta": -0.1416666666666666
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.6583333333333333,
+          "new": 0.7250000000000001,
+          "delta": 0.06666666666666676
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "All8",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.890625,
+      "new_mean": 0.8515625,
+      "delta": -0.0390625,
+      "improved": 0,
+      "worse": 1,
+      "equal": 7,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.9375,
+          "new": 0.9375,
+          "delta": 0.0
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.6875,
+          "delta": -0.3125
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.9375,
+          "new": 0.9375,
+          "delta": 0.0
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 1.0,
+          "new": 1.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "All8",
+      "base": "pure",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 3.5,
+      "new_mean": 3.25,
+      "delta": -0.25,
+      "improved": 0,
+      "worse": 1,
+      "equal": 7,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 4,
+          "new": 4,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 4,
+          "new": 2,
+          "delta": -2
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 4,
+          "new": 4,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 4,
+          "new": 4,
+          "delta": 0
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "Medium",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.5034971476715302,
+      "new_mean": 0.3328125,
+      "delta": -0.17068464767153016,
+      "improved": 1,
+      "worse": 3,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.1389885906861207,
+          "new": 0.0,
+          "delta": -0.1389885906861207
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.375,
+          "new": 0.09375,
+          "delta": -0.28125
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.5,
+          "new": 1.0,
+          "delta": 0.5
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "Medium",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 3,
+      "base_mean": 0.625,
+      "new_mean": 0.44375,
+      "delta": -0.18125,
+      "improved": 1,
+      "worse": 2,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.375,
+          "new": 0.09375,
+          "delta": -0.28125
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.5,
+          "new": 1.0,
+          "delta": 0.5
+        }
+      ]
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "Medium",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.859375,
+      "new_mean": 0.5625,
+      "delta": -0.296875,
+      "improved": 1,
+      "worse": 3,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.875,
+          "new": 0.25,
+          "delta": -0.625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.25,
+          "delta": -0.75
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 1.0,
+          "new": 0.75,
+          "delta": -0.25
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.5625,
+          "new": 1.0,
+          "delta": 0.4375
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "Medium",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.296875,
+      "new_mean": 0.890625,
+      "delta": 0.59375,
+      "improved": 4,
+      "worse": 0,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.0,
+          "new": 0.9375,
+          "delta": 0.9375
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.5625,
+          "new": 0.6875,
+          "delta": 0.125
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.9375,
+          "delta": 0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.125,
+          "new": 1.0,
+          "delta": 0.875
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "Medium",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 1,
+      "new_mean": 3.5,
+      "delta": 2.5,
+      "improved": 3,
+      "worse": 0,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0,
+          "new": 4,
+          "delta": 4
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 2,
+          "new": 2,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 2,
+          "new": 4,
+          "delta": 2
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0,
+          "new": 4,
+          "delta": 4
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "Hard",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.4291666666666667,
+      "new_mean": 0.5166666666666667,
+      "delta": 0.08750000000000002,
+      "improved": 2,
+      "worse": 0,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.525,
+          "new": 0.675,
+          "delta": 0.15000000000000002
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.525,
+          "new": 0.7250000000000001,
+          "delta": 0.20000000000000007
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "Hard",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 0,
+      "base_mean": null,
+      "new_mean": null,
+      "delta": null,
+      "improved": 0,
+      "worse": 0,
+      "equal": 0,
+      "cases": []
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "Hard",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.4291666666666667,
+      "new_mean": 0.5166666666666667,
+      "delta": 0.08750000000000002,
+      "improved": 2,
+      "worse": 0,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.525,
+          "new": 0.675,
+          "delta": 0.15000000000000002
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.525,
+          "new": 0.7250000000000001,
+          "delta": 0.20000000000000007
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "Hard",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.640625,
+      "new_mean": 0.8125,
+      "delta": 0.171875,
+      "improved": 2,
+      "worse": 1,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 1.0,
+          "new": 0.8125,
+          "delta": -0.1875
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.4375,
+          "new": 0.8125,
+          "delta": 0.375
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.3125,
+          "new": 0.8125,
+          "delta": 0.5
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "Hard",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 2.5,
+      "new_mean": 3,
+      "delta": 0.5,
+      "improved": 2,
+      "worse": 1,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 4,
+          "new": 3,
+          "delta": -1
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 2,
+          "new": 3,
+          "delta": 1
+        },
+        {
+          "pilot": "phy_008",
+          "base": 1,
+          "new": 3,
+          "delta": 2
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "All8",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.46633190716909845,
+      "new_mean": 0.42473958333333334,
+      "delta": -0.04159232383576507,
+      "improved": 3,
+      "worse": 3,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.1389885906861207,
+          "new": 0.0,
+          "delta": -0.1389885906861207
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.375,
+          "new": 0.09375,
+          "delta": -0.28125
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.5,
+          "new": 1.0,
+          "delta": 0.5
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.525,
+          "new": 0.675,
+          "delta": 0.15000000000000002
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.525,
+          "new": 0.7250000000000001,
+          "delta": 0.20000000000000007
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "All8",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 3,
+      "base_mean": 0.625,
+      "new_mean": 0.44375,
+      "delta": -0.18125,
+      "improved": 1,
+      "worse": 2,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.375,
+          "new": 0.09375,
+          "delta": -0.28125
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.5,
+          "new": 1.0,
+          "delta": 0.5
+        }
+      ]
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "All8",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.6442708333333333,
+      "new_mean": 0.5395833333333333,
+      "delta": -0.10468749999999999,
+      "improved": 3,
+      "worse": 3,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.875,
+          "new": 0.25,
+          "delta": -0.625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.25,
+          "delta": -0.75
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 1.0,
+          "new": 0.75,
+          "delta": -0.25
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.5625,
+          "new": 1.0,
+          "delta": 0.4375
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.525,
+          "new": 0.675,
+          "delta": 0.15000000000000002
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.525,
+          "new": 0.7250000000000001,
+          "delta": 0.20000000000000007
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "All8",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.46875,
+      "new_mean": 0.8515625,
+      "delta": 0.3828125,
+      "improved": 6,
+      "worse": 1,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.0,
+          "new": 0.9375,
+          "delta": 0.9375
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.5625,
+          "new": 0.6875,
+          "delta": 0.125
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.9375,
+          "delta": 0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.125,
+          "new": 1.0,
+          "delta": 0.875
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 1.0,
+          "new": 0.8125,
+          "delta": -0.1875
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.4375,
+          "new": 0.8125,
+          "delta": 0.375
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.3125,
+          "new": 0.8125,
+          "delta": 0.5
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "All8",
+      "base": "v3",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 1.75,
+      "new_mean": 3.25,
+      "delta": 1.5,
+      "improved": 5,
+      "worse": 1,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0,
+          "new": 4,
+          "delta": 4
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 2,
+          "new": 2,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 2,
+          "new": 4,
+          "delta": 2
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0,
+          "new": 4,
+          "delta": 4
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 4,
+          "new": 3,
+          "delta": -1
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 2,
+          "new": 3,
+          "delta": 1
+        },
+        {
+          "pilot": "phy_008",
+          "base": 1,
+          "new": 3,
+          "delta": 2
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "Medium",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.6277143353613738,
+      "new_mean": 0.3328125,
+      "delta": -0.29490183536137377,
+      "improved": 1,
+      "worse": 3,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.13585734144549502,
+          "new": 0.0,
+          "delta": -0.13585734144549502
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.09375,
+          "delta": -0.40625
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.875,
+          "new": 1.0,
+          "delta": 0.125
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "Medium",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 3,
+      "base_mean": 0.8333333333333334,
+      "new_mean": 0.44375,
+      "delta": -0.38958333333333334,
+      "improved": 0,
+      "worse": 2,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.09375,
+          "delta": -0.40625
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 1.0,
+          "new": 1.0,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "Medium",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.984375,
+      "new_mean": 0.5625,
+      "delta": -0.421875,
+      "improved": 0,
+      "worse": 3,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.9375,
+          "new": 0.25,
+          "delta": -0.6875
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.25,
+          "delta": -0.75
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 1.0,
+          "new": 0.75,
+          "delta": -0.25
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 1.0,
+          "new": 1.0,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "Medium",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.5625,
+      "new_mean": 0.890625,
+      "delta": 0.328125,
+      "improved": 4,
+      "worse": 0,
+      "equal": 0,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.3125,
+          "new": 0.9375,
+          "delta": 0.625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.5625,
+          "new": 0.6875,
+          "delta": 0.125
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.9375,
+          "delta": 0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.875,
+          "new": 1.0,
+          "delta": 0.125
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "Medium",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 2,
+      "new_mean": 3.5,
+      "delta": 1.5,
+      "improved": 3,
+      "worse": 0,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1,
+          "new": 4,
+          "delta": 3
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 2,
+          "new": 2,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 2,
+          "new": 4,
+          "delta": 2
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 3,
+          "new": 4,
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "Hard",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.5333333333333333,
+      "new_mean": 0.5166666666666667,
+      "delta": -0.016666666666666635,
+      "improved": 0,
+      "worse": 2,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.7166666666666667,
+          "new": 0.675,
+          "delta": -0.04166666666666663
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.75,
+          "new": 0.7250000000000001,
+          "delta": -0.02499999999999991
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "Hard",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 0,
+      "base_mean": null,
+      "new_mean": null,
+      "delta": null,
+      "improved": 0,
+      "worse": 0,
+      "equal": 0,
+      "cases": []
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "Hard",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.5333333333333333,
+      "new_mean": 0.5166666666666667,
+      "delta": -0.016666666666666635,
+      "improved": 0,
+      "worse": 2,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.7166666666666667,
+          "new": 0.675,
+          "delta": -0.04166666666666663
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.75,
+          "new": 0.7250000000000001,
+          "delta": -0.02499999999999991
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "Hard",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 0.828125,
+      "new_mean": 0.8125,
+      "delta": -0.015625,
+      "improved": 1,
+      "worse": 1,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 1.0,
+          "new": 0.8125,
+          "delta": -0.1875
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6875,
+          "new": 0.8125,
+          "delta": 0.125
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "Hard",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 4,
+      "base_mean": 3,
+      "new_mean": 3,
+      "delta": 0,
+      "improved": 1,
+      "worse": 1,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "vg_sample_0141",
+          "base": 4,
+          "new": 3,
+          "delta": -1
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 2,
+          "new": 3,
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "metric": "original_score",
+      "difficulty": "All8",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.5805238343473536,
+      "new_mean": 0.42473958333333334,
+      "delta": -0.1557842510140202,
+      "improved": 1,
+      "worse": 5,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.13585734144549502,
+          "new": 0.0,
+          "delta": -0.13585734144549502
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.09375,
+          "delta": -0.40625
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.875,
+          "new": 1.0,
+          "delta": 0.125
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.7166666666666667,
+          "new": 0.675,
+          "delta": -0.04166666666666663
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.75,
+          "new": 0.7250000000000001,
+          "delta": -0.02499999999999991
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "calibrated_score",
+      "difficulty": "All8",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 3,
+      "base_mean": 0.8333333333333334,
+      "new_mean": 0.44375,
+      "delta": -0.38958333333333334,
+      "improved": 0,
+      "worse": 2,
+      "equal": 1,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1.0,
+          "new": 0.2375,
+          "delta": -0.7625
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.09375,
+          "delta": -0.40625
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 1.0,
+          "new": 1.0,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "vlm_score",
+      "difficulty": "All8",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.7588541666666666,
+      "new_mean": 0.5395833333333333,
+      "delta": -0.2192708333333333,
+      "improved": 0,
+      "worse": 5,
+      "equal": 3,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.9375,
+          "new": 0.25,
+          "delta": -0.6875
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 1.0,
+          "new": 0.25,
+          "delta": -0.75
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 1.0,
+          "new": 0.75,
+          "delta": -0.25
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 1.0,
+          "new": 1.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 0.7166666666666667,
+          "new": 0.675,
+          "delta": -0.04166666666666663
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.75,
+          "new": 0.7250000000000001,
+          "delta": -0.02499999999999991
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.0,
+          "new": 0.0,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6666666666666666,
+          "new": 0.6666666666666666,
+          "delta": 0.0
+        }
+      ]
+    },
+    {
+      "metric": "style_score",
+      "difficulty": "All8",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 0.6953125,
+      "new_mean": 0.8515625,
+      "delta": 0.15625,
+      "improved": 5,
+      "worse": 1,
+      "equal": 2,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 0.3125,
+          "new": 0.9375,
+          "delta": 0.625
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 0.5625,
+          "new": 0.6875,
+          "delta": 0.125
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 0.5,
+          "new": 0.9375,
+          "delta": 0.4375
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 0.875,
+          "new": 1.0,
+          "delta": 0.125
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 1.0,
+          "new": 0.8125,
+          "delta": -0.1875
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 0.8125,
+          "new": 0.8125,
+          "delta": 0.0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 0.6875,
+          "new": 0.8125,
+          "delta": 0.125
+        }
+      ]
+    },
+    {
+      "metric": "naturalness",
+      "difficulty": "All8",
+      "base": "v3_style",
+      "method": "h3_fullframe_ref",
+      "paired_n": 8,
+      "base_mean": 2.5,
+      "new_mean": 3.25,
+      "delta": 0.75,
+      "improved": 4,
+      "worse": 1,
+      "equal": 3,
+      "cases": [
+        {
+          "pilot": "tc_spatial_0103",
+          "base": 1,
+          "new": 4,
+          "delta": 3
+        },
+        {
+          "pilot": "tc_motion_0007",
+          "base": 2,
+          "new": 2,
+          "delta": 0
+        },
+        {
+          "pilot": "tc_count_0190",
+          "base": 2,
+          "new": 4,
+          "delta": 2
+        },
+        {
+          "pilot": "tc_count_0109",
+          "base": 3,
+          "new": 4,
+          "delta": 1
+        },
+        {
+          "pilot": "vg_sample_0141",
+          "base": 4,
+          "new": 3,
+          "delta": -1
+        },
+        {
+          "pilot": "vg_sample_0085",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_133",
+          "base": 3,
+          "new": 3,
+          "delta": 0
+        },
+        {
+          "pilot": "phy_008",
+          "base": 2,
+          "new": 3,
+          "delta": 1
+        }
+      ]
+    }
+  ],
+  "structural_drift": [
+    {
+      "pilot": "tc_spatial_0103",
+      "category": "spatial_relationships",
+      "difficulty": "Medium",
+      "task_delta": {
+        "vs_no_ref": -0.7625,
+        "vs_mosaic": -0.7625,
+        "vs_pure": 0.03749999999999998
+      },
+      "strict_lost_vs_mosaic": true,
+      "strict_lost_vs_no_ref": true
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "category": "motion_binding",
+      "difficulty": "Medium",
+      "task_delta": {
+        "vs_no_ref": -0.1389885906861207,
+        "vs_mosaic": -0.13585734144549502,
+        "vs_pure": 0.0
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    },
+    {
+      "pilot": "tc_count_0190",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "task_delta": {
+        "vs_no_ref": -0.28125,
+        "vs_mosaic": -0.40625,
+        "vs_pure": -0.4375
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    },
+    {
+      "pilot": "tc_count_0109",
+      "category": "generative_numeracy",
+      "difficulty": "Medium",
+      "task_delta": {
+        "vs_no_ref": 0.5,
+        "vs_mosaic": 0.125,
+        "vs_pure": 1.0
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "category": "VGIF",
+      "difficulty": "Hard",
+      "task_delta": {
+        "vs_no_ref": 0.15000000000000002,
+        "vs_mosaic": -0.04166666666666663,
+        "vs_pure": -0.1416666666666666
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "category": "VGIF",
+      "difficulty": "Hard",
+      "task_delta": {
+        "vs_no_ref": 0.20000000000000007,
+        "vs_mosaic": -0.02499999999999991,
+        "vs_pure": 0.06666666666666676
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    },
+    {
+      "pilot": "phy_133",
+      "category": "PhyGen",
+      "difficulty": "Hard",
+      "task_delta": {
+        "vs_no_ref": 0.0,
+        "vs_mosaic": 0.0,
+        "vs_pure": 0.0
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    },
+    {
+      "pilot": "phy_008",
+      "category": "PhyGen",
+      "difficulty": "Hard",
+      "task_delta": {
+        "vs_no_ref": 0.0,
+        "vs_mosaic": 0.0,
+        "vs_pure": 0.0
+      },
+      "strict_lost_vs_mosaic": false,
+      "strict_lost_vs_no_ref": false
+    }
+  ],
+  "metric_evidence": {
+    "count": [
+      {
+        "pilot": "tc_count_0190",
+        "method": "pure",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 1,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 3.0,
+            "exact_frames": 5
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 1.0,
+            "exact_frames": 12
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "pure",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 1,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 3.0,
+            "exact_frames": 5
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 1.0,
+            "exact_frames": 12
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "v3",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 2.0,
+            "exact_frames": 12
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 3.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "v3",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 2.0,
+            "exact_frames": 12
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 3.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "v3_style",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 2.0,
+            "exact_frames": 16
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 3.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "v3_style",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 2.0,
+            "exact_frames": 16
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 3.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "h3_fullframe_ref",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 3.0,
+            "exact_frames": 3
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 2.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0190",
+        "method": "h3_fullframe_ref",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "kite": {
+            "target": 2,
+            "median_detected": 3.0,
+            "exact_frames": 3
+          },
+          "balloon": {
+            "target": 1,
+            "median_detected": 2.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "pure",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 3.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "pure",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 0,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 3.0,
+            "exact_frames": 0
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "v3",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 8,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 3.5,
+            "exact_frames": 8
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "v3",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 8,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 3.5,
+            "exact_frames": 8
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "v3_style",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 14,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 4.0,
+            "exact_frames": 14
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "v3_style",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 16,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 4.0,
+            "exact_frames": 16
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "h3_fullframe_ref",
+        "protocol": "objective",
+        "frame_n": 16,
+        "all_correct_frames": 16,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 4.0,
+            "exact_frames": 16
+          }
+        }
+      },
+      {
+        "pilot": "tc_count_0109",
+        "method": "h3_fullframe_ref",
+        "protocol": "objective_calibrated",
+        "frame_n": 16,
+        "all_correct_frames": 16,
+        "counts": {
+          "girl": {
+            "target": 4,
+            "median_detected": 4.0,
+            "exact_frames": 16
+          }
+        }
+      }
+    ],
+    "hard": [
+      {
+        "pilot": "vg_sample_0141",
+        "method": "pure",
+        "benchmark": "VGIF",
+        "raw_correct": 14,
+        "dependency_correct": 14,
+        "question_count": 15,
+        "score": 0.8166666666666667
+      },
+      {
+        "pilot": "vg_sample_0141",
+        "method": "v3",
+        "benchmark": "VGIF",
+        "raw_correct": 10,
+        "dependency_correct": 6,
+        "question_count": 15,
+        "score": 0.525
+      },
+      {
+        "pilot": "vg_sample_0141",
+        "method": "v3_style",
+        "benchmark": "VGIF",
+        "raw_correct": 11,
+        "dependency_correct": 11,
+        "question_count": 15,
+        "score": 0.7166666666666667
+      },
+      {
+        "pilot": "vg_sample_0141",
+        "method": "h3_fullframe_ref",
+        "benchmark": "VGIF",
+        "raw_correct": 10,
+        "dependency_correct": 9,
+        "question_count": 15,
+        "score": 0.675
+      },
+      {
+        "pilot": "vg_sample_0085",
+        "method": "pure",
+        "benchmark": "VGIF",
+        "raw_correct": 12,
+        "dependency_correct": 10,
+        "question_count": 15,
+        "score": 0.6583333333333333
+      },
+      {
+        "pilot": "vg_sample_0085",
+        "method": "v3",
+        "benchmark": "VGIF",
+        "raw_correct": 11,
+        "dependency_correct": 6,
+        "question_count": 15,
+        "score": 0.525
+      },
+      {
+        "pilot": "vg_sample_0085",
+        "method": "v3_style",
+        "benchmark": "VGIF",
+        "raw_correct": 13,
+        "dependency_correct": 12,
+        "question_count": 15,
+        "score": 0.75
+      },
+      {
+        "pilot": "vg_sample_0085",
+        "method": "h3_fullframe_ref",
+        "benchmark": "VGIF",
+        "raw_correct": 14,
+        "dependency_correct": 12,
+        "question_count": 15,
+        "score": 0.7250000000000001
+      },
+      {
+        "pilot": "phy_133",
+        "method": "pure",
+        "benchmark": "PhyGen",
+        "single": 1,
+        "multi": 0,
+        "video_naturalness": 0,
+        "score": 0.0
+      },
+      {
+        "pilot": "phy_133",
+        "method": "v3",
+        "benchmark": "PhyGen",
+        "single": 0,
+        "multi": 0,
+        "video_naturalness": 0,
+        "score": 0.0
+      },
+      {
+        "pilot": "phy_133",
+        "method": "v3_style",
+        "benchmark": "PhyGen",
+        "single": 1,
+        "multi": 0,
+        "video_naturalness": 0,
+        "score": 0.0
+      },
+      {
+        "pilot": "phy_133",
+        "method": "h3_fullframe_ref",
+        "benchmark": "PhyGen",
+        "single": 1,
+        "multi": 0,
+        "video_naturalness": 0,
+        "score": 0.0
+      },
+      {
+        "pilot": "phy_008",
+        "method": "pure",
+        "benchmark": "PhyGen",
+        "single": 3,
+        "multi": 0,
+        "video_naturalness": 3,
+        "score": 0.6666666666666666
+      },
+      {
+        "pilot": "phy_008",
+        "method": "v3",
+        "benchmark": "PhyGen",
+        "single": 3,
+        "multi": 0,
+        "video_naturalness": 3,
+        "score": 0.6666666666666666
+      },
+      {
+        "pilot": "phy_008",
+        "method": "v3_style",
+        "benchmark": "PhyGen",
+        "single": 3,
+        "multi": 0,
+        "video_naturalness": 2,
+        "score": 0.6666666666666666
+      },
+      {
+        "pilot": "phy_008",
+        "method": "h3_fullframe_ref",
+        "benchmark": "PhyGen",
+        "single": 3,
+        "multi": 1,
+        "video_naturalness": 3,
+        "score": 0.6666666666666666
+      }
+    ]
+  },
+  "verification": {
+    "status": "PASS",
+    "planned": 8,
+    "delivered": 8,
+    "new_job_ids": [
+      "p75__h3_fullframe_ref__tc_spatial_0103",
+      "p75__h3_fullframe_ref__tc_motion_0007",
+      "p75__h3_fullframe_ref__tc_count_0190",
+      "p75__h3_fullframe_ref__tc_count_0109",
+      "p75__h3_fullframe_ref__vg_sample_0141",
+      "p75__h3_fullframe_ref__vg_sample_0085",
+      "p75__h3_fullframe_ref__phy_133",
+      "p75__h3_fullframe_ref__phy_008"
+    ],
+    "generation_missing": [],
+    "evaluation_missing": []
+  },
+  "gpu_release": {
+    "status": "PASS",
+    "at": "2026-12-04T14:05:00.159912+00:00",
+    "remaining_own_compute": [],
+    "permanent_excluded_gpu": 6,
+    "snapshot": {
+      "at": "2026-12-04T14:05:00.123454+00:00",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 2,
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "used_mib": 139003,
+          "util_pct": 0
+        },
+        {
+          "index": 3,
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "used_mib": 138995,
+          "util_pct": 0
+        },
+        {
+          "index": 4,
+          "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 5,
+          "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+          "used_mib": 0,
+          "util_pct": 0
+        },
+        {
+          "index": 6,
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "used_mib": 22189,
+          "util_pct": 0
+        },
+        {
+          "index": 7,
+          "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+          "used_mib": 0,
+          "util_pct": 0
+        }
+      ],
+      "compute_apps": [
+        {
+          "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+          "pid": 3835402,
+          "used_mib": 138870
+        },
+        {
+          "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+          "pid": 3835403,
+          "used_mib": 138870
+        },
+        {
+          "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+          "pid": 236924,
+          "used_mib": 22178
+        }
+      ]
+    },
+    "launched_process_groups": 4
+  },
+  "figures": [
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/tc_spatial_0103_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/tc_motion_0007_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/tc_count_0190_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/tc_count_0109_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/vg_sample_0141_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/vg_sample_0085_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/phy_133_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/phy_008_four_arms.png",
+    "experiments/20261204-p7_5-h3-fullframe-ref/artifacts/figures/p75_four_arm_overview.png"
+  ],
+  "limitations": [
+    "Eight selected original failed-Pure pairs; not a new holdout or all Medium/Hard cases.",
+    "Full original frame retains object identity and possibly incorrect layout; this is an intentional test, not a leakage-free style-only reference.",
+    "Medium original/calibrated detector scores and prompt-only VLM are distinct; Hard task/VLM are the same frozen official-protocol adaptation.",
+    "NA is excluded per metric from paired means, never imputed as zero. A passing objective score does not guarantee photorealism."
+  ]
+}

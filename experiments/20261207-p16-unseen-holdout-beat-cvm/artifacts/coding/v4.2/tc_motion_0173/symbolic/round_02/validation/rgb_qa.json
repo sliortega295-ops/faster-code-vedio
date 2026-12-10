@@ -1,0 +1,97 @@
+{
+  "all_pose_equal": true,
+  "all_id_mask_equal": true,
+  "frames": [
+    {
+      "f": 0,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "beach",
+          "samples": 404,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "balloon",
+          "samples": 52,
+          "median_rgb_l2": 269.4698
+        }
+      ]
+    },
+    {
+      "f": 41,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "beach",
+          "samples": 404,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "balloon",
+          "samples": 52,
+          "median_rgb_l2": 269.4698
+        }
+      ]
+    },
+    {
+      "f": 82,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "beach",
+          "samples": 392,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "balloon",
+          "samples": 34,
+          "median_rgb_l2": 240.2852
+        }
+      ]
+    },
+    {
+      "f": 123,
+      "pose_equal": true,
+      "id_mask_equal": true,
+      "contrast": [
+        {
+          "id": "beach",
+          "samples": 393,
+          "median_rgb_l2": 0
+        },
+        {
+          "id": "balloon",
+          "samples": 15,
+          "median_rgb_l2": 225.2843
+        }
+      ]
+    }
+  ],
+  "actual_rgb_contrast": [
+    {
+      "id": "beach",
+      "median_rgb_l2": 0.0,
+      "sampled_frames": 4
+    },
+    {
+      "id": "balloon",
+      "median_rgb_l2": 254.8775,
+      "sampled_frames": 4
+    }
+  ],
+  "contrast_issues": [
+    {
+      "code": "rgb_contrast:beach",
+      "id": "beach",
+      "median_rgb_l2": 0.0,
+      "sampled_frames": 4,
+      "want": 55,
+      "reason": "actual RGB edge contrast; preserve a distinguishable foreground silhouette"
+    }
+  ],
+  "mode": "unchanged Color-ID + neutral finite ground reference + foreground-only Lambert procedural texture/no shadows/PBR"
+}

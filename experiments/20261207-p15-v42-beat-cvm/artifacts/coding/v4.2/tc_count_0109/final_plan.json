@@ -1,0 +1,325 @@
+{
+  "placements": [
+    {
+      "id": "canvas",
+      "pos": [
+        0,
+        1.5,
+        0
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "g1",
+      "pos": [
+        -2,
+        0.8,
+        1.5
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "g2",
+      "pos": [
+        -0.7,
+        0.8,
+        1.5
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "g3",
+      "pos": [
+        0.7,
+        0.8,
+        1.5
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "g4",
+      "pos": [
+        2,
+        0.8,
+        1.5
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "g1",
+      "parts": [
+        {
+          "id": "arm_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.5,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3,
+              "rotation": [
+                55,
+                0,
+                5
+              ]
+            },
+            {
+              "t": 4,
+              "rotation": [
+                60,
+                0,
+                -5
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "parts": [
+        {
+          "id": "arm_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.8,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.2,
+              "rotation": [
+                55,
+                0,
+                -5
+              ]
+            },
+            {
+              "t": 4.2,
+              "rotation": [
+                60,
+                0,
+                5
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "parts": [
+        {
+          "id": "arm_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.8,
+              "rotation": [
+                55,
+                0,
+                5
+              ]
+            },
+            {
+              "t": 3.8,
+              "rotation": [
+                60,
+                0,
+                -5
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "parts": [
+        {
+          "id": "arm_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.5,
+              "rotation": [
+                55,
+                0,
+                -5
+              ]
+            },
+            {
+              "t": 4.5,
+              "rotation": [
+                60,
+                0,
+                5
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                60,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "row",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "gap": 0.3,
+      "requirement": "facing"
+    },
+    {
+      "relation": "front_of",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "requirement": "facing"
+    }
+  ],
+  "events": [
+    {
+      "id": "paint",
+      "kind": "motion",
+      "subjects": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "actors": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "requirement": "paint",
+      "start": 0,
+      "end": 5.16,
+      "signal": "rotate"
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

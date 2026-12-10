@@ -1,0 +1,306 @@
+{
+  "status": "PASS",
+  "compile_ok": true,
+  "gate_pass": false,
+  "started_at": "2026-12-07T16:33:33.385551+00:00",
+  "inventory_sha256": "96b4dfbd274406ff8a7891d527fe6e5cf86e62378a0e6b8b8de5f4e2e0a7ee03",
+  "plan_sha256": "6c17a955987cee6551e2625ea61612c2c48a1e3c14e29ba3e469cf72db768fa0",
+  "lower_seconds": 0.0013175159692764282,
+  "compile": {
+    "ok": true,
+    "seconds": 1.3619000015258789,
+    "meshes": 27,
+    "subjects": 3,
+    "bandwidth_units": 3
+  },
+  "camera_seconds": 0.04644583538174629,
+  "world_pass": true,
+  "projection_pass": true,
+  "dual_pass": true,
+  "extended_pass": false,
+  "rgb_contrast_pass": true,
+  "world_failed": 0,
+  "projection_failed": 0,
+  "extended_failed": 3,
+  "rgb_failed": 0,
+  "world_seconds": 0.030299999237060546,
+  "projection_seconds": 3.2587000007629396,
+  "extended_seconds": 0.03530000305175781,
+  "safe_margin": 0.6636,
+  "requirement_coverage": 1,
+  "contract_audit": [
+    {
+      "code": "ignored_unsubstantiated_frame_exit",
+      "event": "fly",
+      "exemption_granted": false
+    }
+  ],
+  "inventory_warnings": [
+    {
+      "code": "absent_temporal_predecessor",
+      "event": "fly"
+    }
+  ],
+  "observed_event_onsets": {
+    "fly": {
+      "frame": 1,
+      "basis": "observed pose and screen motion",
+      "signal_pass": true,
+      "order_check": null
+    }
+  },
+  "border_margins": [
+    {
+      "id": "a",
+      "f": 0,
+      "border_margin": 0.13795030682123616,
+      "bbox_px": [
+        132.43229454838672,
+        252.8140297685103,
+        238.43841456559406,
+        296.236767691684
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "b",
+      "f": 123,
+      "border_margin": 0.12000000000000016,
+      "bbox_px": [
+        738.7938799827925,
+        185.15993383806486,
+        844.7999999999998,
+        228.5826717612386
+      ],
+      "want": 0.08
+    },
+    {
+      "id": "c",
+      "f": 123,
+      "border_margin": 0.19802298532766754,
+      "bbox_px": [
+        663.8918140682317,
+        340.22921689231896,
+        769.8979340854391,
+        383.6519548154927
+      ],
+      "want": 0.08
+    }
+  ],
+  "environment_audit": {
+    "all_foreground_free": true,
+    "ground_required": false,
+    "grounded_foreground": false,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": false,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "spatial": [
+    {
+      "id": "a",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "a"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 34.2254,
+      "max_occlusion": 0,
+      "safe_fraction": 0,
+      "min_grid_cells_25pct": 4,
+      "safe_margin": 0.5521
+    },
+    {
+      "id": "b",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "b"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 34.151,
+      "max_occlusion": 0,
+      "safe_fraction": 0,
+      "min_grid_cells_25pct": 4,
+      "safe_margin": 0.5503
+    },
+    {
+      "id": "c",
+      "role": "hero",
+      "group_id": null,
+      "members": [
+        "c"
+      ],
+      "member_count": 1,
+      "expected_frames": 124,
+      "clear_frames": 124,
+      "longest_clear_frames": 124,
+      "min_diam_px": 34.2254,
+      "max_occlusion": 0,
+      "safe_fraction": 0,
+      "min_grid_cells_25pct": 4,
+      "safe_margin": 0.5521
+    }
+  ],
+  "events": [
+    {
+      "id": "fly",
+      "type": "motion",
+      "targets": [
+        "a",
+        "b",
+        "c"
+      ],
+      "unit_targets": [
+        "a",
+        "b",
+        "c"
+      ],
+      "declared_frames": 124,
+      "valid_frames": 124,
+      "longest_valid_frames": 124,
+      "latent_cells_any": 31,
+      "latent_cells_full": 31,
+      "safe_margin": 1
+    }
+  ],
+  "camera_fit": {
+    "camera": {
+      "mode": "orthographic",
+      "pos": [
+        5.834171685654146,
+        4.502158936544134,
+        18.71078679376686
+      ],
+      "target": [
+        -0.3271317829457363,
+        1.7000000000000002,
+        -0.25175545908378805
+      ],
+      "span": 9.755244402766508
+    },
+    "fit_frames": 1,
+    "world_bounds": {
+      "min": [
+        -6.4738973270727875,
+        0.21999999582767488,
+        -2.503510918167576
+      ],
+      "max": [
+        5.819633761181315,
+        3.1800000041723253,
+        2
+      ]
+    },
+    "intent": "fixed",
+    "requested_view": "three_quarter",
+    "geometry_rescaled": false,
+    "foreground_only": true,
+    "framed_ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "motion_preserving": true
+  },
+  "directional_measures": [
+    {
+      "id": "fly",
+      "kind": "motion",
+      "targets": [
+        "a",
+        "b",
+        "c"
+      ],
+      "declared_frames": 124,
+      "old_visible_evidence": 124,
+      "signed_px": 421.0449,
+      "raw_signed_px": 421.0449,
+      "direction": "right",
+      "direction_min_px": 144,
+      "by_actor": [
+        {
+          "id": "a",
+          "end_frame": 123,
+          "net_px": 421.0449,
+          "raw_px": 421.0449
+        },
+        {
+          "id": "b",
+          "end_frame": 123,
+          "net_px": 421.3969,
+          "raw_px": 421.3969
+        },
+        {
+          "id": "c",
+          "end_frame": 123,
+          "net_px": 421.6703,
+          "raw_px": 421.6703
+        }
+      ],
+      "net_peak_px": 422.0872,
+      "net_vector": [
+        421.67030000000005,
+        18.75540000000001
+      ],
+      "world_move": 7.9457,
+      "rotation_deg": 0,
+      "signal_pass": true,
+      "pass": true,
+      "observed_onset_frame": 1,
+      "onset_basis": "observed pose and screen motion"
+    }
+  ],
+  "fitted_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_count_0074/alternative_01/lowered_ir.json",
+    "sha256": "e5acdc6c13cfeb20a8efccadd1a961ea49fed2c7156dd098ce55afb167038a40"
+  },
+  "rgb_qa": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_count_0074/alternative_01/rgb_qa.json",
+    "sha256": "2a1a5547a1846d5ae05e377786f0d058a3d6e588de10879166aa6383952f5ab2"
+  },
+  "diagnostics": {
+    "errors": [
+      {
+        "code": "framing48:a",
+        "id": "a",
+        "diameter": 34.2254,
+        "want": 48,
+        "reason": "fitted camera cannot resolve every expected subject at this scale"
+      },
+      {
+        "code": "framing48:b",
+        "id": "b",
+        "diameter": 34.151,
+        "want": 48,
+        "reason": "fitted camera cannot resolve every expected subject at this scale"
+      },
+      {
+        "code": "framing48:c",
+        "id": "c",
+        "diameter": 34.2254,
+        "want": 48,
+        "reason": "fitted camera cannot resolve every expected subject at this scale"
+      }
+    ],
+    "omitted": 0
+  },
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/tc_count_0074/alternative_01/preview.png",
+    "sha256": "a0b8005b86398a530329b3b535cfef99bcb613777514fdf55859107cc08e1bf0"
+  },
+  "wall_seconds": 7.449031114578247,
+  "finished_at": "2026-12-07T16:33:40.834588+00:00"
+}

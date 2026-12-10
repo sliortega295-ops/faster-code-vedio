@@ -1,0 +1,48 @@
+{
+  "job": "p17__A1_pbr__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "28d63b94f78d027c19bd1f009e632052b00b43b03bcf88df0a84ab8940d3a36c",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "3d24fa196ae6bff84dc5fa840d211a387660cde6229834a3b62213bbaae198a2",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "3d24fa196ae6bff84dc5fa840d211a387660cde6229834a3b62213bbaae198a2",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 96,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.304783433675766,
+      "finished_at": "2026-12-08T04:27:14.295090+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:07.990190+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red balloon descending and resting on a flat, green, grass-like surface, not a sandy beach. The core environmental attribute requested in the prompt is absent and contradicted by the visible scene.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.306146368384361,
+  "wall_seconds": 6.476071834564209,
+  "finished_at": "2026-12-08T04:27:14.296371+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A1_pbr__tc_motion_0173/candidate.mp4"
+}

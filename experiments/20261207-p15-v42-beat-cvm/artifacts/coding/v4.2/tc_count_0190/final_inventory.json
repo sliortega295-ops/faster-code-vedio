@@ -1,0 +1,160 @@
+{
+  "entities": [
+    {
+      "id": "kite1",
+      "label": "first kite",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.7,
+            0.9,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            45
+          ],
+          "color": "red"
+        },
+        {
+          "id": "tail",
+          "shape": "box",
+          "size": [
+            0.04,
+            0.6,
+            0.04
+          ],
+          "pos": [
+            0,
+            -0.7,
+            0
+          ],
+          "color": "white"
+        }
+      ],
+      "size": [
+        1.131370849898476,
+        1.565685424949238,
+        0.04
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "kite2",
+      "label": "second kite",
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.7,
+            0.9,
+            0.04
+          ],
+          "rotation": [
+            0,
+            0,
+            45
+          ],
+          "color": "yellow"
+        },
+        {
+          "id": "tail",
+          "shape": "box",
+          "size": [
+            0.04,
+            0.6,
+            0.04
+          ],
+          "pos": [
+            0,
+            -0.7,
+            0
+          ],
+          "color": "white"
+        }
+      ],
+      "size": [
+        1.131370849898476,
+        1.565685424949238,
+        0.04
+      ],
+      "role": "hero"
+    },
+    {
+      "id": "balloon",
+      "label": "balloon",
+      "shape": "custom",
+      "size": [
+        0.5,
+        1.11,
+        0.5
+      ],
+      "role": "hero",
+      "parts": [
+        {
+          "id": "body",
+          "shape": "sphere",
+          "size": [
+            0.5,
+            0.62,
+            0.5
+          ],
+          "color": "red"
+        },
+        {
+          "id": "string",
+          "shape": "box",
+          "size": [
+            0.02,
+            0.5,
+            0.02
+          ],
+          "pos": [
+            0,
+            -0.55,
+            0
+          ],
+          "color": "gray"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "soar1",
+      "kind": "motion",
+      "subjects": [
+        "kite1"
+      ],
+      "description": "soars high",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "soar2",
+      "kind": "motion",
+      "subjects": [
+        "kite2"
+      ],
+      "description": "soars high",
+      "direction": "up",
+      "signal": "translate"
+    },
+    {
+      "id": "drift",
+      "kind": "motion",
+      "subjects": [
+        "balloon"
+      ],
+      "description": "drifts in the breeze",
+      "direction": "right",
+      "signal": "translate"
+    }
+  ]
+}

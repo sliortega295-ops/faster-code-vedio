@@ -1,0 +1,2133 @@
+{
+  "status": "PASS",
+  "pilot": "tc_spatial_0011",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 1,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:46:27.036820+00:00",
+        "inventory_sha256": "33b7150b8f88bae23a17bcf4b513c91e5fda245fcf20d95b8d2fe9902dbd492b",
+        "plan_sha256": "28d335c92659dd20cbb731907d0504aa352106da66fdadf15f867c1c892c41ad",
+        "lower_seconds": 0.0025849901139736176,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4635,
+          "meshes": 11,
+          "subjects": 4,
+          "bandwidth_units": 4
+        },
+        "camera_seconds": 0.052570492029190063,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.026200000762939452,
+        "projection_seconds": 1.348099998474121,
+        "extended_seconds": 0.022200000762939452,
+        "safe_margin": 1,
+        "requirement_coverage": 0.3333333333333333,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "forest"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of",
+            "event": "left_of"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "forest",
+            "event": "forest"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "forest",
+            "description": "trees frame background for forest setting"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "gorilla positioned on left side of vending machine"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "sit": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "left_of": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "forest": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "gorilla",
+            "f": 0,
+            "border_margin": 0.23128838356530626,
+            "bbox_px": [
+              270.299049176448,
+              309.91438176569756,
+              382.1957813445057,
+              418.1791193404734
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "vending",
+            "f": 0,
+            "border_margin": 0.202358867342651,
+            "bbox_px": [
+              440.1505938466256,
+              256.63544125439597,
+              534.0007325562615,
+              433.91677616559787
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tree1",
+            "f": 0,
+            "border_margin": 0.16942444417487107,
+            "bbox_px": [
+              194.8468683394612,
+              92.16689763112986,
+              366.9592977825738,
+              374.4345881077978
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "tree2",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              697.2750521028827,
+              155.95909579472388,
+              844.8,
+              419.9102870307304
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "gorilla",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "gorilla"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 90.0444,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 27,
+            "safe_margin": 1
+          },
+          {
+            "id": "vending",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "vending"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 141.9607,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 74,
+            "safe_margin": 1
+          },
+          {
+            "id": "tree1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tree1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 132.1312,
+            "max_occlusion": 0.0009,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 65,
+            "safe_margin": 1
+          },
+          {
+            "id": "tree2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "tree2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 119.9696,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 54,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "sit",
+            "type": "hold",
+            "targets": [
+              "gorilla"
+            ],
+            "unit_targets": [
+              "gorilla"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "left_of",
+            "type": "hold",
+            "targets": [
+              "gorilla",
+              "vending"
+            ],
+            "unit_targets": [
+              "gorilla",
+              "vending"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "forest",
+            "type": "hold",
+            "targets": [
+              "tree1",
+              "tree2"
+            ],
+            "unit_targets": [
+              "tree1",
+              "tree2"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              6.2554213514137595,
+              4.08051736899382,
+              9.606310100885834
+            ],
+            "target": [
+              -0.04999998211860657,
+              1.400000011920929,
+              -1.315000011920929
+            ],
+            "span": 6.044682148588145
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -3.699999988079071,
+              -2.220446049250313e-16,
+              -3.100000023841858
+            ],
+            "max": [
+              3.600000023841858,
+              2.800000023841858,
+              0.47
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "gorilla",
+            "vending",
+            "tree1",
+            "tree2"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "6076921ed718f46d24cbe7fbe4057fdde65b6f7a924a39b2a28e9bdfed21b7d1"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "8e3eed6fc36b2c84422ebc40ed217f8fe9a8be862b5eb2a5df9cbc8a0b0e9701"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_00/validation_0/preview.png",
+          "sha256": "cd2da0e750d72fc723c80739a0e7901fce04bc0cd41e6f816ee98070838af5c7"
+        },
+        "wall_seconds": 4.862477287650108,
+        "finished_at": "2026-12-07T20:46:31.899302+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:46:48.008653+00:00",
+        "inventory_sha256": "429a323aca6ae90ce1f7ec38a412af987578edc0986584cce3a7d54909716aac",
+        "plan_sha256": "50cf3f3dfac23672bcc2ffe8f182490abaf1b1497ac2db171b37597c44dac745",
+        "lower_seconds": 0.001813311129808426,
+        "compile": {
+          "ok": true,
+          "seconds": 0.4045,
+          "meshes": 9,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04645611718297005,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.018700000762939453,
+        "projection_seconds": 1.4765,
+        "extended_seconds": 0.025400001525878905,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "gorilla sits on the left side of vending machine"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "still": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "gorilla",
+            "f": 0,
+            "border_margin": 0.13964101440109467,
+            "bbox_px": [
+              270.6518375541845,
+              124.22325179671316,
+              549.216303693256,
+              468.0352881658045
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "vending",
+            "f": 0,
+            "border_margin": 0.11999999999999995,
+            "bbox_px": [
+              483.5349216767497,
+              83.10525942888786,
+              689.3481624458157,
+              478.72
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {
+            "ground_required": true,
+            "background": "neutral_sky",
+            "ground_color_requested": false,
+            "background_color_requested": false
+          },
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "gorilla",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "gorilla"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 207.2903,
+            "max_occlusion": 0.1027,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 152,
+            "safe_margin": 1
+          },
+          {
+            "id": "vending",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "vending"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 309.0029,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 310,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "gorilla",
+              "vending"
+            ],
+            "unit_targets": [
+              "gorilla",
+              "vending"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.3740509313511517,
+              1.5651483602483376,
+              3.2160365183567916
+            ],
+            "target": [
+              0.5741809524717346,
+              0.800000011920929,
+              0.09857026791971801
+            ],
+            "span": 2.401898283110391
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.2774571319168894,
+              0,
+              -0.2750000059604645
+            ],
+            "max": [
+              1.4258190368603587,
+              1.600000023841858,
+              0.4721405417999005
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "gorilla",
+            "vending"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "f5ee287098aaeaf521789af4d328558c537bb6ef786def05f8da88e35d765b86"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/preview.png",
+          "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+        },
+        "wall_seconds": 4.551904279738665,
+        "finished_at": "2026-12-07T20:46:52.560560+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T20:46:14.035815+00:00",
+        "inventory_sha256": "95c3dabd138bab86ee400b0b176fb943389c063682a0aa9f3cd63f276a09daf2",
+        "plan_sha256": "9b622239173a41ae07be80cd42acde45f79bd2bd125147beff8344788d4fc684",
+        "lower_seconds": 0.0017311908304691315,
+        "compile": {
+          "ok": true,
+          "seconds": 0.476,
+          "meshes": 12,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.038045018911361694,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 2,
+        "projection_failed": 5,
+        "extended_failed": 4,
+        "rgb_failed": 0,
+        "world_seconds": 0.026799999237060546,
+        "projection_seconds": 1.3265,
+        "extended_seconds": 0.024599998474121094,
+        "safe_margin": 0.25,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "sit_left"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "sit_left",
+            "event": "sit_left"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "sit_left",
+            "description": "gorilla sits on left side of vending machine"
+          }
+        ],
+        "inventory_warnings": [
+          {
+            "code": "absent_temporal_predecessor",
+            "event": "sit_left"
+          }
+        ],
+        "observed_event_onsets": {
+          "sit_left": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "forest": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "vending",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              361.96993919380844,
+              65.28000000000003,
+              598.0300608061913,
+              478.7199999999999
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "gorilla",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "gorilla"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 0,
+            "max_occlusion": 1,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "vending",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "vending"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 341.323,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 396,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "sit_left",
+            "type": "contact",
+            "targets": [
+              "gorilla",
+              "vending"
+            ],
+            "unit_targets": [
+              "gorilla",
+              "vending"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "forest",
+            "type": "hold",
+            "targets": [
+              "gorilla",
+              "vending"
+            ],
+            "unit_targets": [
+              "gorilla",
+              "vending"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.4995987374045865,
+              1.5225217396037884,
+              2.956291359890459
+            ],
+            "target": [
+              0.8,
+              0.800000011920929,
+              0.012499994225800032
+            ],
+            "span": 2.3167583789734105
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              0.39999999403953557,
+              0,
+              -0.30000001192092896
+            ],
+            "max": [
+              1.2000000059604645,
+              1.600000023841858,
+              0.325000000372529
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "vending"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "7c72cd26882128ed2c6aaf388b48ccaa963cc294d4f423cb4cf9591dad2fefd6"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "542c9f41d5cdd244438389b669257cd2744bf5b453da636b4684fab80c5879e6"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:sit_left",
+              "id": "sit_left"
+            },
+            {
+              "code": "event_signal:forest",
+              "id": "forest"
+            },
+            {
+              "code": "diameter:gorilla",
+              "id": "gorilla",
+              "f": 0,
+              "d": 0,
+              "want": 32
+            },
+            {
+              "code": "event_bandwidth:forest",
+              "event": "forest",
+              "want": 8
+            },
+            {
+              "code": "event_bandwidth:sit_left",
+              "event": "sit_left",
+              "want": 8
+            },
+            {
+              "code": "occlusion:gorilla",
+              "id": "gorilla",
+              "f": 0,
+              "occ": 1,
+              "want": "<=.90"
+            },
+            {
+              "code": "framing48:gorilla",
+              "id": "gorilla",
+              "diameter": 0,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "layout:left_of",
+              "subjects": [
+                "gorilla",
+                "vending"
+              ],
+              "match_fraction": 0
+            }
+          ],
+          "omitted": 3
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_02/validation_0/preview.png",
+          "sha256": "8724a54f3f78bee98c847bcd173a2c09e95958f3bea18e57a69fcd3fdcfb9cf2"
+        },
+        "wall_seconds": 4.766317401081324,
+        "finished_at": "2026-12-07T20:46:18.802140+00:00"
+      },
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_03",
+      "error": {
+        "type": "ValueError",
+        "message": "requirement has invalid/duplicate subjects: left_of",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p16-unseen-holdout-beat-cvm/scripts/ir_v42.py\", line 202, in expand\n    if not set(r[\"subjects\"])<=ids or len(set(r[\"subjects\"]))!=len(r[\"subjects\"]):raise ValueError(\"requirement has invalid/duplicate subjects: \"+r[\"id\"])\nValueError: requirement has invalid/duplicate subjects: left_of\n"
+      }
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:46:48.008653+00:00",
+    "inventory_sha256": "429a323aca6ae90ce1f7ec38a412af987578edc0986584cce3a7d54909716aac",
+    "plan_sha256": "50cf3f3dfac23672bcc2ffe8f182490abaf1b1497ac2db171b37597c44dac745",
+    "lower_seconds": 0.001813311129808426,
+    "compile": {
+      "ok": true,
+      "seconds": 0.4045,
+      "meshes": 9,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04645611718297005,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.018700000762939453,
+    "projection_seconds": 1.4765,
+    "extended_seconds": 0.025400001525878905,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "left_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "left_of",
+        "description": "gorilla sits on the left side of vending machine"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "gorilla",
+        "f": 0,
+        "border_margin": 0.13964101440109467,
+        "bbox_px": [
+          270.6518375541845,
+          124.22325179671316,
+          549.216303693256,
+          468.0352881658045
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "vending",
+        "f": 0,
+        "border_margin": 0.11999999999999995,
+        "bbox_px": [
+          483.5349216767497,
+          83.10525942888786,
+          689.3481624458157,
+          478.72
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {
+        "ground_required": true,
+        "background": "neutral_sky",
+        "ground_color_requested": false,
+        "background_color_requested": false
+      },
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "gorilla",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "gorilla"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 207.2903,
+        "max_occlusion": 0.1027,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 152,
+        "safe_margin": 1
+      },
+      {
+        "id": "vending",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "vending"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 309.0029,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 310,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "gorilla",
+          "vending"
+        ],
+        "unit_targets": [
+          "gorilla",
+          "vending"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.3740509313511517,
+          1.5651483602483376,
+          3.2160365183567916
+        ],
+        "target": [
+          0.5741809524717346,
+          0.800000011920929,
+          0.09857026791971801
+        ],
+        "span": 2.401898283110391
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.2774571319168894,
+          0,
+          -0.2750000059604645
+        ],
+        "max": [
+          1.4258190368603587,
+          1.600000023841858,
+          0.4721405417999005
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "gorilla",
+        "vending"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/lowered_ir.json",
+      "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/rgb_qa.json",
+      "sha256": "f5ee287098aaeaf521789af4d328558c537bb6ef786def05f8da88e35d765b86"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/preview.png",
+      "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+    },
+    "wall_seconds": 4.551904279738665,
+    "finished_at": "2026-12-07T20:46:52.560560+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:47:19.718812+00:00",
+    "inventory_sha256": "429a323aca6ae90ce1f7ec38a412af987578edc0986584cce3a7d54909716aac",
+    "plan_sha256": "50cf3f3dfac23672bcc2ffe8f182490abaf1b1497ac2db171b37597c44dac745",
+    "lower_seconds": 0.001794230192899704,
+    "compile": {
+      "ok": true,
+      "seconds": 3.5706000022888182,
+      "meshes": 9,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.047273218631744385,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.018900001525878906,
+    "projection_seconds": 1.447,
+    "extended_seconds": 0.028400001525878907,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "left_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "left_of",
+        "description": "gorilla sits on the left side of vending machine"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "gorilla",
+        "f": 0,
+        "border_margin": 0.13964101440109467,
+        "bbox_px": [
+          270.6518375541845,
+          124.22325179671316,
+          549.216303693256,
+          468.0352881658045
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "vending",
+        "f": 0,
+        "border_margin": 0.11999999999999995,
+        "bbox_px": [
+          483.5349216767497,
+          83.10525942888786,
+          689.3481624458157,
+          478.72
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {
+        "ground_required": true,
+        "background": "neutral_sky",
+        "ground_color_requested": false,
+        "background_color_requested": false
+      },
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "gorilla",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "gorilla"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 207.2903,
+        "max_occlusion": 0.1027,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 152,
+        "safe_margin": 1
+      },
+      {
+        "id": "vending",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "vending"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 309.0029,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 310,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "gorilla",
+          "vending"
+        ],
+        "unit_targets": [
+          "gorilla",
+          "vending"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.3740509313511517,
+          1.5651483602483376,
+          3.2160365183567916
+        ],
+        "target": [
+          0.5741809524717346,
+          0.800000011920929,
+          0.09857026791971801
+        ],
+        "span": 2.401898283110391
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.2774571319168894,
+          0,
+          -0.2750000059604645
+        ],
+        "max": [
+          1.4258190368603587,
+          1.600000023841858,
+          0.4721405417999005
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "gorilla",
+        "vending"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/lowered_ir.json",
+      "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/rgb_qa.json",
+      "sha256": "f5ee287098aaeaf521789af4d328558c537bb6ef786def05f8da88e35d765b86"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/preview.png",
+      "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+    },
+    "wall_seconds": 8.118965692818165,
+    "finished_at": "2026-12-07T20:47:27.837781+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T20:46:48.008653+00:00",
+    "inventory_sha256": "429a323aca6ae90ce1f7ec38a412af987578edc0986584cce3a7d54909716aac",
+    "plan_sha256": "50cf3f3dfac23672bcc2ffe8f182490abaf1b1497ac2db171b37597c44dac745",
+    "lower_seconds": 0.001813311129808426,
+    "compile": {
+      "ok": true,
+      "seconds": 0.4045,
+      "meshes": 9,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04645611718297005,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.018700000762939453,
+    "projection_seconds": 1.4765,
+    "extended_seconds": 0.025400001525878905,
+    "safe_margin": 1,
+    "requirement_coverage": 0.5,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "left_of"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "left_of",
+        "description": "gorilla sits on the left side of vending machine"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "still": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "gorilla",
+        "f": 0,
+        "border_margin": 0.13964101440109467,
+        "bbox_px": [
+          270.6518375541845,
+          124.22325179671316,
+          549.216303693256,
+          468.0352881658045
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "vending",
+        "f": 0,
+        "border_margin": 0.11999999999999995,
+        "bbox_px": [
+          483.5349216767497,
+          83.10525942888786,
+          689.3481624458157,
+          478.72
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {
+        "ground_required": true,
+        "background": "neutral_sky",
+        "ground_color_requested": false,
+        "background_color_requested": false
+      },
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "gorilla",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "gorilla"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 207.2903,
+        "max_occlusion": 0.1027,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 152,
+        "safe_margin": 1
+      },
+      {
+        "id": "vending",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "vending"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 309.0029,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 310,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "gorilla",
+          "vending"
+        ],
+        "unit_targets": [
+          "gorilla",
+          "vending"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.3740509313511517,
+          1.5651483602483376,
+          3.2160365183567916
+        ],
+        "target": [
+          0.5741809524717346,
+          0.800000011920929,
+          0.09857026791971801
+        ],
+        "span": 2.401898283110391
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.2774571319168894,
+          0,
+          -0.2750000059604645
+        ],
+        "max": [
+          1.4258190368603587,
+          1.600000023841858,
+          0.4721405417999005
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "gorilla",
+        "vending"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/lowered_ir.json",
+      "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/rgb_qa.json",
+      "sha256": "f5ee287098aaeaf521789af4d328558c537bb6ef786def05f8da88e35d765b86"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/candidates/sample_01/validation_0/preview.png",
+      "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+    },
+    "wall_seconds": 4.551904279738665,
+    "finished_at": "2026-12-07T20:46:52.560560+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T20:46:52.630549+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": true,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Missing requested environment: the scene is set on a plain tiled floor with a grey backdrop instead of the requested forest; the gorilla is a static stand-in with no motion across all frames."
+    },
+    "candidate_validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": true,
+      "started_at": "2026-12-07T20:47:19.718812+00:00",
+      "inventory_sha256": "429a323aca6ae90ce1f7ec38a412af987578edc0986584cce3a7d54909716aac",
+      "plan_sha256": "50cf3f3dfac23672bcc2ffe8f182490abaf1b1497ac2db171b37597c44dac745",
+      "lower_seconds": 0.001794230192899704,
+      "compile": {
+        "ok": true,
+        "seconds": 3.5706000022888182,
+        "meshes": 9,
+        "subjects": 2,
+        "bandwidth_units": 2
+      },
+      "camera_seconds": 0.047273218631744385,
+      "world_pass": true,
+      "projection_pass": true,
+      "dual_pass": true,
+      "extended_pass": true,
+      "rgb_contrast_pass": true,
+      "world_failed": 0,
+      "projection_failed": 0,
+      "extended_failed": 0,
+      "rgb_failed": 0,
+      "world_seconds": 0.018900001525878906,
+      "projection_seconds": 1.447,
+      "extended_seconds": 0.028400001525878907,
+      "safe_margin": 1,
+      "requirement_coverage": 0.5,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "left_of"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "left_of",
+          "description": "gorilla sits on the left side of vending machine"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "still": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "gorilla",
+          "f": 0,
+          "border_margin": 0.13964101440109467,
+          "bbox_px": [
+            270.6518375541845,
+            124.22325179671316,
+            549.216303693256,
+            468.0352881658045
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "vending",
+          "f": 0,
+          "border_margin": 0.11999999999999995,
+          "bbox_px": [
+            483.5349216767497,
+            83.10525942888786,
+            689.3481624458157,
+            478.72
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {
+          "ground_required": true,
+          "background": "neutral_sky",
+          "ground_color_requested": false,
+          "background_color_requested": false
+        },
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "gorilla",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "gorilla"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 207.2903,
+          "max_occlusion": 0.1027,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 152,
+          "safe_margin": 1
+        },
+        {
+          "id": "vending",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "vending"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 309.0029,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 310,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "still",
+          "type": "hold",
+          "targets": [
+            "gorilla",
+            "vending"
+          ],
+          "unit_targets": [
+            "gorilla",
+            "vending"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 124,
+          "longest_valid_frames": 124,
+          "latent_cells_any": 31,
+          "latent_cells_full": 31,
+          "safe_margin": 1
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "orthographic",
+          "pos": [
+            2.3740509313511517,
+            1.5651483602483376,
+            3.2160365183567916
+          ],
+          "target": [
+            0.5741809524717346,
+            0.800000011920929,
+            0.09857026791971801
+          ],
+          "span": 2.401898283110391
+        },
+        "fit_frames": 1,
+        "world_bounds": {
+          "min": [
+            -0.2774571319168894,
+            0,
+            -0.2750000059604645
+          ],
+          "max": [
+            1.4258190368603587,
+            1.600000023841858,
+            0.4721405417999005
+          ]
+        },
+        "intent": "fixed",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "gorilla",
+          "vending"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/lowered_ir.json",
+        "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/rgb_qa.json",
+        "sha256": "f5ee287098aaeaf521789af4d328558c537bb6ef786def05f8da88e35d765b86"
+      },
+      "diagnostics": {
+        "errors": [],
+        "omitted": 0
+      },
+      "preview": {
+        "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/preview.png",
+        "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+      },
+      "wall_seconds": 8.118965692818165,
+      "finished_at": "2026-12-07T20:47:27.837781+00:00"
+    },
+    "nonregression_pass": true,
+    "rejection_reasons": [],
+    "state": {
+      "inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/inventory.json",
+      "plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/plan.json",
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T20:47:19.718812+00:00",
+        "inventory_sha256": "429a323aca6ae90ce1f7ec38a412af987578edc0986584cce3a7d54909716aac",
+        "plan_sha256": "50cf3f3dfac23672bcc2ffe8f182490abaf1b1497ac2db171b37597c44dac745",
+        "lower_seconds": 0.001794230192899704,
+        "compile": {
+          "ok": true,
+          "seconds": 3.5706000022888182,
+          "meshes": 9,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.047273218631744385,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.018900001525878906,
+        "projection_seconds": 1.447,
+        "extended_seconds": 0.028400001525878907,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "left_of"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "left_of",
+            "description": "gorilla sits on the left side of vending machine"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "still": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "gorilla",
+            "f": 0,
+            "border_margin": 0.13964101440109467,
+            "bbox_px": [
+              270.6518375541845,
+              124.22325179671316,
+              549.216303693256,
+              468.0352881658045
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "vending",
+            "f": 0,
+            "border_margin": 0.11999999999999995,
+            "bbox_px": [
+              483.5349216767497,
+              83.10525942888786,
+              689.3481624458157,
+              478.72
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {
+            "ground_required": true,
+            "background": "neutral_sky",
+            "ground_color_requested": false,
+            "background_color_requested": false
+          },
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "gorilla",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "gorilla"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 207.2903,
+            "max_occlusion": 0.1027,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 152,
+            "safe_margin": 1
+          },
+          {
+            "id": "vending",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "vending"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 309.0029,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 310,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "gorilla",
+              "vending"
+            ],
+            "unit_targets": [
+              "gorilla",
+              "vending"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.3740509313511517,
+              1.5651483602483376,
+              3.2160365183567916
+            ],
+            "target": [
+              0.5741809524717346,
+              0.800000011920929,
+              0.09857026791971801
+            ],
+            "span": 2.401898283110391
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.2774571319168894,
+              0,
+              -0.2750000059604645
+            ],
+            "max": [
+              1.4258190368603587,
+              1.600000023841858,
+              0.4721405417999005
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "gorilla",
+            "vending"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/lowered_ir.json",
+          "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/rgb_qa.json",
+          "sha256": "f5ee287098aaeaf521789af4d328558c537bb6ef786def05f8da88e35d765b86"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/preview.png",
+          "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+        },
+        "wall_seconds": 8.118965692818165,
+        "finished_at": "2026-12-07T20:47:27.837781+00:00"
+      }
+    },
+    "status": "PASS",
+    "finished_at": "2026-12-07T20:47:27.913776+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+  "proxy": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 31139,
+    "sha256": "8c21357941eea414acb9e41580db57288876073af6e5f35c794f27e73c32121e"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/render_prompt.txt",
+    "sha256": "7a54008b6169c1198db43498e1768b274026eaf82aecd0ac074071a09066b054"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/lowered_ir.json",
+    "sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5"
+  },
+  "final_inventory": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/final_inventory.json",
+  "final_plan": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/semantic/validation/preview.png",
+    "sha256": "d139580750b2991a3c14f5209dcfc761a98d3de8af5ffd8965a4d8d11130a0c4"
+  },
+  "render_seconds": 9.607878059148788,
+  "proxy_cpu_wall_s": 15.027948334813118,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 12503,
+    "cached_input_tokens": 0,
+    "output_tokens": 8269,
+    "reasoning_tokens": 5454,
+    "total_tokens": 20772,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 383.3200948238373,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 12503,
+    "cached_input_tokens": 0,
+    "output_tokens": 8269,
+    "reasoning_tokens": 5454,
+    "total_tokens": 20772,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 383.3200948238373,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 12503,
+    "cached_input_tokens": 0,
+    "output_tokens": 8269,
+    "reasoning_tokens": 5454,
+    "total_tokens": 20772,
+    "coverage": {
+      "input_tokens": 9,
+      "cached_input_tokens": 9,
+      "output_tokens": 9,
+      "reasoning_tokens": 9,
+      "total_tokens": 9
+    },
+    "calls": 9,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 383.3200948238373,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 154.96528697013855,
+    "cpu_union_s": 37.327553033828735,
+    "llm_cpu_union_s": 182.6640329360962,
+    "overlap_s": 9.628807067871094,
+    "llm_calls_sum_s": 383.32517886161804,
+    "cpu_calls_sum_s": 37.327553033828735
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 183.39644714817405,
+  "finished_at": "2026-12-07T20:47:53.935403+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5",
+      "started_at": "2026-12-07T20:47:43.339385+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f000.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f018.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f035.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f053.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f070.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f088.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f105.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/coding/v4.2/tc_spatial_0011/blind/f123.png",
+          "sha256": "965d95e5895efa0526a9a0eb17368c6048e2f72b327a5d3537f73480d4c287e2"
+        }
+      ],
+      "fitted_ir_sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5",
+      "deterministic_seek": true,
+      "wall_seconds": 3.575571373105049,
+      "finished_at": "2026-12-07T20:47:46.914883+00:00"
+    },
+    "prompt_sha256": "7942709d48bf634712ebbfcb9ab62cc1d3ec60be34df918815a6db4670121254",
+    "fitted_ir_sha256": "b7a06b98419e88b4eb2a5aff0695894c3137614c9bace323b7715c7faea721a5",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 1,
+      "layout": 4,
+      "action": 4,
+      "reason": "The sketch includes a gorilla and a vending machine, but the required 'forest' setting is completely absent (replaced by a plain grid floor). The layout correctly places the gorilla on the left side of the vending machine. The action of 'sitting' is clearly depicted by the gorilla's posture.",
+      "score": 0.75,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4206,
+      "cached_input_tokens": 0,
+      "output_tokens": 97,
+      "reasoning_tokens": 0,
+      "total_tokens": 4303,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 6.900894224643707,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "job": "p16__bam_full__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "e130d74899bcd0c87f0e7523fda2605ad755cd8ac107a6e882ee4b69d4283c87",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "ac33c42bfe0e2ce86d313de71295134631d963db0545978fb459c0b9e55d5535",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "ac33c42bfe0e2ce86d313de71295134631d963db0545978fb459c0b9e55d5535",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 148,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.29825108870864,
+      "finished_at": "2026-12-08T01:03:40.924945+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:03:32.626625+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires three pandas, but the video only ever shows two pandas (e.g., frames at 3.042s, 3.417s, 4.083s, 4.750s, 5.125s). The 'munching bamboo' action is present and the garden setting is consistent, but the explicit count of three subjects is unmet, constituting a critical mismatch.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.29908450692892,
+  "wall_seconds": 8.609143823385239,
+  "finished_at": "2026-12-08T01:03:40.925729+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 148,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__bam_full__tc_count_0070/candidate.mp4"
+}

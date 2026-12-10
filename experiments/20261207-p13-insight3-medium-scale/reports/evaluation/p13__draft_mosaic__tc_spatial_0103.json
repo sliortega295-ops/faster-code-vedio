@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "04218d475c1cfbc592d77eac7d43c5dca2e598bee8f53269fd208f2440c180dd",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "e2de76bf5f5cd17d74b31c7362f29d4af8ea092cd26d0b75ea4a1f8fe5dd5d0f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e2de76bf5f5cd17d74b31c7362f29d4af8ea092cd26d0b75ea4a1f8fe5dd5d0f",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.150636535137892,
+      "finished_at": "2026-12-07T11:55:36.996117+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:55:27.845390+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a hot air balloon floating in the sky with a red sheep-shaped object positioned directly above it, matching the prompt 'A hot air balloon floating under a sheep'. The subjects, their relative positions, and the floating action are stable and clearly visible across all frames. No essential requirement is absent or contradicted.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 9.151834096759558,
+  "wall_seconds": 9.313274346292019,
+  "finished_at": "2026-12-07T11:55:36.997247+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_spatial_0103/draft_mosaic.mp4"
+}

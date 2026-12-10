@@ -1,0 +1,100 @@
+{
+  "job": "p11__fj_k6_j2__tc_motion_0007",
+  "status": "PASS",
+  "video_sha256": "5f152c77480e3165bc46dc6f60b654c692562b972c3f1eed7ccdb67504866f06",
+  "protocol": "frozen original P5",
+  "result": {
+    "score": 0.0,
+    "strict_pass": false,
+    "direction_correct_fraction": 0.0,
+    "first_frame_boxes": {
+      "ball": [
+        {
+          "box": [
+            281.2536315917969,
+            127.30237579345703,
+            469.0092468261719,
+            317.9347839355469
+          ],
+          "confidence": 0.7541079521179199
+        }
+      ],
+      "puppy": [
+        {
+          "box": [
+            459.12969970703125,
+            70.87479400634766,
+            622.0960693359375,
+            271.09136962890625
+          ],
+          "confidence": 0.5612912178039551
+        }
+      ]
+    },
+    "background_tracks": {
+      "sampled": 384,
+      "visible": 0,
+      "delta": null
+    },
+    "objects": [
+      {
+        "object": "ball",
+        "required_direction": "left",
+        "tracking_valid": false,
+        "net_xy_px": null,
+        "signed_fraction": -0.0,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 5,
+          "delta": [
+            23.1434326171875,
+            22.406173706054688
+          ]
+        }
+      },
+      {
+        "object": "puppy",
+        "required_direction": "right",
+        "tracking_valid": false,
+        "net_xy_px": null,
+        "signed_fraction": 0.0,
+        "strict_correct": false,
+        "score": 0.0,
+        "tracks": {
+          "sampled": 128,
+          "visible": 0,
+          "delta": null
+        }
+      }
+    ],
+    "failure_diff": "ball: insufficient visible foreground/background tracks for the requested left motion. puppy: insufficient visible foreground/background tracks for the requested right motion.",
+    "track_count": 640,
+    "sample_indices": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      41,
+      49,
+      57,
+      65,
+      73,
+      82,
+      90,
+      98,
+      106,
+      114,
+      123
+    ],
+    "shape": [
+      16,
+      480,
+      856,
+      3
+    ]
+  },
+  "wall_seconds": 0.7386075556278229
+}

@@ -1,0 +1,119 @@
+{
+  "inventory_ids": [
+    "egg",
+    "table"
+  ],
+  "requirements": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "egg"
+      ],
+      "description": "egg rolls from left to right on table",
+      "direction": "right",
+      "signal": "translate"
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "table"
+      ],
+      "description": "table stays still"
+    }
+  ],
+  "covered_requirements": [
+    "roll",
+    "still"
+  ],
+  "contract_issues": [],
+  "inventory_warnings": [
+    {
+      "code": "primitive_local_spin",
+      "id": "egg"
+    }
+  ],
+  "defaults": [],
+  "layout": {
+    "passes": 1,
+    "total_translation": 0.0,
+    "initial_layout_only": true
+  },
+  "camera_intent": {
+    "intent": "fixed",
+    "view": "three_quarter",
+    "yaw": 18,
+    "elevation": 8,
+    "motion_preserving": true
+  },
+  "requested_camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  },
+  "relations": [],
+  "events": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "egg"
+      ],
+      "requirement": "roll",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "after": "still",
+      "frame_exit": false,
+      "evidence": [
+        "egg"
+      ],
+      "actors": [
+        "egg"
+      ]
+    },
+    {
+      "id": "still",
+      "kind": "hold",
+      "subjects": [
+        "table"
+      ],
+      "requirement": "still",
+      "start": 0,
+      "end": 5.16,
+      "evidence": [
+        "table"
+      ]
+    }
+  ],
+  "palette": {
+    "egg": "red",
+    "table": "green"
+  },
+  "macro_count": 16,
+  "id_rewrite": {},
+  "ambient_ids": [],
+  "foreground_ids": [
+    "egg",
+    "table"
+  ],
+  "directional_events": [
+    "roll"
+  ],
+  "environment_audit": {
+    "all_foreground_free": false,
+    "ground_required": true,
+    "grounded_foreground": true,
+    "explicit_surface": false,
+    "ballistic_ground": false,
+    "requested": {},
+    "resolved": {
+      "ground": true,
+      "background": "neutral_sky",
+      "ground_color": "neutral_ground",
+      "ground_y": 0
+    }
+  },
+  "permitted_frame_exits": [],
+  "semantic_colors": {}
+}

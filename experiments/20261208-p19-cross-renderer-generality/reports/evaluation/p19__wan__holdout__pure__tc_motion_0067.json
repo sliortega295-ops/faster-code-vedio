@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "b625396ad34bcb16db3f2b3f5cf2525a0c26a064a3c13e08a32ffcd78a968e9c",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "b8535945963de05c81b75f2c1d74331c1a3148e5f3fdbaa0f1b09cc8506323d3",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "b8535945963de05c81b75f2c1d74331c1a3148e5f3fdbaa0f1b09cc8506323d3",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.948483884334564,
+      "finished_at": "2026-12-08T21:21:20.482775+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:11.534196+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The prompt requires an egg rolling from left to right. The video shows a single yellow egg on a white table that remains stationary in the center of the frame for the entire duration. There is no translational movement from left to right, only subtle changes in lighting and reflection. The core action requested is absent.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.949585393071175,
+  "wall_seconds": 9.130093198269606,
+  "finished_at": "2026-12-08T21:21:20.483810+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_motion_0067/candidate.mp4"
+}

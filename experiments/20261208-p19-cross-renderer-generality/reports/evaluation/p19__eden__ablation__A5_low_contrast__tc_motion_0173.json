@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "46e492bd1ca9639e58e1933f4f3b0b7be9fa3c8e79cc781a065f20d37b68ec43",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "7845ece37eb7fd713f94237a7396c1ea9881ad7a3f54e5ad025a8319f5d9ddf5",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7845ece37eb7fd713f94237a7396c1ea9881ad7a3f54e5ad025a8319f5d9ddf5",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 144,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.293366342782974,
+      "finished_at": "2026-12-08T21:25:51.748258+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:40.454743+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a generic gray sphere descending and resting on a flat, light-gray plane. The prompt explicitly requires a 'balloon' and a 'sandy beach.' The subject is not a balloon (no balloon shape, color, or string), and the environment is not a sandy beach (no sand texture, color, or beach context). The core action of descending and resting is present, but the essential content attributes are absent or contradicted.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 11.29468498378992,
+  "wall_seconds": 11.516924105584621,
+  "finished_at": "2026-12-08T21:25:51.749455+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_motion_0173/candidate.mp4"
+}

@@ -1,0 +1,217 @@
+{
+  "placements": [
+    {
+      "id": "box",
+      "pos": [
+        -2,
+        0.4,
+        0
+      ],
+      "support": "ground"
+    },
+    {
+      "id": "penguin",
+      "pos": [
+        0,
+        0.5,
+        0
+      ],
+      "support": "ground"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "penguin",
+      "keys": [
+        {
+          "t": 0,
+          "pos": [
+            0,
+            0.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1.3,
+          "pos": [
+            0.9,
+            0.5,
+            0.12
+          ],
+          "rotation": [
+            0,
+            0,
+            -6
+          ]
+        },
+        {
+          "t": 2.5,
+          "pos": [
+            1.8,
+            0.5,
+            -0.12
+          ],
+          "rotation": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "t": 3.8,
+          "pos": [
+            2.7,
+            0.5,
+            0.12
+          ],
+          "rotation": [
+            0,
+            0,
+            -6
+          ]
+        },
+        {
+          "t": 5.16,
+          "pos": [
+            3.5,
+            0.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "leg_l",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                -15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.5,
+              "rotation": [
+                15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.8,
+              "rotation": [
+                -15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_r",
+          "keys": [
+            {
+              "t": 0,
+              "rotation": [
+                -15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 1.3,
+              "rotation": [
+                15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 2.5,
+              "rotation": [
+                -15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 3.8,
+              "rotation": [
+                15,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 5.16,
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "relation": "right_of",
+      "subjects": [
+        "penguin",
+        "box"
+      ],
+      "requirement": "pos"
+    }
+  ],
+  "events": [
+    {
+      "id": "waddle",
+      "kind": "motion",
+      "subjects": [
+        "penguin"
+      ],
+      "actors": [
+        "penguin"
+      ],
+      "requirement": "waddle",
+      "start": 0,
+      "end": 5.16,
+      "direction": "right",
+      "frame_exit": false
+    }
+  ],
+  "camera": {
+    "intent": "fixed",
+    "view": "three_quarter"
+  }
+}

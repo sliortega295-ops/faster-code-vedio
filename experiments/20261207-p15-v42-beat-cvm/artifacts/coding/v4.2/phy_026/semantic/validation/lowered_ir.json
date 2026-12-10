@@ -1,0 +1,241 @@
+{
+  "version": "bam4d-2",
+  "duration_sec": 5.166666666666667,
+  "environment": {
+    "ground": true,
+    "background": "neutral_sky",
+    "ground_color": "neutral_ground",
+    "ground_y": 0
+  },
+  "objects": [
+    {
+      "id": "ball",
+      "label": "rubber ball",
+      "pos": [
+        0.0,
+        3.0,
+        0.0
+      ],
+      "color_id": "red",
+      "role": "hero",
+      "type": "sphere",
+      "size": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "support": "free",
+      "keyframes": [
+        {
+          "t_sec": 0.0,
+          "pos": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 0.8,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 1.0,
+          "pos": [
+            0,
+            0.15,
+            0
+          ],
+          "scale": [
+            1.8,
+            0.3,
+            1.8
+          ]
+        },
+        {
+          "t_sec": 1.2,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1.3,
+            0.7,
+            1.3
+          ]
+        },
+        {
+          "t_sec": 1.5,
+          "pos": [
+            0,
+            1.2,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 2.2,
+          "pos": [
+            0,
+            1.8,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 3.0,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 3.4,
+          "pos": [
+            0,
+            0.15,
+            0
+          ],
+          "scale": [
+            1.7,
+            0.3,
+            1.7
+          ]
+        },
+        {
+          "t_sec": 3.6,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1.2,
+            0.75,
+            1.2
+          ]
+        },
+        {
+          "t_sec": 4.0,
+          "pos": [
+            0,
+            0.8,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 4.8,
+          "pos": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t_sec": 5.1,
+          "pos": [
+            0,
+            0.15,
+            0
+          ],
+          "scale": [
+            1.5,
+            0.4,
+            1.5
+          ]
+        },
+        {
+          "t_sec": 5.16,
+          "pos": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": [
+            1.3,
+            0.6,
+            1.3
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orthographic",
+    "pos": [
+      2.0372426109412056,
+      2.57653731750932,
+      6.26998804492568
+    ],
+    "target": [
+      0,
+      1.65,
+      0
+    ],
+    "span": 4.438296917616679
+  },
+  "events": [
+    {
+      "id": "throw",
+      "type": "motion",
+      "subjects": [
+        "ball"
+      ],
+      "start_sec": 0,
+      "end_sec": 0.9,
+      "evidence": [
+        "ball"
+      ]
+    },
+    {
+      "id": "impact",
+      "type": "deform",
+      "subjects": [
+        "ball"
+      ],
+      "start_sec": 0.9,
+      "end_sec": 1.4,
+      "evidence": [
+        "ball"
+      ]
+    }
+  ]
+}

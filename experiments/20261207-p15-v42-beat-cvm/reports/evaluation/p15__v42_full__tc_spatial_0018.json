@@ -1,0 +1,48 @@
+{
+  "job": "p15__v42_full__tc_spatial_0018",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "2cce06e2dd2aa0a08b035ecd777f75aa7f4537cc113914838e3c93eb92e3b745",
+  "prompt_sha256": "05b208a40fdf91f2f815e9c54732fb29746f9737218ea47ad5907cb1407db62d",
+  "request_sha256": "3d7f473b39351a0c7063ad927fada2771e7d37219de5311472072cb02871a976",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "3d7f473b39351a0c7063ad927fada2771e7d37219de5311472072cb02871a976",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 111,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.219765666872263,
+      "finished_at": "2026-12-07T18:31:53.718455+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T18:31:47.498591+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 3,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a toddler and a dog walking in a park, but the dog is on the left of the toddler, not the right as specified. The dog is also unnaturally red, which is a significant visual inaccuracy. The walking action and park setting are present and consistent.",
+    "score": 0.625,
+    "pass": false
+  },
+  "api_wall_seconds": 6.220680173486471,
+  "wall_seconds": 6.5028235912323,
+  "finished_at": "2026-12-07T18:31:53.719295+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0018",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_full__tc_spatial_0018/candidate.mp4"
+}

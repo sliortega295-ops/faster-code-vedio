@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__holdout__bam__tc_motion_0115",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "6b2c018924f752389c5e59286855449a41bc4d54fe4ca646c4da7f798e6bdca0",
+  "prompt_sha256": "284d7f719de1ef0123f80a28af0e83a96614e70f9a4b8b3e7ae884003b04febd",
+  "request_sha256": "edafa7387a90963979ebefc04c683f7be09ee09ea70998f16a7a059a70dd984c",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "edafa7387a90963979ebefc04c683f7be09ee09ea70998f16a7a059a70dd984c",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.518698267638683,
+      "finished_at": "2026-12-08T21:21:54.235331+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:21:43.716528+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows a green blocky vehicle moving left, but it is not a tractor and it does not leave 'deep defined tracks in the soil.' Instead, it moves over a flat, gridded surface and leaves a single, flat red streak behind it. The core action and attributes described in the prompt are absent or contradicted.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 10.519892677664757,
+  "wall_seconds": 10.763221748173237,
+  "finished_at": "2026-12-08T21:21:54.236448+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0115",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__holdout__bam__tc_motion_0115/candidate.mp4"
+}

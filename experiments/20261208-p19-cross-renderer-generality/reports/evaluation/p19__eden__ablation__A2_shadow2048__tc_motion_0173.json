@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A2_shadow2048__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "471f5b337cfa63ef74e521a097d331745763e677b2a427e2a860f0292a1c4f15",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "a175f74b8347e7b10fbbeda40def9dec1d8dd869e9cc448ce5e4b670f716a010",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a175f74b8347e7b10fbbeda40def9dec1d8dd869e9cc448ce5e4b670f716a010",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.430636022239923,
+      "finished_at": "2026-12-08T21:25:43.189617+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:33.758873+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 4,
+    "critical_mismatch": true,
+    "reason": "The video shows a red sphere descending and resting on a green rectangular mat on a gray floor. The prompt explicitly requires a 'balloon' and a 'sandy beach'. The object is a hard sphere, not a balloon, and the environment is a flat gray surface with a green mat, not a sandy beach. These are fundamental mismatches in both subject and setting.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 9.431838661432266,
+  "wall_seconds": 9.698044419288635,
+  "finished_at": "2026-12-08T21:25:43.190737+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A2_shadow2048__tc_motion_0173/candidate.mp4"
+}

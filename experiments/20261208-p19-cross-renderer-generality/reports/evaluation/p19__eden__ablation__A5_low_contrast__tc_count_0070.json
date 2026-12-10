@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A5_low_contrast__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "04d8ff08e78ff57f74b20396835eccb467fa4fef6da2971cfbc5c30866055b5d",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "de16ef570ae3bb0a0e00e80a73bcb52ba6ef4f8ca8ed769c3c9cbfcf3d7fc9a8",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "de16ef570ae3bb0a0e00e80a73bcb52ba6ef4f8ca8ed769c3c9cbfcf3d7fc9a8",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.476345214992762,
+      "finished_at": "2026-12-08T21:26:07.534249+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:58.057747+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "Visible evidence shows three faint, generic quadruped silhouettes on a flat gray field. They are not identifiable as pandas (no black-and-white markings, ears, or panda features), there is no garden environment, and no bamboo or munching action is present. The figures remain essentially static across all frames, so the requested action and setting are absent.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 9.47768085077405,
+  "wall_seconds": 9.7042783126235,
+  "finished_at": "2026-12-08T21:26:07.535457+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A5_low_contrast__tc_count_0070/candidate.mp4"
+}

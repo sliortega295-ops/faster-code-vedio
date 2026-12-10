@@ -1,0 +1,48 @@
+{
+  "job": "p18__pure__s1024__tc_motion_0085",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "0e647d2f75b54179aa004d3fb7a313c0d44b02443abd5ed1dfc1f042c5c304ea",
+  "prompt_sha256": "4c74ec113700e426048c2eac6858f8ea62fcab0f6803cec76ed241f9fb644447",
+  "request_sha256": "36e667824f3ae07e45e1aba874adad1240047a92a48264e0c36edd20fc520a9d",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "36e667824f3ae07e45e1aba874adad1240047a92a48264e0c36edd20fc520a9d",
+      "usage": {
+        "input_tokens": 2359,
+        "cached_input_tokens": 0,
+        "output_tokens": 107,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.554377242922783,
+      "finished_at": "2026-12-08T09:53:36.304914+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:53:28.750441+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single toy car entering from the left and moving steadily to the right along a road, passing a miniature building and multiple trees. The car's identity, scale, and the environment remain consistent across the sequence, and the motion order matches the prompt.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 7.5553020760416985,
+  "wall_seconds": 7.831585995852947,
+  "finished_at": "2026-12-08T09:53:36.305767+00:00",
+  "usage": {
+    "input_tokens": 2359,
+    "cached_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0085",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__pure__s1024__tc_motion_0085/candidate.mp4"
+}

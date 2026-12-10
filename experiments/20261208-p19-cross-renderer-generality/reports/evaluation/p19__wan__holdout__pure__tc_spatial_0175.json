@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__pure__tc_spatial_0175",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "160c9710e50b497bd471aa977ae907c9b8c22dfe8a6ee5ddbb0bab8081ce4f10",
+  "prompt_sha256": "bc3a499c9243f49876a1a5c9c7e1c7a53aeb3edb303e7f8c5683cb682529a6a4",
+  "request_sha256": "1f19d4f6612c722c86230f3eba50b4a5f792964f5d4fc15eae19cdb8d5d1ac7a",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "1f19d4f6612c722c86230f3eba50b4a5f792964f5d4fc15eae19cdb8d5d1ac7a",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 13.321019496768713,
+      "finished_at": "2026-12-08T21:20:21.843327+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:20:08.522093+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 2,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a tractor in a field next to a farmhouse, but it is not plowing. The tractor is equipped with a rotary mower or flail attachment, which is actively cutting the green grass, not tilling soil. The action of 'plowing' is absent and contradicted by the visible equipment and the state of the ground.",
+    "score": 0.4375,
+    "pass": false
+  },
+  "api_wall_seconds": 13.323030360043049,
+  "wall_seconds": 13.781087752431631,
+  "finished_at": "2026-12-08T21:20:21.845167+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0175",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__pure__tc_spatial_0175/candidate.mp4"
+}

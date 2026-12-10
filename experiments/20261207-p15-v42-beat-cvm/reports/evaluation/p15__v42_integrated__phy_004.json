@@ -1,0 +1,323 @@
+{
+  "job": "p15__v42_integrated__phy_004",
+  "pilot": "phy_004",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261207-p15-v42-beat-cvm/artifacts/videos/p15__v42_integrated__phy_004/candidate.mp4",
+  "video_sha256": "0a18a1c3287e8b05404f624cc888df8806fc48dd8f8c1f7fb7371727c35d5086",
+  "started_at": "2026-12-07T18:23:12.177881+00:00",
+  "benchmark": "PhyGen",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "PhyGen",
+    "mode": "Qwen adapted three-stage; not original ensemble",
+    "single_raw": 1.1518376161196626,
+    "single": 1,
+    "single_details": [
+      {
+        "question": {
+          "Retrieval Prompt": "Honey is floating in the air",
+          "Question": "Does the honey form globules (spherical shapes) as it spreads?",
+          "Answer": "Yes",
+          "Statement": "The honey forms globules",
+          "Antonym": "The honey does not form globules"
+        },
+        "retrieval": {
+          "frame": 0,
+          "reason": "A single small drop of honey is suspended at the top against empty background, with no crown or splash yet formed, matching honey floating in the air."
+        },
+        "candidate_frames": [
+          {
+            "frame": 0,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.22270013366638422,
+              "yes_logprob": -1.5019313097000122,
+              "no_logprob": -0.2519312798976898
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.2942149845400438,
+              "yes_logprob": -1.2234489917755127,
+              "no_logprob": -0.34844905138015747
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.14804719991116141,
+              "yes_logprob": -1.910226821899414,
+              "no_logprob": -0.16022683680057526
+            },
+            "qa_prob": 0.6652501499876812,
+            "sum": 0.8879502836540654
+          },
+          {
+            "frame": 3,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.37754066879814546,
+              "yes_logprob": -0.9740778207778931,
+              "no_logprob": -0.47407782077789307
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.4378234991142019,
+              "yes_logprob": -0.8259422183036804,
+              "no_logprob": -0.5759422183036804
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.16451647108926923,
+              "yes_logprob": -1.804746389389038,
+              "no_logprob": -0.17974644899368286
+            },
+            "qa_prob": 0.7268710707780269,
+            "sum": 1.1044117395761723
+          },
+          {
+            "frame": 7,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.22270013366638422,
+              "yes_logprob": -1.5019296407699585,
+              "no_logprob": -0.2519296109676361
+            },
+            "statement": {
+              "answer": "Yes",
+              "p_yes": 0.6791786861878392,
+              "yes_logprob": -0.3868735432624817,
+              "no_logprob": -1.136873483657837
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.2942149783515162,
+              "yes_logprob": -1.2234467267990112,
+              "no_logprob": -0.3484467566013336
+            },
+            "qa_prob": 0.6977430724384782,
+            "sum": 0.9204432061048624
+          }
+        ],
+        "best": {
+          "frame": 3,
+          "retrieval": {
+            "answer": "No",
+            "p_yes": 0.37754066879814546,
+            "yes_logprob": -0.9740778207778931,
+            "no_logprob": -0.47407782077789307
+          },
+          "statement": {
+            "answer": "No",
+            "p_yes": 0.4378234991142019,
+            "yes_logprob": -0.8259422183036804,
+            "no_logprob": -0.5759422183036804
+          },
+          "antonym": {
+            "answer": "No",
+            "p_yes": 0.16451647108926923,
+            "yes_logprob": -1.804746389389038,
+            "no_logprob": -0.17974644899368286
+          },
+          "qa_prob": 0.7268710707780269,
+          "sum": 1.1044117395761723
+        },
+        "raw": 1.1044117395761723
+      },
+      {
+        "question": {
+          "Retrieval Prompt": "Last Frame",
+          "Question": "Is the honey floating rather than falling to the ground?",
+          "Answer": "Yes",
+          "Statement": "The honey is floating",
+          "Antonym": "The honey is stationary"
+        },
+        "frame": 123,
+        "raw": 0.04742587654349034,
+        "statement": {
+          "answer": "No",
+          "p_yes": 0.04742587654349034,
+          "yes_logprob": -3.048590660095215,
+          "no_logprob": -0.04859073460102081
+        }
+      }
+    ],
+    "multi": 1,
+    "multi_details": [
+      {
+        "frames": [
+          0,
+          62
+        ],
+        "description": "Honey starts spreading outwards.",
+        "qa": {
+          "answer": "Yes",
+          "p_yes": 0.817574471748733,
+          "yes_logprob": -0.20141401886940002,
+          "no_logprob": -1.7014139890670776
+        },
+        "credit": true
+      },
+      {
+        "frames": [
+          62,
+          123
+        ],
+        "description": "The honey continues to spread in the surrounding area.",
+        "qa": {
+          "answer": "No",
+          "p_yes": 0.14804720179063335,
+          "yes_logprob": -1.9102246761322021,
+          "no_logprob": -0.16022470593452454
+        },
+        "credit": false
+      },
+      {
+        "frames": [
+          0,
+          62,
+          123
+        ],
+        "description": "A squeeze of honey is slowly released in the space station, spreading the liquid into the surrounding area, resulting in the honey forming spherical droplets. This process occurs as the honey emerges from the container, and without gravity pulling it downward, surface tension causes the honey to clump together into small, round globules that gently drift and float through the air.",
+        "qa": {
+          "answer": "No",
+          "p_yes": 0.05340333582602272,
+          "yes_logprob": -2.929882526397705,
+          "no_logprob": -0.05488264560699463
+        },
+        "credit": false
+      }
+    ],
+    "multi_retrieval": {
+      "frame": 62,
+      "fixed_middle": true
+    },
+    "video_naturalness": 3,
+    "video_choice": {
+      "choice": 4,
+      "reason": "The honey remains centered with no downward fall, expanding radially into a smooth, symmetric crown of lobes that grow steadily and evenly over time, consistent with microgravity and free of erratic or gravity-driven motion."
+    },
+    "raw_mean_0_3": 1.6666666666666667,
+    "discrete_0_3": 2,
+    "score": 0.6666666666666666,
+    "pass": false,
+    "failure_tags": {
+      "physical_key_phenomenon": 1,
+      "physical_causal_order": 1
+    },
+    "sample32": [
+      0,
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67,
+      71,
+      75,
+      79,
+      83,
+      87,
+      91,
+      95,
+      99,
+      103,
+      107,
+      111,
+      115,
+      119,
+      123
+    ],
+    "sample26": [
+      0,
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      63,
+      68,
+      73,
+      78,
+      83,
+      88,
+      93,
+      98,
+      103,
+      108,
+      113,
+      118,
+      123
+    ],
+    "frames_sha256": {
+      "0": "507b41d973ef43c3eb0ac00a39e0728b4d671a2204793bcaaeebaade3d2a7d28",
+      "3": "a3b0d00c9c76dec8ae86be2ef0fec8684422f4238d573ecce01cbfd41bd77f49",
+      "4": "3aabf0f759fa789b86cdaca752f987d4fcdfe8127c6af3e538bf85711cfe5e93",
+      "7": "d910e8e01201abcbf05ad3b224051a00c37fa183431b69e58d8ff4041b7eda7a",
+      "9": "d7d4949cf20eca0a77dbc67f915379c5a217fe955de187d42a271a1e12302c65",
+      "11": "659ba2a8c0c15c73b778a4bac6ea2a48020baf98ce94ad95dca47a4dd47f97a5",
+      "14": "0c5b532d7c81e103f214e1cb407efabfe9c75621faaf2ba545e9e9e8d75d1fc7",
+      "15": "22f662f75bd4939eab057373797f95e9ff915c4d79ad7879b6b67b76503bc51f",
+      "19": "a5f881aa963f2c82688006b04692b98e498bc3ab1544a90338b42dc17a324362",
+      "23": "ff3020c0c4f628703c28c7592d682c0a4f0e4a6d4b36b1e0cdb931ec3ab5cfd1",
+      "24": "5ba1eca354f836a8a232c3cd170ed97e2d317ca5096a05efd54466a86cfeca7d",
+      "27": "ba65d40af72889c6f9f3c5d144e89f04b30fb74d052db9a54e3dcfc63214742c",
+      "29": "be4a4ed7c47abcea4b76edb8b3611c02de9f30a4f12c9710b8b6134bd6684b48",
+      "31": "46b668183e9122571352e9ec1875c68803c6cbc17df2002473af5422642b35c2",
+      "34": "41ff54aac01161c28eb8630ab776d9a3d7a721414673c298b9c6f52d52b01c5b",
+      "35": "040787b9cd527adb18bd74f30786038ae677830e088829bf1b92c53a45608512",
+      "39": "41b70d462c74d1f5b73e24ee2c7da89c0abb2caf91130804e90489f85be6b473",
+      "43": "6fba7e0dcb065b3ff5d923c246eadc59b6691117ae308a8226541f08f4aafb55",
+      "44": "83802a59ed7ab0ed924d43f2579362c394418d91bf05140ab42d59de6404cf4b",
+      "47": "f43efb7db0e5af2588910b28db9aa1826cbb8c93e28c03177fa7681a5b0dbfa9",
+      "49": "50a39941cabec217ff2755c72ff52f9d835504d0945f2b8709565d250b9a42eb",
+      "51": "d9e312f6056e3eb625b8a3e6e1cc7a7436e668bb78bba63117f4ea3fea8c6cb1",
+      "54": "e8b13c226990ddbbd946cda756ffae7109dbba6cd14cb0169d7a820057713f48",
+      "55": "3ce2e6fcae050eb8309e19531564553e3f2fb9de500e48546a06b2b326cad2ee",
+      "59": "99fcc386a9f4d73d5da4e5f798586933d9192a765fb8e2e472673013bf9ec77a",
+      "62": "021fef2fcac1424803c447bd692c169b0e94fe39ba3282d885c99cedb6c51b2b",
+      "63": "22237e7b8b6016b78ac575b53cef000fc26fc4e47b1ecad574aeab87171dbec6",
+      "67": "6ba1bae9a92d5128100ede4fc0a3e5330a5e4777e6e87148470978d074fbe643",
+      "68": "75b46bdf42430c76106844e5c89d110597d902c3b99e819a87467ead916204d3",
+      "71": "339ce5111d6a33cb718d8db8b654f782625842e8099d8315d3ee7e055328b3ef",
+      "73": "fcf629560c5ac102c5852b4a8c3038c78abf04dcd51bc83fb054c8093ac46ced",
+      "75": "a91d6b3239d20a95823544e4dd1949ad438327f98e8746a7c236e50d3d72074d",
+      "78": "1d1335afd081f53c58920698bb125a6e120f093607265cc23f2a06cee3344714",
+      "79": "8d684a0d06f0b6d89f11f702afee771ac01c84a42e7de11f6c17844c0b0b51e5",
+      "83": "90a2dd6b7c3eb4471681fd53554b940452ba114d9b8ab3f3f90980c7882a7270",
+      "87": "d91142f86c35d6d896266cdb3d93b602b2f62d142f3f0ebe5d8177337bda8957",
+      "88": "86d64de04f5f4851e0b29edb0aa9a591b7913333d0ad5489786b0c54ab1dcd9d",
+      "91": "611db28d4950b48be6074c3d29abbfbea16d0a8c6305ba5624c1dcd5b176c482",
+      "93": "aa41284204e40d4daaefe96f37df12d76d8e4fad1955ca3b52a1bcc21a113f4d",
+      "95": "a7d50f5fabf9e595354861dbdc948e39a491827cb35178c0f13a8bf1c5d2f9bf",
+      "98": "fa1c9a543504f95898fa1010ede370d1e029becbd4769b6c7ae55074d23346b5",
+      "99": "f94ca48ca0f7791d66e521ddf305d766e815f5bb0b6d57fc292f786a090bae48",
+      "103": "6c9ce522e50553e0e74bd84056e73a0087ec70a2bf1d26457a6bb832a98607ed",
+      "107": "fe4ef8f6d8d6ce15f7f8395e72d0e9ed2b6560e91251e3c3cda86bb5b488e83e",
+      "108": "68b2ded2dbf3ff28066ca9d7eb3dbb5b74ef61067a947dd59ed190b3084352fd",
+      "111": "ec8b2bf56c86d961d87aa453004946cc5b295c4ec2d439126e939660a6fa46cd",
+      "113": "4697634f58969d6fbbde7dba952d771815a3b3730eccf1e1c3fe76a6f19bf9e1",
+      "115": "a2aaf13a223c471b58e506e0ab9be6d332c6b8cbfaae80757bc671989c75088c",
+      "118": "29891ac86c245b8632d8b67e1459c3374be88d6e05964ef53d5e0493f2f68b37",
+      "119": "077cf6a19d7f5c1f8c9333bf0c2c1015fad6da3383a81a78bde27f936a280aa9",
+      "123": "994a9ee469ed8366e850a56defd94107cc802a82fe947c5d640d348ae9feb0a5"
+    }
+  },
+  "finished_at": "2026-12-07T18:31:59.284898+00:00"
+}

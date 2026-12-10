@@ -1,0 +1,53 @@
+{
+  "status": "FROZEN",
+  "at": "2026-12-08T01:46:26.096894+00:00",
+  "cpu_workers": 3,
+  "cores_per_worker": 6,
+  "affinity_slots": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  ],
+  "nice": 10,
+  "arm_order": "scene-ID hashed deterministic permutation",
+  "samples": [
+    0,
+    18,
+    35,
+    53,
+    70,
+    88,
+    105,
+    123
+  ],
+  "render_timing": "identical 3 warm frames; timed all124 RGB PNG capture+pipe+libx264 encode, separate ID audit; one fresh CPU browser per scene, reused across arms",
+  "source_sha256": {
+    "p17_cpu_render.py": "0023706a53728bc7540a2dc285860b13f32c7a38077a06582edb272f7fe90af4",
+    "p17_visual_extension.js": "3bbc19fe10de30b2572cc6d17c127bdd8335bec61fb9276e6d5307c34778beef",
+    "p17_cpu_pool.py": "41d1c8e16f51ff8b6d4d765dde163205f261cb8209f57ea7178ae8de878a179a",
+    "bam4d_v42_runtime.js": "31c938959014016f8d31ade6f917092e88de6bfa0ddef618d29793dcc784a921"
+  },
+  "scenes_manifest_sha256": "bc5f610af4db88d8a215d2e307a81bce208cbbd9ceeef80507957e5bcb84575d",
+  "smoke": false
+}

@@ -1,0 +1,33 @@
+{
+  "color_masks": {
+    "magenta_hue_deg": [
+      274,
+      358
+    ],
+    "cyan_hue_deg": [
+      150,
+      210
+    ],
+    "minimum_saturation": 0.35,
+    "minimum_value": 0.27450980392156865
+  },
+  "component": "largest 8-connected component per color; minimum area=max(4 px, 2% of expected disk area as mapped to native output)",
+  "position_tolerance": "max(12 source px, 0.75 expected projected source diameter) in output pixels after isotropic-equivalent crop/resize",
+  "normalization": "centers use output/crop geometry; diameters use sqrt(sx*sy) scaling and equivalent diameter from connected-component area",
+  "tracking_denominator": "only output frames where source target is fully visible in the model output viewport after crop/resize",
+  "temporal_event": "cyan component whose centroid is within position tolerance; event IoU = intersection/union of matched frame-index sets over fully visible window; precision includes cyan positives outside GT event",
+  "spatial_pass": {
+    "color_presence_gte": 0.8,
+    "position_match_gte": 0.7,
+    "median_diameter_ratio_inclusive": [
+      0.5,
+      2.0
+    ]
+  },
+  "temporal_pass": {
+    "event_recall_gte": 0.5,
+    "event_precision_gte": 0.5,
+    "event_iou_gte": 0.3,
+    "position_match_gte": 0.7
+  }
+}

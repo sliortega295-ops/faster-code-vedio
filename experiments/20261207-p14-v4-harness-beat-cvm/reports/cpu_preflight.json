@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "reserved_support_and_ambient_exclusion",
+      "status": "PASS",
+      "camera_span": 1.6813186738953922,
+      "object_sizes": [
+        {
+          "id": "a",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "a"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 370.1015,
+          "max_occlusion": 0.0065,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 450,
+          "safe_margin": 1
+        },
+        {
+          "id": "b",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "b"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 224.7033,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 163,
+          "safe_margin": 1
+        }
+      ],
+      "world": true
+    },
+    {
+      "test": "no_unknown_template_collapse",
+      "status": "PASS",
+      "diagnostic": {
+        "code": "unknown_template",
+        "template": "undeclared_family",
+        "members": [
+          "p"
+        ],
+        "want": "declare template, use named generic macro, or omit template and supply inline geometry"
+      }
+    },
+    {
+      "test": "known_macro_redundancy_and_declared_prototype",
+      "status": "PASS",
+      "warnings": [
+        {
+          "code": "declared_entity_prototype_to_template",
+          "id": "sample",
+          "removed_prototype_actor": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "member_a",
+          "shape": "biped",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "member_b",
+          "shape": "biped",
+          "part_count": 2
+        }
+      ]
+    },
+    {
+      "test": "fixed_camera_motion_and_independent_spin",
+      "status": "PASS",
+      "direction": {
+        "id": "glide",
+        "kind": "motion",
+        "targets": [
+          "platform"
+        ],
+        "declared_frames": 124,
+        "old_visible_evidence": 124,
+        "signed_px": 666.523,
+        "raw_signed_px": 666.523,
+        "direction": "right",
+        "direction_min_px": 144,
+        "by_actor": [
+          {
+            "id": "platform",
+            "end_frame": 123,
+            "net_px": 666.523,
+            "raw_px": 666.523
+          }
+        ],
+        "net_peak_px": 667.2697,
+        "net_vector": [
+          666.5836,
+          30.251499999999965
+        ],
+        "world_move": 6,
+        "rotation_deg": 922.5,
+        "signal_pass": true,
+        "pass": true,
+        "observed_onset_frame": 1,
+        "onset_basis": "observed pose and screen motion"
+      },
+      "root_base_quaternion_unchanged": true,
+      "part_quaternion_changed": true,
+      "rgb_id_pose_exact": true,
+      "actual_rgb_contrast": [
+        {
+          "id": "platform",
+          "median_rgb_l2": 93.79655,
+          "sampled_frames": 4
+        },
+        {
+          "id": "post",
+          "median_rgb_l2": 122.0246,
+          "sampled_frames": 4
+        }
+      ],
+      "video": {
+        "path": "experiments/20261207-p14-v4-harness-beat-cvm/artifacts/cpu_tests_v41/motion_render/proxy.mp4",
+        "width": 960,
+        "height": 544,
+        "frames": 124,
+        "fps": 24.0,
+        "fps_rational": "24/1",
+        "duration_seconds": 5.166667,
+        "codec": "h264",
+        "pixel_format": "yuv420p",
+        "audio_streams": 0,
+        "audio_codecs": [],
+        "bytes": 111501,
+        "sha256": "c75b6fab94f56979fabed23ac5b12c8d02da2cfaa13205af50f215e150730a85"
+      }
+    },
+    {
+      "test": "atomic_inventory_plan_patch_and_nonregression",
+      "status": "PASS"
+    }
+  ],
+  "gpu_used": false,
+  "at": "2026-12-07T12:49:25.533933+00:00",
+  "runtime_sha256": "02e01943c4cb670127ca5af85648c17e1b15838d20877ecefe8b3727f4fe27b0",
+  "compiler_sha256": "83a6645792d20a5b244b892ba8e2bb7a737d35006ad02108c0a21eaa7fff63b0"
+}

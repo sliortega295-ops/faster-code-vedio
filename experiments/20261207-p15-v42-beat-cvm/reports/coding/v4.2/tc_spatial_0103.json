@@ -1,0 +1,1985 @@
+{
+  "status": "PASS",
+  "pilot": "tc_spatial_0103",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": true,
+        "started_at": "2026-12-07T16:38:24.253744+00:00",
+        "inventory_sha256": "b78da8802443a2f930bdaac84bb4bc38f1cabc0e4ebee197596b0bda26fb9ef3",
+        "plan_sha256": "6236b266c3bdbf9437d807cc9f876116982ab2587c55d9340d12445f14c781f9",
+        "lower_seconds": 0.0013389848172664642,
+        "compile": {
+          "ok": true,
+          "seconds": 3.068400001525879,
+          "meshes": 13,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04417795315384865,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": true,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 0,
+        "rgb_failed": 0,
+        "world_seconds": 0.020200000762939454,
+        "projection_seconds": 1.3622999992370606,
+        "extended_seconds": 0.019,
+        "safe_margin": 1,
+        "requirement_coverage": 0,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "under"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "under",
+            "event": "under"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "under",
+            "description": "balloon floats under sheep"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "under": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              352.4297394932986,
+              188.1706805861109,
+              607.5702605067015,
+              478.7199999999999
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "sheep",
+            "f": 0,
+            "border_margin": 0.14553489016502547,
+            "bbox_px": [
+              421.58132134365405,
+              79.17098024977385,
+              541.8219401022504,
+              191.75430456704288
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 201.0289,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 138,
+            "safe_margin": 1
+          },
+          {
+            "id": "sheep",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "sheep"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 77.555,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 25,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "under",
+            "type": "hold",
+            "targets": [
+              "balloon",
+              "sheep"
+            ],
+            "unit_targets": [
+              "balloon",
+              "sheep"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              3.2050525457851,
+              3.2420029107202524,
+              5.5513138502277695
+            ],
+            "target": [
+              0,
+              1.8794930125125882,
+              0
+            ],
+            "span": 4.368873768308821
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.75,
+              0.39999999701976774,
+              -0.75
+            ],
+            "max": [
+              0.75,
+              3.3589860280054085,
+              0.75
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "sheep"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "e87abe669344dd1e79f6ea729ff199e991527f3a1da3809374407702aa419731"
+        },
+        "diagnostics": {
+          "errors": [],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/preview.png",
+          "sha256": "c25037cc8460234f89cd37c90070b630c468b7e6ca1e1137e39756e31339c3ec"
+        },
+        "wall_seconds": 7.152369469404221,
+        "finished_at": "2026-12-07T16:38:31.406121+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:38:38.621977+00:00",
+        "inventory_sha256": "fc0824b6bc14347b2ce0658b27019482b5b9b5d7a1d4cc02f47fcd270509e373",
+        "plan_sha256": "3b81f39ce9c06f7db960754ccc1f5ffefc07ea8d8a15369337d3cc0ad5532478",
+        "lower_seconds": 0.0014371462166309357,
+        "compile": {
+          "ok": true,
+          "seconds": 3.806,
+          "meshes": 11,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.021024856716394424,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 4,
+        "rgb_failed": 0,
+        "world_seconds": 0.007099998474121094,
+        "projection_seconds": 1.9547999992370606,
+        "extended_seconds": 0.030300003051757812,
+        "safe_margin": 1,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "under"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "under": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          },
+          "float": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "under",
+              "resolved_event": "under",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              373.91909339550887,
+              178.25007986815072,
+              586.0809066044912,
+              478.7199999999999
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "sheep",
+            "f": 0,
+            "border_margin": 0.13185025987489774,
+            "bbox_px": [
+              425.8852666020762,
+              71.72654137194436,
+              536.417510766725,
+              175.61219852981137
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 191.7315,
+            "max_occlusion": 0.0012,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 119,
+            "safe_margin": 1
+          },
+          {
+            "id": "sheep",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "sheep"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 76.0296,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 22,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "under",
+            "type": "split",
+            "targets": [
+              "balloon",
+              "sheep"
+            ],
+            "unit_targets": [
+              "balloon",
+              "sheep"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "float",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              1.7796525658978637,
+              2.240913554669181,
+              5.477207403955554
+            ],
+            "target": [
+              0,
+              1.431528111006295,
+              0
+            ],
+            "span": 3.8771162821908276
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.6000000238418579,
+              0.049999994039535534,
+              -0.6000000238418579
+            ],
+            "max": [
+              0.6000000238418579,
+              2.813056227973054,
+              0.6000000238418579
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "sheep"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "float",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 0.4936,
+            "raw_signed_px": 0.4936,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 123,
+                "net_px": 0.4936,
+                "raw_px": 0.4936
+              }
+            ],
+            "net_peak_px": 27.7144,
+            "net_vector": [
+              0.00940000000002783,
+              -27.714400000000012
+            ],
+            "world_move": 0.2,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "FAIL",
+              "after": "under",
+              "resolved_event": "under",
+              "resolution": "event_id",
+              "predecessor_onset_frame": null,
+              "successor_onset_frame": 1
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_01/validation_0/lowered_ir.json",
+          "sha256": "a087b03ff07c3cb4ce1e8eeaf1401de66d6cf9703edff3518dd91813b9dc76d0"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_01/validation_0/rgb_qa.json",
+          "sha256": "8b0462673c4cfbd03c228029ade4f446f0fef2f879981298a3d0cf7de78b37c8"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:under",
+              "id": "under",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "directional_screen:float",
+              "event": "float",
+              "subjects": [
+                "balloon"
+              ],
+              "direction": "up",
+              "signed_px": 0.4936,
+              "raw_signed_px": 0.4936,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:float",
+              "id": "float",
+              "signed_px": 0.4936,
+              "raw_signed_px": 0.4936,
+              "direction": "up"
+            },
+            {
+              "code": "event_effect:under",
+              "event": "under",
+              "subjects": [
+                "balloon",
+                "sheep"
+              ]
+            },
+            {
+              "code": "event_order:float",
+              "id": "float",
+              "event": "float",
+              "reason": "unobserved event onset"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_01/validation_0/preview.png",
+          "sha256": "59f8b22993f578b123391a4a19cae0b3a49e587305fe8f077e6ea9515a54cfe9"
+        },
+        "wall_seconds": 8.452013961970806,
+        "finished_at": "2026-12-07T16:38:47.073997+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:41:12.578946+00:00",
+        "inventory_sha256": "0100f435ff39104de4e1e3a47ce9f4ada4344696a1fe19b735fa38183f21510e",
+        "plan_sha256": "6987f5e23ca7ae63a38dcd29937f6cfdaded864d538c58200e6789106e896513",
+        "lower_seconds": 0.000978127121925354,
+        "compile": {
+          "ok": true,
+          "seconds": 4.02279999923706,
+          "meshes": 11,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.042362604290246964,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 2,
+        "rgb_failed": 0,
+        "world_seconds": 0.018599998474121093,
+        "projection_seconds": 2.0652999992370606,
+        "extended_seconds": 0.026099998474121092,
+        "safe_margin": 1,
+        "requirement_coverage": 0.5,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "under"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "under",
+            "description": "balloon is under sheep"
+          },
+          {
+            "code": "after_requirement_unbound",
+            "event": "float",
+            "after": "under",
+            "candidate_events": []
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "float": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "AUDIT_UNBOUND_REQUIREMENT",
+              "after": "under",
+              "candidate_events": []
+            }
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              367.2554615792522,
+              219.9215357449895,
+              592.7445384207477,
+              478.7199999999999
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "sheep",
+            "f": 0,
+            "border_margin": 0.13521464898629448,
+            "bbox_px": [
+              426.95422097797,
+              73.5567690485442,
+              535.060971985974,
+              173.4070544526067
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 188.49,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 117,
+            "safe_margin": 1
+          },
+          {
+            "id": "sheep",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "sheep"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 75.1199,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 21,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "float",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.0930853145320247,
+              3.2939275775471097,
+              6.441854214438501
+            ],
+            "target": [
+              0,
+              2.3419930154928204,
+              0
+            ],
+            "span": 4.559954739756973
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.75,
+              0.7250000029802323,
+              -0.75
+            ],
+            "max": [
+              0.75,
+              3.958986028005408,
+              0.75
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "sheep"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "float",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": 0.3466,
+            "raw_signed_px": 0.3466,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 123,
+                "net_px": 0.3466,
+                "raw_px": 0.3466
+              }
+            ],
+            "net_peak_px": 29.4602,
+            "net_vector": [
+              0.03550000000001319,
+              -29.460200000000043
+            ],
+            "world_move": 0.2499,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion",
+            "order_check": {
+              "status": "AUDIT_UNBOUND_REQUIREMENT",
+              "after": "under",
+              "candidate_events": []
+            }
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_02/validation_0/lowered_ir.json",
+          "sha256": "f38f9d6b812039e54f9a92d013474d4b41b33d60d4e05c1691d7255394127bed"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_02/validation_0/rgb_qa.json",
+          "sha256": "e5d1a640af8ced3f5b36b73dfe4779d0bd3030498d50d37c07996c7d4be023d8"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "directional_screen:float",
+              "event": "float",
+              "subjects": [
+                "balloon"
+              ],
+              "direction": "up",
+              "signed_px": 0.3466,
+              "raw_signed_px": 0.3466,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:float",
+              "id": "float",
+              "signed_px": 0.3466,
+              "raw_signed_px": 0.3466,
+              "direction": "up"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_02/validation_0/preview.png",
+          "sha256": "be20455b282fe9515bf72ccabc5bdbf300b930aa4a9d7ec4254a72f87d002040"
+        },
+        "wall_seconds": 8.864776089787483,
+        "finished_at": "2026-12-07T16:41:21.443730+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:43:09.444093+00:00",
+        "inventory_sha256": "7baafba5fb49af49b80ee3c98dd187e05c0160a6d982a7fdcac5a81de411d387",
+        "plan_sha256": "ae59ed7a83b45a0767de31e1d650611b85d55b7b6b84a1c19a5513a717217705",
+        "lower_seconds": 0.001611560583114624,
+        "compile": {
+          "ok": true,
+          "seconds": 0.5495,
+          "meshes": 13,
+          "subjects": 2,
+          "bandwidth_units": 2
+        },
+        "camera_seconds": 0.04489951208233833,
+        "world_pass": false,
+        "projection_pass": true,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 1,
+        "projection_failed": 0,
+        "extended_failed": 4,
+        "rgb_failed": 0,
+        "world_seconds": 0.019699996948242187,
+        "projection_seconds": 1.9237999992370605,
+        "extended_seconds": 0.031,
+        "safe_margin": 0.9629,
+        "requirement_coverage": 1,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "under"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "under": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "float",
+              "resolved_event": "float",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 1,
+              "successor_onset_frame": null
+            }
+          },
+          "float": {
+            "frame": 1,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "balloon",
+            "f": 93,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              401.69295364489165,
+              303.0734463306245,
+              558.3070463551082,
+              478.7199999999999
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "sheep",
+            "f": 0,
+            "border_margin": 0.12962460827932348,
+            "bbox_px": [
+              441.4641147570169,
+              70.51578690395198,
+              520.0360365449199,
+              132.39225716196333
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": true,
+          "ground_required": false,
+          "grounded_foreground": false,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": false,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "balloon",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "balloon"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 130.9309,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 60,
+            "safe_margin": 1
+          },
+          {
+            "id": "sheep",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "sheep"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 48.4547,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 11,
+            "safe_margin": 0.8517
+          }
+        ],
+        "events": [
+          {
+            "id": "under",
+            "type": "split",
+            "targets": [
+              "balloon",
+              "sheep"
+            ],
+            "unit_targets": [
+              "balloon",
+              "sheep"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "float",
+            "type": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "unit_targets": [
+              "balloon"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.2099529917781284,
+              2.8825095219685597,
+              6.801535940726745
+            ],
+            "target": [
+              0,
+              1.8774235759811002,
+              0
+            ],
+            "span": 4.8145603762701255
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -0.550000011920929,
+              0.12731124807395988,
+              -0.550000011920929
+            ],
+            "max": [
+              0.550000011920929,
+              3.6275359038882407,
+              0.550000011920929
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "balloon",
+            "sheep"
+          ],
+          "motion_preserving": true
+        },
+        "directional_measures": [
+          {
+            "id": "float",
+            "kind": "motion",
+            "targets": [
+              "balloon"
+            ],
+            "declared_frames": 124,
+            "old_visible_evidence": 124,
+            "signed_px": -2.1313,
+            "raw_signed_px": -2.1313,
+            "direction": "up",
+            "direction_min_px": 81.6,
+            "by_actor": [
+              {
+                "id": "balloon",
+                "end_frame": 123,
+                "net_px": -2.1313,
+                "raw_px": -2.1313
+              }
+            ],
+            "net_peak_px": 67.2492,
+            "net_vector": [
+              -0.05369999999999209,
+              -67.2492
+            ],
+            "world_move": 0.5992,
+            "rotation_deg": 0,
+            "signal_pass": false,
+            "pass": false,
+            "observed_onset_frame": 1,
+            "onset_basis": "observed pose and screen motion"
+          }
+        ],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "18c1c7c13e3ed6c92c694f4f3bf450db524096742d86d9a07543c0e7ae3c8279"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "063e8452b6dc529606dfcd20c9864632e747c1304d0d198d27176b008fe17294"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:under",
+              "id": "under",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "directional_screen:float",
+              "event": "float",
+              "subjects": [
+                "balloon"
+              ],
+              "direction": "up",
+              "signed_px": -2.1313,
+              "raw_signed_px": -2.1313,
+              "want": 81.6,
+              "reason": "raw and background-relative directional displacement must each be >=15% of frame"
+            },
+            {
+              "code": "event_signal:float",
+              "id": "float",
+              "signed_px": -2.1313,
+              "raw_signed_px": -2.1313,
+              "direction": "up"
+            },
+            {
+              "code": "event_effect:under",
+              "event": "under",
+              "subjects": [
+                "balloon",
+                "sheep"
+              ]
+            },
+            {
+              "code": "event_order:under",
+              "id": "under",
+              "event": "under",
+              "reason": "unobserved event onset"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_03/validation_0/preview.png",
+          "sha256": "825fa44d09bc5eefb4bd0c2e77640f9bc00e984f3afd1dcf39cfa34689d44bc4"
+        },
+        "wall_seconds": 5.075427833944559,
+        "finished_at": "2026-12-07T16:43:14.519523+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:38:24.253744+00:00",
+    "inventory_sha256": "b78da8802443a2f930bdaac84bb4bc38f1cabc0e4ebee197596b0bda26fb9ef3",
+    "plan_sha256": "6236b266c3bdbf9437d807cc9f876116982ab2587c55d9340d12445f14c781f9",
+    "lower_seconds": 0.0013389848172664642,
+    "compile": {
+      "ok": true,
+      "seconds": 3.068400001525879,
+      "meshes": 13,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04417795315384865,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.020200000762939454,
+    "projection_seconds": 1.3622999992370606,
+    "extended_seconds": 0.019,
+    "safe_margin": 1,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "under"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "under",
+        "event": "under"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "under",
+        "description": "balloon floats under sheep"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "under": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "balloon",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          352.4297394932986,
+          188.1706805861109,
+          607.5702605067015,
+          478.7199999999999
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "sheep",
+        "f": 0,
+        "border_margin": 0.14553489016502547,
+        "bbox_px": [
+          421.58132134365405,
+          79.17098024977385,
+          541.8219401022504,
+          191.75430456704288
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": true,
+      "ground_required": false,
+      "grounded_foreground": false,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": false,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "balloon",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "balloon"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 201.0289,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 138,
+        "safe_margin": 1
+      },
+      {
+        "id": "sheep",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "sheep"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 77.555,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "under",
+        "type": "hold",
+        "targets": [
+          "balloon",
+          "sheep"
+        ],
+        "unit_targets": [
+          "balloon",
+          "sheep"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.2050525457851,
+          3.2420029107202524,
+          5.5513138502277695
+        ],
+        "target": [
+          0,
+          1.8794930125125882,
+          0
+        ],
+        "span": 4.368873768308821
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.75,
+          0.39999999701976774,
+          -0.75
+        ],
+        "max": [
+          0.75,
+          3.3589860280054085,
+          0.75
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "balloon",
+        "sheep"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "e87abe669344dd1e79f6ea729ff199e991527f3a1da3809374407702aa419731"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/preview.png",
+      "sha256": "c25037cc8460234f89cd37c90070b630c468b7e6ca1e1137e39756e31339c3ec"
+    },
+    "wall_seconds": 7.152369469404221,
+    "finished_at": "2026-12-07T16:38:31.406121+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:38:24.253744+00:00",
+    "inventory_sha256": "b78da8802443a2f930bdaac84bb4bc38f1cabc0e4ebee197596b0bda26fb9ef3",
+    "plan_sha256": "6236b266c3bdbf9437d807cc9f876116982ab2587c55d9340d12445f14c781f9",
+    "lower_seconds": 0.0013389848172664642,
+    "compile": {
+      "ok": true,
+      "seconds": 3.068400001525879,
+      "meshes": 13,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04417795315384865,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.020200000762939454,
+    "projection_seconds": 1.3622999992370606,
+    "extended_seconds": 0.019,
+    "safe_margin": 1,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "under"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "under",
+        "event": "under"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "under",
+        "description": "balloon floats under sheep"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "under": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "balloon",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          352.4297394932986,
+          188.1706805861109,
+          607.5702605067015,
+          478.7199999999999
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "sheep",
+        "f": 0,
+        "border_margin": 0.14553489016502547,
+        "bbox_px": [
+          421.58132134365405,
+          79.17098024977385,
+          541.8219401022504,
+          191.75430456704288
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": true,
+      "ground_required": false,
+      "grounded_foreground": false,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": false,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "balloon",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "balloon"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 201.0289,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 138,
+        "safe_margin": 1
+      },
+      {
+        "id": "sheep",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "sheep"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 77.555,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "under",
+        "type": "hold",
+        "targets": [
+          "balloon",
+          "sheep"
+        ],
+        "unit_targets": [
+          "balloon",
+          "sheep"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.2050525457851,
+          3.2420029107202524,
+          5.5513138502277695
+        ],
+        "target": [
+          0,
+          1.8794930125125882,
+          0
+        ],
+        "span": 4.368873768308821
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.75,
+          0.39999999701976774,
+          -0.75
+        ],
+        "max": [
+          0.75,
+          3.3589860280054085,
+          0.75
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "balloon",
+        "sheep"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "e87abe669344dd1e79f6ea729ff199e991527f3a1da3809374407702aa419731"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/preview.png",
+      "sha256": "c25037cc8460234f89cd37c90070b630c468b7e6ca1e1137e39756e31339c3ec"
+    },
+    "wall_seconds": 7.152369469404221,
+    "finished_at": "2026-12-07T16:38:31.406121+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": true,
+    "started_at": "2026-12-07T16:38:24.253744+00:00",
+    "inventory_sha256": "b78da8802443a2f930bdaac84bb4bc38f1cabc0e4ebee197596b0bda26fb9ef3",
+    "plan_sha256": "6236b266c3bdbf9437d807cc9f876116982ab2587c55d9340d12445f14c781f9",
+    "lower_seconds": 0.0013389848172664642,
+    "compile": {
+      "ok": true,
+      "seconds": 3.068400001525879,
+      "meshes": 13,
+      "subjects": 2,
+      "bandwidth_units": 2
+    },
+    "camera_seconds": 0.04417795315384865,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": true,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 0,
+    "rgb_failed": 0,
+    "world_seconds": 0.020200000762939454,
+    "projection_seconds": 1.3622999992370606,
+    "extended_seconds": 0.019,
+    "safe_margin": 1,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "under"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "under",
+        "event": "under"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "under",
+        "description": "balloon floats under sheep"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "under": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "balloon",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          352.4297394932986,
+          188.1706805861109,
+          607.5702605067015,
+          478.7199999999999
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "sheep",
+        "f": 0,
+        "border_margin": 0.14553489016502547,
+        "bbox_px": [
+          421.58132134365405,
+          79.17098024977385,
+          541.8219401022504,
+          191.75430456704288
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": true,
+      "ground_required": false,
+      "grounded_foreground": false,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": false,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "balloon",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "balloon"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 201.0289,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 138,
+        "safe_margin": 1
+      },
+      {
+        "id": "sheep",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "sheep"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 77.555,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 25,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "under",
+        "type": "hold",
+        "targets": [
+          "balloon",
+          "sheep"
+        ],
+        "unit_targets": [
+          "balloon",
+          "sheep"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          3.2050525457851,
+          3.2420029107202524,
+          5.5513138502277695
+        ],
+        "target": [
+          0,
+          1.8794930125125882,
+          0
+        ],
+        "span": 4.368873768308821
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -0.75,
+          0.39999999701976774,
+          -0.75
+        ],
+        "max": [
+          0.75,
+          3.3589860280054085,
+          0.75
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "balloon",
+        "sheep"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "e87abe669344dd1e79f6ea729ff199e991527f3a1da3809374407702aa419731"
+    },
+    "diagnostics": {
+      "errors": [],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/preview.png",
+      "sha256": "c25037cc8460234f89cd37c90070b630c468b7e6ca1e1137e39756e31339c3ec"
+    },
+    "wall_seconds": 7.152369469404221,
+    "finished_at": "2026-12-07T16:38:31.406121+00:00"
+  },
+  "symbolic_rounds": [],
+  "semantic": {
+    "started_at": "2026-12-07T16:43:14.593350+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Static stand-in for requested motion: The hot air balloon and sheep remain in the exact same position relative to each other and the frame across all four timestamps (t=0.000s to t=5.125s), failing to depict the requested 'floating' action. Additionally, the hot air balloon is rendered as a static red sphere on a brown box rather than a floating 3D"
+    },
+    "status": "MODEL_OR_PATCH_FAILURE",
+    "error": {
+      "type": "ValueError",
+      "message": "schema /tracks/0/id: illegal enum balloon_float",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 162, in semantic\n    pa=strict_json(txt);write(base/\"patch.json\",pa);iv,pl=apply_patch(inv,plan,pa)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 796, in apply_patch\n    p[k]=list(rows.values())\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 78, in validate\n    check(value,schema,\"\")\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 65, in check\n    else:check(v,ps[k],path+\"/\"+k)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 68, in check\n    for i,v in enumerate(x):check(v,s[\"items\"],path+\"/\"+str(i))\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 65, in check\n    else:check(v,ps[k],path+\"/\"+k)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 77, in check\n    if \"enum\" in s and x not in s[\"enum\"]:raise ValueError(\"schema \"+path+\": illegal enum \"+str(x)[:80])\nValueError: schema /tracks/0/id: illegal enum balloon_float\n"
+    },
+    "finished_at": "2026-12-07T16:43:54.752092+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": true,
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 16653,
+    "sha256": "f94fbff0c51bc195b3259cd38e0dc3ac0f8ebf357a5494408e701726d766a1d0"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/render_prompt.txt",
+    "sha256": "6756d19798111eb5d1d82b37a6882643e99091249829a3e825a420f7211ecca4"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/lowered_ir.json",
+    "sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/candidates/sample_00/validation_0/preview.png",
+    "sha256": "c25037cc8460234f89cd37c90070b630c468b7e6ca1e1137e39756e31339c3ec"
+  },
+  "render_seconds": 5.257506266236305,
+  "proxy_cpu_wall_s": 12.503191567957401,
+  "delivery": "GATE_ACCEPTED",
+  "coding_cost": {
+    "input_tokens": 13337,
+    "cached_input_tokens": 0,
+    "output_tokens": 13882,
+    "reasoning_tokens": 10665,
+    "total_tokens": 27219,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 707.5295734591782,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 13337,
+    "cached_input_tokens": 0,
+    "output_tokens": 13882,
+    "reasoning_tokens": 10665,
+    "total_tokens": 27219,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 707.5295734591782,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 13337,
+    "cached_input_tokens": 0,
+    "output_tokens": 13882,
+    "reasoning_tokens": 10665,
+    "total_tokens": 27219,
+    "coverage": {
+      "input_tokens": 10,
+      "cached_input_tokens": 10,
+      "output_tokens": 10,
+      "reasoning_tokens": 10,
+      "total_tokens": 10
+    },
+    "calls": 10,
+    "successful_calls": 10,
+    "images_sent_total": 2,
+    "model_seconds_sum": 707.5295734591782,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 375.20233607292175,
+    "cpu_union_s": 42.047715187072754,
+    "llm_cpu_union_s": 392.7808701992035,
+    "overlap_s": 24.469181060791016,
+    "llm_calls_sum_s": 707.5372920036316,
+    "cpu_calls_sum_s": 42.047715187072754
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 393.28238486126065,
+  "finished_at": "2026-12-07T16:44:16.260251+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25",
+      "started_at": "2026-12-07T16:44:07.655095+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f000.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f018.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f035.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f053.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f070.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f088.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f105.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_spatial_0103/blind/f123.png",
+          "sha256": "9c7e197073f6d695665d9641b9e44bf82ce0d87f0fd2522e19c0f2f2ff3e7d18"
+        }
+      ],
+      "fitted_ir_sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25",
+      "deterministic_seek": true,
+      "wall_seconds": 2.5284346640110016,
+      "finished_at": "2026-12-07T16:44:10.183444+00:00"
+    },
+    "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+    "fitted_ir_sha256": "4650bc771b11d9b78f581f82d413ab8e2923770c5c1cce686a483559a29d4d25",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 4,
+      "layout": 4,
+      "action": 4,
+      "reason": "The video clearly shows the requested entities: a hot air balloon (red sphere with a brown basket) and a sheep (green figure with legs). The spatial arrangement is correct, with the balloon positioned directly underneath the sheep. The action of 'floating' is depicted by the static, suspended positioning of both objects in the air, which is consistent with the prompt.",
+      "score": 1.0,
+      "strict_pass": true
+    },
+    "cost": {
+      "input_tokens": 4199,
+      "cached_input_tokens": 0,
+      "output_tokens": 106,
+      "reasoning_tokens": 0,
+      "total_tokens": 4305,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 5.990145321935415,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

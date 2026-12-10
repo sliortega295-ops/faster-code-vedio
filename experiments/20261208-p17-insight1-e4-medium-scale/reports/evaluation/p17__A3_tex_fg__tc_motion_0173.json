@@ -1,0 +1,48 @@
+{
+  "job": "p17__A3_tex_fg__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1a1bb3f6c0543c6af7230e3efdf6cba7cabd6cf5552cf9ef2039e0ed80563d02",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "7a2d388ea7452e87b80d40d9abcf918b4b095d8bf133385a82ac5066ea1ca22f",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "7a2d388ea7452e87b80d40d9abcf918b4b095d8bf133385a82ac5066ea1ca22f",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 6.441733319312334,
+      "finished_at": "2026-12-08T04:27:16.197909+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:27:09.756108+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 3,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a red balloon descending from mid-air and coming to rest, but the ground is a green, grass-like patch on a gray surface, not a sandy beach. The core setting required by the prompt is absent.",
+    "score": 0.5,
+    "pass": false
+  },
+  "api_wall_seconds": 6.442962426692247,
+  "wall_seconds": 6.590212557464838,
+  "finished_at": "2026-12-08T04:27:16.199089+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A3_tex_fg__tc_motion_0173/candidate.mp4"
+}

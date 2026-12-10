@@ -1,0 +1,6668 @@
+{
+  "status": "PASS",
+  "pilot": "vg_sample_0167",
+  "version": "v4.2-frozen",
+  "seed": 42,
+  "selected_sample": 3,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_00",
+      "error": {
+        "type": "ValueError",
+        "message": "requirement has invalid/duplicate subjects: glide",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 202, in expand\n    if not set(r[\"subjects\"])<=ids or len(set(r[\"subjects\"]))!=len(r[\"subjects\"]):raise ValueError(\"requirement has invalid/duplicate subjects: \"+r[\"id\"])\nValueError: requirement has invalid/duplicate subjects: glide\n"
+      }
+    },
+    {
+      "sample": 1,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:54:30.005848+00:00",
+        "inventory_sha256": "5cf85c557ce3ede1b7d98952c4eeb2a98ff4d477acd0ca5418f9769191388858",
+        "plan_sha256": "a08a6a74474b706756050ec2190040e467296b4ae7bf9fbb671e9d6e490d32e9",
+        "error": {
+          "type": "CompilerError",
+          "message": "unknown_part: {'id': 'cup', 'part': 'crank', 'valid_parts': []}",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 618, in lower\n    if pt[\"id\"] not in ps:raise CompilerError(\"unknown_part\",id=i,part=pt[\"id\"],valid_parts=list(ps))\nir_v42.CompilerError: unknown_part: {'id': 'cup', 'part': 'crank', 'valid_parts': []}\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "unknown_part",
+              "id": "cup",
+              "part": "crank",
+              "valid_parts": []
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.43380529060959816,
+        "finished_at": "2026-12-07T16:54:30.439655+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:53:56.668096+00:00",
+        "inventory_sha256": "ad3dd5ec68d1c106349e67c4c4e67c03d884a872ae04efe0cd3f36c19c4f352e",
+        "plan_sha256": "6b2802e4aa40a2d00fb285cd9653345b4496a53b5424aac698206a2dee346216",
+        "error": {
+          "type": "ValueError",
+          "message": "empty event window land",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 677, in lower\n    if e[\"end\"]<=e[\"start\"]:raise ValueError(\"empty event window \"+e[\"id\"])\nValueError: empty event window land\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "lower_or_runtime",
+              "message": "empty event window land"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.4404121898114681,
+        "finished_at": "2026-12-07T16:53:57.108510+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_02",
+      "error": null
+    },
+    {
+      "sample": 3,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:57:02.536853+00:00",
+        "inventory_sha256": "0f639a3a6a5ac39c5f67f3e615ab74183e00d018c0dac7115defcd23738c845f",
+        "plan_sha256": "2b8661f619407b9b246d8898ba51f87b6d1f33a9436daffad0489145bfd6ebbb",
+        "lower_seconds": 0.00566549226641655,
+        "compile": {
+          "ok": true,
+          "seconds": 1.713,
+          "meshes": 21,
+          "subjects": 8,
+          "bandwidth_units": 8
+        },
+        "camera_seconds": 0.16000762209296227,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 3,
+        "projection_failed": 14,
+        "extended_failed": 12,
+        "rgb_failed": 0,
+        "world_seconds": 0.040200000762939454,
+        "projection_seconds": 5.638399997711182,
+        "extended_seconds": 0.03670000076293945,
+        "safe_margin": 0.2619,
+        "requirement_coverage": 0.8333333333333334,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "land",
+            "event": "land"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "land",
+            "description": "red cup translates down onto saucer"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "grind": {
+            "frame": 13,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": null
+          },
+          "pour": {
+            "frame": 61,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": null
+          },
+          "land": {
+            "frame": 100,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "pour",
+              "resolved_event": "pour",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 61,
+              "successor_onset_frame": 100
+            }
+          },
+          "settle": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "land",
+              "resolved_event": "land",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 100,
+              "successor_onset_frame": null
+            }
+          },
+          "ring": {
+            "frame": 106,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "land",
+              "resolved_event": "land",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 100,
+              "successor_onset_frame": 106
+            }
+          },
+          "still": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "barista",
+            "f": 123,
+            "border_margin": 0.3286221640260553,
+            "bbox_px": [
+              556.0331405660237,
+              276.93184322133874,
+              604.162040686913,
+              365.2295427698259
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "grinder",
+            "f": 123,
+            "border_margin": 0.40745458983750993,
+            "bbox_px": [
+              539.4636394071446,
+              290.9214128689581,
+              562.4001318181497,
+              322.3447031283946
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "cup",
+            "f": 123,
+            "border_margin": 0.3953244839689347,
+            "bbox_px": [
+              562.818923165255,
+              300.28232020919467,
+              580.4884953898227,
+              319.18457560590105
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "saucer",
+            "f": 123,
+            "border_margin": 0.3908383719013918,
+            "bbox_px": [
+              557.7698877659432,
+              313.3871085224599,
+              584.7951629746639,
+              324.1242951570949
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "chime",
+            "f": 123,
+            "border_margin": 0.31171488812490344,
+            "bbox_px": [
+              635.9574968845839,
+              196.95700910066643,
+              660.7537074000927,
+              234.2126701310572
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "laundry",
+            "f": 123,
+            "border_margin": 0.1200000000000005,
+            "bbox_px": [
+              119.98740889893406,
+              65.28000000000027,
+              515.4187969269889,
+              207.7304341429367
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "cart",
+            "f": 123,
+            "border_margin": 0.166886214764844,
+            "bbox_px": [
+              297.41682361318675,
+              345.61078509288154,
+              410.1020942881177,
+              453.21389916792486
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "board",
+            "f": 123,
+            "border_margin": 0.21245398020555312,
+            "bbox_px": [
+              490.9203152237347,
+              297.910234816454,
+              577.0672325982366,
+              428.4250347681791
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "barista",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "barista"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 39.2183,
+            "max_occlusion": 0.4154,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 6,
+            "safe_margin": 0.6663
+          },
+          {
+            "id": "grinder",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "grinder"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 14.273,
+            "max_occlusion": 0.6102,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 1,
+            "safe_margin": 0
+          },
+          {
+            "id": "cup",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cup"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 11.0558,
+            "max_occlusion": 0.5294,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "saucer",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "saucer"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 5.5279,
+            "max_occlusion": 0.8378,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "chime",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "chime"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 14.9696,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "laundry",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "laundry"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 68.0404,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 24,
+            "safe_margin": 1
+          },
+          {
+            "id": "cart",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cart"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 73.0576,
+            "max_occlusion": 0.015,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 19,
+            "safe_margin": 1
+          },
+          {
+            "id": "board",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "board"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 85.994,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 31,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "grind",
+            "type": "motion",
+            "targets": [
+              "barista",
+              "grinder"
+            ],
+            "unit_targets": [
+              "barista",
+              "grinder"
+            ],
+            "declared_frames": 48,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "pour",
+            "type": "motion",
+            "targets": [
+              "barista",
+              "cup"
+            ],
+            "unit_targets": [
+              "barista",
+              "cup"
+            ],
+            "declared_frames": 24,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "land",
+            "type": "contact",
+            "targets": [
+              "cup",
+              "saucer"
+            ],
+            "unit_targets": [
+              "cup",
+              "saucer"
+            ],
+            "declared_frames": 17,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "settle",
+            "type": "deform",
+            "targets": [
+              "cup"
+            ],
+            "unit_targets": [
+              "cup"
+            ],
+            "declared_frames": 7,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "ring",
+            "type": "motion",
+            "targets": [
+              "chime"
+            ],
+            "unit_targets": [
+              "chime"
+            ],
+            "declared_frames": 18,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "laundry",
+              "cart",
+              "board",
+              "saucer"
+            ],
+            "unit_targets": [
+              "laundry",
+              "cart",
+              "board",
+              "saucer"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "perspective",
+            "pos": [
+              2.919040515331049,
+              2.5459224305167556,
+              5.364676478813426
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "keyframes": [
+              {
+                "t_sec": 0,
+                "pos": [
+                  2.919040515331049,
+                  2.5459224305167556,
+                  5.364676478813426
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.16666666666666666,
+                "pos": [
+                  2.900667325620075,
+                  2.538111746453004,
+                  5.332853180736916
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.3333333333333333,
+                "pos": [
+                  2.8822941359091003,
+                  2.5303010623892526,
+                  5.301029882660407
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.5,
+                "pos": [
+                  2.8639209461981254,
+                  2.522490378325501,
+                  5.269206584583897
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.6666666666666666,
+                "pos": [
+                  2.8455477564871514,
+                  2.5146796942617495,
+                  5.237383286507388
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.8333333333333334,
+                "pos": [
+                  2.827174566776177,
+                  2.506869010197998,
+                  5.2055599884308785
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1,
+                "pos": [
+                  2.808801377065203,
+                  2.4990583261342465,
+                  5.17373669035437
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.1666666666666667,
+                "pos": [
+                  2.7904281873542285,
+                  2.491247642070495,
+                  5.14191339227786
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.3333333333333333,
+                "pos": [
+                  2.772054997643254,
+                  2.4834369580067435,
+                  5.11009009420135
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.5,
+                "pos": [
+                  2.75368180793228,
+                  2.4756262739429924,
+                  5.078266796124842
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.6666666666666667,
+                "pos": [
+                  2.735308618221305,
+                  2.467815589879241,
+                  5.046443498048332
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.8333333333333333,
+                "pos": [
+                  2.7169354285103307,
+                  2.4600049058154894,
+                  5.014620199971822
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2,
+                "pos": [
+                  2.6985622387993566,
+                  2.452194221751738,
+                  4.9827969018953135
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.1666666666666665,
+                "pos": [
+                  2.680189049088382,
+                  2.4443835376879863,
+                  4.950973603818804
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.3333333333333335,
+                "pos": [
+                  2.6618158593774086,
+                  2.4365728536242353,
+                  4.919150305742296
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.5,
+                "pos": [
+                  2.643442669666434,
+                  2.4287621695604837,
+                  4.887327007665786
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.6666666666666665,
+                "pos": [
+                  2.625069479955459,
+                  2.4209514854967322,
+                  4.855503709589276
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.8333333333333335,
+                "pos": [
+                  2.6066962902444852,
+                  2.4131408014329807,
+                  4.823680411512767
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3,
+                "pos": [
+                  2.588323100533511,
+                  2.405330117369229,
+                  4.791857113436258
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.1666666666666665,
+                "pos": [
+                  2.5699499108225368,
+                  2.3975194333054777,
+                  4.7600338153597495
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.3333333333333335,
+                "pos": [
+                  2.5515767211115623,
+                  2.389708749241726,
+                  4.72821051728324
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.5,
+                "pos": [
+                  2.533203531400588,
+                  2.3818980651779746,
+                  4.69638721920673
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.6666666666666665,
+                "pos": [
+                  2.514830341689614,
+                  2.374087381114223,
+                  4.664563921130221
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.8333333333333335,
+                "pos": [
+                  2.496457151978639,
+                  2.3662766970504716,
+                  4.632740623053712
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4,
+                "pos": [
+                  2.4780839622676645,
+                  2.35846601298672,
+                  4.6009173249772015
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.166666666666667,
+                "pos": [
+                  2.4597107725566905,
+                  2.350655328922969,
+                  4.569094026900693
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.333333333333333,
+                "pos": [
+                  2.441337582845716,
+                  2.3428446448592175,
+                  4.537270728824184
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.5,
+                "pos": [
+                  2.422964393134742,
+                  2.335033960795466,
+                  4.505447430747674
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.666666666666667,
+                "pos": [
+                  2.4045912034237675,
+                  2.3272232767317145,
+                  4.473624132671165
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.833333333333333,
+                "pos": [
+                  2.3862180137127926,
+                  2.319412592667963,
+                  4.441800834594655
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 5,
+                "pos": [
+                  2.3678448240018186,
+                  2.311601908604212,
+                  4.409977536518147
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 5.125,
+                "pos": [
+                  2.3540649317185878,
+                  2.305743895556398,
+                  4.386110062960764
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              }
+            ]
+          },
+          "fit_frames": 32,
+          "world_bounds": {
+            "min": [
+              -1.25,
+              0,
+              -1.7425000059604645
+            ],
+            "max": [
+              1.25,
+              2.6099999997764822,
+              2.3599999997764827
+            ]
+          },
+          "intent": "dolly_in",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "barista",
+            "grinder",
+            "cup",
+            "saucer",
+            "chime",
+            "laundry",
+            "cart",
+            "board"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/lowered_ir.json",
+          "sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/rgb_qa.json",
+          "sha256": "a00f821168d9d07494fe2245f9b21f5ed3eeb822356befadcc059859b5248da9"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:grind",
+              "id": "grind"
+            },
+            {
+              "code": "event_signal:pour",
+              "id": "pour"
+            },
+            {
+              "code": "event_signal:land",
+              "id": "land",
+              "response_frames": 0
+            },
+            {
+              "code": "event_signal:settle",
+              "id": "settle",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_signal:ring",
+              "id": "ring"
+            },
+            {
+              "code": "event_signal:still",
+              "id": "still"
+            },
+            {
+              "code": "event_effect:settle",
+              "event": "settle",
+              "subjects": [
+                "cup"
+              ]
+            },
+            {
+              "code": "event_bandwidth:grind",
+              "event": "grind",
+              "want": 8
+            }
+          ],
+          "omitted": 21
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/preview.png",
+          "sha256": "e335a8e07edc2e08ae58da236149578148b96405355466ba0de84d6a1d1c6554"
+        },
+        "wall_seconds": 10.91424561291933,
+        "finished_at": "2026-12-07T16:57:13.451103+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:57:02.536853+00:00",
+    "inventory_sha256": "0f639a3a6a5ac39c5f67f3e615ab74183e00d018c0dac7115defcd23738c845f",
+    "plan_sha256": "2b8661f619407b9b246d8898ba51f87b6d1f33a9436daffad0489145bfd6ebbb",
+    "lower_seconds": 0.00566549226641655,
+    "compile": {
+      "ok": true,
+      "seconds": 1.713,
+      "meshes": 21,
+      "subjects": 8,
+      "bandwidth_units": 8
+    },
+    "camera_seconds": 0.16000762209296227,
+    "world_pass": false,
+    "projection_pass": false,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 3,
+    "projection_failed": 14,
+    "extended_failed": 12,
+    "rgb_failed": 0,
+    "world_seconds": 0.040200000762939454,
+    "projection_seconds": 5.638399997711182,
+    "extended_seconds": 0.03670000076293945,
+    "safe_margin": 0.2619,
+    "requirement_coverage": 0.8333333333333334,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "land",
+        "event": "land"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "land",
+        "description": "red cup translates down onto saucer"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "grind": {
+        "frame": 13,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": null
+      },
+      "pour": {
+        "frame": 61,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": null
+      },
+      "land": {
+        "frame": 100,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "pour",
+          "resolved_event": "pour",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 61,
+          "successor_onset_frame": 100
+        }
+      },
+      "settle": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "land",
+          "resolved_event": "land",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 100,
+          "successor_onset_frame": null
+        }
+      },
+      "ring": {
+        "frame": 106,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "land",
+          "resolved_event": "land",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 100,
+          "successor_onset_frame": 106
+        }
+      },
+      "still": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "barista",
+        "f": 123,
+        "border_margin": 0.3286221640260553,
+        "bbox_px": [
+          556.0331405660237,
+          276.93184322133874,
+          604.162040686913,
+          365.2295427698259
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "grinder",
+        "f": 123,
+        "border_margin": 0.40745458983750993,
+        "bbox_px": [
+          539.4636394071446,
+          290.9214128689581,
+          562.4001318181497,
+          322.3447031283946
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "cup",
+        "f": 123,
+        "border_margin": 0.3953244839689347,
+        "bbox_px": [
+          562.818923165255,
+          300.28232020919467,
+          580.4884953898227,
+          319.18457560590105
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "saucer",
+        "f": 123,
+        "border_margin": 0.3908383719013918,
+        "bbox_px": [
+          557.7698877659432,
+          313.3871085224599,
+          584.7951629746639,
+          324.1242951570949
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "chime",
+        "f": 123,
+        "border_margin": 0.31171488812490344,
+        "bbox_px": [
+          635.9574968845839,
+          196.95700910066643,
+          660.7537074000927,
+          234.2126701310572
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "laundry",
+        "f": 123,
+        "border_margin": 0.1200000000000005,
+        "bbox_px": [
+          119.98740889893406,
+          65.28000000000027,
+          515.4187969269889,
+          207.7304341429367
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "cart",
+        "f": 123,
+        "border_margin": 0.166886214764844,
+        "bbox_px": [
+          297.41682361318675,
+          345.61078509288154,
+          410.1020942881177,
+          453.21389916792486
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "board",
+        "f": 123,
+        "border_margin": 0.21245398020555312,
+        "bbox_px": [
+          490.9203152237347,
+          297.910234816454,
+          577.0672325982366,
+          428.4250347681791
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "barista",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "barista"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 39.2183,
+        "max_occlusion": 0.4154,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 6,
+        "safe_margin": 0.6663
+      },
+      {
+        "id": "grinder",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "grinder"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 14.273,
+        "max_occlusion": 0.6102,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 1,
+        "safe_margin": 0
+      },
+      {
+        "id": "cup",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cup"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 11.0558,
+        "max_occlusion": 0.5294,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "saucer",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "saucer"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 5.5279,
+        "max_occlusion": 0.8378,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "chime",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "chime"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 14.9696,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "laundry",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "laundry"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 68.0404,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 24,
+        "safe_margin": 1
+      },
+      {
+        "id": "cart",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cart"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 73.0576,
+        "max_occlusion": 0.015,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "board",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "board"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 85.994,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 31,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "grind",
+        "type": "motion",
+        "targets": [
+          "barista",
+          "grinder"
+        ],
+        "unit_targets": [
+          "barista",
+          "grinder"
+        ],
+        "declared_frames": 48,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "pour",
+        "type": "motion",
+        "targets": [
+          "barista",
+          "cup"
+        ],
+        "unit_targets": [
+          "barista",
+          "cup"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "land",
+        "type": "contact",
+        "targets": [
+          "cup",
+          "saucer"
+        ],
+        "unit_targets": [
+          "cup",
+          "saucer"
+        ],
+        "declared_frames": 17,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "settle",
+        "type": "deform",
+        "targets": [
+          "cup"
+        ],
+        "unit_targets": [
+          "cup"
+        ],
+        "declared_frames": 7,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "ring",
+        "type": "motion",
+        "targets": [
+          "chime"
+        ],
+        "unit_targets": [
+          "chime"
+        ],
+        "declared_frames": 18,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "laundry",
+          "cart",
+          "board",
+          "saucer"
+        ],
+        "unit_targets": [
+          "laundry",
+          "cart",
+          "board",
+          "saucer"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "perspective",
+        "pos": [
+          2.919040515331049,
+          2.5459224305167556,
+          5.364676478813426
+        ],
+        "target": [
+          0,
+          1.3049999998882411,
+          0.3087499969080091
+        ],
+        "fov": 50,
+        "keyframes": [
+          {
+            "t_sec": 0,
+            "pos": [
+              2.919040515331049,
+              2.5459224305167556,
+              5.364676478813426
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.16666666666666666,
+            "pos": [
+              2.900667325620075,
+              2.538111746453004,
+              5.332853180736916
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.3333333333333333,
+            "pos": [
+              2.8822941359091003,
+              2.5303010623892526,
+              5.301029882660407
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.5,
+            "pos": [
+              2.8639209461981254,
+              2.522490378325501,
+              5.269206584583897
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.6666666666666666,
+            "pos": [
+              2.8455477564871514,
+              2.5146796942617495,
+              5.237383286507388
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.8333333333333334,
+            "pos": [
+              2.827174566776177,
+              2.506869010197998,
+              5.2055599884308785
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1,
+            "pos": [
+              2.808801377065203,
+              2.4990583261342465,
+              5.17373669035437
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.1666666666666667,
+            "pos": [
+              2.7904281873542285,
+              2.491247642070495,
+              5.14191339227786
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.3333333333333333,
+            "pos": [
+              2.772054997643254,
+              2.4834369580067435,
+              5.11009009420135
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.5,
+            "pos": [
+              2.75368180793228,
+              2.4756262739429924,
+              5.078266796124842
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.6666666666666667,
+            "pos": [
+              2.735308618221305,
+              2.467815589879241,
+              5.046443498048332
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.8333333333333333,
+            "pos": [
+              2.7169354285103307,
+              2.4600049058154894,
+              5.014620199971822
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2,
+            "pos": [
+              2.6985622387993566,
+              2.452194221751738,
+              4.9827969018953135
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.1666666666666665,
+            "pos": [
+              2.680189049088382,
+              2.4443835376879863,
+              4.950973603818804
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.3333333333333335,
+            "pos": [
+              2.6618158593774086,
+              2.4365728536242353,
+              4.919150305742296
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.5,
+            "pos": [
+              2.643442669666434,
+              2.4287621695604837,
+              4.887327007665786
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.6666666666666665,
+            "pos": [
+              2.625069479955459,
+              2.4209514854967322,
+              4.855503709589276
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.8333333333333335,
+            "pos": [
+              2.6066962902444852,
+              2.4131408014329807,
+              4.823680411512767
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3,
+            "pos": [
+              2.588323100533511,
+              2.405330117369229,
+              4.791857113436258
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.1666666666666665,
+            "pos": [
+              2.5699499108225368,
+              2.3975194333054777,
+              4.7600338153597495
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.3333333333333335,
+            "pos": [
+              2.5515767211115623,
+              2.389708749241726,
+              4.72821051728324
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.5,
+            "pos": [
+              2.533203531400588,
+              2.3818980651779746,
+              4.69638721920673
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.6666666666666665,
+            "pos": [
+              2.514830341689614,
+              2.374087381114223,
+              4.664563921130221
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.8333333333333335,
+            "pos": [
+              2.496457151978639,
+              2.3662766970504716,
+              4.632740623053712
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4,
+            "pos": [
+              2.4780839622676645,
+              2.35846601298672,
+              4.6009173249772015
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.166666666666667,
+            "pos": [
+              2.4597107725566905,
+              2.350655328922969,
+              4.569094026900693
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.333333333333333,
+            "pos": [
+              2.441337582845716,
+              2.3428446448592175,
+              4.537270728824184
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.5,
+            "pos": [
+              2.422964393134742,
+              2.335033960795466,
+              4.505447430747674
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.666666666666667,
+            "pos": [
+              2.4045912034237675,
+              2.3272232767317145,
+              4.473624132671165
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.833333333333333,
+            "pos": [
+              2.3862180137127926,
+              2.319412592667963,
+              4.441800834594655
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 5,
+            "pos": [
+              2.3678448240018186,
+              2.311601908604212,
+              4.409977536518147
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 5.125,
+            "pos": [
+              2.3540649317185878,
+              2.305743895556398,
+              4.386110062960764
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          }
+        ]
+      },
+      "fit_frames": 32,
+      "world_bounds": {
+        "min": [
+          -1.25,
+          0,
+          -1.7425000059604645
+        ],
+        "max": [
+          1.25,
+          2.6099999997764822,
+          2.3599999997764827
+        ]
+      },
+      "intent": "dolly_in",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "barista",
+        "grinder",
+        "cup",
+        "saucer",
+        "chime",
+        "laundry",
+        "cart",
+        "board"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "a00f821168d9d07494fe2245f9b21f5ed3eeb822356befadcc059859b5248da9"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:grind",
+          "id": "grind"
+        },
+        {
+          "code": "event_signal:pour",
+          "id": "pour"
+        },
+        {
+          "code": "event_signal:land",
+          "id": "land",
+          "response_frames": 0
+        },
+        {
+          "code": "event_signal:settle",
+          "id": "settle",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "event_signal:ring",
+          "id": "ring"
+        },
+        {
+          "code": "event_signal:still",
+          "id": "still"
+        },
+        {
+          "code": "event_effect:settle",
+          "event": "settle",
+          "subjects": [
+            "cup"
+          ]
+        },
+        {
+          "code": "event_bandwidth:grind",
+          "event": "grind",
+          "want": 8
+        }
+      ],
+      "omitted": 21
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/preview.png",
+      "sha256": "e335a8e07edc2e08ae58da236149578148b96405355466ba0de84d6a1d1c6554"
+    },
+    "wall_seconds": 10.91424561291933,
+    "finished_at": "2026-12-07T16:57:13.451103+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T17:19:10.380599+00:00",
+    "inventory_sha256": "0f639a3a6a5ac39c5f67f3e615ab74183e00d018c0dac7115defcd23738c845f",
+    "plan_sha256": "2b8661f619407b9b246d8898ba51f87b6d1f33a9436daffad0489145bfd6ebbb",
+    "lower_seconds": 0.005682509392499924,
+    "compile": {
+      "ok": true,
+      "seconds": 10.2485,
+      "meshes": 21,
+      "subjects": 8,
+      "bandwidth_units": 8
+    },
+    "camera_seconds": 0.07640711218118668,
+    "world_pass": false,
+    "projection_pass": false,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 3,
+    "projection_failed": 14,
+    "extended_failed": 12,
+    "rgb_failed": 0,
+    "world_seconds": 0.038,
+    "projection_seconds": 5.536100002288818,
+    "extended_seconds": 0.044,
+    "safe_margin": 0.2619,
+    "requirement_coverage": 0.8333333333333334,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "land",
+        "event": "land"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "land",
+        "description": "red cup translates down onto saucer"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "grind": {
+        "frame": 13,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": null
+      },
+      "pour": {
+        "frame": 61,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": null
+      },
+      "land": {
+        "frame": 100,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "pour",
+          "resolved_event": "pour",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 61,
+          "successor_onset_frame": 100
+        }
+      },
+      "settle": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "land",
+          "resolved_event": "land",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 100,
+          "successor_onset_frame": null
+        }
+      },
+      "ring": {
+        "frame": 106,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "land",
+          "resolved_event": "land",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 100,
+          "successor_onset_frame": 106
+        }
+      },
+      "still": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "barista",
+        "f": 123,
+        "border_margin": 0.3286221640260553,
+        "bbox_px": [
+          556.0331405660237,
+          276.93184322133874,
+          604.162040686913,
+          365.2295427698259
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "grinder",
+        "f": 123,
+        "border_margin": 0.40745458983750993,
+        "bbox_px": [
+          539.4636394071446,
+          290.9214128689581,
+          562.4001318181497,
+          322.3447031283946
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "cup",
+        "f": 123,
+        "border_margin": 0.3953244839689347,
+        "bbox_px": [
+          562.818923165255,
+          300.28232020919467,
+          580.4884953898227,
+          319.18457560590105
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "saucer",
+        "f": 123,
+        "border_margin": 0.3908383719013918,
+        "bbox_px": [
+          557.7698877659432,
+          313.3871085224599,
+          584.7951629746639,
+          324.1242951570949
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "chime",
+        "f": 123,
+        "border_margin": 0.31171488812490344,
+        "bbox_px": [
+          635.9574968845839,
+          196.95700910066643,
+          660.7537074000927,
+          234.2126701310572
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "laundry",
+        "f": 123,
+        "border_margin": 0.1200000000000005,
+        "bbox_px": [
+          119.98740889893406,
+          65.28000000000027,
+          515.4187969269889,
+          207.7304341429367
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "cart",
+        "f": 123,
+        "border_margin": 0.166886214764844,
+        "bbox_px": [
+          297.41682361318675,
+          345.61078509288154,
+          410.1020942881177,
+          453.21389916792486
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "board",
+        "f": 123,
+        "border_margin": 0.21245398020555312,
+        "bbox_px": [
+          490.9203152237347,
+          297.910234816454,
+          577.0672325982366,
+          428.4250347681791
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "barista",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "barista"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 39.2183,
+        "max_occlusion": 0.4154,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 6,
+        "safe_margin": 0.6663
+      },
+      {
+        "id": "grinder",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "grinder"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 14.273,
+        "max_occlusion": 0.6102,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 1,
+        "safe_margin": 0
+      },
+      {
+        "id": "cup",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cup"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 11.0558,
+        "max_occlusion": 0.5294,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "saucer",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "saucer"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 5.5279,
+        "max_occlusion": 0.8378,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "chime",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "chime"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 14.9696,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "laundry",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "laundry"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 68.0404,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 24,
+        "safe_margin": 1
+      },
+      {
+        "id": "cart",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cart"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 73.0576,
+        "max_occlusion": 0.015,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "board",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "board"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 85.994,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 31,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "grind",
+        "type": "motion",
+        "targets": [
+          "barista",
+          "grinder"
+        ],
+        "unit_targets": [
+          "barista",
+          "grinder"
+        ],
+        "declared_frames": 48,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "pour",
+        "type": "motion",
+        "targets": [
+          "barista",
+          "cup"
+        ],
+        "unit_targets": [
+          "barista",
+          "cup"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "land",
+        "type": "contact",
+        "targets": [
+          "cup",
+          "saucer"
+        ],
+        "unit_targets": [
+          "cup",
+          "saucer"
+        ],
+        "declared_frames": 17,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "settle",
+        "type": "deform",
+        "targets": [
+          "cup"
+        ],
+        "unit_targets": [
+          "cup"
+        ],
+        "declared_frames": 7,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "ring",
+        "type": "motion",
+        "targets": [
+          "chime"
+        ],
+        "unit_targets": [
+          "chime"
+        ],
+        "declared_frames": 18,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "laundry",
+          "cart",
+          "board",
+          "saucer"
+        ],
+        "unit_targets": [
+          "laundry",
+          "cart",
+          "board",
+          "saucer"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "perspective",
+        "pos": [
+          2.919040515331049,
+          2.5459224305167556,
+          5.364676478813426
+        ],
+        "target": [
+          0,
+          1.3049999998882411,
+          0.3087499969080091
+        ],
+        "fov": 50,
+        "keyframes": [
+          {
+            "t_sec": 0,
+            "pos": [
+              2.919040515331049,
+              2.5459224305167556,
+              5.364676478813426
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.16666666666666666,
+            "pos": [
+              2.900667325620075,
+              2.538111746453004,
+              5.332853180736916
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.3333333333333333,
+            "pos": [
+              2.8822941359091003,
+              2.5303010623892526,
+              5.301029882660407
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.5,
+            "pos": [
+              2.8639209461981254,
+              2.522490378325501,
+              5.269206584583897
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.6666666666666666,
+            "pos": [
+              2.8455477564871514,
+              2.5146796942617495,
+              5.237383286507388
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.8333333333333334,
+            "pos": [
+              2.827174566776177,
+              2.506869010197998,
+              5.2055599884308785
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1,
+            "pos": [
+              2.808801377065203,
+              2.4990583261342465,
+              5.17373669035437
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.1666666666666667,
+            "pos": [
+              2.7904281873542285,
+              2.491247642070495,
+              5.14191339227786
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.3333333333333333,
+            "pos": [
+              2.772054997643254,
+              2.4834369580067435,
+              5.11009009420135
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.5,
+            "pos": [
+              2.75368180793228,
+              2.4756262739429924,
+              5.078266796124842
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.6666666666666667,
+            "pos": [
+              2.735308618221305,
+              2.467815589879241,
+              5.046443498048332
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.8333333333333333,
+            "pos": [
+              2.7169354285103307,
+              2.4600049058154894,
+              5.014620199971822
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2,
+            "pos": [
+              2.6985622387993566,
+              2.452194221751738,
+              4.9827969018953135
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.1666666666666665,
+            "pos": [
+              2.680189049088382,
+              2.4443835376879863,
+              4.950973603818804
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.3333333333333335,
+            "pos": [
+              2.6618158593774086,
+              2.4365728536242353,
+              4.919150305742296
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.5,
+            "pos": [
+              2.643442669666434,
+              2.4287621695604837,
+              4.887327007665786
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.6666666666666665,
+            "pos": [
+              2.625069479955459,
+              2.4209514854967322,
+              4.855503709589276
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.8333333333333335,
+            "pos": [
+              2.6066962902444852,
+              2.4131408014329807,
+              4.823680411512767
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3,
+            "pos": [
+              2.588323100533511,
+              2.405330117369229,
+              4.791857113436258
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.1666666666666665,
+            "pos": [
+              2.5699499108225368,
+              2.3975194333054777,
+              4.7600338153597495
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.3333333333333335,
+            "pos": [
+              2.5515767211115623,
+              2.389708749241726,
+              4.72821051728324
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.5,
+            "pos": [
+              2.533203531400588,
+              2.3818980651779746,
+              4.69638721920673
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.6666666666666665,
+            "pos": [
+              2.514830341689614,
+              2.374087381114223,
+              4.664563921130221
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.8333333333333335,
+            "pos": [
+              2.496457151978639,
+              2.3662766970504716,
+              4.632740623053712
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4,
+            "pos": [
+              2.4780839622676645,
+              2.35846601298672,
+              4.6009173249772015
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.166666666666667,
+            "pos": [
+              2.4597107725566905,
+              2.350655328922969,
+              4.569094026900693
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.333333333333333,
+            "pos": [
+              2.441337582845716,
+              2.3428446448592175,
+              4.537270728824184
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.5,
+            "pos": [
+              2.422964393134742,
+              2.335033960795466,
+              4.505447430747674
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.666666666666667,
+            "pos": [
+              2.4045912034237675,
+              2.3272232767317145,
+              4.473624132671165
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.833333333333333,
+            "pos": [
+              2.3862180137127926,
+              2.319412592667963,
+              4.441800834594655
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 5,
+            "pos": [
+              2.3678448240018186,
+              2.311601908604212,
+              4.409977536518147
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 5.125,
+            "pos": [
+              2.3540649317185878,
+              2.305743895556398,
+              4.386110062960764
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          }
+        ]
+      },
+      "fit_frames": 32,
+      "world_bounds": {
+        "min": [
+          -1.25,
+          0,
+          -1.7425000059604645
+        ],
+        "max": [
+          1.25,
+          2.6099999997764822,
+          2.3599999997764827
+        ]
+      },
+      "intent": "dolly_in",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "barista",
+        "grinder",
+        "cup",
+        "saucer",
+        "chime",
+        "laundry",
+        "cart",
+        "board"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/vg_sample_0167/validation_uniform/lowered_ir.json",
+      "sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/vg_sample_0167/validation_uniform/rgb_qa.json",
+      "sha256": "a00f821168d9d07494fe2245f9b21f5ed3eeb822356befadcc059859b5248da9"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:grind",
+          "id": "grind"
+        },
+        {
+          "code": "event_signal:pour",
+          "id": "pour"
+        },
+        {
+          "code": "event_signal:land",
+          "id": "land",
+          "response_frames": 0
+        },
+        {
+          "code": "event_signal:settle",
+          "id": "settle",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "event_signal:ring",
+          "id": "ring"
+        },
+        {
+          "code": "event_signal:still",
+          "id": "still"
+        },
+        {
+          "code": "event_effect:settle",
+          "event": "settle",
+          "subjects": [
+            "cup"
+          ]
+        },
+        {
+          "code": "event_bandwidth:grind",
+          "event": "grind",
+          "want": 8
+        }
+      ],
+      "omitted": 21
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/vg_sample_0167/validation_uniform/preview.png",
+      "sha256": "e335a8e07edc2e08ae58da236149578148b96405355466ba0de84d6a1d1c6554"
+    },
+    "wall_seconds": 19.2159579731524,
+    "finished_at": "2026-12-07T17:19:29.596560+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:57:02.536853+00:00",
+    "inventory_sha256": "0f639a3a6a5ac39c5f67f3e615ab74183e00d018c0dac7115defcd23738c845f",
+    "plan_sha256": "2b8661f619407b9b246d8898ba51f87b6d1f33a9436daffad0489145bfd6ebbb",
+    "lower_seconds": 0.00566549226641655,
+    "compile": {
+      "ok": true,
+      "seconds": 1.713,
+      "meshes": 21,
+      "subjects": 8,
+      "bandwidth_units": 8
+    },
+    "camera_seconds": 0.16000762209296227,
+    "world_pass": false,
+    "projection_pass": false,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 3,
+    "projection_failed": 14,
+    "extended_failed": 12,
+    "rgb_failed": 0,
+    "world_seconds": 0.040200000762939454,
+    "projection_seconds": 5.638399997711182,
+    "extended_seconds": 0.03670000076293945,
+    "safe_margin": 0.2619,
+    "requirement_coverage": 0.8333333333333334,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "land",
+        "event": "land"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "land",
+        "description": "red cup translates down onto saucer"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "grind": {
+        "frame": 13,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": null
+      },
+      "pour": {
+        "frame": 61,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": null
+      },
+      "land": {
+        "frame": 100,
+        "basis": "realized contact trigger",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "pour",
+          "resolved_event": "pour",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 61,
+          "successor_onset_frame": 100
+        }
+      },
+      "settle": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": {
+          "status": "FAIL",
+          "after": "land",
+          "resolved_event": "land",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 100,
+          "successor_onset_frame": null
+        }
+      },
+      "ring": {
+        "frame": 106,
+        "basis": "observed pose and screen motion",
+        "signal_pass": false,
+        "order_check": {
+          "status": "PASS",
+          "after": "land",
+          "resolved_event": "land",
+          "resolution": "event_id",
+          "predecessor_onset_frame": 100,
+          "successor_onset_frame": 106
+        }
+      },
+      "still": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "barista",
+        "f": 123,
+        "border_margin": 0.3286221640260553,
+        "bbox_px": [
+          556.0331405660237,
+          276.93184322133874,
+          604.162040686913,
+          365.2295427698259
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "grinder",
+        "f": 123,
+        "border_margin": 0.40745458983750993,
+        "bbox_px": [
+          539.4636394071446,
+          290.9214128689581,
+          562.4001318181497,
+          322.3447031283946
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "cup",
+        "f": 123,
+        "border_margin": 0.3953244839689347,
+        "bbox_px": [
+          562.818923165255,
+          300.28232020919467,
+          580.4884953898227,
+          319.18457560590105
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "saucer",
+        "f": 123,
+        "border_margin": 0.3908383719013918,
+        "bbox_px": [
+          557.7698877659432,
+          313.3871085224599,
+          584.7951629746639,
+          324.1242951570949
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "chime",
+        "f": 123,
+        "border_margin": 0.31171488812490344,
+        "bbox_px": [
+          635.9574968845839,
+          196.95700910066643,
+          660.7537074000927,
+          234.2126701310572
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "laundry",
+        "f": 123,
+        "border_margin": 0.1200000000000005,
+        "bbox_px": [
+          119.98740889893406,
+          65.28000000000027,
+          515.4187969269889,
+          207.7304341429367
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "cart",
+        "f": 123,
+        "border_margin": 0.166886214764844,
+        "bbox_px": [
+          297.41682361318675,
+          345.61078509288154,
+          410.1020942881177,
+          453.21389916792486
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "board",
+        "f": 123,
+        "border_margin": 0.21245398020555312,
+        "bbox_px": [
+          490.9203152237347,
+          297.910234816454,
+          577.0672325982366,
+          428.4250347681791
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "barista",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "barista"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 39.2183,
+        "max_occlusion": 0.4154,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 6,
+        "safe_margin": 0.6663
+      },
+      {
+        "id": "grinder",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "grinder"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 14.273,
+        "max_occlusion": 0.6102,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 1,
+        "safe_margin": 0
+      },
+      {
+        "id": "cup",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cup"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 11.0558,
+        "max_occlusion": 0.5294,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "saucer",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "saucer"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 5.5279,
+        "max_occlusion": 0.8378,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "chime",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "chime"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 14.9696,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "laundry",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "laundry"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 68.0404,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 24,
+        "safe_margin": 1
+      },
+      {
+        "id": "cart",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "cart"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 73.0576,
+        "max_occlusion": 0.015,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 19,
+        "safe_margin": 1
+      },
+      {
+        "id": "board",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "board"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 85.994,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 31,
+        "safe_margin": 1
+      }
+    ],
+    "events": [
+      {
+        "id": "grind",
+        "type": "motion",
+        "targets": [
+          "barista",
+          "grinder"
+        ],
+        "unit_targets": [
+          "barista",
+          "grinder"
+        ],
+        "declared_frames": 48,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "pour",
+        "type": "motion",
+        "targets": [
+          "barista",
+          "cup"
+        ],
+        "unit_targets": [
+          "barista",
+          "cup"
+        ],
+        "declared_frames": 24,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "land",
+        "type": "contact",
+        "targets": [
+          "cup",
+          "saucer"
+        ],
+        "unit_targets": [
+          "cup",
+          "saucer"
+        ],
+        "declared_frames": 17,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "settle",
+        "type": "deform",
+        "targets": [
+          "cup"
+        ],
+        "unit_targets": [
+          "cup"
+        ],
+        "declared_frames": 7,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "ring",
+        "type": "motion",
+        "targets": [
+          "chime"
+        ],
+        "unit_targets": [
+          "chime"
+        ],
+        "declared_frames": 18,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      },
+      {
+        "id": "still",
+        "type": "hold",
+        "targets": [
+          "laundry",
+          "cart",
+          "board",
+          "saucer"
+        ],
+        "unit_targets": [
+          "laundry",
+          "cart",
+          "board",
+          "saucer"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "perspective",
+        "pos": [
+          2.919040515331049,
+          2.5459224305167556,
+          5.364676478813426
+        ],
+        "target": [
+          0,
+          1.3049999998882411,
+          0.3087499969080091
+        ],
+        "fov": 50,
+        "keyframes": [
+          {
+            "t_sec": 0,
+            "pos": [
+              2.919040515331049,
+              2.5459224305167556,
+              5.364676478813426
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.16666666666666666,
+            "pos": [
+              2.900667325620075,
+              2.538111746453004,
+              5.332853180736916
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.3333333333333333,
+            "pos": [
+              2.8822941359091003,
+              2.5303010623892526,
+              5.301029882660407
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.5,
+            "pos": [
+              2.8639209461981254,
+              2.522490378325501,
+              5.269206584583897
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.6666666666666666,
+            "pos": [
+              2.8455477564871514,
+              2.5146796942617495,
+              5.237383286507388
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 0.8333333333333334,
+            "pos": [
+              2.827174566776177,
+              2.506869010197998,
+              5.2055599884308785
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1,
+            "pos": [
+              2.808801377065203,
+              2.4990583261342465,
+              5.17373669035437
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.1666666666666667,
+            "pos": [
+              2.7904281873542285,
+              2.491247642070495,
+              5.14191339227786
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.3333333333333333,
+            "pos": [
+              2.772054997643254,
+              2.4834369580067435,
+              5.11009009420135
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.5,
+            "pos": [
+              2.75368180793228,
+              2.4756262739429924,
+              5.078266796124842
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.6666666666666667,
+            "pos": [
+              2.735308618221305,
+              2.467815589879241,
+              5.046443498048332
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 1.8333333333333333,
+            "pos": [
+              2.7169354285103307,
+              2.4600049058154894,
+              5.014620199971822
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2,
+            "pos": [
+              2.6985622387993566,
+              2.452194221751738,
+              4.9827969018953135
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.1666666666666665,
+            "pos": [
+              2.680189049088382,
+              2.4443835376879863,
+              4.950973603818804
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.3333333333333335,
+            "pos": [
+              2.6618158593774086,
+              2.4365728536242353,
+              4.919150305742296
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.5,
+            "pos": [
+              2.643442669666434,
+              2.4287621695604837,
+              4.887327007665786
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.6666666666666665,
+            "pos": [
+              2.625069479955459,
+              2.4209514854967322,
+              4.855503709589276
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 2.8333333333333335,
+            "pos": [
+              2.6066962902444852,
+              2.4131408014329807,
+              4.823680411512767
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3,
+            "pos": [
+              2.588323100533511,
+              2.405330117369229,
+              4.791857113436258
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.1666666666666665,
+            "pos": [
+              2.5699499108225368,
+              2.3975194333054777,
+              4.7600338153597495
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.3333333333333335,
+            "pos": [
+              2.5515767211115623,
+              2.389708749241726,
+              4.72821051728324
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.5,
+            "pos": [
+              2.533203531400588,
+              2.3818980651779746,
+              4.69638721920673
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.6666666666666665,
+            "pos": [
+              2.514830341689614,
+              2.374087381114223,
+              4.664563921130221
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 3.8333333333333335,
+            "pos": [
+              2.496457151978639,
+              2.3662766970504716,
+              4.632740623053712
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4,
+            "pos": [
+              2.4780839622676645,
+              2.35846601298672,
+              4.6009173249772015
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.166666666666667,
+            "pos": [
+              2.4597107725566905,
+              2.350655328922969,
+              4.569094026900693
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.333333333333333,
+            "pos": [
+              2.441337582845716,
+              2.3428446448592175,
+              4.537270728824184
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.5,
+            "pos": [
+              2.422964393134742,
+              2.335033960795466,
+              4.505447430747674
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.666666666666667,
+            "pos": [
+              2.4045912034237675,
+              2.3272232767317145,
+              4.473624132671165
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 4.833333333333333,
+            "pos": [
+              2.3862180137127926,
+              2.319412592667963,
+              4.441800834594655
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 5,
+            "pos": [
+              2.3678448240018186,
+              2.311601908604212,
+              4.409977536518147
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          },
+          {
+            "t_sec": 5.125,
+            "pos": [
+              2.3540649317185878,
+              2.305743895556398,
+              4.386110062960764
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "ease": "linear"
+          }
+        ]
+      },
+      "fit_frames": 32,
+      "world_bounds": {
+        "min": [
+          -1.25,
+          0,
+          -1.7425000059604645
+        ],
+        "max": [
+          1.25,
+          2.6099999997764822,
+          2.3599999997764827
+        ]
+      },
+      "intent": "dolly_in",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "barista",
+        "grinder",
+        "cup",
+        "saucer",
+        "chime",
+        "laundry",
+        "cart",
+        "board"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/lowered_ir.json",
+      "sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/rgb_qa.json",
+      "sha256": "a00f821168d9d07494fe2245f9b21f5ed3eeb822356befadcc059859b5248da9"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:grind",
+          "id": "grind"
+        },
+        {
+          "code": "event_signal:pour",
+          "id": "pour"
+        },
+        {
+          "code": "event_signal:land",
+          "id": "land",
+          "response_frames": 0
+        },
+        {
+          "code": "event_signal:settle",
+          "id": "settle",
+          "readable_change_frames": 0
+        },
+        {
+          "code": "event_signal:ring",
+          "id": "ring"
+        },
+        {
+          "code": "event_signal:still",
+          "id": "still"
+        },
+        {
+          "code": "event_effect:settle",
+          "event": "settle",
+          "subjects": [
+            "cup"
+          ]
+        },
+        {
+          "code": "event_bandwidth:grind",
+          "event": "grind",
+          "want": 8
+        }
+      ],
+      "omitted": 21
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/preview.png",
+      "sha256": "e335a8e07edc2e08ae58da236149578148b96405355466ba0de84d6a1d1c6554"
+    },
+    "wall_seconds": 10.91424561291933,
+    "finished_at": "2026-12-07T16:57:13.451103+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:57:13.538903+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -29,
+        0.8333333333333334,
+        0.2619
+      ],
+      "error": {
+        "type": "ModelError",
+        "message": "ModelError: model finish=length empty=False",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 134, in symbolic_round\n    txt=request(patch_messages(row[\"prompt\"],inv,plan,d),base/\"call\",schema=patch_schema(inv),seed=seed,temperature=.5,max_tokens=8000)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+      },
+      "finished_at": "2026-12-07T17:03:52.093396+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T17:03:52.093985+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -29,
+        0.8333333333333334,
+        0.2619
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T17:07:24.157445+00:00",
+        "inventory_sha256": "0f639a3a6a5ac39c5f67f3e615ab74183e00d018c0dac7115defcd23738c845f",
+        "plan_sha256": "e73350eac9520be39291d93609e6596cbaafbd4eb80cf52fc84309dd830a5fed",
+        "lower_seconds": 0.00585242360830307,
+        "compile": {
+          "ok": true,
+          "seconds": 27.54770000076294,
+          "meshes": 21,
+          "subjects": 8,
+          "bandwidth_units": 8
+        },
+        "camera_seconds": 0.06877366080880165,
+        "world_pass": false,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 3,
+        "projection_failed": 14,
+        "extended_failed": 12,
+        "rgb_failed": 0,
+        "world_seconds": 0.03670000076293945,
+        "projection_seconds": 5.6507000007629395,
+        "extended_seconds": 0.041200000762939455,
+        "safe_margin": 0.2619,
+        "requirement_coverage": 0.8333333333333334,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "land",
+            "event": "land"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "land",
+            "description": "red cup translates down onto saucer"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "grind": {
+            "frame": 13,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": null
+          },
+          "pour": {
+            "frame": 61,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": null
+          },
+          "land": {
+            "frame": 100,
+            "basis": "realized contact trigger",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "pour",
+              "resolved_event": "pour",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 61,
+              "successor_onset_frame": 100
+            }
+          },
+          "settle": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": {
+              "status": "FAIL",
+              "after": "land",
+              "resolved_event": "land",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 100,
+              "successor_onset_frame": null
+            }
+          },
+          "ring": {
+            "frame": 106,
+            "basis": "observed pose and screen motion",
+            "signal_pass": false,
+            "order_check": {
+              "status": "PASS",
+              "after": "land",
+              "resolved_event": "land",
+              "resolution": "event_id",
+              "predecessor_onset_frame": 100,
+              "successor_onset_frame": 106
+            }
+          },
+          "still": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "barista",
+            "f": 123,
+            "border_margin": 0.3286221640260553,
+            "bbox_px": [
+              556.0331405660237,
+              276.93184322133874,
+              604.162040686913,
+              365.2295427698259
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "grinder",
+            "f": 123,
+            "border_margin": 0.40745458983750993,
+            "bbox_px": [
+              539.4636394071446,
+              290.9214128689581,
+              562.4001318181497,
+              322.3447031283946
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "cup",
+            "f": 123,
+            "border_margin": 0.39534404399586726,
+            "bbox_px": [
+              562.8344492906069,
+              300.78431664629807,
+              580.4697177639674,
+              318.6733204449916
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "saucer",
+            "f": 123,
+            "border_margin": 0.3908383719013918,
+            "bbox_px": [
+              557.7698877659432,
+              313.3871085224599,
+              584.7951629746639,
+              324.1242951570949
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "chime",
+            "f": 123,
+            "border_margin": 0.31171488812490344,
+            "bbox_px": [
+              635.9561623147935,
+              196.95700910066643,
+              660.7537074000927,
+              234.2368411553318
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "laundry",
+            "f": 123,
+            "border_margin": 0.1200000000000005,
+            "bbox_px": [
+              119.98740889893406,
+              65.28000000000027,
+              515.4187969269889,
+              207.7304341429367
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "cart",
+            "f": 123,
+            "border_margin": 0.166886214764844,
+            "bbox_px": [
+              297.41682361318675,
+              345.61078509288154,
+              410.1020942881177,
+              453.21389916792486
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "board",
+            "f": 123,
+            "border_margin": 0.21245398020555312,
+            "bbox_px": [
+              490.9203152237347,
+              297.910234816454,
+              577.0672325982366,
+              428.4250347681791
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "barista",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "barista"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 39.2183,
+            "max_occlusion": 0.4154,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 6,
+            "safe_margin": 0.6663
+          },
+          {
+            "id": "grinder",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "grinder"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 13.7273,
+            "max_occlusion": 0.6186,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 1,
+            "safe_margin": 0
+          },
+          {
+            "id": "cup",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cup"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 10.823,
+            "max_occlusion": 0.54,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "saucer",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "saucer"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 5.5279,
+            "max_occlusion": 0.8378,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "chime",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "chime"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 14.9696,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "laundry",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "laundry"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 68.0404,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 24,
+            "safe_margin": 1
+          },
+          {
+            "id": "cart",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "cart"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 73.0576,
+            "max_occlusion": 0.015,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 19,
+            "safe_margin": 1
+          },
+          {
+            "id": "board",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "board"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 85.994,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 31,
+            "safe_margin": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "grind",
+            "type": "motion",
+            "targets": [
+              "barista",
+              "grinder"
+            ],
+            "unit_targets": [
+              "barista",
+              "grinder"
+            ],
+            "declared_frames": 48,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "pour",
+            "type": "motion",
+            "targets": [
+              "barista",
+              "cup"
+            ],
+            "unit_targets": [
+              "barista",
+              "cup"
+            ],
+            "declared_frames": 32,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "land",
+            "type": "contact",
+            "targets": [
+              "cup",
+              "saucer"
+            ],
+            "unit_targets": [
+              "cup",
+              "saucer"
+            ],
+            "declared_frames": 16,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "settle",
+            "type": "deform",
+            "targets": [
+              "cup"
+            ],
+            "unit_targets": [
+              "cup"
+            ],
+            "declared_frames": 16,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "ring",
+            "type": "motion",
+            "targets": [
+              "chime"
+            ],
+            "unit_targets": [
+              "chime"
+            ],
+            "declared_frames": 18,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          },
+          {
+            "id": "still",
+            "type": "hold",
+            "targets": [
+              "laundry",
+              "cart",
+              "board",
+              "saucer"
+            ],
+            "unit_targets": [
+              "laundry",
+              "cart",
+              "board",
+              "saucer"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "perspective",
+            "pos": [
+              2.919040515331049,
+              2.5459224305167556,
+              5.364676478813426
+            ],
+            "target": [
+              0,
+              1.3049999998882411,
+              0.3087499969080091
+            ],
+            "fov": 50,
+            "keyframes": [
+              {
+                "t_sec": 0,
+                "pos": [
+                  2.919040515331049,
+                  2.5459224305167556,
+                  5.364676478813426
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.16666666666666666,
+                "pos": [
+                  2.900667325620075,
+                  2.538111746453004,
+                  5.332853180736916
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.3333333333333333,
+                "pos": [
+                  2.8822941359091003,
+                  2.5303010623892526,
+                  5.301029882660407
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.5,
+                "pos": [
+                  2.8639209461981254,
+                  2.522490378325501,
+                  5.269206584583897
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.6666666666666666,
+                "pos": [
+                  2.8455477564871514,
+                  2.5146796942617495,
+                  5.237383286507388
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 0.8333333333333334,
+                "pos": [
+                  2.827174566776177,
+                  2.506869010197998,
+                  5.2055599884308785
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1,
+                "pos": [
+                  2.808801377065203,
+                  2.4990583261342465,
+                  5.17373669035437
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.1666666666666667,
+                "pos": [
+                  2.7904281873542285,
+                  2.491247642070495,
+                  5.14191339227786
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.3333333333333333,
+                "pos": [
+                  2.772054997643254,
+                  2.4834369580067435,
+                  5.11009009420135
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.5,
+                "pos": [
+                  2.75368180793228,
+                  2.4756262739429924,
+                  5.078266796124842
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.6666666666666667,
+                "pos": [
+                  2.735308618221305,
+                  2.467815589879241,
+                  5.046443498048332
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 1.8333333333333333,
+                "pos": [
+                  2.7169354285103307,
+                  2.4600049058154894,
+                  5.014620199971822
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2,
+                "pos": [
+                  2.6985622387993566,
+                  2.452194221751738,
+                  4.9827969018953135
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.1666666666666665,
+                "pos": [
+                  2.680189049088382,
+                  2.4443835376879863,
+                  4.950973603818804
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.3333333333333335,
+                "pos": [
+                  2.6618158593774086,
+                  2.4365728536242353,
+                  4.919150305742296
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.5,
+                "pos": [
+                  2.643442669666434,
+                  2.4287621695604837,
+                  4.887327007665786
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.6666666666666665,
+                "pos": [
+                  2.625069479955459,
+                  2.4209514854967322,
+                  4.855503709589276
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 2.8333333333333335,
+                "pos": [
+                  2.6066962902444852,
+                  2.4131408014329807,
+                  4.823680411512767
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3,
+                "pos": [
+                  2.588323100533511,
+                  2.405330117369229,
+                  4.791857113436258
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.1666666666666665,
+                "pos": [
+                  2.5699499108225368,
+                  2.3975194333054777,
+                  4.7600338153597495
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.3333333333333335,
+                "pos": [
+                  2.5515767211115623,
+                  2.389708749241726,
+                  4.72821051728324
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.5,
+                "pos": [
+                  2.533203531400588,
+                  2.3818980651779746,
+                  4.69638721920673
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.6666666666666665,
+                "pos": [
+                  2.514830341689614,
+                  2.374087381114223,
+                  4.664563921130221
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 3.8333333333333335,
+                "pos": [
+                  2.496457151978639,
+                  2.3662766970504716,
+                  4.632740623053712
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4,
+                "pos": [
+                  2.4780839622676645,
+                  2.35846601298672,
+                  4.6009173249772015
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.166666666666667,
+                "pos": [
+                  2.4597107725566905,
+                  2.350655328922969,
+                  4.569094026900693
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.333333333333333,
+                "pos": [
+                  2.441337582845716,
+                  2.3428446448592175,
+                  4.537270728824184
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.5,
+                "pos": [
+                  2.422964393134742,
+                  2.335033960795466,
+                  4.505447430747674
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.666666666666667,
+                "pos": [
+                  2.4045912034237675,
+                  2.3272232767317145,
+                  4.473624132671165
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 4.833333333333333,
+                "pos": [
+                  2.3862180137127926,
+                  2.319412592667963,
+                  4.441800834594655
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 5,
+                "pos": [
+                  2.3678448240018186,
+                  2.311601908604212,
+                  4.409977536518147
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              },
+              {
+                "t_sec": 5.125,
+                "pos": [
+                  2.3540649317185878,
+                  2.305743895556398,
+                  4.386110062960764
+                ],
+                "target": [
+                  0,
+                  1.3049999998882411,
+                  0.3087499969080091
+                ],
+                "fov": 50,
+                "ease": "linear"
+              }
+            ]
+          },
+          "fit_frames": 32,
+          "world_bounds": {
+            "min": [
+              -1.25,
+              0,
+              -1.7425000059604645
+            ],
+            "max": [
+              1.25,
+              2.6099999997764822,
+              2.3599999997764827
+            ]
+          },
+          "intent": "dolly_in",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "barista",
+            "grinder",
+            "cup",
+            "saucer",
+            "chime",
+            "laundry",
+            "cart",
+            "board"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "3e36607135ef8b1384f7530586bdeb9f641f9c57544458fccf1d59306bb1d008"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "dcb766363537785e4123311f6b4e3d2244ac6e010aa75d3d84e634616f43d9da"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:grind",
+              "id": "grind"
+            },
+            {
+              "code": "event_signal:pour",
+              "id": "pour"
+            },
+            {
+              "code": "event_signal:land",
+              "id": "land",
+              "response_frames": 0
+            },
+            {
+              "code": "event_signal:settle",
+              "id": "settle",
+              "readable_change_frames": 0
+            },
+            {
+              "code": "event_signal:ring",
+              "id": "ring"
+            },
+            {
+              "code": "event_signal:still",
+              "id": "still"
+            },
+            {
+              "code": "event_effect:settle",
+              "event": "settle",
+              "subjects": [
+                "cup"
+              ]
+            },
+            {
+              "code": "event_bandwidth:grind",
+              "event": "grind",
+              "want": 8
+            }
+          ],
+          "omitted": 21
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/symbolic/round_02/validation/preview.png",
+          "sha256": "29567ec65acaf39518dc114ec4e3e02ec34a13c9f6a406cb5414f14b393fe30a"
+        },
+        "wall_seconds": 36.73192508891225,
+        "finished_at": "2026-12-07T17:08:00.889379+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T17:08:00.995600+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T17:08:00.999521+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "The scene is a static stand-in with no motion or required actions; the barista (green block) does not grind beans or pour, the red cup and saucer are missing, and the wind chime does not ring. The camera does not glide forward, and the requested alley environment (steaming carts, chalk menu) is absent, replaced by a generic grid floor and unrelated"
+    },
+    "status": "MODEL_OR_PATCH_FAILURE",
+    "error": {
+      "type": "ModelError",
+      "message": "ModelError: model finish=length empty=False",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 161, in semantic\n    txt=request(patch_messages(row[\"prompt\"],inv,plan,v.get(\"diagnostics\",{}),pic[\"path\"],a[\"critical_issue\"]),base/\"visual_call\",schema=patch_schema(inv),seed=seed,temperature=.5,max_tokens=8000)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_transport.py\", line 121, in request\n    raise ModelError(r.get(\"error\",\"model failure\"))\np15_transport.ModelError: ModelError: model finish=length empty=False\n"
+    },
+    "finished_at": "2026-12-07T17:14:16.507339+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "f42fdcf6217d0e743bec9b1744c7ace877e0cac6d99a2e20cfc064e05e442ae0",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 159530,
+    "sha256": "0047eba06dae9a02ba53c4fff3636aa5f5b3bb495ac68154717786daae9714b4"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/render_prompt.txt",
+    "sha256": "b889af0735348caa6ace0345b7b704abbc865f555dbb41487c33c6d8d9ea448d"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/lowered_ir.json",
+    "sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/candidates/sample_03/validation_0/preview.png",
+    "sha256": "e335a8e07edc2e08ae58da236149578148b96405355466ba0de84d6a1d1c6554"
+  },
+  "render_seconds": 6.321365654468536,
+  "proxy_cpu_wall_s": 13.530863888561726,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 22974,
+    "cached_input_tokens": 0,
+    "output_tokens": 46118,
+    "reasoning_tokens": 33228,
+    "total_tokens": 69092,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 2192.8223937638104,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 22974,
+    "cached_input_tokens": 0,
+    "output_tokens": 46118,
+    "reasoning_tokens": 33228,
+    "total_tokens": 69092,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 2192.8223937638104,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 22974,
+    "cached_input_tokens": 0,
+    "output_tokens": 46118,
+    "reasoning_tokens": 33228,
+    "total_tokens": 69092,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 9,
+    "images_sent_total": 2,
+    "model_seconds_sum": 2192.8223937638104,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 1465.3828129768372,
+    "cpu_union_s": 62.05115008354187,
+    "llm_cpu_union_s": 1526.559741973877,
+    "overlap_s": 0.8742210865020752,
+    "llm_calls_sum_s": 2192.826823949814,
+    "cpu_calls_sum_s": 62.05115008354187
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 1527.3909215331078,
+  "finished_at": "2026-12-07T17:14:42.840314+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05",
+      "started_at": "2026-12-07T17:14:30.443613+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f000.png",
+          "sha256": "5f429186dc1b528289fa74698dee388903b93198fd3d705410e4e4d9a3922e90"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f018.png",
+          "sha256": "bc3003dc84d7aa79bca33ae62ce3f9e3f97697f7f792b17ca561f0472219eb9c"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f035.png",
+          "sha256": "e7440b017aaa642ae6ce2275d8dc95334c7a0a33ed29361bac4f220a5bb41fbb"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f053.png",
+          "sha256": "b1c35a2633d32d52ffc578ed19e4f95d778723af85c8657719d1a12d1c6c1a10"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f070.png",
+          "sha256": "8e4f19e2c05a660aaa36c80421a7c336bd40038d22b3371be0fac94fb2421c16"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f088.png",
+          "sha256": "977c242a9ab2f5f8efeebe45d50a8c145416b6854c54c0c3d8d526baa8ea7bb5"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f105.png",
+          "sha256": "9af317f59c5e2e30e881004b73126fad846c0696dac7ee52fcfdf2094374155c"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/vg_sample_0167/blind/f123.png",
+          "sha256": "a3fc3fb1ea6165c742f7c4947c4a3100c0ab2f6a81ae0ecbfa21e629620aa1c1"
+        }
+      ],
+      "fitted_ir_sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05",
+      "deterministic_seek": true,
+      "wall_seconds": 3.5047930777072906,
+      "finished_at": "2026-12-07T17:14:33.948294+00:00"
+    },
+    "prompt_sha256": "f42fdcf6217d0e743bec9b1744c7ace877e0cac6d99a2e20cfc064e05e442ae0",
+    "fitted_ir_sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 2,
+      "layout": 2,
+      "action": 1,
+      "reason": "Content: Laundry lines, a cart, a menu board, a barista, and a wind chime are present, but the red cup, saucer, and foam rosette are missing. Layout: The camera starts behind the laundry and glides forward, but the spatial arrangement is sparse and lacks the depth of a narrow alley. Action: The barista remains static; there is no visible grinding, pouring, or the cup landing to trigger the chime.",
+      "score": 0.4166666666666667,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4280,
+      "cached_input_tokens": 0,
+      "output_tokens": 128,
+      "reasoning_tokens": 0,
+      "total_tokens": 4408,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 8.806640852242708,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  },
+  "compiler_reconciliation": {
+    "task": "vg_sample_0167",
+    "prior_status": "PASS",
+    "prior_coding_sha256": "dc4d44d6453674db8af53a207e5ffefc59653539a907424929aae7509deaabba",
+    "status": "UNCHANGED",
+    "at": "2026-12-07T17:19:10.210085+00:00",
+    "compiler_sha256": "ae834fe94305d72584ff4edbbac62d641ce33a9723851f20b445498ea7f516ea",
+    "lowered_pre_camera_exact": true,
+    "lowered_sha256": "6fba8941f4ec28143468ce0b6bf433cf1d4a926a543560260fb3ca8340ec398a",
+    "reused_proxy_sha256": "0047eba06dae9a02ba53c4fff3636aa5f5b3bb495ac68154717786daae9714b4",
+    "validation": {
+      "status": "PASS",
+      "compile_ok": true,
+      "gate_pass": false,
+      "started_at": "2026-12-07T17:19:10.380599+00:00",
+      "inventory_sha256": "0f639a3a6a5ac39c5f67f3e615ab74183e00d018c0dac7115defcd23738c845f",
+      "plan_sha256": "2b8661f619407b9b246d8898ba51f87b6d1f33a9436daffad0489145bfd6ebbb",
+      "lower_seconds": 0.005682509392499924,
+      "compile": {
+        "ok": true,
+        "seconds": 10.2485,
+        "meshes": 21,
+        "subjects": 8,
+        "bandwidth_units": 8
+      },
+      "camera_seconds": 0.07640711218118668,
+      "world_pass": false,
+      "projection_pass": false,
+      "dual_pass": false,
+      "extended_pass": false,
+      "rgb_contrast_pass": true,
+      "world_failed": 3,
+      "projection_failed": 14,
+      "extended_failed": 12,
+      "rgb_failed": 0,
+      "world_seconds": 0.038,
+      "projection_seconds": 5.536100002288818,
+      "extended_seconds": 0.044,
+      "safe_margin": 0.2619,
+      "requirement_coverage": 0.8333333333333334,
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "land",
+          "event": "land"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "land",
+          "description": "red cup translates down onto saucer"
+        }
+      ],
+      "inventory_warnings": [],
+      "observed_event_onsets": {
+        "grind": {
+          "frame": 13,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": null
+        },
+        "pour": {
+          "frame": 61,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": null
+        },
+        "land": {
+          "frame": 100,
+          "basis": "realized contact trigger",
+          "signal_pass": false,
+          "order_check": {
+            "status": "PASS",
+            "after": "pour",
+            "resolved_event": "pour",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 61,
+            "successor_onset_frame": 100
+          }
+        },
+        "settle": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "land",
+            "resolved_event": "land",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 100,
+            "successor_onset_frame": null
+          }
+        },
+        "ring": {
+          "frame": 106,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "PASS",
+            "after": "land",
+            "resolved_event": "land",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 100,
+            "successor_onset_frame": 106
+          }
+        },
+        "still": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "border_margins": [
+        {
+          "id": "barista",
+          "f": 123,
+          "border_margin": 0.3286221640260553,
+          "bbox_px": [
+            556.0331405660237,
+            276.93184322133874,
+            604.162040686913,
+            365.2295427698259
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "grinder",
+          "f": 123,
+          "border_margin": 0.40745458983750993,
+          "bbox_px": [
+            539.4636394071446,
+            290.9214128689581,
+            562.4001318181497,
+            322.3447031283946
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "cup",
+          "f": 123,
+          "border_margin": 0.3953244839689347,
+          "bbox_px": [
+            562.818923165255,
+            300.28232020919467,
+            580.4884953898227,
+            319.18457560590105
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "saucer",
+          "f": 123,
+          "border_margin": 0.3908383719013918,
+          "bbox_px": [
+            557.7698877659432,
+            313.3871085224599,
+            584.7951629746639,
+            324.1242951570949
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "chime",
+          "f": 123,
+          "border_margin": 0.31171488812490344,
+          "bbox_px": [
+            635.9574968845839,
+            196.95700910066643,
+            660.7537074000927,
+            234.2126701310572
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "laundry",
+          "f": 123,
+          "border_margin": 0.1200000000000005,
+          "bbox_px": [
+            119.98740889893406,
+            65.28000000000027,
+            515.4187969269889,
+            207.7304341429367
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "cart",
+          "f": 123,
+          "border_margin": 0.166886214764844,
+          "bbox_px": [
+            297.41682361318675,
+            345.61078509288154,
+            410.1020942881177,
+            453.21389916792486
+          ],
+          "want": 0.08
+        },
+        {
+          "id": "board",
+          "f": 123,
+          "border_margin": 0.21245398020555312,
+          "bbox_px": [
+            490.9203152237347,
+            297.910234816454,
+            577.0672325982366,
+            428.4250347681791
+          ],
+          "want": 0.08
+        }
+      ],
+      "environment_audit": {
+        "all_foreground_free": false,
+        "ground_required": true,
+        "grounded_foreground": true,
+        "explicit_surface": false,
+        "ballistic_ground": false,
+        "requested": {},
+        "resolved": {
+          "ground": true,
+          "background": "neutral_sky",
+          "ground_color": "neutral_ground",
+          "ground_y": 0
+        }
+      },
+      "spatial": [
+        {
+          "id": "barista",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "barista"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 39.2183,
+          "max_occlusion": 0.4154,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 6,
+          "safe_margin": 0.6663
+        },
+        {
+          "id": "grinder",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "grinder"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 0,
+          "longest_clear_frames": 0,
+          "min_diam_px": 14.273,
+          "max_occlusion": 0.6102,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 1,
+          "safe_margin": 0
+        },
+        {
+          "id": "cup",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "cup"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 0,
+          "longest_clear_frames": 0,
+          "min_diam_px": 11.0558,
+          "max_occlusion": 0.5294,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "saucer",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "saucer"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 0,
+          "longest_clear_frames": 0,
+          "min_diam_px": 5.5279,
+          "max_occlusion": 0.8378,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "chime",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "chime"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 0,
+          "longest_clear_frames": 0,
+          "min_diam_px": 14.9696,
+          "max_occlusion": 0,
+          "safe_fraction": 0,
+          "min_grid_cells_25pct": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "laundry",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "laundry"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 68.0404,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 24,
+          "safe_margin": 1
+        },
+        {
+          "id": "cart",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "cart"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 73.0576,
+          "max_occlusion": 0.015,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 19,
+          "safe_margin": 1
+        },
+        {
+          "id": "board",
+          "role": "hero",
+          "group_id": null,
+          "members": [
+            "board"
+          ],
+          "member_count": 1,
+          "expected_frames": 124,
+          "clear_frames": 124,
+          "longest_clear_frames": 124,
+          "min_diam_px": 85.994,
+          "max_occlusion": 0,
+          "safe_fraction": 1,
+          "min_grid_cells_25pct": 31,
+          "safe_margin": 1
+        }
+      ],
+      "events": [
+        {
+          "id": "grind",
+          "type": "motion",
+          "targets": [
+            "barista",
+            "grinder"
+          ],
+          "unit_targets": [
+            "barista",
+            "grinder"
+          ],
+          "declared_frames": 48,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "pour",
+          "type": "motion",
+          "targets": [
+            "barista",
+            "cup"
+          ],
+          "unit_targets": [
+            "barista",
+            "cup"
+          ],
+          "declared_frames": 24,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "land",
+          "type": "contact",
+          "targets": [
+            "cup",
+            "saucer"
+          ],
+          "unit_targets": [
+            "cup",
+            "saucer"
+          ],
+          "declared_frames": 17,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "settle",
+          "type": "deform",
+          "targets": [
+            "cup"
+          ],
+          "unit_targets": [
+            "cup"
+          ],
+          "declared_frames": 7,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "ring",
+          "type": "motion",
+          "targets": [
+            "chime"
+          ],
+          "unit_targets": [
+            "chime"
+          ],
+          "declared_frames": 18,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        },
+        {
+          "id": "still",
+          "type": "hold",
+          "targets": [
+            "laundry",
+            "cart",
+            "board",
+            "saucer"
+          ],
+          "unit_targets": [
+            "laundry",
+            "cart",
+            "board",
+            "saucer"
+          ],
+          "declared_frames": 124,
+          "valid_frames": 0,
+          "longest_valid_frames": 0,
+          "latent_cells_any": 0,
+          "latent_cells_full": 0,
+          "safe_margin": 0
+        }
+      ],
+      "camera_fit": {
+        "camera": {
+          "mode": "perspective",
+          "pos": [
+            2.919040515331049,
+            2.5459224305167556,
+            5.364676478813426
+          ],
+          "target": [
+            0,
+            1.3049999998882411,
+            0.3087499969080091
+          ],
+          "fov": 50,
+          "keyframes": [
+            {
+              "t_sec": 0,
+              "pos": [
+                2.919040515331049,
+                2.5459224305167556,
+                5.364676478813426
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 0.16666666666666666,
+              "pos": [
+                2.900667325620075,
+                2.538111746453004,
+                5.332853180736916
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 0.3333333333333333,
+              "pos": [
+                2.8822941359091003,
+                2.5303010623892526,
+                5.301029882660407
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 0.5,
+              "pos": [
+                2.8639209461981254,
+                2.522490378325501,
+                5.269206584583897
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 0.6666666666666666,
+              "pos": [
+                2.8455477564871514,
+                2.5146796942617495,
+                5.237383286507388
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 0.8333333333333334,
+              "pos": [
+                2.827174566776177,
+                2.506869010197998,
+                5.2055599884308785
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 1,
+              "pos": [
+                2.808801377065203,
+                2.4990583261342465,
+                5.17373669035437
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 1.1666666666666667,
+              "pos": [
+                2.7904281873542285,
+                2.491247642070495,
+                5.14191339227786
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 1.3333333333333333,
+              "pos": [
+                2.772054997643254,
+                2.4834369580067435,
+                5.11009009420135
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 1.5,
+              "pos": [
+                2.75368180793228,
+                2.4756262739429924,
+                5.078266796124842
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 1.6666666666666667,
+              "pos": [
+                2.735308618221305,
+                2.467815589879241,
+                5.046443498048332
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 1.8333333333333333,
+              "pos": [
+                2.7169354285103307,
+                2.4600049058154894,
+                5.014620199971822
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 2,
+              "pos": [
+                2.6985622387993566,
+                2.452194221751738,
+                4.9827969018953135
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 2.1666666666666665,
+              "pos": [
+                2.680189049088382,
+                2.4443835376879863,
+                4.950973603818804
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 2.3333333333333335,
+              "pos": [
+                2.6618158593774086,
+                2.4365728536242353,
+                4.919150305742296
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 2.5,
+              "pos": [
+                2.643442669666434,
+                2.4287621695604837,
+                4.887327007665786
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 2.6666666666666665,
+              "pos": [
+                2.625069479955459,
+                2.4209514854967322,
+                4.855503709589276
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 2.8333333333333335,
+              "pos": [
+                2.6066962902444852,
+                2.4131408014329807,
+                4.823680411512767
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 3,
+              "pos": [
+                2.588323100533511,
+                2.405330117369229,
+                4.791857113436258
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 3.1666666666666665,
+              "pos": [
+                2.5699499108225368,
+                2.3975194333054777,
+                4.7600338153597495
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 3.3333333333333335,
+              "pos": [
+                2.5515767211115623,
+                2.389708749241726,
+                4.72821051728324
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 3.5,
+              "pos": [
+                2.533203531400588,
+                2.3818980651779746,
+                4.69638721920673
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 3.6666666666666665,
+              "pos": [
+                2.514830341689614,
+                2.374087381114223,
+                4.664563921130221
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 3.8333333333333335,
+              "pos": [
+                2.496457151978639,
+                2.3662766970504716,
+                4.632740623053712
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 4,
+              "pos": [
+                2.4780839622676645,
+                2.35846601298672,
+                4.6009173249772015
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 4.166666666666667,
+              "pos": [
+                2.4597107725566905,
+                2.350655328922969,
+                4.569094026900693
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 4.333333333333333,
+              "pos": [
+                2.441337582845716,
+                2.3428446448592175,
+                4.537270728824184
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 4.5,
+              "pos": [
+                2.422964393134742,
+                2.335033960795466,
+                4.505447430747674
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 4.666666666666667,
+              "pos": [
+                2.4045912034237675,
+                2.3272232767317145,
+                4.473624132671165
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 4.833333333333333,
+              "pos": [
+                2.3862180137127926,
+                2.319412592667963,
+                4.441800834594655
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 5,
+              "pos": [
+                2.3678448240018186,
+                2.311601908604212,
+                4.409977536518147
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            },
+            {
+              "t_sec": 5.125,
+              "pos": [
+                2.3540649317185878,
+                2.305743895556398,
+                4.386110062960764
+              ],
+              "target": [
+                0,
+                1.3049999998882411,
+                0.3087499969080091
+              ],
+              "fov": 50,
+              "ease": "linear"
+            }
+          ]
+        },
+        "fit_frames": 32,
+        "world_bounds": {
+          "min": [
+            -1.25,
+            0,
+            -1.7425000059604645
+          ],
+          "max": [
+            1.25,
+            2.6099999997764822,
+            2.3599999997764827
+          ]
+        },
+        "intent": "dolly_in",
+        "requested_view": "three_quarter",
+        "geometry_rescaled": false,
+        "foreground_only": true,
+        "framed_ids": [
+          "barista",
+          "grinder",
+          "cup",
+          "saucer",
+          "chime",
+          "laundry",
+          "cart",
+          "board"
+        ],
+        "motion_preserving": false
+      },
+      "directional_measures": [],
+      "fitted_ir": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/vg_sample_0167/validation_uniform/lowered_ir.json",
+        "sha256": "9141ca3122ba3f14547bb85f55f1d0cfeaa517a9bbbf24e2cc12358e6b87af05"
+      },
+      "rgb_qa": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/vg_sample_0167/validation_uniform/rgb_qa.json",
+        "sha256": "a00f821168d9d07494fe2245f9b21f5ed3eeb822356befadcc059859b5248da9"
+      },
+      "diagnostics": {
+        "errors": [
+          {
+            "code": "event_signal:grind",
+            "id": "grind"
+          },
+          {
+            "code": "event_signal:pour",
+            "id": "pour"
+          },
+          {
+            "code": "event_signal:land",
+            "id": "land",
+            "response_frames": 0
+          },
+          {
+            "code": "event_signal:settle",
+            "id": "settle",
+            "readable_change_frames": 0
+          },
+          {
+            "code": "event_signal:ring",
+            "id": "ring"
+          },
+          {
+            "code": "event_signal:still",
+            "id": "still"
+          },
+          {
+            "code": "event_effect:settle",
+            "event": "settle",
+            "subjects": [
+              "cup"
+            ]
+          },
+          {
+            "code": "event_bandwidth:grind",
+            "event": "grind",
+            "want": 8
+          }
+        ],
+        "omitted": 21
+      },
+      "preview": {
+        "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2-frozen/vg_sample_0167/validation_uniform/preview.png",
+        "sha256": "e335a8e07edc2e08ae58da236149578148b96405355466ba0de84d6a1d1c6554"
+      },
+      "wall_seconds": 19.2159579731524,
+      "finished_at": "2026-12-07T17:19:29.596560+00:00"
+    },
+    "old_gate": false,
+    "new_gate": false,
+    "cpu_validation_wall_s": 19.2159579731524,
+    "cpu_seconds": 19.485056348145008
+  },
+  "source_initial_receipt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/reports/coding/v4.2/vg_sample_0167.json",
+    "sha256": "dc4d44d6453674db8af53a207e5ffefc59653539a907424929aae7509deaabba"
+  }
+}

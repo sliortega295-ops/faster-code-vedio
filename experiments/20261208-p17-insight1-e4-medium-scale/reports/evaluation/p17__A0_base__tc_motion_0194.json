@@ -1,0 +1,48 @@
+{
+  "job": "p17__A0_base__tc_motion_0194",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "07a3754a92e3b9636c391d34384e9ed2dad0e05c400c99abd175282cfec79833",
+  "prompt_sha256": "f883a5a8227e9e21a197d46652beb2f26e228cadc1d24504a57d17b8b76dbf18",
+  "request_sha256": "dcad9bde9707a2487aefbae2310046a1b105d37aacccb7747c2be286ad6cbcb6",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "dcad9bde9707a2487aefbae2310046a1b105d37aacccb7747c2be286ad6cbcb6",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 7.5540585815906525,
+      "finished_at": "2026-12-08T04:25:59.750590+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:52.196469+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 1,
+    "action_time": 0,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows the opposite of the prompt. The statue is lifted upward by the crane and placed onto the green pedestal, while the blue ceramic vase is lowered downward. The prompt explicitly required the statue to be lowered from the pedestal and the vase to be lifted upwards, so the core actions are reversed.",
+    "score": 0.25,
+    "pass": false
+  },
+  "api_wall_seconds": 7.555328734219074,
+  "wall_seconds": 7.695128861814737,
+  "finished_at": "2026-12-08T04:25:59.751813+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0194",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A0_base__tc_motion_0194/candidate.mp4"
+}

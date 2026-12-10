@@ -1,0 +1,4323 @@
+{
+  "status": "PASS",
+  "at": "2026-12-02T07:36:21.614710+00:00",
+  "method": "actual saved model outputs only, no model or GPU calls; full headless replay limited to saved Stage 2 outputs",
+  "statistics": {
+    "n_candidates": 96,
+    "old_stage1_valid": 18,
+    "new_stage1_valid": 78,
+    "old_stage1_errors": {
+      "parts only when shape=custom": 60,
+      "unknown template": 16,
+      "expanded entity count outside 1..48": 1,
+      "model returned stop / empty=True": 1
+    },
+    "new_stage1_errors": {
+      "requirement has invalid/duplicate subjects": 16,
+      "expanded entity count outside 1..48": 1,
+      "no original inventory output": 1
+    },
+    "recovered_by_original_failure": {
+      "parts only when shape=custom": 44,
+      "unknown template": 16
+    },
+    "stage2_saved": 18,
+    "missing_stage2_after_rescue": 60,
+    "old_full_compile_on_saved": 18,
+    "new_full_compile_on_saved": 18,
+    "old_accepted_on_saved": 0,
+    "new_accepted_on_saved": 3,
+    "old_world_pass_on_saved": 7,
+    "new_world_pass_on_saved": 7,
+    "old_projection_pass_on_saved": 15,
+    "new_projection_pass_on_saved": 15,
+    "old_extended_error_counts": {
+      "missing_requirement": 40,
+      "framing48": 5,
+      "layout": 2,
+      "event_signal": 29,
+      "requirement_mismatch": 5,
+      "event_order": 8
+    },
+    "new_extended_error_counts": {
+      "framing48": 5,
+      "layout": 2,
+      "event_signal": 24,
+      "event_order": 9
+    },
+    "contract_audit_counts": {
+      "missing_requirement": 40,
+      "requirement_mismatch": 5,
+      "static_after_ignored": 4
+    },
+    "unchanged_geometry_and_original_rulers": 18,
+    "predecessor_sources_and_raw_outputs_unchanged": true
+  },
+  "rows": [
+    {
+      "pilot": "phy_004",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_004/sample_00/initial.json",
+      "source_initial_sha256": "32b930a57bb4d399942fe0e2ff281997cf594769841cdc80e8c01696b71f999f",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "295fdcbe446577ebf0f4999549c5e7fafda1ed3609cf87b2222b5ca9042091bb",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: honey",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "honey",
+          "shape": "droplet",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "station",
+          "shape": "container",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_004",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_004/sample_01/initial.json",
+      "source_initial_sha256": "ada4be9cfc2e3d87acb9ed0018517db4b205127d89f80c4d8a865c723f3a0732",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "f8699761c01f4e23feb2fe5054962d13939312c843c3a6a6e420241862fbe1d7",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: honey",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "honey",
+          "shape": "droplet",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "station",
+          "shape": "container",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_004",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_004/sample_02/initial.json",
+      "source_initial_sha256": "b8f28c49f5e0e00f077c8f1144f633d269c156c9896e680903e2197537e66588",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "cd0aa350ec460b47da98c212403d405ef711a32430271ecb90b2b62ee95696d8",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: honey",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "honey",
+          "shape": "droplet",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "station",
+          "shape": "container",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_004",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_004/sample_03/initial.json",
+      "source_initial_sha256": "ce2e472d89addf8f89dd03ccfab645f2c1f1ef4e226f2703ee10de3705ce1595",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "78610b03cea1b25e939cf356ae9656b5619df229862539125b861dccce977455",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: honey",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "honey",
+          "shape": "droplet",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "station",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_008",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_008/sample_00/initial.json",
+      "source_initial_sha256": "06a7167d6cb59bb1d231c3eef891f5b1de29bca288700e900f3d219bd81e3ee1",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "b3658ba800d8d0650cdf353ceec5715bef155b0efecdde8c9635957d09facb65",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: bucket",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "bucket",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "water",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_008",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_008/sample_01/initial.json",
+      "source_initial_sha256": "f66e85448807bbd418ac93b5f1c785650be06c408fbc317d787658ad5bdfe5f1",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "b25636884be930dcf7faae4d75f203fcf5d92e1ca9da58dc502e51e0179362ea",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "bucket",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "water",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_008",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_008/sample_02/initial.json",
+      "source_initial_sha256": "585111e59a7754f839a6a81c3efdb593192276c023987c156cfd86753330e2a4",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "5545168ea1d37d9d4116e557d6dd66a7382ef4c3371e5348e0cd92332acee7ca",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_008",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_008/sample_03/initial.json",
+      "source_initial_sha256": "ce95d7b47a37361d8a2a086b077e1a89c5c5035b3cf553b8533a32f84f5e37ed",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "9e0d04e4d37d45b0c429a96757972d2de5f893ea9ccd156e21c611a3ea6e2443",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "bucket",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "water",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_026",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_026/sample_00/initial.json",
+      "source_initial_sha256": "f57c96d02b2cfd64af487b846a729b9ca12af314348f65269bd085197f8fcdd4",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "6d9dcf753fd2c6df39fa9c9be97e23140abecc8f80a9ab184ea2e4fbf32f101f",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_026",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_026/sample_01/initial.json",
+      "source_initial_sha256": "b140b6d03699ac2dbf22de6282dc77ee112cd5f4f374058e491d73a02f77c852",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "c153e4d4defc3be1081b567f94e4af0af4b8e778fe9914c780c3c60bfa4242f4",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ground",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_026",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_026/sample_02/initial.json",
+      "source_initial_sha256": "2adfb56164cc526419f1edad3adf236a64de647b6188b29120d3b062bf76b577",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "c025f9d99a90dd7a14ed95df7b1011b31104b02e03a408342d313572c66c6faf",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_026",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_026/sample_03/initial.json",
+      "source_initial_sha256": "8dd5a305afaa52f43f887ed6cf5da4cef74925ac658ab60ae27e6d6e1bf4e959",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "cc4b138ff8c30f3ce76fa11619e3ec45b1d5753384c6b490b4a1ed608f0054a4",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_028",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_028/sample_00/initial.json",
+      "source_initial_sha256": "dcb27d8401141f50d7267859e0902465825197a52d308fdf76a51dcc0e7cb4bc",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "5bede8580f4ed1f59ad42db6650168bdade08c6aeea4eb6528044fdc72c6c216",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_028",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_028/sample_01/initial.json",
+      "source_initial_sha256": "b21293a9159dcd184ce09b1c35ed71018bab4cb3250dec3e3db63609b2032ab2",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "1df361e10c42cba9910f49c9879210202ea9c06983cd0210ea7c86cc0c69f2c5",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ground",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_028",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_028/sample_02/initial.json",
+      "source_initial_sha256": "5adec3c7f0bfa471787f4d549dba8b79c2d14359aceff904b8bfe631afb88f69",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "e6f9b8383a8e39b8d24a305055b5ee3fe1d39c23c699a63d6421a00e031eec9e",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_028",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_028/sample_03/initial.json",
+      "source_initial_sha256": "22c56334d226f9e412f259b7590dd237e71b4526f4a0ebb429cf69a424ca51be",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "8444533cf2061f74b0b5ff7f26e8477eed2f58fbee8cab5020d2dde1c20e6153",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_131",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_131/sample_00/initial.json",
+      "source_initial_sha256": "482e5aae6ca51fbe49294b22eac196491f79288353c54c715b6fd0756ac22ff2",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "faaef0ffffe4652f155a14f016faae09726119bb04ee5176422190397de67329",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: egg",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "egg",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rock",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_131",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_131/sample_01/initial.json",
+      "source_initial_sha256": "c5bae124dda45c82166884eacd62db5e2a85205affebe92adafb0d62e288de70",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "8b44ff9a7ee8824630f2a6de47596f1efd71a06a4f0c7975e37aa91e34c2b737",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: egg",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "egg",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rock",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_131",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_131/sample_02/initial.json",
+      "source_initial_sha256": "4d34bc13b0e43707010d675f140d8b5a16bf8bf3604a9b4e884336717b0c1081",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "01193c7057dcb6acdd3d1217fa19e13a7084c4ccfed250584e0fc24ec69e5a1d",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: egg",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "egg",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rock",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_131",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_131/sample_03/initial.json",
+      "source_initial_sha256": "5779820087817440297e0801b642c6561f36966caafee1f8426110d7d67d6e07",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "ddc972bb2395cc6943dcb566b6c9aa4e46707b94954b12428eabfc407f2d0a90",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: egg",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "egg",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rock",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_133",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_133/sample_00/initial.json",
+      "source_initial_sha256": "be5c4671f72b9e8cb412b6c0d3a749f2b9120733c7940d895d88bd989639c7f6",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "d673f630a2d3fa6773d4e64bddd670b61d81470f1b5a63f7e6d7c11974d149e2",
+      "source_plan_sha256": "75c62b49f9af76c848724945cc2349d38c6795a046fe11ac97ac26d009ffcbf0",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": false,
+      "new_projection": false,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement",
+        "framing48:bottle",
+        "framing48:rock",
+        "layout:left_of",
+        "event_signal:hurl",
+        "event_signal:aim",
+        "event_signal:impact",
+        "event_signal:shatter"
+      ],
+      "new_errors": [
+        "framing48:bottle",
+        "framing48:rock",
+        "layout:left_of",
+        "event_signal:hurl",
+        "event_signal:aim",
+        "event_signal:impact",
+        "event_signal:shatter"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "aim",
+          "description": "bottle moves toward rock"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "hurl",
+          "description": "bottle is hurled with significant force"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "impact",
+          "description": "bottle collides with rock surface upon impact"
+        }
+      ],
+      "observed_event_onsets": {
+        "hurl": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "aim": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "impact": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "shatter": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "d077e5f0c760904aef8733df8a304e2cc9dfe213ef486e71a82e152dfbf13651",
+      "new_ir_sha256": "d077e5f0c760904aef8733df8a304e2cc9dfe213ef486e71a82e152dfbf13651",
+      "fixed_signal_codes": [
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "phy_133",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_133/sample_01/initial.json",
+      "source_initial_sha256": "ccd41f236c1603d3fd5de710dcb61aa4678bca4db8d60f6ea68a0c5998d4cce9",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "2d90e960bc96009bd1eed1255c36e9341a2035106d363d162e01e4986db73bf8",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: rock",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rock",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_133",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_133/sample_02/initial.json",
+      "source_initial_sha256": "07811d8966d5f29f1d3a4278fd0e3accd21b7a1a1684f7fea8fd3baa25326fc1",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "7dee0634207a7a9eb79b67fae865a8095b799347b19735965ac7d8ef25386b7e",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: bottle",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "bottle",
+          "shape": "container",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rock",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "phy_133",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__phy_133/sample_03/initial.json",
+      "source_initial_sha256": "c5643aab8a2cab6d5d40226e71f66ee35cbc0789bd3a5a7ff116409f69ba7a40",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "a3dd13634e7e7804de62bad479a8268bc78a30cec996496a1e5d6020367342f3",
+      "source_plan_sha256": "71da1d8fa4ae33f53ff228ae86f98c6bb322226893c0dcebc7ff835965cb0782",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": false,
+      "new_projection": false,
+      "old_extended": false,
+      "new_extended": true,
+      "old_errors": [
+        "requirement_mismatch",
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement"
+      ],
+      "new_errors": [],
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "toward"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "impact",
+          "description": "bottle collides rock upon impact"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "still",
+          "description": "hold rock"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "throw",
+          "description": "bottle hurled with significant force toward rock"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "toward",
+          "description": "bottle toward rock"
+        }
+      ],
+      "observed_event_onsets": {
+        "hurl": {
+          "frame": 13,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "still_bottle",
+            "resolved_event": "still_bottle",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 13
+          }
+        },
+        "hit": {
+          "frame": 32,
+          "basis": "observed readable state change",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "still_bottle": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "still_rock": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "bf1e5f2267374f7f7b32713c1dfd7a6c75181eaf2c8abb6026e7a28582229668",
+      "new_ir_sha256": "bf1e5f2267374f7f7b32713c1dfd7a6c75181eaf2c8abb6026e7a28582229668",
+      "fixed_signal_codes": [
+        "missing_requirement",
+        "requirement_mismatch"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_count_0074",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0074/sample_00/initial.json",
+      "source_initial_sha256": "7ff82793e1022b88f1f82a6e1b797e52945001afe3dc951ffc2c46595a1a0d40",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "cf14e5f7c0d7195c0b326b25a740a3c9edd3fddaf1c6eff13ab1b030c6510460",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template plane",
+      "entity_count": 3,
+      "inventory_warnings": [],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0074",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0074/sample_01/initial.json",
+      "source_initial_sha256": "ceb741d9b26d022243eaa6c2d896b05ad51dd4972d7489ada9fe939bee3dc76a",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "24eb4187c1ab4c529326daab5b25df0361e8cdab4867d9faa860e0eefe560ab1",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template plane",
+      "entity_count": 3,
+      "inventory_warnings": [],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0074",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0074/sample_02/initial.json",
+      "source_initial_sha256": "8c17d8f345337abfed62efe28ac1b2ce471e4e76837275191d93fb31dc104e53",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "35adf3e39535be367bfc22c2149c74552ea74d6ae85f8428d45faaa88bcd82ca",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: sky",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: fly"
+    },
+    {
+      "pilot": "tc_count_0074",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0074/sample_03/initial.json",
+      "source_initial_sha256": "747c014ad8e41d8d386db75e499d1985699bab7bb0b33ef138a7d7a270e14b8d",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "expanded entity count outside 1..48",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "e9c5b5b764503c643d245f640201142dd3fac4e786bccac3d3b52d62c4534227",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "expanded entity count outside 1..48",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "expanded entity count outside 1..48"
+    },
+    {
+      "pilot": "tc_count_0109",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_00/initial.json",
+      "source_initial_sha256": "47a700be1bd2e3f2af886d986c9af4ae705b802f918fd6c0e4d50aa3c1ac7097",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "c2e262ce9c136b8e05368c49f2e38131b98b0417fb0276303ccd836a6018b8ab",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: canvas",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: paint"
+    },
+    {
+      "pilot": "tc_count_0109",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_01/initial.json",
+      "source_initial_sha256": "85b6f759f608e73a8c2d51d12716846af86fe473348d6d65fffcfee9ad87779c",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "68614624f501b414279fa30c158d273636c15a15a0dc9e4375db900046a5e024",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template girl",
+      "entity_count": 5,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "girl",
+          "members": [
+            "g1",
+            "g2",
+            "g3",
+            "g4"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0109",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_02/initial.json",
+      "source_initial_sha256": "ab3f27ea98aa9975f0111650bc669c3ffd474ce19a42c66f8174a2cf64f200d2",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "85fbc9f9a202fda51b0ae1ffa5686c6b4f50ccb8a17eae437294c192c57f0a25",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: canvas",
+      "entity_count": 5,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "canvas",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0109",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0109/sample_03/initial.json",
+      "source_initial_sha256": "4216b6d76880b6bb73b6caa824c2ecea9bf63e6e95ac9a60a3e5e2d07cf84afe",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "8d3caa58b936ac773562a426fdcf86a0460e67827879e5e8b8c400c0f1037dda",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: canvas",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: together"
+    },
+    {
+      "pilot": "tc_count_0170",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0170/sample_00/initial.json",
+      "source_initial_sha256": "b4d9d9622d4daf726ee89e411d4c3ffa1e5213dc930e82c63315c72597b64293",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "83afb216da730a9fbadd28d17c6793455fbe14be4016274070613215a2552022",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: fire",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: chairs_around_fire"
+    },
+    {
+      "pilot": "tc_count_0170",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0170/sample_01/initial.json",
+      "source_initial_sha256": "ada3e70d26cd7d94dacd135a261f124056be128dc69d0a2cdcd836d0703cc869",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "55501048b240aedf5aa175c8ebb7585bb09bf027896ea2631fb53d969fd3e197",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: person1",
+      "entity_count": 9,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "person1",
+          "shape": "biped",
+          "part_count": 6
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "person2",
+          "shape": "biped",
+          "part_count": 6
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "person3",
+          "shape": "biped",
+          "part_count": 6
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "marsh1",
+          "shape": "capsule",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "marsh2",
+          "shape": "capsule",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "marsh3",
+          "shape": "capsule",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0170",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0170/sample_02/initial.json",
+      "source_initial_sha256": "4cb706fac28f05bdc27c5b99ce0a16acef642eaed604fe464e50433f576d9eaf",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "be4cefaaa82e8dc073089c6f4078acb2a9ab5626d07684e114bfeb4395f3f227",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: campfire",
+      "entity_count": 9,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "campfire",
+          "shape": "cone",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0170",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0170/sample_03/initial.json",
+      "source_initial_sha256": "1c817d68bb59be193cf46a624b78bbb922a2fe5a848741d48a61ac42b8246181",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "bd5b07b01650aa92a76fa37e7055a8ea94801e02b930aa0c216cce980310fc6c",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: fire",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: chairs_around_fire"
+    },
+    {
+      "pilot": "tc_count_0190",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_00/initial.json",
+      "source_initial_sha256": "d59e47bb10553e67949971fe9621e61ed402bbbab90e27ba56c517b042e75da9",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "90f16921be98691ed84ce2b0477852503c841029d06eca83e0f1739224b691bd",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template kite",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "kite",
+          "members": [
+            "kite1",
+            "kite2"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0190",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_01/initial.json",
+      "source_initial_sha256": "a7ff4e97d94529570d0b9664321b77977aeb366cab47d6ae007b6c02fc1ecfc0",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "8bedc65f83205efab29ba5f62f682cf558f764689c566ac4d1d463ed51d73b41",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template kite",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "kite",
+          "members": [
+            "kite1",
+            "kite2"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_count_0190",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_02/initial.json",
+      "source_initial_sha256": "c8465936cfcd7909a4cbc836bd19e7ca7fc0a5ae439ed092b2ba7a62b78d62f5",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "6e6e9caca4eedabc34c567a0ce403172661c514a91340adced8290cab181642a",
+      "source_plan_sha256": "8edd2efba87de943eca88e761c3922b47bc150abb0408bb8bd654e5036fd6bb0",
+      "old_expand_reproduced": true,
+      "entity_count": 3,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": false,
+      "new_projection": false,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement",
+        "framing48:k1",
+        "framing48:k2",
+        "event_signal:soar",
+        "event_signal:high"
+      ],
+      "new_errors": [
+        "framing48:k1",
+        "framing48:k2",
+        "event_signal:soar",
+        "event_signal:high",
+        "event_order:soar"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "drift",
+          "description": "balloon drifts in the breeze"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "high",
+          "description": "kites are high in the sky"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "soar",
+          "description": "kites soar high in the sky"
+        }
+      ],
+      "observed_event_onsets": {
+        "soar": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "high",
+            "resolved_event": "high",
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "high": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "drift": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "f9ec706b2c069fb4c205354998df6959995dccc223bb5b15ebb79406bdabdc58",
+      "new_ir_sha256": "f9ec706b2c069fb4c205354998df6959995dccc223bb5b15ebb79406bdabdc58",
+      "fixed_signal_codes": [
+        "missing_requirement"
+      ],
+      "new_signal_codes": [
+        "event_order:soar"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_count_0190",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_count_0190/sample_03/initial.json",
+      "source_initial_sha256": "3571fb6beb44442d0bb42ccb82d1d945b503232360022035c80268d644742dad",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "583c96cc1f77ce96b72e95c5fb91111410e2567aa9f6ccc3c1b61c7aed3b45af",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: balloon",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: soar"
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_00/initial.json",
+      "source_initial_sha256": "68e4d9ed021fb291d58e4ca4b49555d1aca5f5c9cc89010ff34f21bee53a8a3b",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "dc635c9902a40612031e9c8dd2039b8980caf1064a59a7d57d9ec8bfa3c45d11",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: while"
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_01/initial.json",
+      "source_initial_sha256": "fc4b095470c456039e514c5f0bff0cca5e0cfb8a7de5f152337644afadd227af",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "c846ecebb03ee8f133d847fa4fd7316ed4e2d916529e82f1f8fd780d4ea3adb0",
+      "source_plan_sha256": "1db7e8f95b50e0072300ea76e03265ecc8fda771ff53bc32d089d9f68107b150",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "event_order",
+        "missing_requirement",
+        "missing_requirement",
+        "framing48:puppy",
+        "event_signal:roll_left"
+      ],
+      "new_errors": [
+        "framing48:puppy",
+        "event_order:roll_left"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "ball_rolls_left",
+          "description": "ball rolls left"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "puppy_dashes_right",
+          "description": "puppy dashes right"
+        }
+      ],
+      "observed_event_onsets": {
+        "roll_left": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "puppy_dash",
+            "resolved_event": null,
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "dash_right": {
+          "frame": 8,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "382fdd8d60b9f97970a1fa5d528da0b46cefb7619099498c98dc6c609a3e5e17",
+      "new_ir_sha256": "382fdd8d60b9f97970a1fa5d528da0b46cefb7619099498c98dc6c609a3e5e17",
+      "fixed_signal_codes": [
+        "event_order",
+        "event_signal:roll_left",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [
+        "event_order:roll_left"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_02/initial.json",
+      "source_initial_sha256": "d8b11b7e670a75106fdb2a1788ecccda023199ac662a80c33468c6da2c06d3fb",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "eba4e261c4df79b7cc6af44ec64159b582c82e79c07af610f314514dd6801931",
+      "source_plan_sha256": "e210bfb9f4d8dc1fb4dd7614105830bf1ee8977a9f788952dbbdf8666b757712",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "event_order",
+        "event_order",
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement",
+        "layout:row",
+        "event_signal:roll",
+        "event_signal:dash"
+      ],
+      "new_errors": [
+        "layout:row",
+        "event_order:roll",
+        "event_order:dash"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "dash",
+          "description": "puppy dashes right"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "roll",
+          "description": "ball rolls left"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "sim",
+          "description": "simultaneous"
+        }
+      ],
+      "observed_event_onsets": {
+        "roll": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "sim",
+            "resolved_event": "sim",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 62,
+            "successor_onset_frame": 1
+          }
+        },
+        "dash": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "sim",
+            "resolved_event": "sim",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 62,
+            "successor_onset_frame": 1
+          }
+        },
+        "sim": {
+          "frame": 62,
+          "basis": "realized contact trigger",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "3772d94f836c047b4fcff1e8bf8c05c3a75c9947d746a7c8fb7978ec8f71669e",
+      "new_ir_sha256": "3772d94f836c047b4fcff1e8bf8c05c3a75c9947d746a7c8fb7978ec8f71669e",
+      "fixed_signal_codes": [
+        "event_order",
+        "event_signal:dash",
+        "event_signal:roll",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [
+        "event_order:dash",
+        "event_order:roll"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_motion_0007",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0007/sample_03/initial.json",
+      "source_initial_sha256": "a70317f55d561496099560a7c23333278f519a3cc06642cc61fc65c0da5a403d",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": true,
+      "source_inventory_sha256": "f608d10d3806a8b8749a6d61b70cd2e85d5de2b4a7db81f063253794334b67b0",
+      "source_plan_sha256": "2db4239868ebdfc47e95b81743427fc4453708b8512f11ff7e04937957ccf2f2",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": true,
+      "old_errors": [
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement"
+      ],
+      "new_errors": [],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "dash_right",
+          "description": "puppy dashes right"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "roll_left",
+          "description": "ball rolls left"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "while",
+          "description": "ball and puppy move at the same time"
+        }
+      ],
+      "observed_event_onsets": {
+        "roll_left": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "dash_right",
+            "resolved_event": "dash_right",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 1
+          }
+        },
+        "dash_right": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "while": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "roll_left",
+            "resolved_event": "roll_left",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 1
+          }
+        }
+      },
+      "old_ir_sha256": "dc11427c190958197d952390e1095c929d621c31c4b5a2169fb3102e6adb9659",
+      "new_ir_sha256": "dc11427c190958197d952390e1095c929d621c31c4b5a2169fb3102e6adb9659",
+      "fixed_signal_codes": [
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_motion_0113",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0113/sample_00/initial.json",
+      "source_initial_sha256": "f2452e9a78d8b1024be628f7ec8173ff91004309ca9a8982926d159b672a1e99",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "32b03997e9474a793dcc3e9e933bfb7282baeb6aa5373597426cee5b3b3dbf0b",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: suitcase",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "suitcase",
+          "shape": "wheeled",
+          "part_count": 3
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "floor",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0113",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0113/sample_01/initial.json",
+      "source_initial_sha256": "22182c4961de1782ca30a19e4d0afbdf0cc56317d348ef315a05ed4bbe651cdd",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "b0bedbfd7e1c2d11993c7ff0b022e73a9236bb5ba3c66a6b203063933e3dd68c",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: suitcase",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "suitcase",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "floor",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0113",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0113/sample_02/initial.json",
+      "source_initial_sha256": "56a707f2abfb28bddec5d4957717c8941bbe432f415fdccdc9ec403af3fb8dd2",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "ade2097d8deab5fc50cff799b2b59efa0c190f81e54303a308cd3c8fbe897060",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: floor",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "floor",
+          "shape": "plane",
+          "part_count": 3
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0113",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0113/sample_03/initial.json",
+      "source_initial_sha256": "45271a38721b27f28d25a5dd481ff16569ac191abb8dceb977e5508538ab96a4",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "b2b6cabff421fffc95f331e5f43d58f874d2fd25414e506f481344a4b52d63b6",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: floor",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "floor",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0163",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0163/sample_00/initial.json",
+      "source_initial_sha256": "0f74c968ec47d0e2fa44c12c54ebd5b18beb1b3dcc17234ff9eefe83dae3100d",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "cebd8d36cac51642b22a24723d11e53f79dbcc86b5ad6cb42d05a10b09fb1ab5",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "court",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0163",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0163/sample_01/initial.json",
+      "source_initial_sha256": "88947ce98f153e98a73a3895e2d196a382dbb9ec82488ceaf9ebdc0b5a6e1e72",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "2cd9a2ed7f50005cf688068e43230be6d83204e080d2c6c00f6b92f1d3dacaba",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "court",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0163",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0163/sample_02/initial.json",
+      "source_initial_sha256": "b8f622aa8f6bc8f5e0bb8988b3f4a7693cfe9444f7448d8098afa9a88a53a61d",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "96dc381c564db54a1c0418fbe1830a735d05e9d2a7024f067bca150fb4ddac32",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "court",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0163",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0163/sample_03/initial.json",
+      "source_initial_sha256": "db94fffda0a1be973dcf87eebcbc31df6b31c4e72fdb12107224b50af5398512",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "9a4e3fcb7e319ef774ca0708aed88c929ecfe312aebab9d75fa9b835f2780b8a",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: court",
+      "entity_count": 2,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "court",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0194",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0194/sample_00/initial.json",
+      "source_initial_sha256": "4bf7747f9a2547eb03a8d3a9b8fd55ba572a4444b441a4ad5e8c857ba1fe7c4f",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "95d3ba5c5f34c8271800f0752ebb8c5cc5a1fca999dfb40069852571c21204a6",
+      "source_plan_sha256": "8e67d822e19dda0518c2609225836bc39795ce04e163e64524992f4dc21a3c65",
+      "old_expand_reproduced": true,
+      "entity_count": 4,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "event_order",
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:lower",
+        "event_signal:lift"
+      ],
+      "new_errors": [
+        "event_signal:lower",
+        "event_signal:lift"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "lift_vase",
+          "description": "ceramic vase lifts upward"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "lower_statue",
+          "description": "crane lowers the statue downward from the pedestal"
+        },
+        {
+          "code": "static_after_ignored",
+          "event": "lower",
+          "after": "statue_on_pedestal"
+        }
+      ],
+      "observed_event_onsets": {
+        "lower": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "statue_on_pedestal"
+          }
+        },
+        "lift": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "crane_hold": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "pedestal_hold": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "053414df6bfae8193b389e682ee078937cfad6d8bda0cb160c356f77ad05893f",
+      "new_ir_sha256": "053414df6bfae8193b389e682ee078937cfad6d8bda0cb160c356f77ad05893f",
+      "fixed_signal_codes": [
+        "event_order",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_motion_0194",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0194/sample_01/initial.json",
+      "source_initial_sha256": "77a98151028249e2ab950db231bc9e1c85fc0b12d631d23730db671d809b6bb6",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "733f59f7cd2ee297d527cf9920ce5cc6c7f02b21b3999ee2255bca432c49dd6c",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: statue",
+      "entity_count": 4,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "statue",
+          "shape": "box",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "pedestal",
+          "shape": "box",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "vase",
+          "shape": "container",
+          "part_count": 2
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_motion_0194",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0194/sample_02/initial.json",
+      "source_initial_sha256": "b3b5d22862530146568527f063f2c3f1c093e53d3c053d490f7bbe2779f6f40b",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "model returned stop / empty=True",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": null,
+      "source_plan_sha256": null,
+      "replay_status": "NO_SAVED_INVENTORY",
+      "new_stage1_error": "no original inventory output"
+    },
+    {
+      "pilot": "tc_motion_0194",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_motion_0194/sample_03/initial.json",
+      "source_initial_sha256": "4dd67f5b28d2d7e0c004cde2ea439aa01f53d08acb4e5add8fad00e63f5d7ae2",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "61215e59360263d223f19b7ac0101a9f738034c15603fc04c9c1a231115c3dbb",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: statue",
+      "entity_count": 4,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "statue",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "crane",
+          "shape": "lever",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "pedestal",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "vase",
+          "shape": "container",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_spatial_0006",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0006/sample_00/initial.json",
+      "source_initial_sha256": "5db3cd52258872d30274324dc6e6e80db99e3019ad2ef768a1da37ef37d629c3",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "139925b2529b3af420ed4094a23d3c57a9bb4f6d018dc068ba809581458ee6ce",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: photographer",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "photographer",
+          "shape": "biped",
+          "part_count": 6
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "tree",
+          "shape": "cone",
+          "part_count": 2
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_spatial_0006",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0006/sample_01/initial.json",
+      "source_initial_sha256": "3cd101ef1016cd123507b8a4f162150177aa794bab290bc90460ca09aff682ea",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "29d3bb8f52122071ade73b6dd4f3e5cf05a2ba6fa5ee0b6986e335c18180f887",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: photographer",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "photographer",
+          "shape": "biped",
+          "part_count": 6
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_spatial_0006",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0006/sample_02/initial.json",
+      "source_initial_sha256": "3a9009c5d4554ca3f735548a37e569254b0d04e298dfbfe7e983910c11d3029c",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": true,
+      "source_inventory_sha256": "2718444e51a31729c6109ed07191a2a5c0ae8a7c815a01a3abc7a299ffc04973",
+      "source_plan_sha256": "bc975ac079bd913860e0dd7161d0383ee786b1fe8cf3ac795e3209156441cbc5",
+      "old_expand_reproduced": true,
+      "entity_count": 3,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": true,
+      "old_errors": [
+        "event_order",
+        "missing_requirement",
+        "event_signal:walk_place"
+      ],
+      "new_errors": [],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "setup_action",
+          "description": "photographer sets up tripod left of tree"
+        },
+        {
+          "code": "static_after_ignored",
+          "event": "walk_place",
+          "after": "setup_tripod"
+        }
+      ],
+      "observed_event_onsets": {
+        "walk_place": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "setup_tripod"
+          }
+        },
+        "adjust": {
+          "frame": 77,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": {
+            "status": "PASS",
+            "after": "walk_place",
+            "resolved_event": "walk_place",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 1,
+            "successor_onset_frame": 77
+          }
+        },
+        "tree_static": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "3e662aff6565d19e8f7dc61278c8e0cf114a99f34cccbf382d66200d4c1559e5",
+      "new_ir_sha256": "3e662aff6565d19e8f7dc61278c8e0cf114a99f34cccbf382d66200d4c1559e5",
+      "fixed_signal_codes": [
+        "event_order",
+        "event_signal:walk_place",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0006",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0006/sample_03/initial.json",
+      "source_initial_sha256": "58646873bacacc451ddfe3c629a4c3d3d166a9ce0fd91e84f76b58ae81e78b7d",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "da3cef68453f5b20a577cbd8dca5289a53e4c1fb2aa7dfcfcacf35f54d6fea0b",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: photographer",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "photographer",
+          "shape": "biped",
+          "part_count": 6
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_spatial_0018",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0018/sample_00/initial.json",
+      "source_initial_sha256": "bf9bb4f336fe4e67658722b366b85a203583c9a12255756584a9696270f5f981",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": true,
+      "source_inventory_sha256": "bb205b3bff7f0894d5d8672c1e3f22bc88b51229f10a9fe3bd9c9af2469735f6",
+      "source_plan_sha256": "be1b3eb6eec4ff34b06e61e6f73b8a85994b8233b7928dd92d442d01aa21da09",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": true,
+      "old_errors": [
+        "event_order",
+        "missing_requirement",
+        "event_signal:walk"
+      ],
+      "new_errors": [],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "walk",
+          "description": "toddler walks"
+        },
+        {
+          "code": "static_after_ignored",
+          "event": "walk",
+          "after": "right"
+        }
+      ],
+      "observed_event_onsets": {
+        "walk": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": true,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "right"
+          }
+        }
+      },
+      "old_ir_sha256": "116a4fdc80eb103bea2baa5163d88be843d65b416da346a461a5032ee283bd10",
+      "new_ir_sha256": "116a4fdc80eb103bea2baa5163d88be843d65b416da346a461a5032ee283bd10",
+      "fixed_signal_codes": [
+        "event_order",
+        "event_signal:walk",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0018",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0018/sample_01/initial.json",
+      "source_initial_sha256": "f7203b1554b53ae2e37fde8c6887872d2bae4d6b6fc8e911d8c3201181af50fd",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "875e7bcefe96aaeb11fcdef5ef69ef8f9b1c0a7154970e81b84859942f3cbf53",
+      "source_plan_sha256": "13b6734bee403dd9aaf31966451e80aded6f73c24eb0fc8e3ad9a8cc5a8257b7",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "event_order",
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:walk"
+      ],
+      "new_errors": [
+        "event_signal:walk"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "hold_dog",
+          "description": "dog remains still"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "walk",
+          "description": "toddler walks"
+        },
+        {
+          "code": "static_after_ignored",
+          "event": "walk",
+          "after": "rel"
+        }
+      ],
+      "observed_event_onsets": {
+        "walk": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": {
+            "status": "STATIC_NOT_TEMPORAL",
+            "after": "rel"
+          }
+        },
+        "hold_dog": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "74d012a681b91db197fc0c73b5621c3e7d260b98708bc29aee245a62302f4c5c",
+      "new_ir_sha256": "74d012a681b91db197fc0c73b5621c3e7d260b98708bc29aee245a62302f4c5c",
+      "fixed_signal_codes": [
+        "event_order",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0018",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0018/sample_02/initial.json",
+      "source_initial_sha256": "afb1806ee49f1108311d09bd7ec99e3c7c46d5243b0fdc238316f4eb47e9681e",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "d979800a6eb38dfea0b12df08bf7d4b782f2ce1d6ebf4be31eb3bf9d1f0f4eea",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: toddler",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "toddler",
+          "shape": "biped",
+          "part_count": 6
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "dog",
+          "shape": "quadruped",
+          "part_count": 6
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "park_ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_spatial_0018",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0018/sample_03/initial.json",
+      "source_initial_sha256": "4fd8b6f231623770c5a981d89473645bc99a032564198cb08d3b6be69d9138cb",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "be83a5d5a707bbbe81b2cd3ce74b4cefcf06c508e11c5a4be8837229a1eb9c20",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: toddler",
+      "entity_count": 3,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "toddler",
+          "shape": "biped",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "dog",
+          "shape": "quadruped",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ground",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "tc_spatial_0032",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0032/sample_00/initial.json",
+      "source_initial_sha256": "ff2d17512f0279fdd839e63782fb52062104f89f1175fee7c73b8812c4a872eb",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "ced002a8d40ea0f05e25440fd62c57504b69f05dec53ef21b578ff724d68bee4",
+      "source_plan_sha256": "9d418e110968a24ee0b3c455259023c96c18c5a4d37b4a1e2d74985319655113",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:float"
+      ],
+      "new_errors": [
+        "event_signal:float"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "hold",
+          "description": "hold sheep"
+        }
+      ],
+      "observed_event_onsets": {
+        "float": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "PASS",
+            "after": "hold",
+            "resolved_event": "hold",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        },
+        "hold": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "76fe46a8ec06e9c8ecd0adfcadc1b31389fa37e8fc6996d5586cf13c7c6e5867",
+      "new_ir_sha256": "76fe46a8ec06e9c8ecd0adfcadc1b31389fa37e8fc6996d5586cf13c7c6e5867",
+      "fixed_signal_codes": [
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0032",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0032/sample_01/initial.json",
+      "source_initial_sha256": "5c1786643a8c51feab1a09cf8a4cda67f9ce79c70118e898fc646ff45a914ea0",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "6d45cc88746ec4c148065fc528b8da62cbdefba10daa6acccad0152ce1cf067c",
+      "source_plan_sha256": "301e0cadc6a9fe19cfef6660c0579996d58d98c7574c27ce488726370c53ff05",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:bob",
+        "event_signal:above_rel",
+        "event_signal:float"
+      ],
+      "new_errors": [
+        "event_signal:bob",
+        "event_signal:above_rel",
+        "event_signal:float"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats with gentle vertical bob"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "still",
+          "description": "sheep stands still"
+        }
+      ],
+      "observed_event_onsets": {
+        "bob": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "PASS",
+            "after": "still",
+            "resolved_event": "still",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        },
+        "still": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        },
+        "above_rel": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "float": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "ac3b38b91e2978baa339ff4a397cfdcb2ff593af96a73617a2a784386ecf0225",
+      "new_ir_sha256": "ac3b38b91e2978baa339ff4a397cfdcb2ff593af96a73617a2a784386ecf0225",
+      "fixed_signal_codes": [
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0032",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0032/sample_02/initial.json",
+      "source_initial_sha256": "36cba54b8d4769c7f4dcadd9a3cdb20a4f248c41dc0eeb7b37b9360c4e87be09",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "205c38d49b5b4c74d96a735f43aafbb9d234533583f0d820cd614e7a69ce3df7",
+      "source_plan_sha256": "02fd65816d18cf0a1658dc0fb0638c1add9656fb694ed32d2cd9ac0076d886a6",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": true,
+      "new_world": true,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:float"
+      ],
+      "new_errors": [
+        "event_signal:float"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "hold",
+          "description": "hold sheep"
+        }
+      ],
+      "observed_event_onsets": {
+        "float": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "PASS",
+            "after": "hold",
+            "resolved_event": "hold",
+            "resolution": "event_id",
+            "predecessor_onset_frame": 0,
+            "successor_onset_frame": 1
+          }
+        },
+        "hold": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "dd42a8d6556dcd88e0eeb3529b143bc11f980743124e8daeb32f5c4de94293d8",
+      "new_ir_sha256": "dd42a8d6556dcd88e0eeb3529b143bc11f980743124e8daeb32f5c4de94293d8",
+      "fixed_signal_codes": [
+        "missing_requirement"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0032",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0032/sample_03/initial.json",
+      "source_initial_sha256": "f0cdd3b3330e92398036d758790fc6f35535b9b5b5766342f476bfad26564b1f",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "b59783dd4ad870cab1724d2469b7497c5b168bb33b351f6004ef937e5e2cd2ba",
+      "source_plan_sha256": "45df8a382777f1388849bc7b3d9b27db8d949c2b07880e480561c479994b3771",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "event_order",
+        "missing_requirement",
+        "event_signal:bob",
+        "event_signal:above_rel"
+      ],
+      "new_errors": [
+        "event_signal:bob",
+        "event_signal:above_rel",
+        "event_order:bob"
+      ],
+      "contract_audit": [
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats with gentle bobbing"
+        }
+      ],
+      "observed_event_onsets": {
+        "bob": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "requirement_float",
+            "resolved_event": null,
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "above_rel": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "2da9d06d10bfd352d50bf5b12ea33ba9dac37a9edf9945998d8305a0fe0ace21",
+      "new_ir_sha256": "2da9d06d10bfd352d50bf5b12ea33ba9dac37a9edf9945998d8305a0fe0ace21",
+      "fixed_signal_codes": [
+        "event_order",
+        "missing_requirement"
+      ],
+      "new_signal_codes": [
+        "event_order:bob"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0103",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_00/initial.json",
+      "source_initial_sha256": "911a6c5e5e226e1c2cbb1ba710d7210300f9c5789e3da51fb784a2303b8c11cd",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "2775f65e50b373b01b6bafe5ce1f8c313a92d796c2413b6ed633cb0fdf97139a",
+      "source_plan_sha256": "79322b2d9750224c0048464eb4d47df2ae9aad71396b2840da4da2d1b1acc1b8",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "requirement_mismatch",
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:float",
+        "event_signal:under"
+      ],
+      "new_errors": [
+        "event_signal:float",
+        "event_signal:under",
+        "event_order:float"
+      ],
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "under"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "under",
+          "description": "balloon under sheep"
+        }
+      ],
+      "observed_event_onsets": {
+        "float": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "under",
+            "resolved_event": "under",
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "under": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "1d614d90d8a301972a61319fe99c428fc5a43bcbc203582209b32bba17c85589",
+      "new_ir_sha256": "1d614d90d8a301972a61319fe99c428fc5a43bcbc203582209b32bba17c85589",
+      "fixed_signal_codes": [
+        "missing_requirement",
+        "requirement_mismatch"
+      ],
+      "new_signal_codes": [
+        "event_order:float"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0103",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_01/initial.json",
+      "source_initial_sha256": "005ee4c5170c2c1377e6101badd0fbcd71e44c885ac848929a31dd0f51e0cadc",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "6f662bae6b4fb35a621e83851cbcd06e78defee9ddbae26bc43a132c23a6146d",
+      "source_plan_sha256": "f2a33deb921c2441386c00033fc408c52d6aeb62b90b19c0e10a64098d7b9ef4",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "requirement_mismatch",
+        "missing_requirement",
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:bob",
+        "event_signal:under"
+      ],
+      "new_errors": [
+        "event_signal:bob",
+        "event_signal:under",
+        "event_order:bob",
+        "event_order:still"
+      ],
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "under"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "hold",
+          "description": "hold sheep"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "under",
+          "description": "balloon is under sheep"
+        }
+      ],
+      "observed_event_onsets": {
+        "bob": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "under",
+            "resolved_event": "under",
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "under": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        },
+        "still": {
+          "frame": 0,
+          "basis": "observed valid hold interval",
+          "signal_pass": true,
+          "order_check": {
+            "status": "FAIL",
+            "after": "under",
+            "resolved_event": "under",
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 0
+          }
+        }
+      },
+      "old_ir_sha256": "fc2273048bd48aa08899a52fb0fa1471227f93018f7ed4379fc209c959dc5740",
+      "new_ir_sha256": "fc2273048bd48aa08899a52fb0fa1471227f93018f7ed4379fc209c959dc5740",
+      "fixed_signal_codes": [
+        "missing_requirement",
+        "requirement_mismatch"
+      ],
+      "new_signal_codes": [
+        "event_order:bob",
+        "event_order:still"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0103",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_02/initial.json",
+      "source_initial_sha256": "abd21aa08afe5f96a503918b02998a24cc0992346393e7f61e00509d26d12d76",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "9785132339b56b66e8438485d664ea43b877bf367328db4b0c7f8b5ba0e03b22",
+      "source_plan_sha256": "8f670b3ade485840cc56728166620d65a666ba7ba19e8cc837de0c588cc2ab22",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "requirement_mismatch",
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:float",
+        "event_signal:under"
+      ],
+      "new_errors": [
+        "event_signal:float",
+        "event_signal:under"
+      ],
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "under"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "under",
+          "description": "balloon is under sheep"
+        }
+      ],
+      "observed_event_onsets": {
+        "float": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": null
+        },
+        "under": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "b8441a129fb1e090433d5dc9d450dac231d6dd69a71a87fcd6aa17565b4f5a9c",
+      "new_ir_sha256": "b8441a129fb1e090433d5dc9d450dac231d6dd69a71a87fcd6aa17565b4f5a9c",
+      "fixed_signal_codes": [
+        "missing_requirement",
+        "requirement_mismatch"
+      ],
+      "new_signal_codes": [],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "tc_spatial_0103",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__tc_spatial_0103/sample_03/initial.json",
+      "source_initial_sha256": "714f493d7a44ca8983092bdc19f32c892744cdfe603b0df3f1cbb6ec896a36e5",
+      "old_stage1_ok": true,
+      "old_stage2_ok": true,
+      "old_full_compile": true,
+      "old_accepted": false,
+      "old_error": null,
+      "new_stage1_ok": true,
+      "new_full_compile": true,
+      "new_accepted": false,
+      "source_inventory_sha256": "4988e1f1845965b32b9698b0842c7836bb6b211e38fba152950539012e101332",
+      "source_plan_sha256": "b1df6e0c419ec6548723be49cab45929a288188d5a98cb4a049c9bc9e405db88",
+      "old_expand_reproduced": true,
+      "entity_count": 2,
+      "inventory_warnings": [],
+      "replay_status": "PASS",
+      "old_world": false,
+      "new_world": false,
+      "old_projection": true,
+      "new_projection": true,
+      "old_extended": false,
+      "new_extended": false,
+      "old_errors": [
+        "requirement_mismatch",
+        "missing_requirement",
+        "missing_requirement",
+        "event_signal:float",
+        "event_signal:under"
+      ],
+      "new_errors": [
+        "event_signal:float",
+        "event_signal:under",
+        "event_order:float"
+      ],
+      "contract_audit": [
+        {
+          "code": "requirement_mismatch",
+          "requirement": "under"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "float",
+          "description": "balloon floats"
+        },
+        {
+          "code": "missing_requirement",
+          "requirement": "under",
+          "description": "balloon is under sheep"
+        }
+      ],
+      "observed_event_onsets": {
+        "float": {
+          "frame": 1,
+          "basis": "observed pose and screen motion",
+          "signal_pass": false,
+          "order_check": {
+            "status": "FAIL",
+            "after": "under",
+            "resolved_event": "under",
+            "resolution": "event_id",
+            "predecessor_onset_frame": null,
+            "successor_onset_frame": 1
+          }
+        },
+        "under": {
+          "frame": null,
+          "basis": null,
+          "signal_pass": false,
+          "order_check": null
+        }
+      },
+      "old_ir_sha256": "4e7846d6f136a14cdb7ef1dbd7fefd33efef24a3dc7db373337afaa3e3010c8b",
+      "new_ir_sha256": "4e7846d6f136a14cdb7ef1dbd7fefd33efef24a3dc7db373337afaa3e3010c8b",
+      "fixed_signal_codes": [
+        "missing_requirement",
+        "requirement_mismatch"
+      ],
+      "new_signal_codes": [
+        "event_order:float"
+      ],
+      "geometry_and_old_rulers_equal": true
+    },
+    {
+      "pilot": "vg_sample_0082",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0082/sample_00/initial.json",
+      "source_initial_sha256": "1a0933de10846aaf1bc46db40fd3821874be6f1459aa4e8bbf6c3fcbf8a01c92",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "5420f2e7cd6adb3513645cfa3d31d518bb60904fd26e35f931e8dca0ca3956d2",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: table",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: domino_line"
+    },
+    {
+      "pilot": "vg_sample_0082",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0082/sample_01/initial.json",
+      "source_initial_sha256": "5e43c09ffb2d2cd5cee94dc8e580d5110483da75a47dfcdeec7a1615069ff762",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "930c47742c6477d5802b2f3b86ba3b27c89075d24354d6610506f4664ce7fb2a",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template domino",
+      "entity_count": 11,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "domino",
+          "members": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "unknown_template_fallback",
+          "template": "candy",
+          "members": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "table",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0082",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0082/sample_02/initial.json",
+      "source_initial_sha256": "8c49e590e9c01b12880381d8cf93a130dcb65c265d4ad286cbde960bc2593e39",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "f22a33687bf3d27a3203c10cd85459c98a828e09e8b07274dc900d3c4a787fa2",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template domino",
+      "entity_count": 11,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "domino",
+          "members": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "unknown_template_fallback",
+          "template": "candy",
+          "members": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "counter",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0082",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0082/sample_03/initial.json",
+      "source_initial_sha256": "1570c90e4b661d352d13f0d9fd8d877dd9b65b457beb25d0119abcfa15842a59",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "411fc03305c6a008163c107636a416cd45690a54a4a696a8e33007aeb834dad6",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: counter",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: apple_beside_dominoes"
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_00/initial.json",
+      "source_initial_sha256": "0dc5cea892ea6683a019ff67372ce9ca8934672ab222f67b4c0c56e3e0e32edf",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "dccbe35cb544c7ef2371145a44e904abd4d602f18423edc18ed6b9bd116e9bf0",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "entity_count": 10,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_01/initial.json",
+      "source_initial_sha256": "3aad3234e009b72a572d4e0ea9722ec033b8385e4b3edbefb45352ca5664bf15",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "adf6eabdd46e262c877a252cf6456ac9f2cbf16474c6149489e891a19d9e428f",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: ball",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: s_row"
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_02/initial.json",
+      "source_initial_sha256": "3da030fe0c5d344bb17f85ab512c7679cc45f756b6fc322fcb4b1c8e068f0170",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "a3ce3b3752054961357d6cce8e5f8c45981cdf11da257a43ecda055a133c0137",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template bottle",
+      "entity_count": 9,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "bottle",
+          "members": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0085",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0085/sample_03/initial.json",
+      "source_initial_sha256": "98e00c02152e439ca6b105fe1083edfd2fe2f231011084554deac8788fdda892",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "cae00dfd3ba400123229c49a54c02e4596c45dd89badf940342dfa194fb3908a",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template bottle",
+      "entity_count": 9,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "bottle",
+          "members": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ball",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "ramp",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "wall",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "bench",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "phone",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_00/initial.json",
+      "source_initial_sha256": "c31003bca7ab90c8f796c690cd33c3ec2fce4819e83a08b911e704820d2ac0b5",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "1e1834cef3ba4b0cde2413f168b84d6748b3fdd912b81a3d46c821a7a6b27c8c",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: pedestal",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: sneakers_on_pedestal"
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_01/initial.json",
+      "source_initial_sha256": "95bde072f617e6c7a537f6a40d00b3d809cd1f1be1d0d407b5aad1ab52015a11",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "5c95b994959a309bd687ebc76bba7d717f101361baa0658b917e986a55749d2e",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: stylist",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: on_pedestal"
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_02/initial.json",
+      "source_initial_sha256": "b04029ade1aba3ca1a0b8affeb0b9abe4e4820653e113ea90d86068a0a652526",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "4dbfabb035dfa2e8074df59e9b895614768322fff889d2db37733a6dbdbd8a61",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template sneaker",
+      "entity_count": 7,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "sneaker",
+          "members": [
+            "sneaker_left",
+            "sneaker_right"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "pedestal",
+          "shape": "cylinder",
+          "part_count": 2
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0141",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0141/sample_03/initial.json",
+      "source_initial_sha256": "47b27272b7c093241b1fba1b0d4e3df47ca7eaf75412463b9d7303080f8541f6",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "b77da505fdeddad3b81003ff9a204787977a69c3b924e3d739f441891976fd19",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: stylist",
+      "entity_count": 7,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "stylist",
+          "shape": "biped",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "softbox",
+          "shape": "ring",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0161",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0161/sample_00/initial.json",
+      "source_initial_sha256": "dbb4545d2b1037430fbcb5b9ee11551ee7a2f5b1e6bd796b32d76a82c1aea6f0",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "db30c9c81259eb0b7adf4b4eaeab285072c7540a0ecb0583f3937d39a62a3f74",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template courier",
+      "entity_count": 11,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "courier",
+          "members": [
+            "courier",
+            "reflected_courier"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "unknown_template_fallback",
+          "template": "door",
+          "members": [
+            "door_left",
+            "door_right"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "pillar",
+          "shape": "cylinder",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0161",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0161/sample_01/initial.json",
+      "source_initial_sha256": "33ef45c6fbf90ccb17b8a1949fd89f539ad4634b3d1061e01364ba99abf454e2",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "e5d5970a2964e92d3d5cfa153a9f9778c11265456a44e13f578ecfc4461ae737",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: pillar",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: frame"
+    },
+    {
+      "pilot": "vg_sample_0161",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0161/sample_02/initial.json",
+      "source_initial_sha256": "925327ee89423c0ab5d6840e74cd15fea4dc17e8038fe66a12ce283772c4c511",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "4cf82941d6b4c04a6d08b0617639d1f43d62add812d1d1d4ba566961adf4e9f6",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template door",
+      "entity_count": 10,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "door",
+          "members": [
+            "doorL",
+            "doorR"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0161",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0161/sample_03/initial.json",
+      "source_initial_sha256": "6ad27506850bca598752cf3f7c7209ec84da41b8540ad1ef8d396194b90f052e",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "c4143d03e768fd49a28b7bcc169b916e0ff78854c465fbedf7a18fc0011b4eb1",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: pillar",
+      "entity_count": 6,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "pillar",
+          "shape": "cylinder",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "courier",
+          "shape": "biped",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "woman",
+          "shape": "biped",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "panel",
+          "shape": "box",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0166",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0166/sample_00/initial.json",
+      "source_initial_sha256": "2948e55894f1606c43a8e389715d9cd345ff25758a3c414174fbb0128d252fac",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "cb7734bd6fcf897da5ebd375b0cab8228bde3b44483b431587505550e8281827",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template raindrop",
+      "entity_count": 16,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "raindrop",
+          "members": [
+            "drop_1",
+            "drop_2",
+            "drop_3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "car",
+          "shape": "wheeled",
+          "part_count": 2
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "side_window",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "door",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "windshield",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "city_lights",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "touchscreen",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "paper_map",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "dashboard_light",
+          "shape": "plane",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0166",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0166/sample_01/initial.json",
+      "source_initial_sha256": "08fa77f7fe06a9a60ee44ae170b055f6d91e2b7ce32062e5dee0a311822c5c2a",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "4e8809a506c317c8cabe33732addf64f3375e2e0b57211de6139ee70afa46a0d",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template drop",
+      "entity_count": 18,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "drop",
+          "members": [
+            "r1",
+            "r2",
+            "r3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "unknown_template_fallback",
+          "template": "citylight",
+          "members": [
+            "c1",
+            "c2",
+            "c3"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "car",
+          "shape": "wheeled",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0166",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0166/sample_02/initial.json",
+      "source_initial_sha256": "625f2e1b492573ad2a7d851c103f12f895158c660377a7dbe2f0483830386c83",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "3d9e0ad54dacb49a396519cba24c2172a1dc3580530ba272a627c36293687bca",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: camera",
+      "entity_count": 19,
+      "inventory_warnings": [
+        {
+          "code": "redundant_parts_ignored",
+          "id": "camera",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "car",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "sideWindow",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "windshield",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "openDoor",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "steeringWheel",
+          "shape": "ring",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "dashboard",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "touchscreen",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "dashLights",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "driver",
+          "shape": "biped",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "passenger",
+          "shape": "biped",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "paperMap",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "gloveBox",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "drop1",
+          "shape": "droplet",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "drop2",
+          "shape": "droplet",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "drop3",
+          "shape": "droplet",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "light1",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "light2",
+          "shape": "sphere",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "light3",
+          "shape": "sphere",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0166",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0166/sample_03/initial.json",
+      "source_initial_sha256": "0ea7b59feee7296e5b6b2c22a909b2a3e102f24e5fceacb6e4410988a6a8af9c",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "18df86f3feb2f5d8affac6e738ef637bf479775fa68287376dad70e6ae85133e",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: car",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: cam_rain"
+    },
+    {
+      "pilot": "vg_sample_0167",
+      "sample": 0,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0167/sample_00/initial.json",
+      "source_initial_sha256": "67a33cb21227bb7e11f9f16c9fa882e562b4e039e5373df167ba60d600fbf110",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "f28eddb07b2e62ef3db1d49603acbc5cadbfb8844c91c6276616db10ef482d49",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: cam",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: start_behind_lines"
+    },
+    {
+      "pilot": "vg_sample_0167",
+      "sample": 1,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0167/sample_01/initial.json",
+      "source_initial_sha256": "1151e5db5341e4d576bdeedf9943e214494a72ad7e06376164fd40bf0152fda4",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "8c373b03d8b9b74d0c4920daacf2de4f39dcbd90429dde72de5e4313dce4f92f",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template line",
+      "entity_count": 14,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "line",
+          "members": [
+            "line1",
+            "line2"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "unknown_template_fallback",
+          "template": "cart",
+          "members": [
+            "cart1",
+            "cart2"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "alley",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "board",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "cafe",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "beans",
+          "shape": "stack",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "saucer",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "chime",
+          "shape": "stack",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    },
+    {
+      "pilot": "vg_sample_0167",
+      "sample": 2,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0167/sample_02/initial.json",
+      "source_initial_sha256": "93b5ccd696eea85ab042cc6371ee58d0b6d0c2bd0766ea2d244048940d12e94c",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "parts only when shape=custom",
+      "new_stage1_ok": false,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "00ad0f7f3065ed657ef4906f68549ae2eca886f19901e6f9528e617c5d8334f1",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "parts only when shape=custom: cam",
+      "replay_status": "STAGE1_INVALID",
+      "new_stage1_error": "requirement has invalid/duplicate subjects: cam_start"
+    },
+    {
+      "pilot": "vg_sample_0167",
+      "sample": 3,
+      "source_initial": "experiments/20261201-p6-qwen-ir-v3/artifacts/coding/p6__v3_candidates__vg_sample_0167/sample_03/initial.json",
+      "source_initial_sha256": "a10f5bb3b19c64f8074c228b4bef295fee52e2d13c0dbb76908109696d976133",
+      "old_stage1_ok": false,
+      "old_stage2_ok": false,
+      "old_full_compile": false,
+      "old_accepted": false,
+      "old_error": "unknown template",
+      "new_stage1_ok": true,
+      "new_full_compile": null,
+      "new_accepted": null,
+      "source_inventory_sha256": "dbb252378b1c03416f9bb2375ef10c2570db5b1f278c2f09b8eb7242489954da",
+      "source_plan_sha256": null,
+      "old_expand_reproduced": false,
+      "old_expand_error": "unknown template cart",
+      "entity_count": 14,
+      "inventory_warnings": [
+        {
+          "code": "unknown_template_fallback",
+          "template": "cart",
+          "members": [
+            "cartA",
+            "cartB"
+          ],
+          "default_shape": "box",
+          "inline_overrides": true
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "alley",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "cam",
+          "shape": "box",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "board",
+          "shape": "plane",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "cafe",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "barista",
+          "shape": "biped",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "beans",
+          "shape": "stack",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "grinder",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "cup",
+          "shape": "container",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "saucer",
+          "shape": "ring",
+          "part_count": 1
+        },
+        {
+          "code": "redundant_parts_ignored",
+          "id": "rosette",
+          "shape": "droplet",
+          "part_count": 1
+        }
+      ],
+      "replay_status": "NO_SAVED_STAGE2"
+    }
+  ]
+}

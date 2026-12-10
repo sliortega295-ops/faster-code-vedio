@@ -1,0 +1,48 @@
+{
+  "job": "p13__draft_mosaic__tc_spatial_0006",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "c5f78c8f14c9452ef90b512b2b954d84e325b44d9d2541cedde17790bb4a5ae3",
+  "prompt_sha256": "8ba124055e539e358b23554c48b700a5ddb78d25556964d1a46412d9271d1371",
+  "request_sha256": "a558529aada534d9d624b70c1b08cc56c18c2ff01974b1b1fad7df6b45a4be88",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a558529aada534d9d624b70c1b08cc56c18c2ff01974b1b1fad7df6b45a4be88",
+      "usage": {
+        "input_tokens": 2357,
+        "cached_input_tokens": 0,
+        "output_tokens": 171,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 11.112446408718824,
+      "finished_at": "2026-12-07T11:57:13.918029+00:00"
+    }
+  ],
+  "started_at": "2026-12-07T11:57:02.805512+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 3,
+    "action_time": 1,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "The video shows a figure with a tripod on the left of a tree-like structure, but the figure is a black silhouette, not a 'photographer' with identifiable attributes, and the tripod is already set up and static throughout the clip. The core action of 'setting up' a tripod is absent; the figure only makes minor adjustments to an already-erected tripod. The 'tree' is a stylized, non-photorealistic red cylinder with protrusions, which is a substantial deviation from a natural tree. The layout (left/right positioning) is correct and stable.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 11.114007387310266,
+  "wall_seconds": 11.258725710213184,
+  "finished_at": "2026-12-07T11:57:13.919539+00:00",
+  "usage": {
+    "input_tokens": 2357,
+    "cached_input_tokens": 0,
+    "output_tokens": 171,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0006",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261207-p13-insight3-medium-scale/artifacts/videos/tc_spatial_0006/draft_mosaic.mp4"
+}

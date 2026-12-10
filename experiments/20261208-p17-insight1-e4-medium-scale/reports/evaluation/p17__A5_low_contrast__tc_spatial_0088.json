@@ -1,0 +1,48 @@
+{
+  "job": "p17__A5_low_contrast__tc_spatial_0088",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "00af2285b58d411884fd094fe182e78fd3fc40e3eeb29e2698748160873bf04e",
+  "prompt_sha256": "39365a6c49b60fd3ac370dce15e2d465bc00b7500ae93e2360e163c5036454d9",
+  "request_sha256": "2f0d1a6e285b6f86ab1a09f2706d9b19ee215aa95da6aadb5ef01347958708e4",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "2f0d1a6e285b6f86ab1a09f2706d9b19ee215aa95da6aadb5ef01347958708e4",
+      "usage": {
+        "input_tokens": 2354,
+        "cached_input_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.84681536257267,
+      "finished_at": "2026-12-08T04:27:01.718284+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:26:52.871369+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 3,
+    "critical_mismatch": false,
+    "reason": "The video consistently shows a girl in green walking on the left side of the frame, with a large elephant and a smaller red elephant on the right. The spatial relationship (girl to the left of the elephant) is maintained throughout the sequence. The walking action is continuous and natural. The only minor issue is the unnatural red color of the smaller elephant, which slightly affects visual coherence but does not contradict the prompt's core requirements.",
+    "score": 0.9375,
+    "pass": true
+  },
+  "api_wall_seconds": 8.847886629402637,
+  "wall_seconds": 9.116652365773916,
+  "finished_at": "2026-12-08T04:27:01.719280+00:00",
+  "usage": {
+    "input_tokens": 2354,
+    "cached_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0088",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A5_low_contrast__tc_spatial_0088/candidate.mp4"
+}

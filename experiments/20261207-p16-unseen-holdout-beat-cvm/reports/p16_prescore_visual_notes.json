@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "at": "2026-12-08T00:28:21.885359+00:00",
+  "score_free": true,
+  "method": "Manual visual examination of actual decoded f0/62/123 output sheets (before reading objective or blind VLM outcomes); sample-frame observations, not a substitute for full-video scores or causal intervention.",
+  "images": {
+    "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/figures/prescore_visual/p16_prescore_1.png": "01d290e71a5fac8d16b75624c10599f05ea229e4e1229e3b76e0be1c189e965d",
+    "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/figures/prescore_visual/p16_prescore_3.png": "b435c3ea42f65bc651ea9d8682235df89d2a1aa1d498d5f523b8e20224d24097",
+    "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/figures/prescore_visual/p16_prescore_2.png": "c3dd7002a3285e015580b7cf20f21c97ef68d101956571cbacacb74bdbe72b35"
+  },
+  "tasks": {
+    "tc_spatial_0175": {
+      "pure": "Photoreal tractor plowing to the right of farmhouse, clear throughout sampled frames.",
+      "cvm": "Coherent CG house left and tractor right, emerging brown plowed strip; house partly cropped.",
+      "bam": "Recognizable farmhouse and tractor, but very sparse grey studio background and small vehicle; right-side relation survives, field richness and plowing detail much weaker.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "Pure prior already correct; conditional appearance loss, not necessarily structure loss."
+    },
+    "tc_spatial_0186": {
+      "pure": "Photoreal penguin right of box on snow, waddle visible.",
+      "cvm": "Recognizable large penguin right of box in simplified outdoor scene.",
+      "bam": "Very small green upright bird-like animal on grey floor, red cube left; requested black/white penguin identity and scale poorly conveyed, though right-side relation persists.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "Weak proxy silhouette and arbitrary color carry through; strong text prior repair is incomplete."
+    },
+    "tc_spatial_0011": {
+      "pure": "Gorilla left of vending machine in a forest, touches machine; sitting posture mostly readable.",
+      "cvm": "Stylized CG forest, dark gorilla left and realistic-looking vending display right.",
+      "bam": "Much more realistic forest appearance than proxy, recognizable gorilla and machine; first sample partly occluded by foreground tree. Mid/end left-right order clear.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "Despite crude proxy, H3 can restore identity/appearance from text+reference; added foreground occlusion possible."
+    },
+    "tc_spatial_0088": {
+      "pure": "Photoreal elephant left, girl right: opposite requested relation.",
+      "cvm": "Correct girl left, recognizable elephant right, cartoon outdoors.",
+      "bam": "Small girl left and small red elephant-like animal right, plus cropped giant realistic elephant legs/tusks on right. Visible evidence of inconsistent subject scale/extra elephant-like identity.",
+      "routed_draft": "Similar cropped giant elephant, red small animal looks less elephant-like (rounded dog/bull-like body in sampled frames), girl left.",
+      "key": "Proxy omitted elephant silhouette details; coarse geometry + style prior may conflict, yielding small secondary animal and large elephant. Causality not established by paired outputs alone."
+    },
+    "tc_motion_0067": {
+      "pure": "Realistic egg crossing table, clear in middle, not visibly complete at beginning/end.",
+      "cvm": "Middle sample recognizable egg on tabletop, egg absent at f0/f123 samples.",
+      "bam": "Red egg-like sphere translates over green thin table, visible all three samples; apparent gloss and unrealistic green stage remain; rotation cannot be proven from stills.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "BAM helps keep target in view; appearance penalty, rolling interpretation and endpoint detection need full sequence evaluation."
+    },
+    "tc_motion_0115": {
+      "pure": "Realistic tractor and farm field; center position changes little despite intended leftward motion, soil tracks not prominent.",
+      "cvm": "CG tractor moves from right towards left; pronounced furrows emerge.",
+      "bam": "Realistic tractor and environment, but source-proxy red strip turns field bright red at end; actor stays near center in samples despite clear leftward motion in CPU proxy.",
+      "routed_draft": "Similar red terrain artifact and central tractor, visually close to Full20 arm; no inference of equal scores.",
+      "key": "Downstream camera/object motion can depart from proxy; conspicuous arbitrary surface color bleeds into output. Need camera-compensated tracker evidence."
+    },
+    "tc_motion_0085": {
+      "pure": "Realistic toy car moves left to right in miniature town, left cropped at start and absent by end.",
+      "cvm": "Stylized town road, car in center at f62, not seen f0/f123.",
+      "bam": "Recognizable toy objects and car moving across frame, all three samples show foreground; subject stays tiny against grey surroundings.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "BAM proxy framing protects endpoints, but identity size/background clutter and photo style differ; Gate can misjudge complete-track requirement."
+    },
+    "tc_motion_0173": {
+      "pure": "Green balloon descends over realistic sandy beach but still appears airborne at f123.",
+      "cvm": "Red balloon descends and appears to settle on beach, clear target and shadow.",
+      "bam": "Small red balloon descends against grey scene with flat green patch; endpoint appears close to plane, but beach and resting contact not convincing. Exact physical contact not resolved by samples.",
+      "routed_draft": "Very similar grey background/green patch and small descending red balloon, shadow visible.",
+      "key": "Wrong proxy environmental surface/scale constrain appearance; position metric and prompt-faithful beach/rest are different."
+    },
+    "tc_count_0033": {
+      "pure": "Two recognizable riders/motorcycles on highway in all samples.",
+      "cvm": "No video (frozen coding failure).",
+      "bam": "Highway and motorcycles realistic; first sample only one clearly visible, mid/end two, partial overlap or disappearance initially.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "Even simple count proxies can become occluded or change on refinement; Pure already strong."
+    },
+    "tc_count_0162": {
+      "pure": "Cat in garden at first; camera looks upward and cat disappears, two birds briefly seen, final sky only.",
+      "cvm": "Cat remains on grass; two birds at f62 but not clearly both visible at endpoints.",
+      "bam": "Cat remains visible across frame samples, red/green birds seen overhead more clearly toward end; realistic garden.",
+      "routed_draft": "Similar realistic garden with cat and birds; bird visibility/position differences, end right bird partly cropped. First sample birds not visible.",
+      "key": "Guided layout can prevent camera switch; sustaining simultaneous count remains harder than semantic appearance."
+    },
+    "tc_count_0070": {
+      "pure": "Three clearly recognizable pandas eating bamboo in all shown frames.",
+      "cvm": "No video (frozen coding failure).",
+      "bam": "Photoreal pandas and bamboo, initially three bodies; at f62 animal overlaps/edge crop, by f123 only two clear faces/bodies.",
+      "routed_draft": "PASS, same Pure video.",
+      "key": "Requested count preserved in proxy but H3 can zoom/occlude/lose a subject. Direct strong prior beneficial."
+    },
+    "tc_count_0066": {
+      "pure": "One apple centered across three shown frames, clearly fails requested three in these samples.",
+      "cvm": "No video (frozen coding failure).",
+      "bam": "Realistic apples/grass; three front apples f0/f62, some smaller distant fruit at f0, by f123 crop shows two prominent apples.",
+      "routed_draft": "Three apples clearer throughout samples, right apple partly clipped late; more faithful visible count in these selected frames.",
+      "key": "Count guidance corrects Pure single-object failure; wide proxy still does not guarantee no duplicates/cropping after H3. Draft may preserve count here; check objective full sequence."
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "entities": [
+    {
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "wf",
+          "shape": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            0.5,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "id": "wb",
+          "shape": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            -0.5,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.8,
+            0.3,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.25,
+            0
+          ]
+        },
+        {
+          "id": "bar",
+          "shape": "box",
+          "size": [
+            0.1,
+            0.4,
+            0.5
+          ],
+          "pos": [
+            0.5,
+            0.5,
+            0
+          ]
+        }
+      ],
+      "id": "m1",
+      "label": "first motorcycle",
+      "color": "black",
+      "size": [
+        1.5,
+        0.7749999999999999,
+        0.5
+      ],
+      "role": "hero"
+    },
+    {
+      "shape": "custom",
+      "parts": [
+        {
+          "id": "wf",
+          "shape": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            0.5,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "id": "wb",
+          "shape": "cylinder",
+          "size": [
+            0.15,
+            0.5,
+            0.15
+          ],
+          "pos": [
+            -0.5,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.8,
+            0.3,
+            0.3
+          ],
+          "pos": [
+            0,
+            0.25,
+            0
+          ]
+        },
+        {
+          "id": "bar",
+          "shape": "box",
+          "size": [
+            0.1,
+            0.4,
+            0.5
+          ],
+          "pos": [
+            0.5,
+            0.5,
+            0
+          ]
+        }
+      ],
+      "id": "m2",
+      "label": "second motorcycle",
+      "color": "black",
+      "size": [
+        1.5,
+        0.7749999999999999,
+        0.5
+      ],
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "glide",
+      "kind": "motion",
+      "subjects": [
+        "m1",
+        "m2"
+      ],
+      "description": "both motorcycles glide down the highway",
+      "direction": "down",
+      "signal": "translate"
+    }
+  ]
+}

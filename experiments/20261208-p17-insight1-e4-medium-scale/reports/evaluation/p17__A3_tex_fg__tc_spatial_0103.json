@@ -1,0 +1,48 @@
+{
+  "job": "p17__A3_tex_fg__tc_spatial_0103",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "1b2e78667f670ffecdd08837de62664c2c9f76ba70ce34617c7129f2dc0a3c9b",
+  "prompt_sha256": "97a2a507eefc423121485db570a35620721810387c64543bd8710314e4eb513d",
+  "request_sha256": "6a4a5c1555923ee9416d117298879ea3dcc6851363a18f2804f3ea5160630fb9",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "6a4a5c1555923ee9416d117298879ea3dcc6851363a18f2804f3ea5160630fb9",
+      "usage": {
+        "input_tokens": 2353,
+        "cached_input_tokens": 0,
+        "output_tokens": 118,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 10.60499944537878,
+      "finished_at": "2026-12-08T04:25:41.539088+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T04:25:30.933143+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 1,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a hot air balloon floating under a sheep. The video shows the opposite: a hot air balloon is positioned above a sheep for the entire duration. This is a direct contradiction of the specified spatial relationship. Additionally, the video begins with two balloons and no sheep, which is not part of the requested scene.",
+    "score": 0.0625,
+    "pass": false
+  },
+  "api_wall_seconds": 10.607498157769442,
+  "wall_seconds": 10.920176573097706,
+  "finished_at": "2026-12-08T04:25:41.540676+00:00",
+  "usage": {
+    "input_tokens": 2353,
+    "cached_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_spatial_0103",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p17-insight1-e4-medium-scale/artifacts/videos/p17__A3_tex_fg__tc_spatial_0103/candidate.mp4"
+}

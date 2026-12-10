@@ -1,0 +1,190 @@
+{
+  "started_at": "2026-12-01T01:30:55.520317+00:00",
+  "checks": {
+    "upstream_repos_clean": true,
+    "pilot_entries_unchanged": true,
+    "all_own_qwen_services_stopped": true,
+    "private_endpoints_unlinked": true,
+    "own_gpu_released": true,
+    "no_active_p3_reservation": true,
+    "jobs_terminal": true,
+    "generation_controller_terminated": true,
+    "closed_isolation_audit_pass": true
+  },
+  "repositories": {
+    "CodeVideoModel": {
+      "commit": "404e03d67c2977b441622ce94411470bb84984a8",
+      "status_porcelain": "",
+      "diff_clean": true
+    },
+    "EdenLive": {
+      "commit": "2ea01626e6eaa32592a3b466d99d9739ceca35b0",
+      "status_porcelain": "",
+      "diff_clean": true
+    },
+    "MiniMax-H3": {
+      "commit": "199b7d0e1fd95e7b3eafa8c15eca692534142427",
+      "status_porcelain": "",
+      "diff_clean": true
+    },
+    "Coda": {
+      "commit": "757ccb0fb1afbff7fb73d8199f8b84b68d5885d9",
+      "status_porcelain": "",
+      "diff_clean": true
+    }
+  },
+  "final_snapshot": {
+    "at": "2026-12-01T01:30:57.298432+00:00",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+        "used_mib": 0,
+        "util_pct": 0
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "used_mib": 22189,
+        "util_pct": 0
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+        "used_mib": 0,
+        "util_pct": 0
+      }
+    ],
+    "compute_apps": [
+      {
+        "uuid": "GPU-8cf0627c-5919-bace-1c42-e5d627c36cb5",
+        "pid": 236924,
+        "used_mib": 22178
+      }
+    ]
+  },
+  "services": {
+    "qwen_service": {
+      "status": "PASS",
+      "port": 41385,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding_service": {
+      "status": "PASS",
+      "port": 43133,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding2_service": {
+      "status": "PASS",
+      "port": 60963,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_dispatch": {
+      "status": "PASS",
+      "port": 34231,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding_policy": {
+      "status": "PASS",
+      "port": 39091,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding_policy_v2": {
+      "status": "PASS",
+      "port": 37383,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding_policy_v3": {
+      "status": "PASS",
+      "port": 42795,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding_policy_v4": {
+      "status": "PASS",
+      "port": 34753,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    },
+    "qwen_coding_policy_v5": {
+      "status": "PASS",
+      "port": 37177,
+      "listening": false,
+      "remaining_own_compute": [],
+      "foreign_conflicts": []
+    }
+  },
+  "own_remaining_gpu_processes": [],
+  "active_reservations": [],
+  "experiment_states": {
+    "pure": {
+      "PASS": 20
+    },
+    "ref": {
+      "PASS": 15,
+      "SKIP": 1
+    },
+    "evaluation": {
+      "PASS": 35,
+      "NOT_RUN": 1
+    },
+    "coding": {
+      "PASS": 15,
+      "FAIL": 1
+    }
+  },
+  "closed_session_audit": {
+    "calls": 429,
+    "all_turns_distinct": true,
+    "unexpected_native_count": 0,
+    "closed_model_context_counts": {
+      "gpt-6.2-astra": 429
+    }
+  },
+  "finished_at": "2026-12-01T01:30:57.399875+00:00",
+  "status": "PASS"
+}

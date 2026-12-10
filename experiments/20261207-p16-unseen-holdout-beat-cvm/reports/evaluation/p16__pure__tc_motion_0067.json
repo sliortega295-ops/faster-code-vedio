@@ -1,0 +1,48 @@
+{
+  "job": "p16__pure__tc_motion_0067",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "7328e4ba5c481a930d7e8eea7d7252dafe383c6dc52bbb2bc0f0cf4ef900190c",
+  "prompt_sha256": "b9e0920548f387ca70f0b2da051aa30e84488c61903941074b52afda93469580",
+  "request_sha256": "a444a48030c5e29f1d19f59c6fb9ee4f9d0190155c0146087017cc384f030b28",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "a444a48030c5e29f1d19f59c6fb9ee4f9d0190155c0146087017cc384f030b28",
+      "usage": {
+        "input_tokens": 2356,
+        "cached_input_tokens": 0,
+        "output_tokens": 113,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 5.899754285812378,
+      "finished_at": "2026-12-08T01:03:04.917583+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T01:02:59.017714+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 4,
+    "layout": 4,
+    "action_time": 4,
+    "visual_coherence": 4,
+    "critical_mismatch": false,
+    "reason": "Visible frames show a single brown egg entering from the left (frame 16) and moving steadily to the right across a wooden table, exiting by frame 123. The subject, count, setting, and left-to-right motion fully match the prompt with consistent identity and stable lighting.",
+    "score": 1.0,
+    "pass": true
+  },
+  "api_wall_seconds": 5.90088602155447,
+  "wall_seconds": 6.119072072207928,
+  "finished_at": "2026-12-08T01:03:04.918629+00:00",
+  "usage": {
+    "input_tokens": 2356,
+    "cached_input_tokens": 0,
+    "output_tokens": 113,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0067",
+  "benchmark": "T2V-CompBench",
+  "type": "pure",
+  "video": "experiments/20261207-p16-unseen-holdout-beat-cvm/artifacts/videos/p16__pure__tc_motion_0067/candidate.mp4"
+}

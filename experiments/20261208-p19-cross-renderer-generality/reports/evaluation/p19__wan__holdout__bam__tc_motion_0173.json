@@ -1,0 +1,48 @@
+{
+  "job": "p19__wan__holdout__bam__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "8949e497622d8e703c28ad9f92d5c94ccddc242d3efa38cf4181b23b535dec03",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "cacc35da0383400269dea2ab98bbaa5042bbc618a9d5e241658b139ddaae7d48",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "cacc35da0383400269dea2ab98bbaa5042bbc618a9d5e241658b139ddaae7d48",
+      "usage": {
+        "input_tokens": 2360,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.655669253319502,
+      "finished_at": "2026-12-08T21:22:23.120587+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:22:14.464821+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 2,
+    "layout": 2,
+    "action_time": 2,
+    "visual_coherence": 3,
+    "critical_mismatch": true,
+    "reason": "A yellow balloon is present and descends from mid-air over a sandy beach, but it never comes to rest on the sand. In the final frame (5.000s) the balloon is still floating above the beach, so the explicit requirement 'leaving it to rest on the sandy beach' is unverified/absent. The descent is slow and the balloon's shadow remains static, which is physically inconsistent.",
+    "score": 0.5625,
+    "pass": false
+  },
+  "api_wall_seconds": 8.656844928860664,
+  "wall_seconds": 8.824940450489521,
+  "finished_at": "2026-12-08T21:22:23.121690+00:00",
+  "usage": {
+    "input_tokens": 2360,
+    "cached_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "fun",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__wan__holdout__bam__tc_motion_0173/candidate.mp4"
+}

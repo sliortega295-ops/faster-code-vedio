@@ -1,0 +1,3218 @@
+{
+  "status": "PASS",
+  "pilot": "tc_count_0170",
+  "version": "v4.2",
+  "seed": 42,
+  "selected_sample": 0,
+  "candidates": [
+    {
+      "sample": 0,
+      "status": "PASS",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:47:37.597436+00:00",
+        "inventory_sha256": "cb825fac58437938f2ab3d3dd8392b8505294dd25b2e33d370222e2b18f47701",
+        "plan_sha256": "3ddb2fbf393bcc92a035ab8237f98821b32c7a3e2a54ff9b30cdfd339d405a29",
+        "lower_seconds": 0.0031760260462760925,
+        "compile": {
+          "ok": true,
+          "seconds": 1.5237000007629395,
+          "meshes": 19,
+          "subjects": 6,
+          "bandwidth_units": 6
+        },
+        "camera_seconds": 0.061940815299749374,
+        "world_pass": true,
+        "projection_pass": false,
+        "dual_pass": false,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 7,
+        "extended_failed": 4,
+        "rgb_failed": 0,
+        "world_seconds": 0.029900001525878905,
+        "projection_seconds": 1.606099998474121,
+        "extended_seconds": 0.0305,
+        "safe_margin": 0.5,
+        "requirement_coverage": 0,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire",
+            "event": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast",
+            "event": "roast"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "around_fire",
+            "description": "chairs and people arranged around campfire"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "roast",
+            "description": "each person holds a marshmallow near the fire"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "around_fire": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "roast": {
+            "frame": null,
+            "basis": null,
+            "signal_pass": false,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "fire",
+            "f": 0,
+            "border_margin": 0.17059079664624519,
+            "bbox_px": [
+              400.79512202220747,
+              215.69510878391816,
+              565.2858848832011,
+              451.1986066244426
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "chairs",
+            "f": 0,
+            "border_margin": 0.11999999999999979,
+            "bbox_px": [
+              115.19999999999979,
+              236.9449198041367,
+              257.9185497739097,
+              438.7440154465246
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "people",
+            "f": 0,
+            "border_margin": 0.12000000000000016,
+            "bbox_px": [
+              731.3369957978174,
+              105.37753678038297,
+              844.7999999999998,
+              463.75253903441484
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh1",
+            "f": 0,
+            "border_margin": 0.2980692354273877,
+            "bbox_px": [
+              643.9461227630068,
+              227.53178233297842,
+              673.8535339897078,
+              265.8728541073815
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh2",
+            "f": 0,
+            "border_margin": 0.3334354702031734,
+            "bbox_px": [
+              609.9945373782525,
+              239.22477693573032,
+              639.9019486049535,
+              277.56584871013337
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh3",
+            "f": 0,
+            "border_margin": 0.362398290444594,
+            "bbox_px": [
+              582.1902299464887,
+              251.65567769432235,
+              612.0976411731898,
+              289.99674946872545
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "fire",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "fire"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 131.1447,
+            "max_occlusion": 0.0003,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 62,
+            "safe_margin": 1
+          },
+          {
+            "id": "chairs",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "chairs"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 151.8247,
+            "max_occlusion": 0.0002,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 90,
+            "safe_margin": 1
+          },
+          {
+            "id": "people",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "people"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 130.1702,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 69,
+            "safe_margin": 1
+          },
+          {
+            "id": "marsh1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 31.5946,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 6,
+            "safe_margin": 0
+          },
+          {
+            "id": "marsh2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 31.5946,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0
+          },
+          {
+            "id": "marsh3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 0,
+            "longest_clear_frames": 0,
+            "min_diam_px": 31.7554,
+            "max_occlusion": 0,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 4,
+            "safe_margin": 0
+          }
+        ],
+        "events": [
+          {
+            "id": "around_fire",
+            "type": "hold",
+            "targets": [
+              "chairs",
+              "people",
+              "fire"
+            ],
+            "unit_targets": [
+              "chairs",
+              "people",
+              "fire"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "roast",
+            "type": "hold",
+            "targets": [
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3",
+              "fire"
+            ],
+            "unit_targets": [
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3",
+              "fire"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 0,
+            "longest_valid_frames": 0,
+            "latent_cells_any": 0,
+            "latent_cells_full": 0,
+            "safe_margin": 0
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.6099970912744905,
+              1.9664064232310974,
+              4.934750793938618
+            ],
+            "target": [
+              -0.14410848851872604,
+              0.7955999981969596,
+              0.16450000032782555
+            ],
+            "span": 2.484728033125798
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7560466393828391,
+              0,
+              -0.37599999755620955
+            ],
+            "max": [
+              1.467829662345387,
+              1.5911999963939192,
+              0.7049999982118607
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "fire",
+            "chairs",
+            "people",
+            "marsh1",
+            "marsh2",
+            "marsh3"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00/validation_0/lowered_ir.json",
+          "sha256": "e7e755f6487b88bf6100d66186f906a84c5ddce46e46af565566816dc4760a24"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00/validation_0/rgb_qa.json",
+          "sha256": "df874dc052721110b70e6f2610e45ab04d617df558262f3d1f20a31c0c5d30eb"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "event_signal:roast",
+              "id": "roast"
+            },
+            {
+              "code": "event_bandwidth:roast",
+              "event": "roast",
+              "want": 8
+            },
+            {
+              "code": "diameter:marsh1",
+              "id": "marsh1",
+              "f": 0,
+              "d": 31.5946,
+              "want": 32
+            },
+            {
+              "code": "diameter:marsh2",
+              "id": "marsh2",
+              "f": 0,
+              "d": 31.5946,
+              "want": 32
+            },
+            {
+              "code": "diameter:marsh3",
+              "id": "marsh3",
+              "f": 0,
+              "d": 31.7554,
+              "want": 32
+            },
+            {
+              "code": "framing48:marsh1",
+              "id": "marsh1",
+              "diameter": 31.5946,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "framing48:marsh2",
+              "id": "marsh2",
+              "diameter": 31.5946,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            },
+            {
+              "code": "framing48:marsh3",
+              "id": "marsh3",
+              "diameter": 31.7554,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 3
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00/validation_0/preview.png",
+          "sha256": "c92c5c4bce69ab4d5534d6d986c5392325ec31c2c40066bae2939ac1a70b6ff4"
+        },
+        "wall_seconds": 6.516409311443567,
+        "finished_at": "2026-12-07T16:47:44.113850+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00",
+      "error": null
+    },
+    {
+      "sample": 1,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:47:34.733308+00:00",
+        "inventory_sha256": "9ea4b72bdc668157bb19ccda07ff3d5d95f77730aae33a2ff27c108de94194cb",
+        "plan_sha256": "bcb7491456a5b9c4915ac0cbf5a13696cffee142bca052f64260571456f68fbe",
+        "error": {
+          "type": "ValueError",
+          "message": "contact needs two IDs",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 676, in lower\n    if e[\"kind\"]==\"contact\" and len(e[\"subjects\"])!=2:raise ValueError(\"contact needs two IDs\")\nValueError: contact needs two IDs\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "lower_or_runtime",
+              "message": "contact needs two IDs"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.44294876605272293,
+        "finished_at": "2026-12-07T16:47:35.176258+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_01",
+      "error": null
+    },
+    {
+      "sample": 2,
+      "status": "MODEL_FAILURE",
+      "inventory_ok": false,
+      "plan_ok": false,
+      "validation": {},
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_02",
+      "error": {
+        "type": "CompilerError",
+        "message": "unknown_template: {'template': 'roast', 'members': ['stick_a', 'stick_b', 'stick_c'], 'want': 'declare template, use named generic macro, or omit template and supply inline geometry'}",
+        "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 90, in initial\n    inv,_,mapping=normalize_ids(raw);warnings=[];es,_=expand(inv,warnings=warnings)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 164, in expand\n    else:raise CompilerError(\"unknown_template\",template=ref,members=[m[\"id\"] for m in batch[\"members\"]],want=\"declare template, use named generic macro, or omit template and supply inline geometry\")\nir_v42.CompilerError: unknown_template: {'template': 'roast', 'members': ['stick_a', 'stick_b', 'stick_c'], 'want': 'declare template, use named generic macro, or omit template and supply inline geometry'}\n"
+      }
+    },
+    {
+      "sample": 3,
+      "status": "INVALID_IR",
+      "inventory_ok": true,
+      "plan_ok": true,
+      "validation": {
+        "status": "INVALID_IR",
+        "compile_ok": false,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:55:03.087158+00:00",
+        "inventory_sha256": "e9cd88815e387732fa2c833ac1c4c663ee65037550b89f9ac7b83d918e6f9da9",
+        "plan_sha256": "20fa99a748bdcd26d8e4f2095ec30120d9763d59ccb3f1627643603236adefac",
+        "error": {
+          "type": "ValueError",
+          "message": "self inside",
+          "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/v42_runner.py\", line 71, in run\n    st=time.perf_counter();ir,meta=lower(inv,plan);r[\"lower_seconds\"]=time.perf_counter()-st\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 592, in lower\n    if x[\"inside\"]==i:raise ValueError(\"self inside\")\nValueError: self inside\n"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "lower_or_runtime",
+              "message": "self inside"
+            }
+          ],
+          "omitted": 0
+        },
+        "wall_seconds": 0.4663449078798294,
+        "finished_at": "2026-12-07T16:55:03.553503+00:00"
+      },
+      "folder": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_03",
+      "error": null
+    }
+  ],
+  "initial_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:47:37.597436+00:00",
+    "inventory_sha256": "cb825fac58437938f2ab3d3dd8392b8505294dd25b2e33d370222e2b18f47701",
+    "plan_sha256": "3ddb2fbf393bcc92a035ab8237f98821b32c7a3e2a54ff9b30cdfd339d405a29",
+    "lower_seconds": 0.0031760260462760925,
+    "compile": {
+      "ok": true,
+      "seconds": 1.5237000007629395,
+      "meshes": 19,
+      "subjects": 6,
+      "bandwidth_units": 6
+    },
+    "camera_seconds": 0.061940815299749374,
+    "world_pass": true,
+    "projection_pass": false,
+    "dual_pass": false,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 7,
+    "extended_failed": 4,
+    "rgb_failed": 0,
+    "world_seconds": 0.029900001525878905,
+    "projection_seconds": 1.606099998474121,
+    "extended_seconds": 0.0305,
+    "safe_margin": 0.5,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire",
+        "event": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast",
+        "event": "roast"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "around_fire",
+        "description": "chairs and people arranged around campfire"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "roast",
+        "description": "each person holds a marshmallow near the fire"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "around_fire": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "roast": {
+        "frame": null,
+        "basis": null,
+        "signal_pass": false,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "fire",
+        "f": 0,
+        "border_margin": 0.17059079664624519,
+        "bbox_px": [
+          400.79512202220747,
+          215.69510878391816,
+          565.2858848832011,
+          451.1986066244426
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "chairs",
+        "f": 0,
+        "border_margin": 0.11999999999999979,
+        "bbox_px": [
+          115.19999999999979,
+          236.9449198041367,
+          257.9185497739097,
+          438.7440154465246
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "people",
+        "f": 0,
+        "border_margin": 0.12000000000000016,
+        "bbox_px": [
+          731.3369957978174,
+          105.37753678038297,
+          844.7999999999998,
+          463.75253903441484
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh1",
+        "f": 0,
+        "border_margin": 0.2980692354273877,
+        "bbox_px": [
+          643.9461227630068,
+          227.53178233297842,
+          673.8535339897078,
+          265.8728541073815
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh2",
+        "f": 0,
+        "border_margin": 0.3334354702031734,
+        "bbox_px": [
+          609.9945373782525,
+          239.22477693573032,
+          639.9019486049535,
+          277.56584871013337
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh3",
+        "f": 0,
+        "border_margin": 0.362398290444594,
+        "bbox_px": [
+          582.1902299464887,
+          251.65567769432235,
+          612.0976411731898,
+          289.99674946872545
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "fire",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "fire"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 131.1447,
+        "max_occlusion": 0.0003,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 62,
+        "safe_margin": 1
+      },
+      {
+        "id": "chairs",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "chairs"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 151.8247,
+        "max_occlusion": 0.0002,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 90,
+        "safe_margin": 1
+      },
+      {
+        "id": "people",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "people"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 130.1702,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 69,
+        "safe_margin": 1
+      },
+      {
+        "id": "marsh1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 31.5946,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 6,
+        "safe_margin": 0
+      },
+      {
+        "id": "marsh2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 31.5946,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 4,
+        "safe_margin": 0
+      },
+      {
+        "id": "marsh3",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh3"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 0,
+        "longest_clear_frames": 0,
+        "min_diam_px": 31.7554,
+        "max_occlusion": 0,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 4,
+        "safe_margin": 0
+      }
+    ],
+    "events": [
+      {
+        "id": "around_fire",
+        "type": "hold",
+        "targets": [
+          "chairs",
+          "people",
+          "fire"
+        ],
+        "unit_targets": [
+          "chairs",
+          "people",
+          "fire"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "roast",
+        "type": "hold",
+        "targets": [
+          "people",
+          "marsh1",
+          "marsh2",
+          "marsh3",
+          "fire"
+        ],
+        "unit_targets": [
+          "people",
+          "marsh1",
+          "marsh2",
+          "marsh3",
+          "fire"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 0,
+        "longest_valid_frames": 0,
+        "latent_cells_any": 0,
+        "latent_cells_full": 0,
+        "safe_margin": 0
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.6099970912744905,
+          1.9664064232310974,
+          4.934750793938618
+        ],
+        "target": [
+          -0.14410848851872604,
+          0.7955999981969596,
+          0.16450000032782555
+        ],
+        "span": 2.484728033125798
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7560466393828391,
+          0,
+          -0.37599999755620955
+        ],
+        "max": [
+          1.467829662345387,
+          1.5911999963939192,
+          0.7049999982118607
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "fire",
+        "chairs",
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00/validation_0/lowered_ir.json",
+      "sha256": "e7e755f6487b88bf6100d66186f906a84c5ddce46e46af565566816dc4760a24"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00/validation_0/rgb_qa.json",
+      "sha256": "df874dc052721110b70e6f2610e45ab04d617df558262f3d1f20a31c0c5d30eb"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "event_signal:roast",
+          "id": "roast"
+        },
+        {
+          "code": "event_bandwidth:roast",
+          "event": "roast",
+          "want": 8
+        },
+        {
+          "code": "diameter:marsh1",
+          "id": "marsh1",
+          "f": 0,
+          "d": 31.5946,
+          "want": 32
+        },
+        {
+          "code": "diameter:marsh2",
+          "id": "marsh2",
+          "f": 0,
+          "d": 31.5946,
+          "want": 32
+        },
+        {
+          "code": "diameter:marsh3",
+          "id": "marsh3",
+          "f": 0,
+          "d": 31.7554,
+          "want": 32
+        },
+        {
+          "code": "framing48:marsh1",
+          "id": "marsh1",
+          "diameter": 31.5946,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:marsh2",
+          "id": "marsh2",
+          "diameter": 31.5946,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        },
+        {
+          "code": "framing48:marsh3",
+          "id": "marsh3",
+          "diameter": 31.7554,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        }
+      ],
+      "omitted": 3
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/candidates/sample_00/validation_0/preview.png",
+      "sha256": "c92c5c4bce69ab4d5534d6d986c5392325ec31c2c40066bae2939ac1a70b6ff4"
+    },
+    "wall_seconds": 6.516409311443567,
+    "finished_at": "2026-12-07T16:47:44.113850+00:00"
+  },
+  "selected_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:56:39.416470+00:00",
+    "inventory_sha256": "daabe72bd909bc2be4335f6b3e1d497adc2c62d81dae2151c198d21ef29b7cdb",
+    "plan_sha256": "227a44d648f66923400f6c7472569e035e5a322f73f032cfcae5b19341046a3d",
+    "lower_seconds": 0.003227364271879196,
+    "compile": {
+      "ok": true,
+      "seconds": 1.088,
+      "meshes": 19,
+      "subjects": 6,
+      "bandwidth_units": 6
+    },
+    "camera_seconds": 0.06023268774151802,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 0,
+    "world_seconds": 0.03610000228881836,
+    "projection_seconds": 1.5285,
+    "extended_seconds": 0.028299999237060548,
+    "safe_margin": 0.9478,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire",
+        "event": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast",
+        "event": "roast"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "around_fire",
+        "description": "chairs and people arranged around campfire"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "roast",
+        "description": "each person holds a marshmallow near the fire"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "around_fire": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "roast": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "fire",
+        "f": 0,
+        "border_margin": 0.1726626756911168,
+        "bbox_px": [
+          399.2176781268557,
+          215.86877654194473,
+          562.7998997358852,
+          450.07150442403247
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "chairs",
+        "f": 0,
+        "border_margin": 0.11999999999999988,
+        "bbox_px": [
+          115.19999999999989,
+          237.0012172638407,
+          257.1302642335258,
+          437.6857044029227
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "people",
+        "f": 0,
+        "border_margin": 0.12045360043358322,
+        "bbox_px": [
+          731.5282360914506,
+          106.59199023052169,
+          844.3645435837601,
+          462.98755930814104
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh1",
+        "f": 0,
+        "border_margin": 0.28529863167346753,
+        "bbox_px": [
+          638.5257603113961,
+          216.9722576556602,
+          686.1133135934712,
+          277.9791346521821
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh2",
+        "f": 0,
+        "border_margin": 0.3210219424909914,
+        "bbox_px": [
+          604.2313819265731,
+          228.53700921967967,
+          651.8189352086482,
+          289.5438862162016
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh3",
+        "f": 0,
+        "border_margin": 0.3500703180223912,
+        "bbox_px": [
+          576.3449414164294,
+          240.8709560015055,
+          623.9324946985045,
+          301.8778329980274
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "fire",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "fire"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 130.6193,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 62,
+        "safe_margin": 1
+      },
+      {
+        "id": "chairs",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "chairs"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 150.8656,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 90,
+        "safe_margin": 1
+      },
+      {
+        "id": "people",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "people"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 129.5033,
+        "max_occlusion": 0.0003,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 68,
+        "safe_margin": 1
+      },
+      {
+        "id": "marsh1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 49.9045,
+        "max_occlusion": 0.0374,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 11,
+        "safe_margin": 0.8758
+      },
+      {
+        "id": "marsh2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 46.4695,
+        "max_occlusion": 0.1654,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 11,
+        "safe_margin": 0.816
+      },
+      {
+        "id": "marsh3",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh3"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 50.8647,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 12,
+        "safe_margin": 0.8909
+      }
+    ],
+    "events": [
+      {
+        "id": "around_fire",
+        "type": "hold",
+        "targets": [
+          "chairs",
+          "people",
+          "fire"
+        ],
+        "unit_targets": [
+          "chairs",
+          "people",
+          "fire"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "roast",
+        "type": "hold",
+        "targets": [
+          "people",
+          "marsh1",
+          "marsh2",
+          "marsh3",
+          "fire"
+        ],
+        "unit_targets": [
+          "people",
+          "marsh1",
+          "marsh2",
+          "marsh3",
+          "fire"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.613326895767763,
+          1.9718738214618226,
+          4.955026773816781
+        ],
+        "target": [
+          -0.15363972719384367,
+          0.7955999981969596,
+          0.1625
+        ],
+        "span": 2.4985282975787504
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7751091167330744,
+          0,
+          -0.37999999821186065
+        ],
+        "max": [
+          1.467829662345387,
+          1.5911999963939192,
+          0.7049999982118607
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "fire",
+        "chairs",
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/lowered_ir.json",
+      "sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/rgb_qa.json",
+      "sha256": "cfb953f6768712d997307d47255adcb0c67e6d6b9bbb83046335103c837130ea"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "framing48:marsh2",
+          "id": "marsh2",
+          "diameter": 46.4695,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/preview.png",
+      "sha256": "9720d13db844fa0438ef05d45238ae98a199165e6495d0d4587c112428c48452"
+    },
+    "wall_seconds": 5.94997538253665,
+    "finished_at": "2026-12-07T16:56:45.366447+00:00"
+  },
+  "pre_audit_validation": {
+    "status": "PASS",
+    "compile_ok": true,
+    "gate_pass": false,
+    "started_at": "2026-12-07T16:56:39.416470+00:00",
+    "inventory_sha256": "daabe72bd909bc2be4335f6b3e1d497adc2c62d81dae2151c198d21ef29b7cdb",
+    "plan_sha256": "227a44d648f66923400f6c7472569e035e5a322f73f032cfcae5b19341046a3d",
+    "lower_seconds": 0.003227364271879196,
+    "compile": {
+      "ok": true,
+      "seconds": 1.088,
+      "meshes": 19,
+      "subjects": 6,
+      "bandwidth_units": 6
+    },
+    "camera_seconds": 0.06023268774151802,
+    "world_pass": true,
+    "projection_pass": true,
+    "dual_pass": true,
+    "extended_pass": false,
+    "rgb_contrast_pass": true,
+    "world_failed": 0,
+    "projection_failed": 0,
+    "extended_failed": 1,
+    "rgb_failed": 0,
+    "world_seconds": 0.03610000228881836,
+    "projection_seconds": 1.5285,
+    "extended_seconds": 0.028299999237060548,
+    "safe_margin": 0.9478,
+    "requirement_coverage": 0,
+    "contract_audit": [
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "around_fire",
+        "event": "around_fire"
+      },
+      {
+        "code": "requirement_mismatch",
+        "requirement": "roast",
+        "event": "roast"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "around_fire",
+        "description": "chairs and people arranged around campfire"
+      },
+      {
+        "code": "missing_requirement",
+        "requirement": "roast",
+        "description": "each person holds a marshmallow near the fire"
+      }
+    ],
+    "inventory_warnings": [],
+    "observed_event_onsets": {
+      "around_fire": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      },
+      "roast": {
+        "frame": 0,
+        "basis": "observed valid hold interval",
+        "signal_pass": true,
+        "order_check": null
+      }
+    },
+    "border_margins": [
+      {
+        "id": "fire",
+        "f": 0,
+        "border_margin": 0.1726626756911168,
+        "bbox_px": [
+          399.2176781268557,
+          215.86877654194473,
+          562.7998997358852,
+          450.07150442403247
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "chairs",
+        "f": 0,
+        "border_margin": 0.11999999999999988,
+        "bbox_px": [
+          115.19999999999989,
+          237.0012172638407,
+          257.1302642335258,
+          437.6857044029227
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "people",
+        "f": 0,
+        "border_margin": 0.12045360043358322,
+        "bbox_px": [
+          731.5282360914506,
+          106.59199023052169,
+          844.3645435837601,
+          462.98755930814104
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh1",
+        "f": 0,
+        "border_margin": 0.28529863167346753,
+        "bbox_px": [
+          638.5257603113961,
+          216.9722576556602,
+          686.1133135934712,
+          277.9791346521821
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh2",
+        "f": 0,
+        "border_margin": 0.3210219424909914,
+        "bbox_px": [
+          604.2313819265731,
+          228.53700921967967,
+          651.8189352086482,
+          289.5438862162016
+        ],
+        "want": 0.08
+      },
+      {
+        "id": "marsh3",
+        "f": 0,
+        "border_margin": 0.3500703180223912,
+        "bbox_px": [
+          576.3449414164294,
+          240.8709560015055,
+          623.9324946985045,
+          301.8778329980274
+        ],
+        "want": 0.08
+      }
+    ],
+    "environment_audit": {
+      "all_foreground_free": false,
+      "ground_required": true,
+      "grounded_foreground": true,
+      "explicit_surface": false,
+      "ballistic_ground": false,
+      "requested": {},
+      "resolved": {
+        "ground": true,
+        "background": "neutral_sky",
+        "ground_color": "neutral_ground",
+        "ground_y": 0
+      }
+    },
+    "spatial": [
+      {
+        "id": "fire",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "fire"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 130.6193,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 62,
+        "safe_margin": 1
+      },
+      {
+        "id": "chairs",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "chairs"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 150.8656,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 90,
+        "safe_margin": 1
+      },
+      {
+        "id": "people",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "people"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 129.5033,
+        "max_occlusion": 0.0003,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 68,
+        "safe_margin": 1
+      },
+      {
+        "id": "marsh1",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh1"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 49.9045,
+        "max_occlusion": 0.0374,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 11,
+        "safe_margin": 0.8758
+      },
+      {
+        "id": "marsh2",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh2"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 46.4695,
+        "max_occlusion": 0.1654,
+        "safe_fraction": 0,
+        "min_grid_cells_25pct": 11,
+        "safe_margin": 0.816
+      },
+      {
+        "id": "marsh3",
+        "role": "hero",
+        "group_id": null,
+        "members": [
+          "marsh3"
+        ],
+        "member_count": 1,
+        "expected_frames": 124,
+        "clear_frames": 124,
+        "longest_clear_frames": 124,
+        "min_diam_px": 50.8647,
+        "max_occlusion": 0,
+        "safe_fraction": 1,
+        "min_grid_cells_25pct": 12,
+        "safe_margin": 0.8909
+      }
+    ],
+    "events": [
+      {
+        "id": "around_fire",
+        "type": "hold",
+        "targets": [
+          "chairs",
+          "people",
+          "fire"
+        ],
+        "unit_targets": [
+          "chairs",
+          "people",
+          "fire"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      },
+      {
+        "id": "roast",
+        "type": "hold",
+        "targets": [
+          "people",
+          "marsh1",
+          "marsh2",
+          "marsh3",
+          "fire"
+        ],
+        "unit_targets": [
+          "people",
+          "marsh1",
+          "marsh2",
+          "marsh3",
+          "fire"
+        ],
+        "declared_frames": 124,
+        "valid_frames": 124,
+        "longest_valid_frames": 124,
+        "latent_cells_any": 31,
+        "latent_cells_full": 31,
+        "safe_margin": 1
+      }
+    ],
+    "camera_fit": {
+      "camera": {
+        "mode": "orthographic",
+        "pos": [
+          2.613326895767763,
+          1.9718738214618226,
+          4.955026773816781
+        ],
+        "target": [
+          -0.15363972719384367,
+          0.7955999981969596,
+          0.1625
+        ],
+        "span": 2.4985282975787504
+      },
+      "fit_frames": 1,
+      "world_bounds": {
+        "min": [
+          -1.7751091167330744,
+          0,
+          -0.37999999821186065
+        ],
+        "max": [
+          1.467829662345387,
+          1.5911999963939192,
+          0.7049999982118607
+        ]
+      },
+      "intent": "fixed",
+      "requested_view": "three_quarter",
+      "geometry_rescaled": false,
+      "foreground_only": true,
+      "framed_ids": [
+        "fire",
+        "chairs",
+        "people",
+        "marsh1",
+        "marsh2",
+        "marsh3"
+      ],
+      "motion_preserving": false
+    },
+    "directional_measures": [],
+    "fitted_ir": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/lowered_ir.json",
+      "sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b"
+    },
+    "rgb_qa": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/rgb_qa.json",
+      "sha256": "cfb953f6768712d997307d47255adcb0c67e6d6b9bbb83046335103c837130ea"
+    },
+    "diagnostics": {
+      "errors": [
+        {
+          "code": "framing48:marsh2",
+          "id": "marsh2",
+          "diameter": 46.4695,
+          "want": 48,
+          "reason": "fitted camera cannot resolve every expected subject at this scale"
+        }
+      ],
+      "omitted": 0
+    },
+    "preview": {
+      "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/preview.png",
+      "sha256": "9720d13db844fa0438ef05d45238ae98a199165e6495d0d4587c112428c48452"
+    },
+    "wall_seconds": 5.94997538253665,
+    "finished_at": "2026-12-07T16:56:45.366447+00:00"
+  },
+  "symbolic_rounds": [
+    {
+      "round": 1,
+      "kind": "symbolic",
+      "accepted": true,
+      "started_at": "2026-12-07T16:55:03.620923+00:00",
+      "prior_validation": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        -11,
+        0.0,
+        0.5
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:56:39.416470+00:00",
+        "inventory_sha256": "daabe72bd909bc2be4335f6b3e1d497adc2c62d81dae2151c198d21ef29b7cdb",
+        "plan_sha256": "227a44d648f66923400f6c7472569e035e5a322f73f032cfcae5b19341046a3d",
+        "lower_seconds": 0.003227364271879196,
+        "compile": {
+          "ok": true,
+          "seconds": 1.088,
+          "meshes": 19,
+          "subjects": 6,
+          "bandwidth_units": 6
+        },
+        "camera_seconds": 0.06023268774151802,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.03610000228881836,
+        "projection_seconds": 1.5285,
+        "extended_seconds": 0.028299999237060548,
+        "safe_margin": 0.9478,
+        "requirement_coverage": 0,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire",
+            "event": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast",
+            "event": "roast"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "around_fire",
+            "description": "chairs and people arranged around campfire"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "roast",
+            "description": "each person holds a marshmallow near the fire"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "around_fire": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "roast": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "fire",
+            "f": 0,
+            "border_margin": 0.1726626756911168,
+            "bbox_px": [
+              399.2176781268557,
+              215.86877654194473,
+              562.7998997358852,
+              450.07150442403247
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "chairs",
+            "f": 0,
+            "border_margin": 0.11999999999999988,
+            "bbox_px": [
+              115.19999999999989,
+              237.0012172638407,
+              257.1302642335258,
+              437.6857044029227
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "people",
+            "f": 0,
+            "border_margin": 0.12045360043358322,
+            "bbox_px": [
+              731.5282360914506,
+              106.59199023052169,
+              844.3645435837601,
+              462.98755930814104
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh1",
+            "f": 0,
+            "border_margin": 0.28529863167346753,
+            "bbox_px": [
+              638.5257603113961,
+              216.9722576556602,
+              686.1133135934712,
+              277.9791346521821
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh2",
+            "f": 0,
+            "border_margin": 0.3210219424909914,
+            "bbox_px": [
+              604.2313819265731,
+              228.53700921967967,
+              651.8189352086482,
+              289.5438862162016
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh3",
+            "f": 0,
+            "border_margin": 0.3500703180223912,
+            "bbox_px": [
+              576.3449414164294,
+              240.8709560015055,
+              623.9324946985045,
+              301.8778329980274
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "fire",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "fire"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 130.6193,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 62,
+            "safe_margin": 1
+          },
+          {
+            "id": "chairs",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "chairs"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 150.8656,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 90,
+            "safe_margin": 1
+          },
+          {
+            "id": "people",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "people"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 129.5033,
+            "max_occlusion": 0.0003,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 68,
+            "safe_margin": 1
+          },
+          {
+            "id": "marsh1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.9045,
+            "max_occlusion": 0.0374,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 11,
+            "safe_margin": 0.8758
+          },
+          {
+            "id": "marsh2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 46.4695,
+            "max_occlusion": 0.1654,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 11,
+            "safe_margin": 0.816
+          },
+          {
+            "id": "marsh3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 50.8647,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 12,
+            "safe_margin": 0.8909
+          }
+        ],
+        "events": [
+          {
+            "id": "around_fire",
+            "type": "hold",
+            "targets": [
+              "chairs",
+              "people",
+              "fire"
+            ],
+            "unit_targets": [
+              "chairs",
+              "people",
+              "fire"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "roast",
+            "type": "hold",
+            "targets": [
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3",
+              "fire"
+            ],
+            "unit_targets": [
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3",
+              "fire"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.613326895767763,
+              1.9718738214618226,
+              4.955026773816781
+            ],
+            "target": [
+              -0.15363972719384367,
+              0.7955999981969596,
+              0.1625
+            ],
+            "span": 2.4985282975787504
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7751091167330744,
+              0,
+              -0.37999999821186065
+            ],
+            "max": [
+              1.467829662345387,
+              1.5911999963939192,
+              0.7049999982118607
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "fire",
+            "chairs",
+            "people",
+            "marsh1",
+            "marsh2",
+            "marsh3"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/lowered_ir.json",
+          "sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/rgb_qa.json",
+          "sha256": "cfb953f6768712d997307d47255adcb0c67e6d6b9bbb83046335103c837130ea"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "framing48:marsh2",
+              "id": "marsh2",
+              "diameter": 46.4695,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/preview.png",
+          "sha256": "9720d13db844fa0438ef05d45238ae98a199165e6495d0d4587c112428c48452"
+        },
+        "wall_seconds": 5.94997538253665,
+        "finished_at": "2026-12-07T16:56:45.366447+00:00"
+      },
+      "repair_kind": "patch",
+      "state": {
+        "inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/inventory.json",
+        "plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/plan.json",
+        "validation": {
+          "status": "PASS",
+          "compile_ok": true,
+          "gate_pass": false,
+          "started_at": "2026-12-07T16:56:39.416470+00:00",
+          "inventory_sha256": "daabe72bd909bc2be4335f6b3e1d497adc2c62d81dae2151c198d21ef29b7cdb",
+          "plan_sha256": "227a44d648f66923400f6c7472569e035e5a322f73f032cfcae5b19341046a3d",
+          "lower_seconds": 0.003227364271879196,
+          "compile": {
+            "ok": true,
+            "seconds": 1.088,
+            "meshes": 19,
+            "subjects": 6,
+            "bandwidth_units": 6
+          },
+          "camera_seconds": 0.06023268774151802,
+          "world_pass": true,
+          "projection_pass": true,
+          "dual_pass": true,
+          "extended_pass": false,
+          "rgb_contrast_pass": true,
+          "world_failed": 0,
+          "projection_failed": 0,
+          "extended_failed": 1,
+          "rgb_failed": 0,
+          "world_seconds": 0.03610000228881836,
+          "projection_seconds": 1.5285,
+          "extended_seconds": 0.028299999237060548,
+          "safe_margin": 0.9478,
+          "requirement_coverage": 0,
+          "contract_audit": [
+            {
+              "code": "requirement_mismatch",
+              "requirement": "around_fire"
+            },
+            {
+              "code": "requirement_mismatch",
+              "requirement": "around_fire"
+            },
+            {
+              "code": "requirement_mismatch",
+              "requirement": "roast"
+            },
+            {
+              "code": "requirement_mismatch",
+              "requirement": "roast"
+            },
+            {
+              "code": "requirement_mismatch",
+              "requirement": "roast"
+            },
+            {
+              "code": "requirement_mismatch",
+              "requirement": "around_fire",
+              "event": "around_fire"
+            },
+            {
+              "code": "requirement_mismatch",
+              "requirement": "roast",
+              "event": "roast"
+            },
+            {
+              "code": "missing_requirement",
+              "requirement": "around_fire",
+              "description": "chairs and people arranged around campfire"
+            },
+            {
+              "code": "missing_requirement",
+              "requirement": "roast",
+              "description": "each person holds a marshmallow near the fire"
+            }
+          ],
+          "inventory_warnings": [],
+          "observed_event_onsets": {
+            "around_fire": {
+              "frame": 0,
+              "basis": "observed valid hold interval",
+              "signal_pass": true,
+              "order_check": null
+            },
+            "roast": {
+              "frame": 0,
+              "basis": "observed valid hold interval",
+              "signal_pass": true,
+              "order_check": null
+            }
+          },
+          "border_margins": [
+            {
+              "id": "fire",
+              "f": 0,
+              "border_margin": 0.1726626756911168,
+              "bbox_px": [
+                399.2176781268557,
+                215.86877654194473,
+                562.7998997358852,
+                450.07150442403247
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "chairs",
+              "f": 0,
+              "border_margin": 0.11999999999999988,
+              "bbox_px": [
+                115.19999999999989,
+                237.0012172638407,
+                257.1302642335258,
+                437.6857044029227
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "people",
+              "f": 0,
+              "border_margin": 0.12045360043358322,
+              "bbox_px": [
+                731.5282360914506,
+                106.59199023052169,
+                844.3645435837601,
+                462.98755930814104
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "marsh1",
+              "f": 0,
+              "border_margin": 0.28529863167346753,
+              "bbox_px": [
+                638.5257603113961,
+                216.9722576556602,
+                686.1133135934712,
+                277.9791346521821
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "marsh2",
+              "f": 0,
+              "border_margin": 0.3210219424909914,
+              "bbox_px": [
+                604.2313819265731,
+                228.53700921967967,
+                651.8189352086482,
+                289.5438862162016
+              ],
+              "want": 0.08
+            },
+            {
+              "id": "marsh3",
+              "f": 0,
+              "border_margin": 0.3500703180223912,
+              "bbox_px": [
+                576.3449414164294,
+                240.8709560015055,
+                623.9324946985045,
+                301.8778329980274
+              ],
+              "want": 0.08
+            }
+          ],
+          "environment_audit": {
+            "all_foreground_free": false,
+            "ground_required": true,
+            "grounded_foreground": true,
+            "explicit_surface": false,
+            "ballistic_ground": false,
+            "requested": {},
+            "resolved": {
+              "ground": true,
+              "background": "neutral_sky",
+              "ground_color": "neutral_ground",
+              "ground_y": 0
+            }
+          },
+          "spatial": [
+            {
+              "id": "fire",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "fire"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 130.6193,
+              "max_occlusion": 0,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 62,
+              "safe_margin": 1
+            },
+            {
+              "id": "chairs",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "chairs"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 150.8656,
+              "max_occlusion": 0,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 90,
+              "safe_margin": 1
+            },
+            {
+              "id": "people",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "people"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 129.5033,
+              "max_occlusion": 0.0003,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 68,
+              "safe_margin": 1
+            },
+            {
+              "id": "marsh1",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "marsh1"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 49.9045,
+              "max_occlusion": 0.0374,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 11,
+              "safe_margin": 0.8758
+            },
+            {
+              "id": "marsh2",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "marsh2"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 46.4695,
+              "max_occlusion": 0.1654,
+              "safe_fraction": 0,
+              "min_grid_cells_25pct": 11,
+              "safe_margin": 0.816
+            },
+            {
+              "id": "marsh3",
+              "role": "hero",
+              "group_id": null,
+              "members": [
+                "marsh3"
+              ],
+              "member_count": 1,
+              "expected_frames": 124,
+              "clear_frames": 124,
+              "longest_clear_frames": 124,
+              "min_diam_px": 50.8647,
+              "max_occlusion": 0,
+              "safe_fraction": 1,
+              "min_grid_cells_25pct": 12,
+              "safe_margin": 0.8909
+            }
+          ],
+          "events": [
+            {
+              "id": "around_fire",
+              "type": "hold",
+              "targets": [
+                "chairs",
+                "people",
+                "fire"
+              ],
+              "unit_targets": [
+                "chairs",
+                "people",
+                "fire"
+              ],
+              "declared_frames": 124,
+              "valid_frames": 124,
+              "longest_valid_frames": 124,
+              "latent_cells_any": 31,
+              "latent_cells_full": 31,
+              "safe_margin": 1
+            },
+            {
+              "id": "roast",
+              "type": "hold",
+              "targets": [
+                "people",
+                "marsh1",
+                "marsh2",
+                "marsh3",
+                "fire"
+              ],
+              "unit_targets": [
+                "people",
+                "marsh1",
+                "marsh2",
+                "marsh3",
+                "fire"
+              ],
+              "declared_frames": 124,
+              "valid_frames": 124,
+              "longest_valid_frames": 124,
+              "latent_cells_any": 31,
+              "latent_cells_full": 31,
+              "safe_margin": 1
+            }
+          ],
+          "camera_fit": {
+            "camera": {
+              "mode": "orthographic",
+              "pos": [
+                2.613326895767763,
+                1.9718738214618226,
+                4.955026773816781
+              ],
+              "target": [
+                -0.15363972719384367,
+                0.7955999981969596,
+                0.1625
+              ],
+              "span": 2.4985282975787504
+            },
+            "fit_frames": 1,
+            "world_bounds": {
+              "min": [
+                -1.7751091167330744,
+                0,
+                -0.37999999821186065
+              ],
+              "max": [
+                1.467829662345387,
+                1.5911999963939192,
+                0.7049999982118607
+              ]
+            },
+            "intent": "fixed",
+            "requested_view": "three_quarter",
+            "geometry_rescaled": false,
+            "foreground_only": true,
+            "framed_ids": [
+              "fire",
+              "chairs",
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3"
+            ],
+            "motion_preserving": false
+          },
+          "directional_measures": [],
+          "fitted_ir": {
+            "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/lowered_ir.json",
+            "sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b"
+          },
+          "rgb_qa": {
+            "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/rgb_qa.json",
+            "sha256": "cfb953f6768712d997307d47255adcb0c67e6d6b9bbb83046335103c837130ea"
+          },
+          "diagnostics": {
+            "errors": [
+              {
+                "code": "framing48:marsh2",
+                "id": "marsh2",
+                "diameter": 46.4695,
+                "want": 48,
+                "reason": "fitted camera cannot resolve every expected subject at this scale"
+              }
+            ],
+            "omitted": 0
+          },
+          "preview": {
+            "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/preview.png",
+            "sha256": "9720d13db844fa0438ef05d45238ae98a199165e6495d0d4587c112428c48452"
+          },
+          "wall_seconds": 5.94997538253665,
+          "finished_at": "2026-12-07T16:56:45.366447+00:00"
+        }
+      },
+      "finished_at": "2026-12-07T16:56:45.451373+00:00"
+    },
+    {
+      "round": 2,
+      "kind": "symbolic",
+      "accepted": false,
+      "started_at": "2026-12-07T16:56:45.454197+00:00",
+      "prior_validation": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        -1,
+        0.0,
+        0.9478
+      ],
+      "candidate_validation": {
+        "status": "PASS",
+        "compile_ok": true,
+        "gate_pass": false,
+        "started_at": "2026-12-07T16:57:37.652785+00:00",
+        "inventory_sha256": "daabe72bd909bc2be4335f6b3e1d497adc2c62d81dae2151c198d21ef29b7cdb",
+        "plan_sha256": "dd9c885d56f1fecea125eea17605c1af4ed5090a266b8fe64494e5ebb42d89dc",
+        "lower_seconds": 0.0031923167407512665,
+        "compile": {
+          "ok": true,
+          "seconds": 2.778,
+          "meshes": 19,
+          "subjects": 6,
+          "bandwidth_units": 6
+        },
+        "camera_seconds": 0.056745126843452454,
+        "world_pass": true,
+        "projection_pass": true,
+        "dual_pass": true,
+        "extended_pass": false,
+        "rgb_contrast_pass": true,
+        "world_failed": 0,
+        "projection_failed": 0,
+        "extended_failed": 1,
+        "rgb_failed": 0,
+        "world_seconds": 0.035399997711181644,
+        "projection_seconds": 1.5922999992370606,
+        "extended_seconds": 0.03179999923706055,
+        "safe_margin": 0.929,
+        "requirement_coverage": 0,
+        "contract_audit": [
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "around_fire",
+            "event": "around_fire"
+          },
+          {
+            "code": "requirement_mismatch",
+            "requirement": "roast",
+            "event": "roast"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "around_fire",
+            "description": "chairs and people arranged around campfire"
+          },
+          {
+            "code": "missing_requirement",
+            "requirement": "roast",
+            "description": "each person holds a marshmallow near the fire"
+          }
+        ],
+        "inventory_warnings": [],
+        "observed_event_onsets": {
+          "around_fire": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          },
+          "roast": {
+            "frame": 0,
+            "basis": "observed valid hold interval",
+            "signal_pass": true,
+            "order_check": null
+          }
+        },
+        "border_margins": [
+          {
+            "id": "fire",
+            "f": 0,
+            "border_margin": 0.17072113537242004,
+            "bbox_px": [
+              400.56977900304054,
+              215.81002375935094,
+              564.9307537749878,
+              451.1277023574035
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "chairs",
+            "f": 0,
+            "border_margin": 0.12000000000000005,
+            "bbox_px": [
+              115.20000000000005,
+              237.04306804861787,
+              257.8059406065352,
+              438.6829382212033
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "people",
+            "f": 0,
+            "border_margin": 0.12045575985389713,
+            "bbox_px": [
+              730.9889920125686,
+              105.59607841148986,
+              844.3624705402588,
+              463.68831216292915
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh1",
+            "f": 0,
+            "border_margin": 0.2860855560163177,
+            "bbox_px": [
+              637.543766577567,
+              216.501824593033,
+              685.357866224335,
+              277.7991322852226
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh2",
+            "f": 0,
+            "border_margin": 0.32616038327074764,
+            "bbox_px": [
+              599.0719324133141,
+              231.84138405379827,
+              646.8860320600822,
+              293.1386917459878
+            ],
+            "want": 0.08
+          },
+          {
+            "id": "marsh3",
+            "f": 0,
+            "border_margin": 0.34754750416986274,
+            "bbox_px": [
+              578.5402963501637,
+              240.93123131942943,
+              626.3543959969318,
+              302.228539011619
+            ],
+            "want": 0.08
+          }
+        ],
+        "environment_audit": {
+          "all_foreground_free": false,
+          "ground_required": true,
+          "grounded_foreground": true,
+          "explicit_surface": false,
+          "ballistic_ground": false,
+          "requested": {},
+          "resolved": {
+            "ground": true,
+            "background": "neutral_sky",
+            "ground_color": "neutral_ground",
+            "ground_y": 0
+          }
+        },
+        "spatial": [
+          {
+            "id": "fire",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "fire"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 131.0281,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 62,
+            "safe_margin": 1
+          },
+          {
+            "id": "chairs",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "chairs"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 151.8247,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 90,
+            "safe_margin": 1
+          },
+          {
+            "id": "people",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "people"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 129.9156,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 69,
+            "safe_margin": 1
+          },
+          {
+            "id": "marsh1",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh1"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.6999,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 11,
+            "safe_margin": 0.8725
+          },
+          {
+            "id": "marsh2",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh2"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 40.1804,
+            "max_occlusion": 0.3464,
+            "safe_fraction": 0,
+            "min_grid_cells_25pct": 8,
+            "safe_margin": 0.6876
+          },
+          {
+            "id": "marsh3",
+            "role": "hero",
+            "group_id": null,
+            "members": [
+              "marsh3"
+            ],
+            "member_count": 1,
+            "expected_frames": 124,
+            "clear_frames": 124,
+            "longest_clear_frames": 124,
+            "min_diam_px": 49.6487,
+            "max_occlusion": 0,
+            "safe_fraction": 1,
+            "min_grid_cells_25pct": 12,
+            "safe_margin": 0.8717
+          }
+        ],
+        "events": [
+          {
+            "id": "around_fire",
+            "type": "hold",
+            "targets": [
+              "chairs",
+              "people",
+              "fire"
+            ],
+            "unit_targets": [
+              "chairs",
+              "people",
+              "fire"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          },
+          {
+            "id": "roast",
+            "type": "hold",
+            "targets": [
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3",
+              "fire"
+            ],
+            "unit_targets": [
+              "people",
+              "marsh1",
+              "marsh2",
+              "marsh3",
+              "fire"
+            ],
+            "declared_frames": 124,
+            "valid_frames": 124,
+            "longest_valid_frames": 124,
+            "latent_cells_any": 31,
+            "latent_cells_full": 31,
+            "safe_margin": 1
+          }
+        ],
+        "camera_fit": {
+          "camera": {
+            "mode": "orthographic",
+            "pos": [
+              2.6109381384328727,
+              1.9669614658299936,
+              4.93501221987329
+            ],
+            "target": [
+              -0.1444730764217489,
+              0.7955999981969596,
+              0.1625
+            ],
+            "span": 2.4866901053492483
+          },
+          "fit_frames": 1,
+          "world_bounds": {
+            "min": [
+              -1.7567758151888848,
+              0,
+              -0.37999999821186065
+            ],
+            "max": [
+              1.467829662345387,
+              1.5911999963939192,
+              0.7049999982118607
+            ]
+          },
+          "intent": "fixed",
+          "requested_view": "three_quarter",
+          "geometry_rescaled": false,
+          "foreground_only": true,
+          "framed_ids": [
+            "fire",
+            "chairs",
+            "people",
+            "marsh1",
+            "marsh2",
+            "marsh3"
+          ],
+          "motion_preserving": false
+        },
+        "directional_measures": [],
+        "fitted_ir": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_02/validation/lowered_ir.json",
+          "sha256": "99d3894021b62c9c131ece4de0fb8cb89a2df68352ac94bb87f221e9cdbc5947"
+        },
+        "rgb_qa": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_02/validation/rgb_qa.json",
+          "sha256": "47c32d09af68727fc1cf60dc33c32d743c9854feb361d6d83b8e7801875ada12"
+        },
+        "diagnostics": {
+          "errors": [
+            {
+              "code": "framing48:marsh2",
+              "id": "marsh2",
+              "diameter": 40.1804,
+              "want": 48,
+              "reason": "fitted camera cannot resolve every expected subject at this scale"
+            }
+          ],
+          "omitted": 0
+        },
+        "preview": {
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_02/validation/preview.png",
+          "sha256": "aecc93aa3853b45ecdb2c2f6a58d671f230c06005cfc2e3f27178e09e71610ac"
+        },
+        "wall_seconds": 7.69227759540081,
+        "finished_at": "2026-12-07T16:57:45.345065+00:00"
+      },
+      "rejection": "symbolic rank not improved",
+      "finished_at": "2026-12-07T16:57:45.429585+00:00"
+    }
+  ],
+  "semantic": {
+    "started_at": "2026-12-07T16:57:45.431509+00:00",
+    "audit_calls": 1,
+    "visual_repair_calls": 1,
+    "accepted": false,
+    "audit": {
+      "pass": false,
+      "critical_issue": "Missing required instances: only 1 chair and 1 person are visible, but the prompt requires 2 chairs and 3 people. Additionally, the requested action (roasting marshmallows) is absent; the single person is standing statically with no interaction with the campfire or marshmallows."
+    },
+    "status": "MODEL_OR_PATCH_FAILURE",
+    "error": {
+      "type": "CompilerError",
+      "message": "unknown_edit_entity: {'id': 'chairs'}",
+      "traceback": "Traceback (most recent call last):\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/p15_coding.py\", line 162, in semantic\n    pa=strict_json(txt);write(base/\"patch.json\",pa);iv,pl=apply_patch(inv,plan,pa)\n  File \"experiments/20261207-p15-v42-beat-cvm/scripts/ir_v42.py\", line 773, in apply_patch\n    for i in patch.get(\"remove_entities\",[]):\nir_v42.CompilerError: unknown_edit_entity: {'id': 'chairs'}\n"
+    },
+    "finished_at": "2026-12-07T17:00:43.424382+00:00"
+  },
+  "compile_ok": true,
+  "gate_pass": false,
+  "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+  "proxy": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/final_render/proxy.mp4",
+    "width": 960,
+    "height": 544,
+    "frames": 124,
+    "fps": 24.0,
+    "fps_rational": "24/1",
+    "duration_seconds": 5.166667,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_streams": 0,
+    "audio_codecs": [],
+    "bytes": 21775,
+    "sha256": "187bb55818baa95be395199e8f75e512e19fe833762c57ff71cb8ffaa7624730"
+  },
+  "render_prompt": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/render_prompt.txt",
+    "sha256": "be4c2725b8b0e29342b2fb302a807d25be608c91149ccfaeb81bb79ab940fee1"
+  },
+  "final_ir": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/lowered_ir.json",
+    "sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b"
+  },
+  "final_inventory": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/final_inventory.json",
+  "final_plan": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/final_plan.json",
+  "preview": {
+    "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/symbolic/round_01/validation/preview.png",
+    "sha256": "9720d13db844fa0438ef05d45238ae98a199165e6495d0d4587c112428c48452"
+  },
+  "render_seconds": 6.866676773875952,
+  "proxy_cpu_wall_s": 9.035242799669504,
+  "delivery": "BUDGET_EXHAUSTED_EXECUTABLE_PROXY",
+  "coding_cost": {
+    "input_tokens": 16542,
+    "cached_input_tokens": 0,
+    "output_tokens": 27113,
+    "reasoning_tokens": 18992,
+    "total_tokens": 43655,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 11,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1451.8554306775331,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "new_request_cost": {
+    "input_tokens": 16542,
+    "cached_input_tokens": 0,
+    "output_tokens": 27113,
+    "reasoning_tokens": 18992,
+    "total_tokens": 43655,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 11,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1451.8554306775331,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "reused_initial_cost": {
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": 0,
+    "total_tokens": 0,
+    "coverage": {
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0
+    },
+    "calls": 0,
+    "successful_calls": 0,
+    "images_sent_total": 0,
+    "model_seconds_sum": 0,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "all_attempts_cost": {
+    "input_tokens": 16542,
+    "cached_input_tokens": 0,
+    "output_tokens": 27113,
+    "reasoning_tokens": 18992,
+    "total_tokens": 43655,
+    "coverage": {
+      "input_tokens": 11,
+      "cached_input_tokens": 11,
+      "output_tokens": 11,
+      "reasoning_tokens": 11,
+      "total_tokens": 11
+    },
+    "calls": 11,
+    "successful_calls": 11,
+    "images_sent_total": 2,
+    "model_seconds_sum": 1451.8554306775331,
+    "complete_usage": true,
+    "unknown_core_usage_calls": 0
+  },
+  "timing": {
+    "llm_union_s": 972.2792990207672,
+    "cpu_union_s": 30.103111267089844,
+    "llm_cpu_union_s": 995.4230461120605,
+    "overlap_s": 6.959364175796509,
+    "llm_calls_sum_s": 1451.8609895706177,
+    "cpu_calls_sum_s": 30.103111267089844
+  },
+  "reused_initial_llm_union_s": 0.0,
+  "coding_wall_seconds": 996.4293788708746,
+  "finished_at": "2026-12-07T17:01:03.451437+00:00",
+  "coding_wall_basis": "current case execution plus recorded LLM/CPU interval union over interrupted attempts (report uses conservative max); all provider attempts included, unknown interrupted usage explicit",
+  "blind": {
+    "status": "PASS",
+    "render": {
+      "status": "PASS",
+      "ir_sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b",
+      "started_at": "2026-12-07T17:00:52.831914+00:00",
+      "frames": [
+        {
+          "frame": 0,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f000.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 18,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f018.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 35,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f035.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 53,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f053.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 70,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f070.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 88,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f088.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 105,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f105.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        },
+        {
+          "frame": 123,
+          "path": "experiments/20261207-p15-v42-beat-cvm/artifacts/coding/v4.2/tc_count_0170/blind/f123.png",
+          "sha256": "1cba19bde2c4d4b2a44c00c8aec5ee8103c5b470b1866091d92cf52ed29cef95"
+        }
+      ],
+      "fitted_ir_sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b",
+      "deterministic_seek": true,
+      "wall_seconds": 3.514704916626215,
+      "finished_at": "2026-12-07T17:00:56.346555+00:00"
+    },
+    "prompt_sha256": "c10348cc822a42c00b14eea7ebdda04940c39305e963114bbba02e89b07b0f68",
+    "fitted_ir_sha256": "6d6846c266b7e8c29b8b43cf47a6f108f74853a5337c5c4dcb59c20c4bd8f47b",
+    "review_not_used_for_selection": true,
+    "result": {
+      "content": 1,
+      "layout": 1,
+      "action": 0,
+      "reason": "Content: Only one chair and one person are visible; the required two chairs and three people are missing. Layout: The single chair and person are not arranged 'around' the campfire in a coherent grouping. Action: The scene is static; no roasting motion or interaction with the fire is depicted.",
+      "score": 0.16666666666666666,
+      "strict_pass": false
+    },
+    "cost": {
+      "input_tokens": 4208,
+      "cached_input_tokens": 0,
+      "output_tokens": 95,
+      "reasoning_tokens": 0,
+      "total_tokens": 4303,
+      "coverage": {
+        "input_tokens": 1,
+        "cached_input_tokens": 1,
+        "output_tokens": 1,
+        "reasoning_tokens": 1,
+        "total_tokens": 1
+      },
+      "calls": 1,
+      "successful_calls": 1,
+      "images_sent_total": 8,
+      "model_seconds_sum": 7.013619616627693,
+      "complete_usage": true,
+      "unknown_core_usage_calls": 0
+    }
+  }
+}

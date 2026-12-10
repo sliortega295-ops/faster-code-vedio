@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "at": "2026-12-07T18:20:12.267511+00:00",
+  "basis": "Actual encoded frames 0,62,123 for all 20 proxies, standalone and routed videos. Observations made without reading new evaluator scores; indicative visual notes only, not ground truth or score substitution.",
+  "source_sha256": {
+    "artifacts/figures/prescore_visual/p15_prescore_1.png": "36297e6f0c967d84dd5a7f2f9d6a38867f33797d4859cb9f8ff98b21eba1cf2c",
+    "artifacts/figures/prescore_visual/p15_prescore_2.png": "eeeb6cde14898c62a34d145b3b60191b14c59610f2f8e3ea9c50efac03d46c80",
+    "artifacts/figures/prescore_visual/p15_prescore_3.png": "ac871b128c251a26aa7b889bb5baee04f84bfb190191dc222e36f73b96732b0a",
+    "artifacts/figures/prescore_visual/p15_prescore_4.png": "0fb5b530c8931c4c7c821fbe118cb9777e7f7c2e96e2b0a27d668bba5af84812"
+  },
+  "observations": {
+    "tc_spatial_0006": "Standalone keeps person/tripod left of tree but has red mannequin and exaggerated tree; routed PASS keeps more photographic Pure scene. Proxy geometry does not prevent stylization.",
+    "tc_spatial_0018": "Standalone restores a recognizable toddler and dog on the path, but dog is implausibly bright red and may approach left edge. Routed native photo-like toddler and natural dog.",
+    "tc_spatial_0032": "Both new arms show a separate tiny sheep below red hot-air balloon (not an obvious duplicate balloon in these frames). Sheep is very small; neutral studio and finite floor still look synthetic. Possible detector/identity-resolution risk.",
+    "tc_spatial_0103": "Standalone f0/f62/f123 shows recognizable sheep and balloon, with displacement; routed f0/f62/f123 turns the sheep into a green balloon-like object. Both use an identical good 2-actor proxy, so this is a downstream/reference-dependent identity difference, not different coding.",
+    "tc_motion_0113": "Both new videos visibly translate suitcase left. Standalone has a lying suitcase and polished surface; routed has upright suitcase plus wall/door edges and obvious reference features. Wheel spin/CoTracker validity needs actual metric.",
+    "tc_motion_0163": "Standalone makes photographic tennis ball and clay court, but camera zoom makes the ball large at end; routed ball is tiny/red with substantial empty court and not obvious in frame 0. Proxy size/landing weaknesses can contribute.",
+    "tc_motion_0007": "Both arms preserve opposite horizontal motion; standalone has large green toy-like dog and red ball on photographic floor; routed has much smaller bright green dog and red ball on blank polished gray surface. Both appearances retain proxy color.",
+    "tc_motion_0194": "Both output arms show a descending statue and an upward vase despite near-static proxy vase; crane hook is apart from statue and background/model is still toy-like. Three sampled frames do not establish exact causal contact.",
+    "tc_count_0074": "Standalone clearly shows three aircraft in all three sampled frames. Routed shows an apparent extra blue aircraft (four total) and edge-near final aircraft, despite same 3-aircraft proxy. Important rendering/style-dependent quantity failure.",
+    "tc_count_0109": "Both restore actual paintbrushes, girls, and realistic interior from abstract proxy. Camera moves close so subjects are partially outside view; large upright red canvas obscures girls late, especially routed. Count stability needs detector time series.",
+    "tc_count_0190": "Standalone shows one recognizable kite and one round balloon at sampled frames; routed shows two diamond kites and an additional small round balloon, matching requested types/count visually. Style reference difference appears material to object retention.",
+    "tc_count_0170": "Both produce stylized turquoise humans/red chairs and unnatural green/orange flames, only two people recognizable when zoomed out. Proxy already lacks the required distinct three people/2 chairs. This is not simply background color or detector noise.",
+    "vg_sample_0141": "Both arms reconstruct photorealistic sneakers, stylist hands, ribbon and studio light from sparse proxy. Fine details, lacing choreography, and strict sequence still need VGIF rubric. Routed draft does not visually destroy the product look.",
+    "vg_sample_0167": "Both arms reconstruct cinematic laundry/alley, cafe and red coffee cup with latte art. The weak proxy did not constrain detailed identities; H3 text/style prior supplies them. Actual continuous sequence/QA may still fail.",
+    "vg_sample_0161": "Both render plausible elevator lobby, courier, woman/luggage and phone/QR details absent from proxy. Relative action order and mirrored reflection fidelity require official adapted evaluation.",
+    "vg_sample_0085": "Both produce natural gym, bowling ball/ramp, bottles and final smartphone; ball color/identity changes and some chain interactions are unclear. Need event dependency evaluation, not infer from three frames.",
+    "phy_004": "Both render striking goldish liquid with conspicuous mosaic/checkerboard background copied from reference pixels. The honey looks like a connected sheet/blob, not separated rounded floating droplets. Style-only spatial-pattern leakage + proxy physical under-specification.",
+    "phy_026": "Both show large copied mosaic tiles as the whole background rather than an ordinary ground/sky scene. Red ball visible mid/late, standalone may show overlapping yellow/second shape; sustained deformation/rebound not demonstrated. Severe reference-pattern leakage.",
+    "phy_133": "Both show photographic bottle/rock but bottle remains intact in sampled frames, then late close-up. No visible fragmentation. Proxy lacks explicit visible fracture, color/style alone cannot fix.",
+    "phy_008": "Standalone shows basket/bucket and ball centered at top (but red, studio style and water unclear). Routed PASS reuses Pure close-up yellow tennis ball on water with bucket context largely absent. Retain this frozen online route rather than oracle repair."
+  }
+}

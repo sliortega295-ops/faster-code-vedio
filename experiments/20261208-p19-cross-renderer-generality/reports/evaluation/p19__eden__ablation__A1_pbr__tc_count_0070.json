@@ -1,0 +1,48 @@
+{
+  "job": "p19__eden__ablation__A1_pbr__tc_count_0070",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "ccba74aab920765df74e3bd9d12012afcddebc2f7ab465e4c2247ba4e8c88e99",
+  "prompt_sha256": "c00d7b9d1f6bd4c015ddaeab52724764e2606cfabdd9d6e1ddb191a09c72398a",
+  "request_sha256": "de76b861270ceff4342f1bf544d04c3cdfaf63085005e136c14d9194e66a3ae8",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "de76b861270ceff4342f1bf544d04c3cdfaf63085005e136c14d9194e66a3ae8",
+      "usage": {
+        "input_tokens": 2352,
+        "cached_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 9.049237683415413,
+      "finished_at": "2026-12-08T21:25:57.816848+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T21:25:48.767534+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 0,
+    "layout": 0,
+    "action_time": 0,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The video shows three abstract, multi-legged creatures with red, green, and black appendages on a plain gray background. There are no pandas, no bamboo, and no garden. The core subjects and setting of the prompt are entirely absent. The only consistent element is the count of three objects, but their identity and environment are completely wrong.",
+    "score": 0.125,
+    "pass": false
+  },
+  "api_wall_seconds": 9.050459679216146,
+  "wall_seconds": 9.282796263694763,
+  "finished_at": "2026-12-08T21:25:57.818013+00:00",
+  "usage": {
+    "input_tokens": 2352,
+    "cached_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_count_0070",
+  "benchmark": "T2V-CompBench",
+  "type": "edenlive",
+  "video": "experiments/20261208-p19-cross-renderer-generality/artifacts/videos/p19__eden__ablation__A1_pbr__tc_count_0070/candidate.mp4"
+}

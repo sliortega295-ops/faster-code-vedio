@@ -1,0 +1,48 @@
+{
+  "job": "p18__bam__s1024__tc_motion_0173",
+  "mode": "final",
+  "status": "PASS",
+  "video_sha256": "9600249ead7a5c4819c388c2e81ba417f8d9ad08566df77923250cbc13e20d91",
+  "prompt_sha256": "7a91a0802a4a5f398cfd85625d60eaa4569188e60fef4038c8c1ca4d534c8524",
+  "request_sha256": "e2c8dd221ec1195c6f5c45ee485110002f5d41e3c21c6ee05d945e0cfd4d8946",
+  "attempts": [
+    {
+      "status": "PASS",
+      "attempt": 1,
+      "payload_sha256": "e2c8dd221ec1195c6f5c45ee485110002f5d41e3c21c6ee05d945e0cfd4d8946",
+      "usage": {
+        "input_tokens": 2363,
+        "cached_input_tokens": 0,
+        "output_tokens": 112,
+        "reasoning_tokens": null
+      },
+      "wall_seconds": 8.003824345767498,
+      "finished_at": "2026-12-08T09:55:57.902626+00:00"
+    }
+  ],
+  "started_at": "2026-12-08T09:55:49.898698+00:00",
+  "no_official_questions": true,
+  "result": {
+    "content": 1,
+    "layout": 1,
+    "action_time": 1,
+    "visual_coherence": 2,
+    "critical_mismatch": true,
+    "reason": "The prompt requires a balloon to descend from mid-air and rest on the sandy beach. The video shows the opposite: a red balloon rises from the sand into the air and drifts left, never descending or coming to rest. The core action is reversed and the final resting state is absent.",
+    "score": 0.3125,
+    "pass": false
+  },
+  "api_wall_seconds": 8.004932098090649,
+  "wall_seconds": 8.21852833405137,
+  "finished_at": "2026-12-08T09:55:57.903655+00:00",
+  "usage": {
+    "input_tokens": 2363,
+    "cached_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_tokens": null
+  },
+  "pilot": "tc_motion_0173",
+  "benchmark": "T2V-CompBench",
+  "type": "ref",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__bam__s1024__tc_motion_0173/candidate.mp4"
+}

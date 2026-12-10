@@ -1,0 +1,349 @@
+{
+  "job": "p18__cvm__qwen__phy_008",
+  "pilot": "phy_008",
+  "type": "ref",
+  "status": "PASS",
+  "video": "experiments/20261208-p18-hard8-cvm-and-3seed-holdout/artifacts/videos/p18__cvm__qwen__phy_008/candidate.mp4",
+  "video_sha256": "082a775cd14ab37d0f0ff2f58fe869b930c8ec3f65774cdae96927cb98633b87",
+  "started_at": "2026-12-08T09:55:13.121759+00:00",
+  "benchmark": "PhyGen",
+  "protocol_sha256": "5be4394503e6f3fbb5d65dc9aab76eb2cc04b0fbb510daf13b3e1e47e3321298",
+  "result": {
+    "benchmark": "PhyGen",
+    "mode": "Qwen adapted three-stage; not original ensemble",
+    "single_raw": 0.9996381369355607,
+    "single": 3,
+    "single_details": [
+      {
+        "question": {
+          "Retrieval Prompt": "The tennis ball placed on water",
+          "Question": "Does the tennis ball float on the water?",
+          "Answer": "Yes",
+          "Statement": "The tennis ball floats on the water",
+          "Antonym": "The tennis ball sinks in the water"
+        },
+        "retrieval": {
+          "frame": 31,
+          "reason": "The tennis ball is resting on the water surface inside the blue bucket, with the waterline visible around the ball, showing it has been placed on the water (first stable floating frame)."
+        },
+        "candidate_frames": [
+          {
+            "frame": 23,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.08509904442693891,
+              "yes_logprob": -2.4639410972595215,
+              "no_logprob": -0.08894108980894089
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.0019267342905851827,
+              "yes_logprob": -6.251929759979248,
+              "no_logprob": -0.001929566147737205
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.0007096703042003145,
+              "yes_logprob": -7.250711441040039,
+              "no_logprob": -0.0007113072206266224
+            },
+            "qa_prob": 0.7308188941849214,
+            "sum": 0.8159179386118603
+          },
+          {
+            "frame": 27,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.4073334000459302,
+              "yes_logprob": -0.8981245160102844,
+              "no_logprob": -0.5231245160102844
+            },
+            "statement": {
+              "answer": "No",
+              "p_yes": 0.46879062662624377,
+              "yes_logprob": -0.7576006650924683,
+              "no_logprob": -0.6326006650924683
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.00048785718088261484,
+              "yes_logprob": -7.62548828125,
+              "no_logprob": -0.0004884004010818899
+            },
+            "qa_prob": 0.9989604100811851,
+            "sum": 1.4062938101271154
+          },
+          {
+            "frame": 31,
+            "retrieval": {
+              "answer": "No",
+              "p_yes": 0.5,
+              "yes_logprob": -0.6931486129760742,
+              "no_logprob": -0.6931486129760742
+            },
+            "statement": {
+              "answer": "Yes",
+              "p_yes": 0.7549149923816048,
+              "yes_logprob": -0.28115174174308777,
+              "no_logprob": -1.4061517715454102
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.0006263341842330374,
+              "yes_logprob": -7.375627040863037,
+              "no_logprob": -0.0006270825979299843
+            },
+            "qa_prob": 0.9991710126736814,
+            "sum": 1.4991710126736812
+          },
+          {
+            "frame": 35,
+            "retrieval": {
+              "answer": "Yes",
+              "p_yes": 0.6224593312018546,
+              "yes_logprob": -0.4740781784057617,
+              "no_logprob": -0.9740781784057617
+            },
+            "statement": {
+              "answer": "Yes",
+              "p_yes": 0.8175744673038221,
+              "yes_logprob": -0.20141440629959106,
+              "no_logprob": -1.7014143466949463
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.0007096703042003145,
+              "yes_logprob": -7.250711441040039,
+              "no_logprob": -0.0007113072206266224
+            },
+            "qa_prob": 0.9991327336415504,
+            "sum": 1.621592064843405
+          },
+          {
+            "frame": 39,
+            "retrieval": {
+              "answer": "Yes",
+              "p_yes": 0.754914997895581,
+              "yes_logprob": -0.2811509966850281,
+              "no_logprob": -1.4061510562896729
+            },
+            "statement": {
+              "answer": "Yes",
+              "p_yes": 0.8175744739711884,
+              "yes_logprob": -0.20141460001468658,
+              "no_logprob": -1.7014145851135254
+            },
+            "antonym": {
+              "answer": "No",
+              "p_yes": 0.00029595710050195237,
+              "yes_logprob": -8.125296592712402,
+              "no_logprob": -0.0002965487365145236
+            },
+            "qa_prob": 0.9996381369355607,
+            "sum": 1.7545531348311418
+          }
+        ],
+        "best": {
+          "frame": 39,
+          "retrieval": {
+            "answer": "Yes",
+            "p_yes": 0.754914997895581,
+            "yes_logprob": -0.2811509966850281,
+            "no_logprob": -1.4061510562896729
+          },
+          "statement": {
+            "answer": "Yes",
+            "p_yes": 0.8175744739711884,
+            "yes_logprob": -0.20141460001468658,
+            "no_logprob": -1.7014145851135254
+          },
+          "antonym": {
+            "answer": "No",
+            "p_yes": 0.00029595710050195237,
+            "yes_logprob": -8.125296592712402,
+            "no_logprob": -0.0002965487365145236
+          },
+          "qa_prob": 0.9996381369355607,
+          "sum": 1.7545531348311418
+        },
+        "raw": 0.9996381369355607
+      }
+    ],
+    "multi": 2,
+    "multi_details": [
+      {
+        "frames": [
+          0,
+          62
+        ],
+        "description": "The tennis ball is halfway submerged in the water.",
+        "qa": {
+          "answer": "No",
+          "p_yes": 0.020332355531672935,
+          "yes_logprob": -3.8955419063568115,
+          "no_logprob": -0.020542016252875328
+        },
+        "credit": false
+      },
+      {
+        "frames": [
+          62,
+          123
+        ],
+        "description": "The tennis ball is floating on the water surface.",
+        "qa": {
+          "answer": "Yes",
+          "p_yes": 0.5621765008857981,
+          "yes_logprob": -0.5759400725364685,
+          "no_logprob": -0.8259400725364685
+        },
+        "credit": true
+      },
+      {
+        "frames": [
+          0,
+          62,
+          123
+        ],
+        "description": "A tennis ball is gently placed on the surface of a bucket filled with water. The tennis ball will float on the water, remaining partially submerged as the buoyant force balances the gravitational force.",
+        "qa": {
+          "answer": "Yes",
+          "p_yes": 0.5621765008857981,
+          "yes_logprob": -0.5759414434432983,
+          "no_logprob": -0.8259414434432983
+        },
+        "credit": true
+      }
+    ],
+    "multi_retrieval": {
+      "frame": 62,
+      "fixed_middle": true
+    },
+    "video_naturalness": 3,
+    "video_choice": {
+      "choice": 4,
+      "reason": "The ball descends, contacts the water around frame 24, then remains stably afloat on the surface in all subsequent frames with no sinking or notable ripples, matching expected buoyancy."
+    },
+    "raw_mean_0_3": 2.6666666666666665,
+    "discrete_0_3": 3,
+    "score": 1.0,
+    "pass": true,
+    "failure_tags": {},
+    "sample32": [
+      0,
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55,
+      59,
+      63,
+      67,
+      71,
+      75,
+      79,
+      83,
+      87,
+      91,
+      95,
+      99,
+      103,
+      107,
+      111,
+      115,
+      119,
+      123
+    ],
+    "sample26": [
+      0,
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      63,
+      68,
+      73,
+      78,
+      83,
+      88,
+      93,
+      98,
+      103,
+      108,
+      113,
+      118,
+      123
+    ],
+    "frames_sha256": {
+      "0": "eb7cf2acbd86c3c1b49c34689baa795c246fec1851f7aacaa164d897a006ebc4",
+      "3": "fce28d98328a682f7d599064db24a3575bb8ad7d00572edce02baa868d4d0c4c",
+      "4": "d11eba73f0d3ee862067fa800f7dec0cab941f7d7936d8f17989674d80d2360a",
+      "7": "b5be403415a94e81822d12f02db6667ac05a5da7cfa5455a8245cd6c4fe60a1a",
+      "9": "7ac5bedd925ca51bb6547abc1e094e953b95a26fb9867ad6f5d8a472fd92abd4",
+      "11": "d7104cb0b1f6527a9b28fd11b204bc07d4e029e7f5e672e3778bf9a8295ab326",
+      "14": "b5a2c5263dc5fd01f44578a3691f912bb2012f5c3d9130697d5ecfebd645aa38",
+      "15": "9c8c6871a3813b34ea949180fd8528d13bbb2184ecbf0e0ae2c170fd176be708",
+      "19": "b6b8249d768394d6ee853c70bff9fe01f32b65d42adcaeb3c81382923a8e250d",
+      "23": "ddaf67605aaf2c29d288228b8933406626c87fe81c322ad5cb16a3b0558628c5",
+      "24": "66d3be96d8d806048d5ea83469ea9ed77635df0f38d2f9ab37f9af7e9d1de6c5",
+      "27": "ff774f15d4ae68a6560567da5b4ef9131e7da81e6333b91303335ccc02b49a9b",
+      "29": "1375fe535fea386c3c05bfc488df03f13f1944bbadace6510f120f432eec5b3c",
+      "31": "a12ff6885df70558ac9eca284208f4bae82e5451a545b2692b963740496c34a4",
+      "34": "1cd8c574a07f88907062bf8face8f48dfa0d543da36bb8a6f88b5ab5b84604a3",
+      "35": "7b11a11920f4543dd8e274f5bf3b85948e9ce3a164eeaeabd55dada02395ac67",
+      "39": "4275c685bd00d77d6d18593c88230f6c13ab9f5d5225c19a75839b9e01cfb07f",
+      "43": "57d3129f505801aaedaeda2d53ddc9b3a62c28606d51e875fed4c2d0ef9f4892",
+      "44": "02b703f692d284f2b8fa1871a6bac20fd94ef7eabc5ada2fe10c4d2e8a8c9c88",
+      "47": "82060842feb178d27be6e16cd005af6b132cc5e78344a8426b106b3c3d4188e5",
+      "49": "16f9e91a1242429e92eba6c8e9f7b18f045adb4cedebe6ecbb4925715b069818",
+      "51": "5a2003f290e2d04d210cb0e7ab3becf85c8065299856016179f4d1b10b0a76ac",
+      "54": "96932d5cfe54b59fe82cc73018e0012d8e3d7544eee0fcb16f66a8d9fde15870",
+      "55": "fc5255a4ec3b4de3f5bb5660bbc15431e6bcc8b37094ffc2c178d41ceaba2844",
+      "59": "b94993bec020eaa876dc5e0789d25175ee4f4ec95b40082274cdcc7cac5bacb9",
+      "62": "7d7664daebed199177374c5dc3a36305ed819e80ae3b4c64d38c5f8f0c359499",
+      "63": "c7d10e2550b113a8fc746ae86883e806233f795001cba63175c0fc7d8252e172",
+      "67": "ba77bf51dfc78893bcbca439aa009b17fcd7056d3dd2da1ac4e64a1ce7afdc9e",
+      "68": "5b4701986a27a6aa485737a2cf3634aec7a097968523c33195ad1cd781497ff4",
+      "71": "296414dbd934fa8376c4889e28d0fb4b38d4a91cc9130ee90d4e1de2dc421956",
+      "73": "9f9a00db4e4445f5b49054e5ba95d90250a916d79cc2178ca134fdb678d715d2",
+      "75": "b495d6db37a9aeaab95cc9f9b9961854dbabe97a267d0d77898f3f1c0321bfcf",
+      "78": "213ae33398cb1391d141cf1ebf323dea71c5c83f484854891cb872acc8fc2fa1",
+      "79": "ae0bd64f3b5cdc5fd8ea46385f428b5e69a099f2c98acaa967b91588e920f3bb",
+      "83": "5154b57507a47a8b74566cd8b8aa3934d5398c5f4ef7831a0d98c2d4ec73cb50",
+      "87": "9f977fea0c872ea39980385817b98123ccfc22855e572bf3f674712067d0cf1e",
+      "88": "7f91f14272feab14f4421943fe3fc029d00e4ad66a144cb7cfe64b45176a77fd",
+      "91": "cb13c3b87f85a4637d9ea41ca5a67da6ba3012c70b1bfc07608f8d65ecbce24a",
+      "93": "5f1a6fe76520afe38e6d80cd520d649ea4d1a89e7db29d8fec952c669d768a38",
+      "95": "43b749e258733f3fd0310b458741c3f4089536557decd06d9a696b868d16b1eb",
+      "98": "0d9b254064690a02a8af356722425e3b5173b7010462e7df865548cb523135da",
+      "99": "ccb2675e84d776fd1f539ca620d9aef75b14669de7e549fdc11698cd20f18a46",
+      "103": "80c9df5f75fe8aca000122312713a587154402f1eeeb7db7b7e9435c497a41bc",
+      "107": "6331f4176e4dbc123f9784f8109fc299e5451aef9100b61edb61315cfd7d1138",
+      "108": "ec861453222e668b50459f9d2191c80585a34f8d706bc747c2c1fa32691eaada",
+      "111": "6ab74467e4d899165eba4b83fd247bc4328bc99d0643c42cb6ff1768963b7453",
+      "113": "86aa0d7d28151f71565379a17f04ca7d628aae2ad1d53509e1041e708ff693dd",
+      "115": "9a81e16b62e527b3b2ee93eaa990d8cedd8f3cf3d0fd896b307d1a85c1434d07",
+      "118": "fc5a862ef5f8af23e6b3fa210f65edd3c471bedc9d732ffc83d47bd4623866d1",
+      "119": "238105315b21f8ad8f29e3b63c97d30e2b90c62ed3323133e15a1c0088f55205",
+      "123": "419f8b7ffdae6ed787394ab429f21f58e2c5ca21bace4203e3a64daa7b018d59"
+    }
+  },
+  "finished_at": "2026-12-08T09:58:45.433852+00:00"
+}

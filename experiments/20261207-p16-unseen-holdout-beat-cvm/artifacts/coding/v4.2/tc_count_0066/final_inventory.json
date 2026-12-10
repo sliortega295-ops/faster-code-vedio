@@ -1,0 +1,53 @@
+{
+  "entities": [
+    {
+      "shape": "sphere",
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "id": "a1",
+      "label": "apple 1",
+      "color": "red",
+      "role": "hero"
+    },
+    {
+      "shape": "sphere",
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "id": "a2",
+      "label": "apple 2",
+      "color": "red",
+      "role": "hero"
+    },
+    {
+      "shape": "sphere",
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "id": "a3",
+      "label": "apple 3",
+      "color": "red",
+      "role": "hero"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "roll",
+      "kind": "motion",
+      "subjects": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "description": "three apples rolling over grass",
+      "signal": "translate"
+    }
+  ]
+}
