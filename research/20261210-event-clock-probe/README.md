@@ -153,3 +153,13 @@ replays all frozen source geometry in CPU SwiftShader and analyzes the
 hash-verified existing proxy videos. An independent replay from this
 public checkout matched every numerical scene row and summary exactly.
 `python -B scripts/plot_real_event_prevalence.py` draws the diagnostic.
+
+A separate [systems sensitivity audit](reports/errorfree_baseline_cost.md)
+rechecks the original efficiency-paper fallback on the same sealed data.
+Even the posthoc 16 delivered tasks with zero model-error calls and complete
+usage in the inspected CVM receipts retain 11.45× known-token compression,
+but only 1.50× additive service-time ratio, and BAM has *lower* objective
+(.558 vs .646). This is neither a corrected baseline nor causal evidence;
+a resource-matched, repaired-context-admission run is necessary.
+`python -B scripts/audit_errorfree_baseline_cost.py` reproduces the
+descriptive figures from the exported historical reports.
