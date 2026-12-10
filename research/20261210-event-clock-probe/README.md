@@ -163,3 +163,15 @@ but only 1.50× additive service-time ratio, and BAM has *lower* objective
 a resource-matched, repaired-context-admission run is necessary.
 `python -B scripts/audit_errorfree_baseline_cost.py` reproduces the
 descriptive figures from the exported historical reports.
+
+## CPU preflight for a fair CVM baseline
+
+[Context-admission feasibility](reports/cvm_context_admission_preflight.md):
+the actual installed Qwen multimodal processor reproduced 24/24 historical
+successful input counts exactly on selected P9/P16 requests. Eight selected
+context-rejected requests were CPU-compacted to fit the unchanged 65,536
+service context and strict 20,000 completion reserve, pinning current
+task/newest exchange. Nine historical accepted prompts were above that
+strict reserve; this is a conservative new policy, not a proof every such
+old prompt rejected. No live new coding calls have been made. This is
+baseline-fairness infrastructure, not a new method result.
