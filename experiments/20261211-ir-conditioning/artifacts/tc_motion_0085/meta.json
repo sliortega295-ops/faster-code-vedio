@@ -1,0 +1,91 @@
+{
+  "case": "tc_motion_0085",
+  "entities": [
+    {
+      "id": 1,
+      "name": "car",
+      "label": "toy car",
+      "role": "hero",
+      "hidden": false,
+      "color": 2189009
+    },
+    {
+      "id": 2,
+      "name": "b1",
+      "label": "building 1",
+      "role": "hero",
+      "hidden": false,
+      "color": 13844030
+    },
+    {
+      "id": 3,
+      "name": "b2",
+      "label": "building 2",
+      "role": "hero",
+      "hidden": false,
+      "color": 1349227
+    },
+    {
+      "id": 4,
+      "name": "t1",
+      "label": "tree 1",
+      "role": "hero",
+      "hidden": false,
+      "color": 15772696
+    },
+    {
+      "id": 5,
+      "name": "t2",
+      "label": "tree 2",
+      "role": "hero",
+      "hidden": false,
+      "color": 8737990
+    }
+  ],
+  "events": [
+    {
+      "id": "drive",
+      "type": "motion",
+      "subjects": [
+        "car"
+      ],
+      "start_sec": 0,
+      "end_sec": 5.168,
+      "evidence": [
+        "car"
+      ]
+    },
+    {
+      "id": "pass",
+      "type": "motion",
+      "subjects": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ],
+      "start_sec": 0.72,
+      "end_sec": 4.45,
+      "evidence": [
+        "car",
+        "b1",
+        "b2",
+        "t1",
+        "t2"
+      ]
+    }
+  ],
+  "frames": 124,
+  "height": 544,
+  "width": 960,
+  "fps": 24,
+  "encoder": "0=bg,255=ground,other=id",
+  "sha256": "389e9358fe8f6bab79cf56b2cc26cac4560d996472985740260174bed810dfd0",
+  "source_ir_sha256": "115a08e56f9dd0e4a2fbb87ef48b1beea5055f794313b1571d98c3fc86223bb2",
+  "source_receipt_sha256": "4bcaebbfc354cf2cc5951901e4120c3783d1d51fb5d611c1c48eecf9ab150e78",
+  "pose_hash_matches": 124,
+  "id_hash_matches": 124,
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "seconds": 15.673774350434542
+}

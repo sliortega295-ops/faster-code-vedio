@@ -1,0 +1,125 @@
+{
+  "scope": "CPU metadata and H3 packed input checks only; synthetic latent values and text. No DiT inference.",
+  "torch": "2.7.1+cu126",
+  "diffusers": "0.40.0.dev0",
+  "before_denoise_sha256": "530b007c1d689c3ee1fc1690527f5253522d2da6b44dd326bec99faaf9f72fff",
+  "cvm_video_sha256": "7c3e840601b0bb03381e1cbae370fd2cd2688769635e53e29e935d86fb2215df",
+  "patch_size": [
+    1,
+    2,
+    2
+  ],
+  "temporal_nominal_bin_widths": [
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    4
+  ],
+  "reference_grid": [
+    37,
+    17,
+    30
+  ],
+  "row_order": "t,y,x",
+  "tests": [
+    {
+      "style_image": false,
+      "preserved_image_rows": 0,
+      "retained_rows": 18870,
+      "dense_length": 38162,
+      "selected_length": 38162,
+      "ok": true
+    },
+    {
+      "style_image": false,
+      "preserved_image_rows": 0,
+      "retained_rows": 9435,
+      "dense_length": 38162,
+      "selected_length": 28727,
+      "ok": true
+    },
+    {
+      "style_image": false,
+      "preserved_image_rows": 0,
+      "retained_rows": 4718,
+      "dense_length": 38162,
+      "selected_length": 24010,
+      "ok": true
+    },
+    {
+      "style_image": false,
+      "preserved_image_rows": 0,
+      "retained_rows": 1,
+      "dense_length": 38162,
+      "selected_length": 19293,
+      "ok": true
+    },
+    {
+      "style_image": true,
+      "preserved_image_rows": 768,
+      "retained_rows": 18870,
+      "dense_length": 38930,
+      "selected_length": 38930,
+      "ok": true
+    },
+    {
+      "style_image": true,
+      "preserved_image_rows": 768,
+      "retained_rows": 9435,
+      "dense_length": 38930,
+      "selected_length": 29495,
+      "ok": true
+    },
+    {
+      "style_image": true,
+      "preserved_image_rows": 768,
+      "retained_rows": 4718,
+      "dense_length": 38930,
+      "selected_length": 24778,
+      "ok": true
+    },
+    {
+      "style_image": true,
+      "preserved_image_rows": 768,
+      "retained_rows": 1,
+      "dense_length": 38930,
+      "selected_length": 20061,
+      "ok": true
+    }
+  ],
+  "status": "PASS",
+  "negative_tests": 14
+}
